@@ -4,7 +4,7 @@
       "date": "2026-12-16",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 16/12",
       "draft": true,
-      "updated": "2026-12-15T08:00:43Z",
+      "updated": "2026-12-15T09:52:46Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -16,15 +16,6 @@
               "title": "Vàng tăng khi giá dầu giảm xoa dịu lo ngại lạm phát, đồng USD hạn chế đà tăng",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/vang-tang-khi-gia-dau-giam-xoa-diu-lo-ngai-lam-phat-2786161",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
-              "text": "Tỷ giá hối đoái châu Á suy yếu khi nhân dân tệ giảm; USD lên cao nhất 21 tháng",
-              "title": "Tỷ giá hối đoái châu Á suy yếu khi nhân dân tệ giảm; USD lên cao nhất 21 tháng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-nhan-dan-te-giam-usd-len-cao-nhat-21-thang-2786159",
               "source": "Investing",
               "summary": "",
               "score": 7.0
@@ -73,6 +64,15 @@
               "score": 9.0
             },
             {
+              "text": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+              "title": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+              "ticker": "GMD",
+              "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch của khối tự doanh công ty chứng khoán gây chú ý khi GMD bị bán ròng gần 166 tỷ đồng, chủ yếu qua kênh thỏa thuận.",
+              "score": 8.0
+            },
+            {
               "text": "Hiệp định ART Việt Nam - Hoa Kỳ: Từ dấu mốc thương mại đến đòn bẩy nâng tầm nội lực quốc gia",
               "title": "Hiệp định ART Việt Nam - Hoa Kỳ: Từ dấu mốc thương mại đến đòn bẩy nâng tầm nội lực quốc gia",
               "ticker": "ART",
@@ -91,31 +91,22 @@
               "score": 7.5
             },
             {
-              "text": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
-              "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
-              "ticker": "ABS",
-              "link": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+              "text": "Chứng khoán Kafi chuẩn bị phát hành 200 tỷ đồng trái phiếu",
+              "title": "Chứng khoán Kafi chuẩn bị phát hành 200 tỷ đồng trái phiếu",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-kafi-chuan-bi-phat-hanh-200-ty-dong-trai-phieu-188261215154654952.chn",
               "source": "CafeF",
-              "summary": "Giữa những khó khăn của thị trường, Công ty Cổ phần Chứng khoán An Bình (ABS) tạo nên bước nhảy vọt về hiệu quả kinh doanh ngay tại cột mốc 20 năm thành lập. Sự đột phá này không đến từ yếu tố ngẫu nhiên, mà là kết quả của quyết tâm mở r…",
+              "summary": "Chứng khoán Kafi phê duyệt phương án phát hành trái phiếu riêng lẻ lần 3 năm 2026 với tổng giá trị 200 tỷ đồng.",
               "score": 7.0
             },
             {
-              "text": "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
-              "title": "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
+              "text": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
+              "title": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
               "ticker": "",
-              "link": "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
+              "link": "https://cafef.vn/phien-15-12-khoi-ngoai-bat-ngo-mua-rong-hon-tram-ty-dong-nguoc-chieu-xa-manh-mot-co-phieu-ngan-hang-188261215155417291.chn",
               "source": "CafeF",
-              "summary": "Động thái bán ròng mạnh tay của SPDR Gold Trust diễn ra trong bối cảnh giá vàng thế giới lao dốc, xuyên thủng mốc 3.700 USD/ounce trước sức ép từ đồng USD và kỳ vọng Fed tiếp tục tăng lãi suất.",
-              "score": 6.5
-            },
-            {
-              "text": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
-              "title": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
-              "ticker": "",
-              "link": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
-              "source": "VnExpress",
-              "summary": "Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế, trong bối cảnh nhu cầu vốn đầu tư giai đoạn 2026-2030 dự kiến khoảng 1.480 tỷ USD.",
-              "score": 6.5
+              "summary": "Giao dịch khối ngoại là điểm sáng khi nhóm nhà đầu tư nước ngoài mua ròng khoảng 126 tỷ đồng trên toàn thị trường.",
+              "score": 7.0
             }
           ]
         },
