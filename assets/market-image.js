@@ -76,8 +76,8 @@
     const buy = (fl && fl.topBuy) || [], sell = (fl && fl.topSell) || [];
     for (let i = 0; i < 3; i++) {
       const ry = ty + 74 + i * 38;
-      if (buy[i]) { text(ctx, buy[i].code, x + 36, ry, f(700, 22), C.ink); text(ctx, sgn(buy[i].v), x + w / 2 - 24, ry, f(700, 22), C.up, 'right'); }
-      if (sell[i]) { text(ctx, sell[i].code, x + w / 2 + 16, ry, f(700, 22), C.ink); text(ctx, sgn(sell[i].v), x + w - 36, ry, f(700, 22), C.down, 'right'); }
+      if (buy[i]) { text(ctx, buy[i].code, x + 36, ry, f(700, 22), C.ink); if (buy[i].v != null) text(ctx, sgn(buy[i].v), x + w / 2 - 24, ry, f(700, 22), C.up, 'right'); }
+      if (sell[i]) { text(ctx, sell[i].code, x + w / 2 + 16, ry, f(700, 22), C.ink); if (sell[i].v != null) text(ctx, sgn(sell[i].v), x + w - 36, ry, f(700, 22), C.down, 'right'); }
     }
   }
 

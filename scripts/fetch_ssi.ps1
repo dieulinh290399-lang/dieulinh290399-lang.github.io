@@ -197,9 +197,20 @@ if ($sessionDone) {
     $capNow = ($members | ForEach-Object { $_.close * $_.shares } | Measure-Object -Sum).Sum
     $capPrev = ($members | ForEach-Object { $_.prev * $_.shares } | Measure-Object -Sum).Sum
     if (-not $capPrev -or $capPrev -le 0) { return $null }
-    return [ordered]@{ name = $name; pct = [Math]::Round(($capNow / $capPrev - 1) * 100, 2); value = [Math]::Round(($members | Measure-Object value -Sum).Sum, 1); stocks = @($members).Count }
+    # Điểm đóng góp vào VN-Index của cả nhóm và các mã dẫn dắt mỗi chiều
+    $imp = @($members | ForEach-Object { [pscustomobject]@{ code = $_.symbol; v = ($_.close - $_.prev) * $_.shares * $ptsPer } })
+    $upC = @($imp | Where-Object { $_.v -gt 0 } | Sort-Object v -Descending | Select-Object -First 3 | ForEach-Object { $_.code })
+    $dnC = @($imp | Where-Object { $_.v -lt 0 } | Sort-Object v | Select-Object -First 3 | ForEach-Object { $_.code })
+    return [ordered]@{ name = $name; pct = [Math]::Round(($capNow / $capPrev - 1) * 100, 2); value = [Math]::Round(($members | Measure-Object value -Sum).Sum, 1); stocks = @($members).Count
+      pts = [Math]::Round(($capNow - $capPrev) * $ptsPer, 2); upCodes = $upC; downCodes = $dnC }
   }
   $sectors = foreach ($g in ($rows | Where-Object { $_.grp } | Group-Object grp)) { Get-GroupStat $g.Name $g.Group }
+  # Ngành nâng đỡ / gây áp lực theo điểm đóng góp (chỉ nhóm ngành chính, không tính nhóm ghép như VN30)
+  $main = @($sectors | Where-Object { $_ })
+  $out.sectorImpact = [ordered]@{
+    up = @($main | Where-Object { $_.pts -gt 0 } | Sort-Object { $_.pts } -Descending | Select-Object -First 3 | ForEach-Object { [ordered]@{ name = $_.name; pts = $_.pts; codes = $_.upCodes } })
+    down = @($main | Where-Object { $_.pts -lt 0 } | Sort-Object { $_.pts } | Select-Object -First 3 | ForEach-Object { [ordered]@{ name = $_.name; pts = $_.pts; codes = $_.downCodes } })
+  }
   foreach ($o in $overlays) {
     $m = @($rows | Where-Object { $o.members -contains $_.symbol })
     if ($m.Count) { Get-GroupStat $o.name $m }
@@ -213,7 +224,7 @@ if ($sessionDone) {
   $out.complete = ($rows.Count -ge 300)
 } elseif ($old -and $old.source -eq 'SSI FastConnect') {
   # Trong phiên: giữ phần tính từ từng mã của phiên trước, chỉ cập nhật số tổng hợp
-  foreach ($key in 'ma', 'sectorsUp', 'sectorsDown', 'sectorsAll') { $out[$key] = $old.$key }
+  foreach ($key in 'ma', 'sectorsUp', 'sectorsDown', 'sectorsAll', 'sectorImpact') { $out[$key] = $old.$key }
 }
 
 [System.IO.File]::WriteAllText($outFile, ($out | ConvertTo-Json -Depth 8), (New-Object System.Text.UTF8Encoding $false))

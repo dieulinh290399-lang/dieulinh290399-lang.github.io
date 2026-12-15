@@ -377,8 +377,82 @@
     </svg>`;
   }
 
-  function flowCardHTML(title, f) {
-    const row = (a, b) => `<tr><td><b>${esc(a ? a.code : '')}</b></td><td class="up num">${a ? signed(a.v) : ''}</td><td><b>${esc(b ? b.code : '')}</b></td><td class="down num">${b ? signed(b.v) : ''}</td></tr>`;
+  // ---------- đoạn cập nhật thị trường gửi Zalo ----------
+  const lsGet = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* bỏ qua */ } };
+  const codesOf = (s) => String(s || '').toUpperCase().split(/[^A-Z0-9]+/).filter(Boolean).slice(0, 3);
+  const joinVi = (a) => a.length <= 1 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' và ' + a[a.length - 1];
+  const capName = (n) => String(n).replace(/^(Large|Mid|Small)cap$/i, '$1 Cap');
+
+  // Mã tự doanh nhập tay (SSI không cung cấp theo từng mã), lưu trên trình duyệt theo ngày số liệu
+  function propWithManual(m) {
+    const p = Object.assign({}, m.prop);
+    if ((p.topBuy || []).length || (p.topSell || []).length) return p;
+    const man = lsGet('td-top-' + (p.date || m.date)) || {};
+    p.topBuy = codesOf(man.buy).map((c) => ({ code: c, v: null }));
+    p.topSell = codesOf(man.sell).map((c) => ({ code: c, v: null }));
+    p.manual = true;
+    return p;
+  }
+
+  function introSuggestion(m, main) {
+    const pct = main.pct || 0, c = m.contributors || {}, b = m.breadth;
+    const dir = pct >= 1 ? 'tăng mạnh' : pct > 0.3 ? 'tăng điểm' : pct > 0 ? 'tăng nhẹ' : pct === 0 ? 'đi ngang' : pct > -0.3 ? 'giảm nhẹ' : pct > -1 ? 'giảm điểm' : 'giảm mạnh';
+    let s = 'Thị trường có phiên ' + dir;
+    const top = pct < 0 ? (c.downPts || []).slice(0, 1) : (c.upPts || []).slice(0, 1);
+    if (top.length) s += pct < 0 ? ', VN-Index chịu áp lực chủ yếu từ ' + top[0].code : ', VN-Index được nâng đỡ chủ yếu bởi ' + top[0].code;
+    if (b) {
+      const lean = b.up > b.down * 1.2 ? 'nghiêng về bên tăng' : b.down > b.up * 1.2 ? 'nghiêng về bên giảm' : 'khá cân bằng';
+      s += '; độ rộng ' + lean + ' với ' + b.up + ' mã tăng và ' + b.down + ' mã giảm';
+    }
+    return s + '.';
+  }
+
+  function marketZaloText(m, main, others, intro, prop) {
+    const L = m.liquidity || {}, c = m.contributors || {}, si = m.sectorImpact || {};
+    const d = m.date.split('-').reverse().join('/');
+    const lines = [];
+    lines.push('[ID MBS: B225] - THỊ TRƯỜNG ' + d);
+    lines.push((intro || '').trim() + ' Kết phiên:');
+    lines.push('');
+    lines.push('* VNIndex: ' + fmtNum(main.value, 2) + ' điểm, tương ứng ' + (main.change != null ? signed(main.change, 2) + '/ ' : '') + signed(main.pct, 2) + '%');
+    lines.push('* ' + others.map((i) => capName(i.name) + ' (' + signed(i.pct, 2) + '%)').join('; '));
+    lines.push('');
+    const up = c.upPts || [], dn = c.downPts || [];
+    if (up.length || dn.length) {
+      const sum = (a) => a.reduce((t, p) => t + p.v, 0);
+      let s = '';
+      if (up.length) s += joinVi(up.map((p) => p.code)) + ' là nhóm cổ phiếu hỗ trợ VN-Index, đóng góp ' + signed(sum(up), 2) + ' điểm';
+      if (dn.length) s += (s ? '; ở chiều ngược lại, ' : '') + joinVi(dn.map((p) => p.code)) + ' lấy đi ' + fmtNum(-sum(dn), 2) + ' điểm';
+      lines.push(s + '.');
+    }
+    if (L.value != null) {
+      const v = L.vsPrev;
+      lines.push('⏩ Thanh khoản: ' + (v == null ? '' : v > 0 ? 'tăng với ' : v < 0 ? 'giảm với ' : 'đi ngang với ') + fmtNum(L.value) + ' tỷ đồng' + (v != null ? ' (' + signed(v, 0) + '%)' : '') + (L.putThrough != null ? ' (trong đó thỏa thuận: ' + fmtNum(L.putThrough) + ' tỷ đồng)' : ''));
+    }
+    const sec = (a) => joinVi(a.map((x) => x.name.charAt(0).toLowerCase() + x.name.slice(1) + ((x.codes || []).length ? ' (' + x.codes.join(', ') + ')' : '')));
+    let secTxt = '';
+    if ((si.up || []).length) secTxt += 'Nhóm ngành chính nâng đỡ thị trường hôm nay gồm ' + sec(si.up) + '. ';
+    if ((si.down || []).length) secTxt += 'Ở chiều ngược lại, các ngành gây áp lực lên thị trường tập trung tại ' + sec(si.down) + '. ';
+    const kn = m.foreign.net, td = prop.net;
+    const act = (v) => (v >= 0 ? 'mua ròng' : 'bán ròng');
+    if (kn != null && td != null) secTxt += (kn >= 0) === (td >= 0) ? 'Cả khối ngoại và tự doanh cùng ' + act(kn) + '.' : 'Khối ngoại ' + act(kn) + ' trong khi tự doanh ' + act(td) + '.';
+    lines.push('⏩ Biến động nhóm ngành:');
+    lines.push(secTxt.trim());
+    const flow = (title, f, note) => {
+      lines.push('⭐ ' + title + ': ' + act(f.net) + ' ' + fmtNum(Math.abs(f.net)) + ' tỷ' + (note || ''));
+      lines.push('');
+      lines.push('* Mua ròng: ' + ((f.topBuy || []).map((x) => x.code).join(', ') || '…'));
+      lines.push('* Bán ròng: ' + ((f.topSell || []).map((x) => x.code).join(', ') || '…'));
+      lines.push('');
+    };
+    flow('Khối ngoại', m.foreign);
+    flow('Tự doanh', prop, prop.date && prop.date !== m.date ? ' (số liệu phiên ' + ddmm(prop.date) + ')' : '');
+    return lines.join('\n').trim();
+  }
+
+  function flowCardHTML(title, f, extra) {
+    const row = (a, b) => `<tr><td><b>${esc(a ? a.code : '')}</b></td><td class="up num">${a && a.v != null ? signed(a.v) : ''}</td><td><b>${esc(b ? b.code : '')}</b></td><td class="down num">${b && b.v != null ? signed(b.v) : ''}</td></tr>`;
     const n = Math.max(f.topBuy.length, f.topSell.length);
     let rows = '';
     for (let i = 0; i < n; i++) rows += row(f.topBuy[i], f.topSell[i]);
@@ -389,7 +463,8 @@
       <div class="sub">Mua bán ròng ${hist.length > 1 ? hist.length + ' phiên gần nhất' : 'theo phiên'} (tỷ đồng)</div>
       ${hist.length ? `<div class="chart">${flowBarsSVG(hist)}</div>` : '<div class="muted" style="font-size:13px;margin:10px 0">Chưa có số liệu mua bán ròng theo phiên.</div>'}
       ${f.buy != null ? `<div class="muted" style="font-size:13px;margin-top:6px">Mua ${fmtNum(f.buy, 1)} tỷ · Bán ${fmtNum(f.sell, 1)} tỷ</div>` : ''}
-      ${n ? `<table class="mtable"><thead><tr><th colspan="2">Mua ròng</th><th colspan="2">Bán ròng</th></tr></thead><tbody>${rows}</tbody></table>` : '<div class="muted" style="font-size:13px;margin-top:8px">SSI không cung cấp top mua/bán ròng theo từng mã cho mục này.</div>'}
+      ${n ? `<table class="mtable"><thead><tr><th colspan="2">Mua ròng</th><th colspan="2">Bán ròng</th></tr></thead><tbody>${rows}</tbody></table>` : extra ? '' : '<div class="muted" style="font-size:13px;margin-top:8px">SSI không cung cấp top mua/bán ròng theo từng mã cho mục này.</div>'}
+      ${extra || ''}
     </div>`;
   }
 
@@ -444,6 +519,24 @@
         </div>
         <canvas id="mCanvas" width="1200" height="1700" aria-label="Ảnh tổng hợp thị trường"></canvas>
       </section>
+      <section class="card zalo-card">
+        <h2>Bản tin thị trường gửi Zalo</h2>
+        <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}. Sửa câu mở đầu và nhập mã tự doanh nếu cần, đoạn văn bên dưới cập nhật theo ngay.</p>
+        <div class="zalo-form">
+          <label>Diễn biến trong phiên <small>(có câu gợi ý sẵn, bạn viết lại theo ý mình)</small>
+            <textarea id="zIntro" rows="3"></textarea></label>
+          <div class="zalo-row">
+            <label>Tự doanh mua ròng <small>(3 mã, phiên ${ddmm(m.prop.date || m.date)})</small><input id="zTdBuy" placeholder="VD: BWE, HPG, VPB" autocomplete="off"></label>
+            <label>Tự doanh bán ròng <small>(3 mã)</small><input id="zTdSell" placeholder="VD: KBC, KDH, DMX" autocomplete="off"></label>
+          </div>
+          ${(m.prop.topBuy || []).length ? '' : '<div class="muted" style="font-size:12.5px">SSI chỉ có tổng giá trị tự doanh, không có theo từng mã: bạn xem top 3 trên SSStock rồi gõ vào đây. Mã nhập được lưu trên trình duyệt này và hiện luôn trong ảnh.</div>'}
+        </div>
+        <textarea id="zOut" class="zalo-out" rows="22" spellcheck="false"></textarea>
+        <div class="img-actions">
+          <button class="btn btn-primary" id="zCopy">Sao chép để gửi Zalo</button>
+          <button class="btn btn-outline" id="zReset">Dùng lại câu gợi ý</button>
+        </div>
+      </section>
       ${isSsi ? (m.intraday ? '<div class="notice">Đang trong phiên: thanh khoản, khối ngoại, tự doanh cập nhật mỗi 30 phút; độ rộng MA và nhóm ngành là của phiên trước, tự tính lại sau 15h05.</div>' : '') : '<div class="notice"><b>Thanh khoản, độ rộng, dòng tiền, nhóm ngành</b> đang lấy từ bảng Google Sheets / số nhập tay.</div>'}
 
       <div class="market-top">
@@ -470,7 +563,7 @@
       </div>
 
       <h2 class="section">Dòng tiền ${srcBadge(manualTxt, isSsi)}</h2>
-      <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}${flowCardHTML('Tự doanh' + (m.prop.date && m.prop.date !== m.date ? ' (phiên ' + ddmm(m.prop.date) + ')' : ''), m.prop)}</div>
+      <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}<div id="propCard"></div></div>
 
       <h2 class="section">Biến động nhóm ngành ${srcBadge(isSsi ? (m.sectorScheme === 'SSStock' ? 'nhóm kiểu SSStock' : 'ngành ICB') + ' · SSI · phiên ' + fmtDateShort(m.date) : manualTxt, isSsi)}</h2>
       <div class="grid grid-2">${sectorListHTML('Ngành tăng mạnh', m.sectorsUp, true)}${sectorListHTML('Ngành giảm mạnh', m.sectorsDown, false)}</div>
@@ -485,11 +578,33 @@
       try { await DigestImage.copy(canvas); toast('Đã sao chép ảnh, dán thẳng vào Zalo được'); }
       catch (err) { toast('Trình duyệt chưa cho sao chép ảnh, hãy dùng Tải ảnh PNG'); }
     });
-    await MarketImage.draw(canvas, {
+    // Bản tin Zalo + mã tự doanh nhập tay
+    const propKey = 'td-top-' + (m.prop.date || m.date), introKey = 'zalo-intro-' + m.date;
+    const zIntro = document.getElementById('zIntro'), zBuy = document.getElementById('zTdBuy'), zSell = document.getElementById('zTdSell'), zOut = document.getElementById('zOut');
+    const man = lsGet(propKey) || {};
+    zBuy.value = man.buy || ''; zSell.value = man.sell || '';
+    zIntro.value = lsGet(introKey) || introSuggestion(m, main);
+    let drawTimer = null;
+    const drawImage = () => MarketImage.draw(canvas, {
       date: fmtDateShort(auto ? idxDate : m.date) + (mismatch ? '  (bảng số liệu: ' + ddmm(m.date) + ')' : ''), main, others, liquidity: m.liquidity, ma: m.ma || [], breadth: m.breadth, contributors: m.contributors || { up: [], down: [] },
-      foreign: m.foreign, prop: m.prop, sessionDate: m.date, sectorsUp: (m.sectorsUp || []).slice(0, 10), sectorsDown: (m.sectorsDown || []).slice(0, 10),
+      foreign: m.foreign, prop: propWithManual(m), sessionDate: m.date, sectorsUp: (m.sectorsUp || []).slice(0, 10), sectorsDown: (m.sectorsDown || []).slice(0, 10),
       brand: 'DIỆU LINH TÀI CHÍNH', footer: 'Diệu Linh - ID MBS: B225'
     });
+    const refresh = (redraw) => {
+      const p = propWithManual(m);
+      document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p) + '</div>';
+      zOut.value = marketZaloText(m, main, others, zIntro.value, p);
+      if (redraw) { clearTimeout(drawTimer); drawTimer = setTimeout(drawImage, 300); }
+    };
+    zIntro.addEventListener('input', () => { lsSet(introKey, zIntro.value); refresh(false); });
+    [zBuy, zSell].forEach((el) => el.addEventListener('input', () => { lsSet(propKey, { buy: zBuy.value, sell: zSell.value }); refresh(true); }));
+    document.getElementById('zReset').addEventListener('click', () => { localStorage.removeItem(introKey); zIntro.value = introSuggestion(m, main); refresh(false); });
+    document.getElementById('zCopy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(zOut.value); toast('Đã sao chép, dán vào Zalo được ngay'); }
+      catch (e) { zOut.select(); toast('Trình duyệt chặn sao chép, hãy bấm Ctrl+C'); }
+    });
+    refresh(false);
+    await drawImage();
   }
 
   // ---------- ảnh điểm tin 16:9 ----------

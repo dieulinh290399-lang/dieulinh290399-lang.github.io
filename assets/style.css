@@ -179,6 +179,21 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .chart-card { padding: 18px 20px; margin-bottom: 18px; }
 .chart-card h3 { margin: 0; font-size: 17px; }
 .chart-card .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+/* Bản tin Zalo */
+.zalo-card { padding: 22px 24px; margin: 18px 0; }
+.zalo-card h2 { margin: 0 0 4px; font-size: 20px; }
+.zalo-card > p { margin: 0 0 14px; font-size: 14px; }
+.zalo-form { display: grid; gap: 12px; margin-bottom: 14px; }
+.zalo-form label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; color: var(--ink); }
+.zalo-form small { font-weight: 400; color: var(--muted); }
+.zalo-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.zalo-form input, .zalo-form textarea, .zalo-out {
+  font: inherit; font-size: 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); width: 100%; box-sizing: border-box;
+}
+.zalo-form input:focus, .zalo-form textarea:focus, .zalo-out:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
+.zalo-out { background: var(--brand-soft, #f1f8f3); line-height: 1.55; resize: vertical; margin-bottom: 12px; }
+@media (max-width: 640px) { .zalo-row { grid-template-columns: 1fr; } }
+
 /* Logo và watermark */
 .brand-logo { height: 56px; width: auto; }
 .footer-logo { height: 72px; width: auto; margin-bottom: 4px; }
