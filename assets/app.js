@@ -385,7 +385,6 @@
   const capName = (n) => String(n).replace(/^(Large|Mid|Small)cap$/i, '$1 Cap');
 
   // Tự doanh: tổng từ SSI; nếu bài CafeF của phiên đã có (data/tu-doanh.json) thì dùng tổng và top mã của bài đó.
-  // Mã gõ tay (lưu trên trình duyệt theo ngày) được ưu tiên hơn mã tự lấy.
   let propAuto = null;
   function propAutoFor(m) {
     const s = propAuto && propAuto.sessions;
@@ -406,10 +405,6 @@
       p.topBuy = (a.topBuy || []).slice(0, 3); p.topSell = (a.topSell || []).slice(0, 3);
       p.auto = { source: 'CafeF', link: a.link };
     }
-    const man = lsGet('td-top-' + p.date) || {};
-    const pick = (txt, list) => codesOf(txt).map((c) => (list || []).find((x) => x.code === c) || { code: c, v: null });
-    if (codesOf(man.buy).length) p.topBuy = pick(man.buy, a && a.topBuy);
-    if (codesOf(man.sell).length) p.topSell = pick(man.sell, a && a.topSell);
     return p;
   }
 
@@ -506,8 +501,7 @@
     setTitle('Cập nhật thị trường');
     const [m, news, cs, td] = await Promise.all([load('thi-truong', true), loadNews(true), load('chi-so', true).catch(() => null), load('tu-doanh', true).catch(() => null)]);
     propAuto = td;
-    const p0 = propWithManual(m), a0 = propAutoFor(m);
-    const autoCodes = (l) => (l || []).slice(0, 3).map((x) => x.code).join(', ');
+    const p0 = propWithManual(m);
     // Chỉ số lấy tự động từ Vietstock (data/chi-so.json); nếu chưa có thì dùng số nhập tay
     const auto = cs && cs.indices && cs.indices.length;
     const indices = auto ? cs.indices : m.indices;
@@ -542,20 +536,11 @@
       </section>
       <section class="card zalo-card">
         <h2>Bản tin thị trường gửi Zalo</h2>
-        <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}. Sửa câu mở đầu và nhập mã tự doanh nếu cần, đoạn văn bên dưới cập nhật theo ngay.</p>
-        <div class="zalo-form">
-          <label>Diễn biến trong phiên <small>(có câu gợi ý sẵn, bạn viết lại theo ý mình)</small>
-            <textarea id="zIntro" rows="3"></textarea></label>
-          <div class="zalo-row">
-            <label>Tự doanh mua ròng <small>(3 mã, phiên ${ddmm(p0.date || m.date)})</small><input id="zTdBuy" placeholder="${a0 ? 'Tự lấy: ' + esc(autoCodes(a0.topBuy)) + ' (gõ để thay)' : 'VD: BWE, HPG, VPB'}" autocomplete="off"></label>
-            <label>Tự doanh bán ròng <small>(3 mã)</small><input id="zTdSell" placeholder="${a0 ? 'Tự lấy: ' + esc(autoCodes(a0.topSell)) + ' (gõ để thay)' : 'VD: KBC, KDH, DMX'}" autocomplete="off"></label>
-          </div>
-          <div class="muted" style="font-size:12.5px">${a0 ? 'Mã và số tự doanh phiên ' + ddmm(a0.date) + ' tự lấy từ <a href="' + esc(a0.link) + '" target="_blank" rel="noopener">bài CafeF</a>. Muốn đổi thì gõ mã vào ô, xoá trắng để dùng lại mã tự lấy.' : 'Chưa có bài tự doanh CTCK của CafeF cho phiên này (thường đăng khoảng 16h–17h). Bạn có thể gõ top 3 từ SSStock vào đây.'} Mã gõ tay được lưu trên trình duyệt này.</div>
-        </div>
+        <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}${p0.auto ? ', tự doanh theo <a href="' + esc(p0.auto.link) + '" target="_blank" rel="noopener">CafeF</a>' : ''}. Bạn sửa thẳng trong ô rồi bấm sao chép.</p>
         <textarea id="zOut" class="zalo-out" rows="22" spellcheck="false"></textarea>
         <div class="img-actions">
           <button class="btn btn-primary" id="zCopy">Sao chép để gửi Zalo</button>
-          <button class="btn btn-outline" id="zReset">Dùng lại câu gợi ý</button>
+          <button class="btn btn-outline" id="zReset">Soạn lại từ số liệu</button>
         </div>
       </section>
       ${isSsi ? (m.intraday ? '<div class="notice">Đang trong phiên: thanh khoản, khối ngoại, tự doanh cập nhật mỗi 30 phút; độ rộng MA và nhóm ngành là của phiên trước, tự tính lại sau 15h05.</div>' : '') : '<div class="notice"><b>Thanh khoản, độ rộng, dòng tiền, nhóm ngành</b> đang lấy từ bảng Google Sheets / số nhập tay.</div>'}
@@ -599,32 +584,22 @@
       try { await DigestImage.copy(canvas); toast('Đã sao chép ảnh, dán thẳng vào Zalo được'); }
       catch (err) { toast('Trình duyệt chưa cho sao chép ảnh, hãy dùng Tải ảnh PNG'); }
     });
-    // Bản tin Zalo + mã tự doanh nhập tay
-    const propKey = 'td-top-' + p0.date, introKey = 'zalo-intro-' + m.date;
-    const zIntro = document.getElementById('zIntro'), zBuy = document.getElementById('zTdBuy'), zSell = document.getElementById('zTdSell'), zOut = document.getElementById('zOut');
-    const man = lsGet(propKey) || {};
-    zBuy.value = man.buy || ''; zSell.value = man.sell || '';
-    zIntro.value = lsGet(introKey) || introSuggestion(m, main);
-    let drawTimer = null;
+    // Bản tin Zalo: tự soạn từ số liệu, sửa thẳng trong ô rồi sao chép
+    const zOut = document.getElementById('zOut');
     const drawImage = () => MarketImage.draw(canvas, {
       date: fmtDateShort(auto ? idxDate : m.date) + (mismatch ? '  (bảng số liệu: ' + ddmm(m.date) + ')' : ''), main, others, liquidity: m.liquidity, ma: m.ma || [], breadth: m.breadth, contributors: m.contributors || { up: [], down: [] },
       foreign: m.foreign, prop: propWithManual(m), sessionDate: m.date, sectorsUp: (m.sectorsUp || []).slice(0, 10), sectorsDown: (m.sectorsDown || []).slice(0, 10),
       brand: 'DIỆU LINH TÀI CHÍNH', footer: 'Diệu Linh - ID MBS: B225'
     });
-    const refresh = (redraw) => {
-      const p = propWithManual(m);
-      document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p, p.auto ? '<div class="muted" style="font-size:12px;margin-top:8px">Top mã tự doanh theo <a href="' + esc(p.auto.link) + '" target="_blank" rel="noopener">CafeF</a> (HOSE)</div>' : '') + '</div>';
-      zOut.value = marketZaloText(m, main, others, zIntro.value, p);
-      if (redraw) { clearTimeout(drawTimer); drawTimer = setTimeout(drawImage, 300); }
-    };
-    zIntro.addEventListener('input', () => { lsSet(introKey, zIntro.value); refresh(false); });
-    [zBuy, zSell].forEach((el) => el.addEventListener('input', () => { lsSet(propKey, { buy: zBuy.value, sell: zSell.value }); refresh(true); }));
-    document.getElementById('zReset').addEventListener('click', () => { localStorage.removeItem(introKey); zIntro.value = introSuggestion(m, main); refresh(false); });
+    const p = propWithManual(m);
+    document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p, p.auto ? '<div class="muted" style="font-size:12px;margin-top:8px">Top mã tự doanh theo <a href="' + esc(p.auto.link) + '" target="_blank" rel="noopener">CafeF</a> (HOSE)</div>' : '') + '</div>';
+    const compose = () => { zOut.value = marketZaloText(m, main, others, introSuggestion(m, main), p); };
+    document.getElementById('zReset').addEventListener('click', compose);
     document.getElementById('zCopy').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(zOut.value); toast('Đã sao chép, dán vào Zalo được ngay'); }
       catch (e) { zOut.select(); toast('Trình duyệt chặn sao chép, hãy bấm Ctrl+C'); }
     });
-    refresh(false);
+    compose();
     await drawImage();
   }
 

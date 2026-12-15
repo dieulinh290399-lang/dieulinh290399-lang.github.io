@@ -146,9 +146,19 @@ if ($sessionDone) {
   }
   Write-Host "Đã lấy dữ liệu $($rows.Count)/$($list.Count) mã HOSE"
 
-  # Top mua / bán ròng khối ngoại
-  $out.foreign.topBuy = @($rows | Where-Object { $_.fNet -gt 0 } | Sort-Object fNet -Descending | Select-Object -First 3 | ForEach-Object { [ordered]@{ code = $_.symbol; v = [Math]::Round($_.fNet, 1) } })
-  $out.foreign.topSell = @($rows | Where-Object { $_.fNet -lt 0 } | Sort-Object fNet | Select-Object -First 3 | ForEach-Object { [ordered]@{ code = $_.symbol; v = [Math]::Round($_.fNet, 1) } })
+  # Top mua / bán ròng khối ngoại: cổ phiếu + chứng chỉ quỹ ETF (ETF chỉ dùng cho mục này, không tính vào chỉ số/ngành)
+  $flowRows = New-Object System.Collections.Generic.List[object]
+  foreach ($r in $rows) { $flowRows.Add([pscustomobject]@{ symbol = $r.symbol; fNet = $r.fNet }) }
+  $etfList = @(Invoke-Ssi 'data/securitiesByBoard?board=HOSE' | Where-Object { $_.stockType -match 'ETF' })
+  foreach ($s in $etfList) {
+    try {
+      $res = Invoke-Ssi ("data/securitiesSummary?symbol=$($s.symbol)&from=$to&to=$to&pageSize=5")
+      $last = @($res.data | Where-Object { (Get-Ymd $_.tradingDate) -eq $date })[0]
+      if ($last) { $flowRows.Add([pscustomobject]@{ symbol = $s.symbol; fNet = ((N $last.totalForeignBuyValue) - (N $last.totalForeignSellValue)) / $bil }) }
+    } catch { Write-Warning "Bỏ qua ETF $($s.symbol): $($_.Exception.Message)" }
+  }
+  $out.foreign.topBuy = @($flowRows | Where-Object { $_.fNet -gt 0 } | Sort-Object fNet -Descending | Select-Object -First 3 | ForEach-Object { [ordered]@{ code = $_.symbol; v = [Math]::Round($_.fNet, 1) } })
+  $out.foreign.topSell = @($flowRows | Where-Object { $_.fNet -lt 0 } | Sort-Object fNet | Select-Object -First 3 | ForEach-Object { [ordered]@{ code = $_.symbol; v = [Math]::Round($_.fNet, 1) } })
 
   # Độ rộng: % mã có giá đóng cửa trên đường trung bình
   $ma = foreach ($p in 20, 50, 200) {

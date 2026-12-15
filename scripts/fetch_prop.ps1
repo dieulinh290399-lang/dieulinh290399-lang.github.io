@@ -44,9 +44,9 @@ foreach ($it in $cands) {
     $net = $null
     if ($t.Success) { $net = (N $t.Groups[2].Value) * $(if ($t.Groups[1].Value -eq 'bán') { -1 } else { 1 }) }
 
-    # Từng mã: "TCB TCB Ngân hàng Techcombank Mua ròng: +18,35 tỷ đồng"
+    # Từng mã, gồm cả chứng chỉ quỹ ETF (E1VFVN30, FUEVFVND...): "TCB TCB Ngân hàng Techcombank Mua ròng: +18,35 tỷ đồng"
     $buy = New-Object System.Collections.Generic.List[object]; $sell = New-Object System.Collections.Generic.List[object]
-    foreach ($x in [regex]::Matches($txt, '\b([A-Z][A-Z0-9]{2}) \1 [^:]{0,80}? (Mua|Bán) ròng: ([+-]?[\d\.,]+) tỷ đồng')) {
+    foreach ($x in [regex]::Matches($txt, '\b([A-Z][A-Z0-9]{2,11}) \1 [^:]{0,80}? (Mua|Bán) ròng: ([+-]?[\d\.,]+) tỷ đồng')) {
       $v = [Math]::Round((N $x.Groups[3].Value), 2)
       if ($x.Groups[2].Value -eq 'Mua') { if (-not ($buy | Where-Object { $_.code -eq $x.Groups[1].Value })) { $buy.Add([ordered]@{ code = $x.Groups[1].Value; v = [Math]::Abs($v) }) } }
       else { if (-not ($sell | Where-Object { $_.code -eq $x.Groups[1].Value })) { $sell.Add([ordered]@{ code = $x.Groups[1].Value; v = -[Math]::Abs($v) }) } }
