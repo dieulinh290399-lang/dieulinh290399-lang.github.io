@@ -4,22 +4,13 @@
       "date": "2026-12-16",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 16/12",
       "draft": true,
-      "updated": "2026-12-15T09:52:46Z",
+      "updated": "2026-12-15T11:24:02Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
-            {
-              "text": "Vàng tăng khi giá dầu giảm xoa dịu lo ngại lạm phát, đồng USD hạn chế đà tăng",
-              "title": "Vàng tăng khi giá dầu giảm xoa dịu lo ngại lạm phát, đồng USD hạn chế đà tăng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/vang-tang-khi-gia-dau-giam-xoa-diu-lo-ngai-lam-phat-2786161",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
             {
               "text": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
               "title": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
@@ -46,6 +37,24 @@
               "source": "Investing",
               "summary": "",
               "score": 6.0
+            },
+            {
+              "text": "Goldman Sachs giữ dự báo EUR/USD ở mức 1,08, chưa thấy đảo chiều",
+              "title": "Goldman Sachs giữ dự báo EUR/USD ở mức 1,08, chưa thấy đảo chiều",
+              "ticker": "EUR",
+              "link": "https://vn.investing.com/news/forex-news/goldman-sachs-giu-du-bao-eurusd-o-muc-108-chua-thay-dao-chieu-93CH-2786355",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ",
+              "title": "Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ",
+              "ticker": "",
+              "link": "https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html",
+              "source": "VnExpress",
+              "summary": "Mỹ trở thành nguồn cung rau quả lớn thứ hai của Việt Nam, với kim ngạch nhập khẩu lần đầu vượt 1 tỷ USD trong 11 tháng, chiếm gần 31% tổng giá trị nhập khẩu.",
+              "score": 5.0
             }
           ]
         },
@@ -91,21 +100,21 @@
               "score": 7.5
             },
             {
+              "text": "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
+              "title": "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
+              "ticker": "",
+              "link": "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
+              "source": "CafeF",
+              "summary": "Nhiều cổ phiếu vốn hóa vừa và nhỏ tăng hết biên độ trong phiên giao dịch ngày 15/12, nhưng không đủ sức giúp VN-Index giữ sắc xanh. Thanh khoản cải thiện, khối ngoại đảo chiều mua ròng sau nhiều phiên bán mạnh.",
+              "score": 7.0
+            },
+            {
               "text": "Chứng khoán Kafi chuẩn bị phát hành 200 tỷ đồng trái phiếu",
               "title": "Chứng khoán Kafi chuẩn bị phát hành 200 tỷ đồng trái phiếu",
               "ticker": "",
               "link": "https://cafef.vn/chung-khoan-kafi-chuan-bi-phat-hanh-200-ty-dong-trai-phieu-188261215154654952.chn",
               "source": "CafeF",
               "summary": "Chứng khoán Kafi phê duyệt phương án phát hành trái phiếu riêng lẻ lần 3 năm 2026 với tổng giá trị 200 tỷ đồng.",
-              "score": 7.0
-            },
-            {
-              "text": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
-              "title": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
-              "ticker": "",
-              "link": "https://cafef.vn/phien-15-12-khoi-ngoai-bat-ngo-mua-rong-hon-tram-ty-dong-nguoc-chieu-xa-manh-mot-co-phieu-ngan-hang-188261215155417291.chn",
-              "source": "CafeF",
-              "summary": "Giao dịch khối ngoại là điểm sáng khi nhóm nhà đầu tư nước ngoài mua ròng khoảng 126 tỷ đồng trên toàn thị trường.",
               "score": 7.0
             }
           ]
@@ -115,6 +124,15 @@
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
+            {
+              "text": "LPB: Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
+              "title": "Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
+              "ticker": "LPB",
+              "link": "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
+              "source": "Vietstock",
+              "summary": "Phiên 15/12, thị trường ghi nhận dòng tiền thỏa thuận sôi động tại nhóm cổ phiếu ngân hàng với gần 274 triệu cp, đạt tổng giá trị hơn 6,351 tỷ đồng. Trong đó, riêng các mã LPB, STB và MSB đóng góp hơn 4,785 tỷ đồng, chiếm trên 75% tổng g…",
+              "score": 9.0
+            },
             {
               "text": "Đã đầu tư 2 tỷ USD và xuất khẩu 130.000 tỷ đồng hàng hóa, AEON muốn chọn Việt Nam làm cứ điểm chiến lược tại châu Á",
               "title": "Đã đầu tư 2 tỷ USD và xuất khẩu 130.000 tỷ đồng hàng hóa, AEON muốn chọn Việt Nam làm cứ điểm chiến lược tại châu Á",
