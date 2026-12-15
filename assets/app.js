@@ -449,9 +449,10 @@
     if ((si.down || []).length) secTxt += 'Ở chiều ngược lại, các ngành gây áp lực lên thị trường tập trung tại ' + sec(si.down) + '. ';
     const kn = m.foreign.net, td = prop.net;
     const act = (v) => (v >= 0 ? 'mua ròng' : 'bán ròng');
-    if (kn != null && td != null) secTxt += (kn >= 0) === (td >= 0) ? 'Cả khối ngoại và tự doanh cùng ' + act(kn) + '.' : 'Khối ngoại ' + act(kn) + ' trong khi tự doanh ' + act(td) + '.';
+    const flowTxt = kn != null && td != null ? ((kn >= 0) === (td >= 0) ? 'Cả khối ngoại và tự doanh cùng ' + act(kn) + '.' : 'Khối ngoại ' + act(kn) + ' trong khi tự doanh ' + act(td) + '.') : '';
     lines.push('⏩ Biến động nhóm ngành:');
     lines.push(secTxt.trim());
+    if (flowTxt) lines.push('⏩ ' + flowTxt);
     const flow = (title, f, note) => {
       lines.push('⭐ ' + title + ': ' + act(f.net) + ' ' + fmtNum(Math.abs(f.net)) + ' tỷ' + (note || ''));
       lines.push('');
