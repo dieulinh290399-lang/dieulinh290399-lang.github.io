@@ -191,6 +191,25 @@
     ctx.font = font(800, 30);
     ctx.fillStyle = C.gold;
     ctx.fillText(d.footer, W - 40, 1056);
+
+    await watermark(ctx, W, H, 590, 0.42, 0.1);
+  }
+
+  // Watermark logo: nạp một lần, vẽ mờ giữa ảnh (cùng tên miền nên không làm "bẩn" canvas, vẫn tải/sao chép được)
+  let logoP = null;
+  function loadLogo() {
+    if (!logoP) logoP = new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = 'assets/logo.webp'; });
+    return logoP;
+  }
+  async function watermark(ctx, cw, ch, cy, widthRatio, alpha) {
+    const im = await loadLogo();
+    if (!im) return;
+    const w = cw * (widthRatio || 0.5), h = w * im.naturalHeight / im.naturalWidth;
+    ctx.save();
+    ctx.globalAlpha = alpha || 0.1;
+    ctx.globalCompositeOperation = 'multiply';
+    ctx.drawImage(im, (cw - w) / 2, (cy != null ? cy : ch / 2) - h / 2, w, h);
+    ctx.restore();
   }
 
   function toBlob(canvas) { return new Promise((r) => canvas.toBlob(r, 'image/png')); }
@@ -210,5 +229,5 @@
     await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
   }
 
-  window.DigestImage = { draw, download, copy };
+  window.DigestImage = { draw, download, copy, watermark };
 })();

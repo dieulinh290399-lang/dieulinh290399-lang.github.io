@@ -351,6 +351,32 @@
     </svg>`;
   }
 
+  // 3 mã kéo và 3 mã đè VN-Index, cột theo số điểm đóng góp
+  function contribSVG(up, down) {
+    const items = [...up.slice(0, 3), ...down.slice(0, 3).reverse()];
+    const W = 560, H = 220, pl = 10, pr = 10, pt = 26, pb = 30;
+    // Đường 0 đặt theo tỷ lệ bên tăng / bên giảm để cột lớn nhất dùng hết chiều cao
+    const maxUp = Math.max(0, ...items.map((p) => p.v)), maxDn = Math.max(0, ...items.map((p) => -p.v));
+    const range = Math.max(0.01, maxUp + maxDn);
+    const scale = (H - pt - pb) / range;
+    const zero = pt + maxUp * scale;
+    const bw = (W - pl - pr) / items.length;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mã kéo và đè VN-Index (điểm)">
+      <line x1="${pl}" x2="${W - pr}" y1="${zero}" y2="${zero}" stroke="#c9d6cd"/>
+      ${items.map((p, k) => {
+        const h = Math.max(Math.abs(p.v) * scale, 2);
+        const x = pl + k * bw + bw * 0.2, cx = pl + k * bw + bw / 2;
+        const y = p.v >= 0 ? zero - h : zero;
+        const col = p.v >= 0 ? 'var(--up)' : 'var(--down)';
+        const lab = p.v >= 0 ? y - 7 : y + h + 15;
+        const code = p.v >= 0 ? zero + 18 : zero - 8;
+        return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw * 0.6).toFixed(1)}" height="${h.toFixed(1)}" rx="4" fill="${col}"><title>${esc(p.code)}: ${signed(p.v, 2)} điểm</title></rect>
+          <text x="${cx.toFixed(1)}" y="${lab.toFixed(1)}" text-anchor="middle" style="font-weight:700;fill:${col}">${signed(p.v, 2)}</text>
+          <text x="${cx.toFixed(1)}" y="${code.toFixed(1)}" text-anchor="middle" style="font-weight:700;font-size:13px;fill:#1f2d24">${esc(p.code)}</text>`;
+      }).join('')}
+    </svg>`;
+  }
+
   function flowCardHTML(title, f) {
     const row = (a, b) => `<tr><td><b>${esc(a ? a.code : '')}</b></td><td class="up num">${a ? signed(a.v) : ''}</td><td><b>${esc(b ? b.code : '')}</b></td><td class="down num">${b ? signed(b.v) : ''}</td></tr>`;
     const n = Math.max(f.topBuy.length, f.topSell.length);
@@ -425,8 +451,10 @@
           <div class="name">${esc(main.name)} ${srcBadge(auto ? 'Vietstock' : manualTxt, auto)}</div>
           <div class="big ${cls(main.pct)}">${fmtNum(main.value, 2)}</div>
           <div class="chg ${cls(main.pct)}">${main.change != null ? signed(main.change, 2) + ' / ' : ''}${signed(main.pct, 2)}%</div>
-          ${hist.length > 1 ? `<div class="chart">${chartSVG({ name: 'VN-Index', unit: 'điểm', decimals: 0, history: hist.map((h) => ({ t: ddmm(h.date), v: h.values.VNIndex })) })}</div>` : '<div class="muted" style="font-size:12.5px;margin-top:8px">Biểu đồ VN-Index sẽ hiện khi đã lưu được từ 2 phiên trở lên.</div>'}
-          <div class="muted" style="font-size:13px;margin-top:10px">Kéo chỉ số: <b class="up">${esc(m.contributors.up.join(', '))}</b><br>Đè chỉ số: <b class="down">${esc(m.contributors.down.join(', '))}</b> ${srcBadge(m.contributors.estimated ? 'ước tính · SSI' : manualTxt, isSsi)}</div>
+          <div class="name" style="margin-top:14px">Mã tác động tới chỉ số ${srcBadge(m.contributors.estimated ? 'ước tính · SSI · phiên ' + fmtDateShort(m.date) : manualTxt, isSsi)}</div>
+          ${(m.contributors.upPts || []).length || (m.contributors.downPts || []).length
+            ? `<div class="chart">${contribSVG(m.contributors.upPts || [], m.contributors.downPts || [])}</div>`
+            : `<div class="muted" style="font-size:13px;margin-top:8px">Kéo chỉ số: <b class="up">${esc(m.contributors.up.join(', '))}</b><br>Đè chỉ số: <b class="down">${esc(m.contributors.down.join(', '))}</b></div>`}
         </div>
         <div class="idx-grid">
           ${others.map((i) => `<div class="card tile" style="cursor:default"><div class="name">${esc(i.name)}</div><div class="val">${fmtNum(i.value, 2)}</div><div class="chg ${cls(i.pct)}">${i.pct > 0 ? '▲' : i.pct < 0 ? '▼' : '■'} ${signed(i.pct, 2)}%</div></div>`).join('')}
@@ -442,7 +470,7 @@
       </div>
 
       <h2 class="section">Dòng tiền ${srcBadge(manualTxt, isSsi)}</h2>
-      <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}${flowCardHTML('Tự doanh', m.prop)}</div>
+      <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}${flowCardHTML('Tự doanh' + (m.prop.date && m.prop.date !== m.date ? ' (phiên ' + ddmm(m.prop.date) + ')' : ''), m.prop)}</div>
 
       <h2 class="section">Biến động nhóm ngành ${srcBadge(isSsi ? (m.sectorScheme === 'SSStock' ? 'nhóm kiểu SSStock' : 'ngành ICB') + ' · SSI · phiên ' + fmtDateShort(m.date) : manualTxt, isSsi)}</h2>
       <div class="grid grid-2">${sectorListHTML('Ngành tăng mạnh', m.sectorsUp, true)}${sectorListHTML('Ngành giảm mạnh', m.sectorsDown, false)}</div>
@@ -459,7 +487,7 @@
     });
     await MarketImage.draw(canvas, {
       date: fmtDateShort(auto ? idxDate : m.date) + (mismatch ? '  (bảng số liệu: ' + ddmm(m.date) + ')' : ''), main, others, liquidity: m.liquidity, ma: m.ma || [], breadth: m.breadth, contributors: m.contributors || { up: [], down: [] },
-      foreign: m.foreign, prop: m.prop, sectorsUp: (m.sectorsUp || []).slice(0, 10), sectorsDown: (m.sectorsDown || []).slice(0, 10),
+      foreign: m.foreign, prop: m.prop, sessionDate: m.date, sectorsUp: (m.sectorsUp || []).slice(0, 10), sectorsDown: (m.sectorsDown || []).slice(0, 10),
       brand: 'DIỆU LINH TÀI CHÍNH', footer: 'Diệu Linh - ID MBS: B225'
     });
   }

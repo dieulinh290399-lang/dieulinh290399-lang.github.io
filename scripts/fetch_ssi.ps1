@@ -49,8 +49,11 @@ $sessionDone = ($date -ne $vnNow.ToString('yyyy-MM-dd')) -or ($vnNow.Hour * 60 +
 $old = $null
 if (Test-Path $outFile) { $old = [System.IO.File]::ReadAllText($outFile, [System.Text.Encoding]::UTF8) | ConvertFrom-Json }
 $oldDate = if ($old -and $old.date -is [datetime]) { $old.date.ToString('yyyy-MM-dd') } elseif ($old) { [string]$old.date } else { '' }
+$oldPropDate = if ($old -and $old.prop -and $old.prop.date) { if ($old.prop.date -is [datetime]) { $old.prop.date.ToString('yyyy-MM-dd') } else { [string]$old.prop.date } } else { '' }
+$propOnly = $false
 if (-not $Force -and $old -and $old.source -eq 'SSI FastConnect' -and $oldDate -eq $date -and $old.complete) {
-  Write-Host "Phiên $date đã có đủ số liệu SSI, bỏ qua."; exit 0
+  if ($oldPropDate -eq $date) { Write-Host "Phiên $date đã có đủ số liệu SSI, bỏ qua."; exit 0 }
+  $propOnly = $true   # chỉ còn thiếu số tự doanh của phiên: không tải lại từng mã
 }
 
 # ---------- 10 phiên gần nhất: thanh khoản, khối ngoại, tự doanh ----------
@@ -72,6 +75,14 @@ $kn = { param($s) (N $s.netPurchasesForeignValue) / $bil }
 $td = { param($s) ((N $s.totalPropBuyValue) - (N $s.totalPropSellValue)) / $bil }
 $knHist = Get-Hist $kn
 $tdHist = Get-Hist $td
+# Tự doanh: SSI thường công bố sau phiên (có khi sang ngày hôm sau). Lấy đúng bản ghi của phiên;
+# nếu phiên này chưa có thì dùng phiên gần nhất đã có và ghi rõ ngày.
+$propSrc = $null
+foreach ($h in @($histAsc)[($histAsc.Count - 1)..0]) {
+  if ((N $h.totalPropBuyValue) -gt 0 -or (N $h.totalPropSellValue) -gt 0) { $propSrc = $h; break }
+}
+if (-not $propSrc) { $propSrc = $sum }
+$propDate = Get-Ymd $propSrc.tradingDate
 $liq = (N $sum.totalTradeValue) / $bil
 $prevLiq = if ($histAsc.Count -ge 2) { (N $histAsc[-2].totalTradeValue) / $bil } else { $null }
 
@@ -96,11 +107,19 @@ $out = [ordered]@{
   ma = @()
   contributors = [ordered]@{ up = @(); down = @(); estimated = $true }
   foreign = [ordered]@{ net = [Math]::Round((& $kn $sum), 1); topBuy = @(); topSell = @(); history = $knHist }
-  prop    = [ordered]@{ net = [Math]::Round((& $td $sum), 1); buy = [Math]::Round((N $sum.totalPropBuyValue) / $bil, 1); sell = [Math]::Round((N $sum.totalPropSellValue) / $bil, 1); topBuy = @(); topSell = @(); history = $tdHist }
+  prop    = [ordered]@{ date = $propDate; net = [Math]::Round((& $td $propSrc), 1); buy = [Math]::Round((N $propSrc.totalPropBuyValue) / $bil, 1); sell = [Math]::Round((N $propSrc.totalPropSellValue) / $bil, 1); topBuy = @(); topSell = @(); history = @($tdHist | Where-Object { $_.date -le $propDate }) }
   sectorsUp = @()
   sectorsDown = @()
   sectorsAll = @()
   sectorScheme = 'SSStock'
+}
+
+if ($propOnly) {
+  if ($propDate -ne $date) { Write-Host "SSI chưa công bố tự doanh phiên $date, tạm dùng phiên $propDate." }
+  if ($old.PSObject.Properties['prop']) { $old.prop = $out.prop } else { $old | Add-Member prop $out.prop }
+  $old.updated = $out.updated
+  [System.IO.File]::WriteAllText($outFile, ($old | ConvertTo-Json -Depth 8), (New-Object System.Text.UTF8Encoding $false))
+  Write-Host "Phiên ${date}: đã cập nhật tự doanh $($out.prop.net) tỷ"; exit 0
 }
 
 # ---------- dữ liệu từng mã (chỉ chạy khi phiên đã đóng cửa) ----------
@@ -139,10 +158,19 @@ if ($sessionDone) {
   }
   $out.ma = @($ma)
 
-  # Mã kéo / đè chỉ số (ước tính theo thay đổi vốn hóa)
-  $impact = @($rows | ForEach-Object { [pscustomobject]@{ code = $_.symbol; v = ($_.close - $_.prev) * $_.shares } })
-  $out.contributors.up = @($impact | Where-Object { $_.v -gt 0 } | Sort-Object v -Descending | Select-Object -First 3 | ForEach-Object { $_.code })
-  $out.contributors.down = @($impact | Where-Object { $_.v -lt 0 } | Sort-Object v | Select-Object -First 3 | ForEach-Object { $_.code })
+  # Mã kéo / đè chỉ số, quy ra điểm VN-Index (ước tính):
+  # điểm đóng góp = thay đổi vốn hóa của mã / tổng vốn hóa phiên trước x VN-Index phiên trước
+  $capPrev = ($rows | ForEach-Object { $_.prev * $_.shares } | Measure-Object -Sum).Sum
+  $idxPrev = (N $sum.indexValue) - (N $sum.indexChange)
+  $ptsPer = if ($capPrev -gt 0 -and $idxPrev -gt 0) { $idxPrev / $capPrev } else { 0 }
+  $impact = @($rows | ForEach-Object { [pscustomobject]@{ code = $_.symbol; v = ($_.close - $_.prev) * $_.shares * $ptsPer } })
+  $topUp = @($impact | Where-Object { $_.v -gt 0 } | Sort-Object v -Descending | Select-Object -First 3)
+  $topDown = @($impact | Where-Object { $_.v -lt 0 } | Sort-Object v | Select-Object -First 3)
+  $out.contributors.up = @($topUp | ForEach-Object { $_.code })
+  $out.contributors.down = @($topDown | ForEach-Object { $_.code })
+  $out.contributors.upPts = @($topUp | ForEach-Object { [ordered]@{ code = $_.code; v = [Math]::Round($_.v, 2) } })
+  $out.contributors.downPts = @($topDown | ForEach-Object { [ordered]@{ code = $_.code; v = [Math]::Round($_.v, 2) } })
+  $out.contributors.indexChange = [Math]::Round((N $sum.indexChange), 2)
 
   # Biến động nhóm ngành kiểu SSStock (bảng ghép trong data/nhom-nganh.json):
   # % thay đổi vốn hóa của cả nhóm, thanh khoản = tổng giá trị giao dịch các mã trong nhóm

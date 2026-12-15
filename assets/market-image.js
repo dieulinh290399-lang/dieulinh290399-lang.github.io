@@ -123,10 +123,11 @@
     ctx.font = f(600, 19);
     text(ctx, 'Kéo chỉ số: ', 64, 394, f(600, 19), C.ink2);
     let w1 = ctx.measureText('Kéo chỉ số: ').width;
-    text(ctx, (d.contributors.up || []).join(', ') || '–', 64 + w1, 394, f(700, 19), C.up);
+    const cList = (pts, codes) => (pts && pts.length ? pts.map((p) => p.code + ' ' + sgn(p.v, 2)).join(' · ') : (codes || []).join(', ')) || '–';
+    text(ctx, cList(d.contributors.upPts, d.contributors.up), 64 + w1, 394, f(700, 19), C.up);
     text(ctx, 'Đè chỉ số: ', 64, 420, f(600, 19), C.ink2);
     w1 = ctx.measureText('Đè chỉ số: ').width;
-    text(ctx, (d.contributors.down || []).join(', ') || '–', 64 + w1, 420, f(700, 19), C.down);
+    text(ctx, cList(d.contributors.downPts, d.contributors.down), 64 + w1, 420, f(700, 19), C.down);
 
     // Các chỉ số khác 2x2
     d.others.slice(0, 4).forEach((i, k) => {
@@ -164,7 +165,8 @@
 
     // Dòng tiền
     flowCard(ctx, 40, 672, 540, 430, 'Khối ngoại', d.foreign);
-    flowCard(ctx, 620, 672, 540, 430, 'Tự doanh', d.prop);
+    const pd = d.prop && d.prop.date && d.sessionDate && d.prop.date !== d.sessionDate ? ' (phiên ' + d.prop.date.slice(8, 10) + '/' + d.prop.date.slice(5, 7) + ')' : '';
+    flowCard(ctx, 620, 672, 540, 430, 'Tự doanh' + pd, d.prop);
 
     // Ngành
     const rows = Math.max(d.sectorsUp.length, d.sectorsDown.length, 1);
@@ -177,6 +179,8 @@
     ctx.fillStyle = C.dark; ctx.fillRect(0, H - 80, W, 80);
     text(ctx, 'Thông tin tham khảo, không phải khuyến nghị đầu tư', 40, H - 34, f(400, 17), 'rgba(255,255,255,.75)');
     text(ctx, d.footer, W - 40, H - 30, f(800, 28), C.gold, 'right');
+
+    if (window.DigestImage && DigestImage.watermark) await DigestImage.watermark(ctx, W, H, 900, 0.62, 0.09);
   }
 
   window.MarketImage = { draw };

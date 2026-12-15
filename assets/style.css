@@ -179,6 +179,14 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .chart-card { padding: 18px 20px; margin-bottom: 18px; }
 .chart-card h3 { margin: 0; font-size: 17px; }
 .chart-card .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+/* Logo và watermark */
+.brand-logo { height: 56px; width: auto; }
+.footer-logo { height: 72px; width: auto; margin-bottom: 4px; }
+.chart { position: relative; }
+.chart::after {
+  content: ""; position: absolute; inset: 10px 0 0; pointer-events: none;
+  background: url("logo.webp") center / auto 62% no-repeat; opacity: .09; mix-blend-mode: multiply;
+}
 .chart svg { width: 100%; height: auto; display: block; margin-top: 10px; overflow: visible; }
 .chart text { font-family: inherit; font-size: 11px; fill: var(--muted); }
 .strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
