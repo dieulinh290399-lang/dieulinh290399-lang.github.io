@@ -1,0 +1,92 @@
+{
+    "source":  "CafeF",
+    "updated":  "2026-12-15T14:03:59Z",
+    "sessions":  {
+                     "2026-12-15":  {
+                                        "date":  "2026-12-15",
+                                        "net":  -201.28,
+                                        "topBuy":  [
+                                                       {
+                                                           "code":  "TCB",
+                                                           "v":  18.35
+                                                       },
+                                                       {
+                                                           "code":  "HPG",
+                                                           "v":  14.29
+                                                       },
+                                                       {
+                                                           "code":  "VPB",
+                                                           "v":  8.27
+                                                       },
+                                                       {
+                                                           "code":  "STB",
+                                                           "v":  6.33
+                                                       },
+                                                       {
+                                                           "code":  "VRE",
+                                                           "v":  4.62
+                                                       },
+                                                       {
+                                                           "code":  "SHB",
+                                                           "v":  4.47
+                                                       },
+                                                       {
+                                                           "code":  "VNM",
+                                                           "v":  4.36
+                                                       },
+                                                       {
+                                                           "code":  "MSN",
+                                                           "v":  4.27
+                                                       },
+                                                       {
+                                                           "code":  "VJC",
+                                                           "v":  1.98
+                                                       },
+                                                       {
+                                                           "code":  "MWG",
+                                                           "v":  1.97
+                                                       }
+                                                   ],
+                                        "topSell":  [
+                                                        {
+                                                            "code":  "GMD",
+                                                            "v":  -165.78
+                                                        },
+                                                        {
+                                                            "code":  "VHM",
+                                                            "v":  -22.93
+                                                        },
+                                                        {
+                                                            "code":  "ACB",
+                                                            "v":  -11.66
+                                                        },
+                                                        {
+                                                            "code":  "VIC",
+                                                            "v":  -9.17
+                                                        },
+                                                        {
+                                                            "code":  "HDB",
+                                                            "v":  -6.23
+                                                        },
+                                                        {
+                                                            "code":  "NT2",
+                                                            "v":  -5.06
+                                                        },
+                                                        {
+                                                            "code":  "VIX",
+                                                            "v":  -3.74
+                                                        },
+                                                        {
+                                                            "code":  "VCB",
+                                                            "v":  -2.6
+                                                        },
+                                                        {
+                                                            "code":  "FPT",
+                                                            "v":  -2.32
+                                                        }
+                                                    ],
+                                        "title":  "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+                                        "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn"
+                                    }
+                 }
+}

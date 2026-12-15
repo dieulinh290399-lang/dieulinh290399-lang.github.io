@@ -43,6 +43,10 @@ jobs:
         shell: pwsh
         continue-on-error: true
         run: ./scripts/fetch_sheet.ps1
+      - name: Tự doanh CTCK theo từng mã (bài CafeF mỗi chiều)
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/fetch_prop.ps1
       - name: Số liệu vĩ mô từ Dữ Liệu Kinh Tế (mỗi ngày 1 lần)
         shell: pwsh
         continue-on-error: true
@@ -51,6 +55,6 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add data/news.json data/diem-tin.json data/chi-so.json data/thi-truong.json data/vi-mo.json data/vi-mo
+          git add data/news.json data/diem-tin.json data/chi-so.json data/thi-truong.json data/tu-doanh.json data/vi-mo.json data/vi-mo
           git diff --cached --quiet || git commit -m "Cập nhật tin tức $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push

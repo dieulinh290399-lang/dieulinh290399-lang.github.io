@@ -384,14 +384,32 @@
   const joinVi = (a) => a.length <= 1 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' và ' + a[a.length - 1];
   const capName = (n) => String(n).replace(/^(Large|Mid|Small)cap$/i, '$1 Cap');
 
-  // Mã tự doanh nhập tay (SSI không cung cấp theo từng mã), lưu trên trình duyệt theo ngày số liệu
+  // Tự doanh: tổng từ SSI; nếu bài CafeF của phiên đã có (data/tu-doanh.json) thì dùng tổng và top mã của bài đó.
+  // Mã gõ tay (lưu trên trình duyệt theo ngày) được ưu tiên hơn mã tự lấy.
+  let propAuto = null;
+  function propAutoFor(m) {
+    const s = propAuto && propAuto.sessions;
+    return s ? (s[m.date] || s[m.prop.date] || null) : null;
+  }
   function propWithManual(m) {
     const p = Object.assign({}, m.prop);
-    if ((p.topBuy || []).length || (p.topSell || []).length) return p;
-    const man = lsGet('td-top-' + (p.date || m.date)) || {};
-    p.topBuy = codesOf(man.buy).map((c) => ({ code: c, v: null }));
-    p.topSell = codesOf(man.sell).map((c) => ({ code: c, v: null }));
-    p.manual = true;
+    const a = propAutoFor(m);
+    if (a) {
+      if (a.date !== p.date) {
+        p.date = a.date; p.buy = null; p.sell = null;
+        if (a.net != null) {
+          p.net = a.net;
+          const h = (m.prop.history || []).filter((x) => x.date < a.date);
+          p.history = [...h, { date: a.date, t: ddmm(a.date), v: a.net }].slice(-10);
+        }
+      }
+      p.topBuy = (a.topBuy || []).slice(0, 3); p.topSell = (a.topSell || []).slice(0, 3);
+      p.auto = { source: 'CafeF', link: a.link };
+    }
+    const man = lsGet('td-top-' + p.date) || {};
+    const pick = (txt, list) => codesOf(txt).map((c) => (list || []).find((x) => x.code === c) || { code: c, v: null });
+    if (codesOf(man.buy).length) p.topBuy = pick(man.buy, a && a.topBuy);
+    if (codesOf(man.sell).length) p.topSell = pick(man.sell, a && a.topSell);
     return p;
   }
 
@@ -486,7 +504,10 @@
 
   async function renderMarket() {
     setTitle('Cập nhật thị trường');
-    const [m, news, cs] = await Promise.all([load('thi-truong', true), loadNews(true), load('chi-so', true).catch(() => null)]);
+    const [m, news, cs, td] = await Promise.all([load('thi-truong', true), loadNews(true), load('chi-so', true).catch(() => null), load('tu-doanh', true).catch(() => null)]);
+    propAuto = td;
+    const p0 = propWithManual(m), a0 = propAutoFor(m);
+    const autoCodes = (l) => (l || []).slice(0, 3).map((x) => x.code).join(', ');
     // Chỉ số lấy tự động từ Vietstock (data/chi-so.json); nếu chưa có thì dùng số nhập tay
     const auto = cs && cs.indices && cs.indices.length;
     const indices = auto ? cs.indices : m.indices;
@@ -526,10 +547,10 @@
           <label>Diễn biến trong phiên <small>(có câu gợi ý sẵn, bạn viết lại theo ý mình)</small>
             <textarea id="zIntro" rows="3"></textarea></label>
           <div class="zalo-row">
-            <label>Tự doanh mua ròng <small>(3 mã, phiên ${ddmm(m.prop.date || m.date)})</small><input id="zTdBuy" placeholder="VD: BWE, HPG, VPB" autocomplete="off"></label>
-            <label>Tự doanh bán ròng <small>(3 mã)</small><input id="zTdSell" placeholder="VD: KBC, KDH, DMX" autocomplete="off"></label>
+            <label>Tự doanh mua ròng <small>(3 mã, phiên ${ddmm(p0.date || m.date)})</small><input id="zTdBuy" placeholder="${a0 ? 'Tự lấy: ' + esc(autoCodes(a0.topBuy)) + ' (gõ để thay)' : 'VD: BWE, HPG, VPB'}" autocomplete="off"></label>
+            <label>Tự doanh bán ròng <small>(3 mã)</small><input id="zTdSell" placeholder="${a0 ? 'Tự lấy: ' + esc(autoCodes(a0.topSell)) + ' (gõ để thay)' : 'VD: KBC, KDH, DMX'}" autocomplete="off"></label>
           </div>
-          ${(m.prop.topBuy || []).length ? '' : '<div class="muted" style="font-size:12.5px">SSI chỉ có tổng giá trị tự doanh, không có theo từng mã: bạn xem top 3 trên SSStock rồi gõ vào đây. Mã nhập được lưu trên trình duyệt này và hiện luôn trong ảnh.</div>'}
+          <div class="muted" style="font-size:12.5px">${a0 ? 'Mã và số tự doanh phiên ' + ddmm(a0.date) + ' tự lấy từ <a href="' + esc(a0.link) + '" target="_blank" rel="noopener">bài CafeF</a>. Muốn đổi thì gõ mã vào ô, xoá trắng để dùng lại mã tự lấy.' : 'Chưa có bài tự doanh CTCK của CafeF cho phiên này (thường đăng khoảng 16h–17h). Bạn có thể gõ top 3 từ SSStock vào đây.'} Mã gõ tay được lưu trên trình duyệt này.</div>
         </div>
         <textarea id="zOut" class="zalo-out" rows="22" spellcheck="false"></textarea>
         <div class="img-actions">
@@ -579,7 +600,7 @@
       catch (err) { toast('Trình duyệt chưa cho sao chép ảnh, hãy dùng Tải ảnh PNG'); }
     });
     // Bản tin Zalo + mã tự doanh nhập tay
-    const propKey = 'td-top-' + (m.prop.date || m.date), introKey = 'zalo-intro-' + m.date;
+    const propKey = 'td-top-' + p0.date, introKey = 'zalo-intro-' + m.date;
     const zIntro = document.getElementById('zIntro'), zBuy = document.getElementById('zTdBuy'), zSell = document.getElementById('zTdSell'), zOut = document.getElementById('zOut');
     const man = lsGet(propKey) || {};
     zBuy.value = man.buy || ''; zSell.value = man.sell || '';
@@ -592,7 +613,7 @@
     });
     const refresh = (redraw) => {
       const p = propWithManual(m);
-      document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p) + '</div>';
+      document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p, p.auto ? '<div class="muted" style="font-size:12px;margin-top:8px">Top mã tự doanh theo <a href="' + esc(p.auto.link) + '" target="_blank" rel="noopener">CafeF</a> (HOSE)</div>' : '') + '</div>';
       zOut.value = marketZaloText(m, main, others, zIntro.value, p);
       if (redraw) { clearTimeout(drawTimer); drawTimer = setTimeout(drawImage, 300); }
     };
