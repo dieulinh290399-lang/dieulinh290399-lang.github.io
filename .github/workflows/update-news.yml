@@ -1,0 +1,56 @@
+# Tự lấy tin mới mỗi 30 phút (6h–22h giờ Việt Nam) và cập nhật data/news.json
+name: Cập nhật tin tức
+
+on:
+  schedule:
+    - cron: "*/30 23,0-15 * * *"   # giờ UTC: 23h–15h UTC = 6h–22h giờ VN
+    - cron: "2 0 * * *"            # 7h02 giờ VN: chốt Điểm tin sáng
+  workflow_dispatch: {}             # cho phép bấm chạy tay trên GitHub
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    env:
+      # Khoá SSI đặt trong GitHub: Settings -> Secrets and variables -> Actions
+      SSI_API_KEY: ${{ secrets.SSI_API_KEY }}
+      SSI_API_SECRET: ${{ secrets.SSI_API_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lấy tin từ RSS
+        shell: pwsh
+        run: ./scripts/fetch_news.ps1
+      - name: Soạn Điểm tin sáng (nháp trước 7h, chốt sau 7h)
+        shell: pwsh
+        run: ./scripts/build_bulletin.ps1
+      - name: Lấy chỉ số thị trường (Vietstock)
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/fetch_market.ps1
+      - name: Số liệu thị trường từ SSI FastConnect (thanh khoản, độ rộng, dòng tiền, ngành)
+        if: ${{ env.SSI_API_KEY != '' }}
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/fetch_ssi.ps1
+      - name: Dự phòng khi chưa có khoá SSI - đọc bảng Google Sheets
+        if: ${{ env.SSI_API_KEY == '' }}
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/fetch_sheet.ps1
+      - name: Số liệu vĩ mô từ Dữ Liệu Kinh Tế (mỗi ngày 1 lần)
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/fetch_macro.ps1
+      - name: Lưu thay đổi
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/news.json data/diem-tin.json data/chi-so.json data/thi-truong.json data/vi-mo.json data/vi-mo
+          git diff --cached --quiet || git commit -m "Cập nhật tin tức $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push

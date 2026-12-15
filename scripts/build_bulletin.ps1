@@ -1,0 +1,88 @@
+﻿# Tự soạn "Điểm tin sáng" từ data/news.json, ghi vào data/diem-tin.json
+# Khung giờ của ngày D: 7h sáng ngày D-1 đến 7h sáng ngày D (giờ Việt Nam).
+# Chạy sau mỗi lần lấy tin: trước 7h là bản nháp (draft), lần chạy đầu tiên sau 7h chốt bản chính thức và không sửa nữa.
+# Soạn lại một ngày cụ thể: -Date 2026-12-14
+param([string]$Date)
+
+$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent $PSScriptRoot
+$newsFile = Join-Path $root 'data/news.json'
+$outFile = Join-Path $root 'data/diem-tin.json'
+$keepEntries = 120
+
+$groups = @(
+  @{ key = 'the-gioi';     icon = '🌍';   title = 'Thế giới';                cats = @('the-gioi');               max = 5 },
+  @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Vĩ mô / Thị trường';      cats = @('vi-mo', 'thi-truong');    max = 6 },
+  @{ key = 'doanh-nghiep'; icon = '⭐';   title = 'Cổ phiếu / Doanh nghiệp'; cats = @('doanh-nghiep');           max = 8 }
+)
+
+function Read-Json($path) { [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8) | ConvertFrom-Json }
+function Get-Utc($v) {
+  if ($v -is [datetime]) { return [DateTimeOffset]$v.ToUniversalTime() }
+  return [DateTimeOffset]::Parse([string]$v, [Globalization.CultureInfo]::InvariantCulture)
+}
+function Get-Ymd($v) { if ($v -is [datetime]) { return $v.ToString('yyyy-MM-dd') } return [string]$v }
+
+$news = Read-Json $newsFile
+$entries = @()
+if (Test-Path $outFile) {
+  $old = Read-Json $outFile
+  foreach ($e in $old.items) {
+    $e.date = Get-Ymd $e.date
+    # Bỏ bản mẫu cũ dạng chữ (không có link)
+    if ($e.sections -and $e.sections[0].items -and $e.sections[0].items[0] -is [string]) { continue }
+    $entries += $e
+  }
+}
+
+$nowUtc = [DateTimeOffset]::UtcNow
+$vnToday = $nowUtc.ToOffset([TimeSpan]::FromHours(7)).ToString('yyyy-MM-dd')
+if ($Date) { $targets = @($Date) }
+else { $targets = @($vnToday, ([datetime]::ParseExact($vnToday, 'yyyy-MM-dd', $null).AddDays(1).ToString('yyyy-MM-dd'))) }
+
+foreach ($ymd in $targets) {
+  $d = [datetime]::ParseExact($ymd, 'yyyy-MM-dd', $null)
+  $end = [DateTimeOffset]::new($d.Year, $d.Month, $d.Day, 0, 0, 0, [TimeSpan]::Zero)   # 7h giờ VN = 0h UTC
+  $start = $end.AddDays(-1)
+  if ($start -gt $nowUtc) { continue }
+  $existing = $entries | Where-Object { $_.date -eq $ymd } | Select-Object -First 1
+  if ($existing -and -not $existing.draft -and -not $Date) { continue }   # đã chốt
+
+  $pool = @($news.items | Where-Object {
+      $t = Get-Utc $_.date
+      $_.important -and $t -ge $start -and $t -lt $end
+    })
+  $sections = foreach ($g in $groups) {
+    $cands = @($pool | Where-Object { $g.cats -contains $_.category } | Sort-Object @{ e = { [double]$_.score }; Descending = $true }, @{ e = { (Get-Utc $_.date).ToUnixTimeSeconds() }; Descending = $true })
+    $seenTk = @{}
+    $picked = New-Object System.Collections.Generic.List[object]
+    foreach ($n in $cands) {
+      $tk = @($n.tickers | Where-Object { $_ })[0]
+      if ($tk -and $seenTk.ContainsKey($tk)) { continue }
+      if ($tk) { $seenTk[$tk] = $true }
+      $title = [string]$n.title
+      $text = if ($g.key -eq 'doanh-nghiep' -and $tk) { "${tk}: $title" } else { $title }
+      $picked.Add([ordered]@{ text = $text; title = $title; ticker = [string]$tk; link = [string]$n.link; source = [string]$n.source; summary = [string]$n.summary; score = $n.score })
+      if ($picked.Count -ge $g.max) { break }
+    }
+    $sec = [ordered]@{}
+    $sec['key'] = $g.key; $sec['icon'] = $g.icon; $sec['title'] = $g.title
+    $sec['items'] = [object[]]$picked.ToArray()
+    $sec
+  }
+
+  $entry = [ordered]@{
+    date     = $ymd
+    title    = 'TIN TỨC TRƯỚC GIỜ GIAO DỊCH ' + $d.ToString('dd/MM')
+    draft    = ($end -gt $nowUtc)
+    updated  = $nowUtc.ToString('yyyy-MM-ddTHH:mm:ssZ')
+    sections = @($sections)
+  }
+  $entries = @($entries | Where-Object { $_.date -ne $ymd }) + $entry
+  $n = ($sections | ForEach-Object { $_.items.Count } | Measure-Object -Sum).Sum
+  Write-Host ("{0} {1}: {2} tin" -f $ymd, $(if ($entry.draft) { '(nháp)' } else { '(chốt)' }), $n)
+}
+
+$entries = @($entries | Sort-Object { $_.date } -Descending | Select-Object -First $keepEntries)
+$json = [ordered]@{ items = $entries } | ConvertTo-Json -Depth 8
+[System.IO.File]::WriteAllText($outFile, $json, (New-Object System.Text.UTF8Encoding $false))

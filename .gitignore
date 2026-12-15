@@ -1,0 +1,7 @@
+# Khoá API: chỉ nằm trên máy, KHÔNG BAO GIỜ đưa lên GitHub
+secrets/
+*.local.json
+.env
+
+# Cài đặt xem thử trên máy, không cần đưa lên
+.claude/

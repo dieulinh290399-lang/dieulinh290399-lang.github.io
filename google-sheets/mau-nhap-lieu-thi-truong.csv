@@ -1,0 +1,48 @@
+Muc,Ten,GiaTri,ThanhKhoan,HuongDan
+PHIEN,Ngày phiên,09/12/2026,,Ngày giao dịch (dd/mm/yyyy)
+THANH_KHOAN,Giá trị giao dịch HOSE (tỷ),14372,,Lấy ở iBoard SSI / Vietcap
+SO_VOI_PHIEN_TRUOC,So với phiên trước (%),-31,,Số âm nếu giảm
+THOA_THUAN,Thỏa thuận HSX (tỷ),406,,
+MA,MA20,26,,% mã nằm trên đường MA (Vietcap - Độ rộng)
+MA,MA50,23,,
+MA,MA200,20,,
+KEO_CHI_SO,VIC,,,Mã kéo chỉ số tăng: mỗi mã một dòng
+KEO_CHI_SO,VHM,,,
+KEO_CHI_SO,VCB,,,
+DE_CHI_SO,BSR,,,Mã đè chỉ số: mỗi mã một dòng
+DE_CHI_SO,GAS,,,
+DE_CHI_SO,MCH,,,
+KN_RONG,Khối ngoại mua bán ròng cả phiên (tỷ),,,Bỏ trống nếu chưa có; số âm là bán ròng
+KN_MUA,VIC,167,,Top mua ròng khối ngoại (tỷ)
+KN_MUA,FPT,101,,
+KN_MUA,VHM,43,,
+KN_BAN,HDB,-59,,Top bán ròng khối ngoại (tỷ; ghi số âm)
+KN_BAN,CTG,-40,,
+KN_BAN,BSR,-35,,
+TD_RONG,Tự doanh mua bán ròng cả phiên (tỷ),,,Bỏ trống nếu chưa có; số âm là bán ròng
+TD_MUA,BWE,100,,Top mua ròng tự doanh (tỷ)
+TD_MUA,HPG,32,,
+TD_MUA,VPB,31,,
+TD_BAN,KBC,-161,,Top bán ròng tự doanh (tỷ; ghi số âm)
+TD_BAN,KDH,-8,,
+TD_BAN,DMX,-8,,
+NGANH_TANG,Nước,3.98,0.8,Ngành tăng (SSStock): % thay đổi và thanh khoản (tỷ)
+NGANH_TANG,Chứng khoán,3.59,2200.3,
+NGANH_TANG,Họ Vingroup,3.33,1363.4,
+NGANH_TANG,Khai khoáng,2.32,32.2,
+NGANH_TANG,Thiết bị điện & điện tử,2.02,7.1,
+NGANH_TANG,May mặc,1.90,34.3,
+NGANH_TANG,Cao su,1.66,69.7,
+NGANH_TANG,Đa ngành,1.51,493.6,
+NGANH_TANG,Ngân hàng,1.39,2681.7,
+NGANH_TANG,Bất động sản,1.33,826.7,
+NGANH_GIAM,Dịch vụ tiện ích,-4.53,0.1,Ngành giảm (SSStock): % thay đổi và thanh khoản (tỷ)
+NGANH_GIAM,Hàng công nghiệp,-2.16,11.6,
+NGANH_GIAM,DV Du lịch & giải trí,-1.43,0.8,
+NGANH_GIAM,PP xăng dầu & khí đốt,-1.05,93.1,
+NGANH_GIAM,Thủy sản,-0.72,36.0,
+NGANH_GIAM,Ô tô & phụ tùng,-0.69,18.7,
+NGANH_GIAM,Dầu khí,-0.63,441.2,
+NGANH_GIAM,Công nghệ viễn thông,-0.34,607.6,
+NGANH_GIAM,Dược phẩm & thiết bị y tế,-0.34,4.7,
+NGANH_GIAM,Đường,-0.31,26.8,

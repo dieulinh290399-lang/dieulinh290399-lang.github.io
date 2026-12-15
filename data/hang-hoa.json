@@ -1,0 +1,45 @@
+{
+  "sample": true,
+  "note": "Giá hàng hóa có ảnh hưởng tới các nhóm ngành niêm yết.",
+  "groups": [
+    {
+      "name": "Vàng & năng lượng",
+      "items": [
+        { "id": "sjc", "key": true, "name": "Vàng SJC (bán ra)", "unit": "nghìn đ/lượng", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"08/12","v":134800}, {"t":"09/12","v":135200}, {"t":"10/12","v":135900}, {"t":"11/12","v":136400}, {"t":"12/12","v":135700}, {"t":"14/12","v":135500} ] },
+        { "id": "gold", "name": "Vàng thế giới", "unit": "USD/oz", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"08/12","v":4180}, {"t":"09/12","v":4212}, {"t":"10/12","v":4235}, {"t":"11/12","v":4251}, {"t":"12/12","v":4228}, {"t":"14/12","v":4219} ] },
+        { "id": "brent", "key": true, "name": "Dầu Brent", "unit": "USD/thùng", "decimals": 2, "changeType": "pct",
+          "history": [ {"t":"08/12","v":80.9}, {"t":"09/12","v":81.6}, {"t":"10/12","v":80.7}, {"t":"11/12","v":79.8}, {"t":"12/12","v":81.2}, {"t":"14/12","v":81.9} ] },
+        { "id": "wti", "name": "Dầu WTI", "unit": "USD/thùng", "decimals": 2, "changeType": "pct",
+          "history": [ {"t":"08/12","v":76.4}, {"t":"09/12","v":77.0}, {"t":"10/12","v":76.1}, {"t":"11/12","v":75.3}, {"t":"12/12","v":76.5}, {"t":"14/12","v":77.1} ] }
+      ]
+    },
+    {
+      "name": "Thép & kim loại",
+      "items": [
+        { "id": "hrc", "key": true, "name": "Thép HRC Trung Quốc", "unit": "CNY/tấn", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"08/12","v":3150}, {"t":"09/12","v":3138}, {"t":"10/12","v":3142}, {"t":"11/12","v":3120}, {"t":"12/12","v":3131}, {"t":"14/12","v":3126} ] },
+        { "id": "ore", "name": "Quặng sắt", "unit": "CNY/tấn", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"08/12","v":662}, {"t":"09/12","v":665}, {"t":"10/12","v":660}, {"t":"11/12","v":655}, {"t":"12/12","v":659}, {"t":"14/12","v":658} ] },
+        { "id": "steelvn", "name": "Thép xây dựng trong nước", "unit": "đ/kg", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"T7/26","v":14600}, {"t":"T8/26","v":14700}, {"t":"T9/26","v":14850}, {"t":"T10/26","v":14920}, {"t":"T11/26","v":14920}, {"t":"T12/26","v":14920} ] },
+        { "id": "copper", "name": "Đồng", "unit": "USD/pound", "decimals": 2, "changeType": "pct",
+          "history": [ {"t":"08/12","v":5.21}, {"t":"09/12","v":5.28}, {"t":"10/12","v":5.33}, {"t":"11/12","v":5.30}, {"t":"12/12","v":5.35}, {"t":"14/12","v":5.37} ] }
+      ]
+    },
+    {
+      "name": "Phân bón & nông sản",
+      "items": [
+        { "id": "urea", "name": "Ure Trung Đông", "unit": "USD/tấn", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"T7/26","v":372}, {"t":"T8/26","v":390}, {"t":"T9/26","v":410}, {"t":"T10/26","v":402}, {"t":"T11/26","v":396}, {"t":"T12/26","v":399} ] },
+        { "id": "rubber", "name": "Cao su (Osaka)", "unit": "JPY/kg", "decimals": 1, "changeType": "pct",
+          "history": [ {"t":"08/12","v":318.5}, {"t":"09/12","v":321.2}, {"t":"10/12","v":319.8}, {"t":"11/12","v":324.0}, {"t":"12/12","v":326.4}, {"t":"14/12","v":325.1} ] },
+        { "id": "coffee", "name": "Cà phê Robusta", "unit": "USD/tấn", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"08/12","v":4420}, {"t":"09/12","v":4385}, {"t":"10/12","v":4460}, {"t":"11/12","v":4510}, {"t":"12/12","v":4492}, {"t":"14/12","v":4530} ] },
+        { "id": "rice", "name": "Gạo 5% tấm xuất khẩu", "unit": "USD/tấn", "decimals": 0, "changeType": "pct",
+          "history": [ {"t":"T7/26","v":398}, {"t":"T8/26","v":405}, {"t":"T9/26","v":412}, {"t":"T10/26","v":408}, {"t":"T11/26","v":402}, {"t":"T12/26","v":400} ] }
+      ]
+    }
+  ]
+}

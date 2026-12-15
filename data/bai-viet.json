@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "slug": "mau-phan-tich-co-phieu",
+      "tag": "Phân tích cổ phiếu",
+      "title": "[Bài mẫu] Phân tích một mã cổ phiếu: khung 5 câu hỏi",
+      "date": "2026-12-11",
+      "excerpt": "Bài mẫu để xem bố cục. Thay bằng kịch bản video phân tích cổ phiếu của bạn.",
+      "youtube": "",
+      "body": [
+        "Đây là bài mẫu để bạn xem bố cục trang bài viết. Mỗi bài có thể kèm video YouTube: chỉ cần điền mã video (phần sau v= trong đường link) vào ô youtube trong file data/bai-viet.json.",
+        "Gợi ý cấu trúc: 1) Doanh nghiệp kiếm tiền từ đâu. 2) Kết quả kinh doanh gần nhất. 3) Các công ty chứng khoán đang dự phóng gì. 4) Định giá hiện tại so với ngành. 5) Rủi ro cần theo dõi.",
+        "Kịch bản video hằng tuần của bạn có thể đăng lại ở đây gần như nguyên văn, giúp khách hàng đọc lại sau khi xem video."
+      ]
+    },
+    {
+      "slug": "mau-vi-mo-lai-suat",
+      "tag": "Vĩ mô",
+      "title": "[Bài mẫu] Lãi suất tăng thì cổ phiếu nhóm nào chịu ảnh hưởng?",
+      "date": "2026-12-08",
+      "excerpt": "Bài mẫu cho chủ đề vĩ mô. Thay bằng nội dung video lãi suất, GDP của bạn.",
+      "youtube": "",
+      "body": [
+        "Đây là bài mẫu cho chuyên mục vĩ mô. Bạn có thể dẫn link sang trang Vĩ mô để người đọc xem biểu đồ lãi suất, tỷ giá ngay trên trang."
+      ]
+    },
+    {
+      "slug": "mau-huong-dan-mo-tai-khoan",
+      "tag": "Hướng dẫn",
+      "title": "[Bài mẫu] Hướng dẫn mở tài khoản chứng khoán online",
+      "date": "2026-12-05",
+      "excerpt": "Bài mẫu cho các video hướng dẫn: mở tài khoản, dùng app, kiến thức cơ bản.",
+      "youtube": "",
+      "body": [
+        "Đây là bài mẫu cho nhóm video hướng dẫn. Những bài này thường được tìm kiếm nhiều trên Google, nên đăng kèm chữ sẽ giúp khách hàng mới tìm thấy bạn."
+      ]
+    }
+  ]
+}

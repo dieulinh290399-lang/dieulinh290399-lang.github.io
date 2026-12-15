@@ -1,0 +1,610 @@
+{
+    "source":  "SSI FastConnect",
+    "updated":  "2026-12-15T03:49:51Z",
+    "date":  "2026-12-14",
+    "complete":  true,
+    "intraday":  false,
+    "liquidity":  {
+                      "value":  12743,
+                      "match":  7800,
+                      "putThrough":  4944,
+                      "putThroughExchange":  "HSX",
+                      "vsPrev":  -8.4,
+                      "history":  [
+                                      {
+                                          "date":  "2026-12-01",
+                                          "t":  "01/12",
+                                          "v":  12840.4
+                                      },
+                                      {
+                                          "date":  "2026-12-02",
+                                          "t":  "02/12",
+                                          "v":  13726
+                                      },
+                                      {
+                                          "date":  "2026-12-03",
+                                          "t":  "03/12",
+                                          "v":  12873.7
+                                      },
+                                      {
+                                          "date":  "2026-12-04",
+                                          "t":  "04/12",
+                                          "v":  13587.7
+                                      },
+                                      {
+                                          "date":  "2026-12-07",
+                                          "t":  "07/12",
+                                          "v":  14069.2
+                                      },
+                                      {
+                                          "date":  "2026-12-08",
+                                          "t":  "08/12",
+                                          "v":  20804.6
+                                      },
+                                      {
+                                          "date":  "2026-12-09",
+                                          "t":  "09/12",
+                                          "v":  14371.5
+                                      },
+                                      {
+                                          "date":  "2026-12-10",
+                                          "t":  "10/12",
+                                          "v":  9760.1
+                                      },
+                                      {
+                                          "date":  "2026-12-11",
+                                          "t":  "11/12",
+                                          "v":  13914.8
+                                      },
+                                      {
+                                          "date":  "2026-12-14",
+                                          "t":  "14/12",
+                                          "v":  12743.2
+                                      }
+                                  ]
+                  },
+    "breadth":  {
+                    "up":  148,
+                    "down":  153,
+                    "flat":  65,
+                    "ceiling":  7,
+                    "floor":  8
+                },
+    "ma":  [
+               {
+                   "name":  "MA20",
+                   "pct":  29,
+                   "count":  380
+               },
+               {
+                   "name":  "MA50",
+                   "pct":  19,
+                   "count":  378
+               },
+               {
+                   "name":  "MA200",
+                   "pct":  14,
+                   "count":  317
+               }
+           ],
+    "contributors":  {
+                         "up":  [
+                                    "VHM",
+                                    "VJC",
+                                    "GAS"
+                                ],
+                         "down":  [
+                                      "VIC",
+                                      "BSR",
+                                      "VCB"
+                                  ],
+                         "estimated":  true
+                     },
+    "foreign":  {
+                    "net":  -399.2,
+                    "topBuy":  [
+                                   {
+                                       "code":  "VHM",
+                                       "v":  161.5
+                                   },
+                                   {
+                                       "code":  "FPT",
+                                       "v":  61.7
+                                   },
+                                   {
+                                       "code":  "HPG",
+                                       "v":  47.4
+                                   }
+                               ],
+                    "topSell":  [
+                                    {
+                                        "code":  "HDB",
+                                        "v":  -696.3
+                                    },
+                                    {
+                                        "code":  "STB",
+                                        "v":  -37.4
+                                    },
+                                    {
+                                        "code":  "MCH",
+                                        "v":  -23.4
+                                    }
+                                ],
+                    "history":  [
+                                    {
+                                        "date":  "2026-12-01",
+                                        "t":  "01/12",
+                                        "v":  -246.7
+                                    },
+                                    {
+                                        "date":  "2026-12-02",
+                                        "t":  "02/12",
+                                        "v":  -1509.9
+                                    },
+                                    {
+                                        "date":  "2026-12-03",
+                                        "t":  "03/12",
+                                        "v":  -973.5
+                                    },
+                                    {
+                                        "date":  "2026-12-04",
+                                        "t":  "04/12",
+                                        "v":  164.7
+                                    },
+                                    {
+                                        "date":  "2026-12-07",
+                                        "t":  "07/12",
+                                        "v":  50.7
+                                    },
+                                    {
+                                        "date":  "2026-12-08",
+                                        "t":  "08/12",
+                                        "v":  -1990.3
+                                    },
+                                    {
+                                        "date":  "2026-12-09",
+                                        "t":  "09/12",
+                                        "v":  405.4
+                                    },
+                                    {
+                                        "date":  "2026-12-10",
+                                        "t":  "10/12",
+                                        "v":  -60
+                                    },
+                                    {
+                                        "date":  "2026-12-11",
+                                        "t":  "11/12",
+                                        "v":  -734.7
+                                    },
+                                    {
+                                        "date":  "2026-12-14",
+                                        "t":  "14/12",
+                                        "v":  -399.2
+                                    }
+                                ]
+                },
+    "prop":  {
+                 "net":  846.4,
+                 "buy":  1175.9,
+                 "sell":  329.5,
+                 "topBuy":  [
+
+                            ],
+                 "topSell":  [
+
+                             ],
+                 "history":  [
+                                 {
+                                     "date":  "2026-12-01",
+                                     "t":  "01/12",
+                                     "v":  -165
+                                 },
+                                 {
+                                     "date":  "2026-12-02",
+                                     "t":  "02/12",
+                                     "v":  681.3
+                                 },
+                                 {
+                                     "date":  "2026-12-03",
+                                     "t":  "03/12",
+                                     "v":  -59.1
+                                 },
+                                 {
+                                     "date":  "2026-12-04",
+                                     "t":  "04/12",
+                                     "v":  350.8
+                                 },
+                                 {
+                                     "date":  "2026-12-07",
+                                     "t":  "07/12",
+                                     "v":  -806.4
+                                 },
+                                 {
+                                     "date":  "2026-12-08",
+                                     "t":  "08/12",
+                                     "v":  -2068.3
+                                 },
+                                 {
+                                     "date":  "2026-12-09",
+                                     "t":  "09/12",
+                                     "v":  159.5
+                                 },
+                                 {
+                                     "date":  "2026-12-10",
+                                     "t":  "10/12",
+                                     "v":  57.2
+                                 },
+                                 {
+                                     "date":  "2026-12-11",
+                                     "t":  "11/12",
+                                     "v":  -771.4
+                                 },
+                                 {
+                                     "date":  "2026-12-14",
+                                     "t":  "14/12",
+                                     "v":  846.4
+                                 }
+                             ]
+             },
+    "sectorsUp":  [
+                      {
+                          "name":  "Hàng không",
+                          "pct":  3.83,
+                          "value":  295.2,
+                          "stocks":  3
+                      },
+                      {
+                          "name":  "Hàng công nghiệp",
+                          "pct":  2.45,
+                          "value":  7.9,
+                          "stocks":  6
+                      },
+                      {
+                          "name":  "DV Du lịch \u0026 giải trí",
+                          "pct":  2.13,
+                          "value":  3.3,
+                          "stocks":  3
+                      },
+                      {
+                          "name":  "Nước",
+                          "pct":  1.34,
+                          "value":  97.7,
+                          "stocks":  3
+                      },
+                      {
+                          "name":  "PP xăng dầu \u0026 khí đốt",
+                          "pct":  1.28,
+                          "value":  38.2,
+                          "stocks":  8
+                      },
+                      {
+                          "name":  "May mặc",
+                          "pct":  0.94,
+                          "value":  13,
+                          "stocks":  10
+                      },
+                      {
+                          "name":  "Thiết bị điện \u0026 điện tử",
+                          "pct":  0.86,
+                          "value":  1024.8,
+                          "stocks":  8
+                      },
+                      {
+                          "name":  "Điện",
+                          "pct":  0.57,
+                          "value":  151.7,
+                          "stocks":  23
+                      },
+                      {
+                          "name":  "Cảng \u0026 Kho bãi",
+                          "pct":  0.49,
+                          "value":  261.3,
+                          "stocks":  12
+                      },
+                      {
+                          "name":  "Nhựa",
+                          "pct":  0.3,
+                          "value":  3.4,
+                          "stocks":  8
+                      }
+                  ],
+    "sectorsDown":  [
+                        {
+                            "name":  "Truyền thông \u0026 VP phẩm",
+                            "pct":  -2.69,
+                            "value":  63.8,
+                            "stocks":  10
+                        },
+                        {
+                            "name":  "Dầu khí",
+                            "pct":  -2.43,
+                            "value":  443.6,
+                            "stocks":  3
+                        },
+                        {
+                            "name":  "Bảo hiểm",
+                            "pct":  -1.91,
+                            "value":  43.1,
+                            "stocks":  4
+                        },
+                        {
+                            "name":  "Hóa chất",
+                            "pct":  -1.76,
+                            "value":  29.1,
+                            "stocks":  6
+                        },
+                        {
+                            "name":  "Ô tô \u0026 phụ tùng",
+                            "pct":  -1.71,
+                            "value":  24.9,
+                            "stocks":  7
+                        },
+                        {
+                            "name":  "Bia \u0026 rượu",
+                            "pct":  -1.42,
+                            "value":  39.2,
+                            "stocks":  3
+                        },
+                        {
+                            "name":  "Xây dựng",
+                            "pct":  -1.4,
+                            "value":  227.4,
+                            "stocks":  29
+                        },
+                        {
+                            "name":  "Vận tải du lịch \u0026 đường bộ",
+                            "pct":  -1.39,
+                            "value":  24.4,
+                            "stocks":  7
+                        },
+                        {
+                            "name":  "Bất động sản",
+                            "pct":  -0.83,
+                            "value":  691.1,
+                            "stocks":  43
+                        },
+                        {
+                            "name":  "Cao su",
+                            "pct":  -0.57,
+                            "value":  37.6,
+                            "stocks":  8
+                        }
+                    ],
+    "sectorsAll":  [
+                       {
+                           "name":  "Hàng không",
+                           "pct":  3.83,
+                           "value":  295.2,
+                           "stocks":  3
+                       },
+                       {
+                           "name":  "Hàng công nghiệp",
+                           "pct":  2.45,
+                           "value":  7.9,
+                           "stocks":  6
+                       },
+                       {
+                           "name":  "DV Du lịch \u0026 giải trí",
+                           "pct":  2.13,
+                           "value":  3.3,
+                           "stocks":  3
+                       },
+                       {
+                           "name":  "Nước",
+                           "pct":  1.34,
+                           "value":  97.7,
+                           "stocks":  3
+                       },
+                       {
+                           "name":  "PP xăng dầu \u0026 khí đốt",
+                           "pct":  1.28,
+                           "value":  38.2,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "May mặc",
+                           "pct":  0.94,
+                           "value":  13,
+                           "stocks":  10
+                       },
+                       {
+                           "name":  "Thiết bị điện \u0026 điện tử",
+                           "pct":  0.86,
+                           "value":  1024.8,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "Điện",
+                           "pct":  0.57,
+                           "value":  151.7,
+                           "stocks":  23
+                       },
+                       {
+                           "name":  "Cảng \u0026 Kho bãi",
+                           "pct":  0.49,
+                           "value":  261.3,
+                           "stocks":  12
+                       },
+                       {
+                           "name":  "Nhựa",
+                           "pct":  0.3,
+                           "value":  3.4,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "Chứng khoán",
+                           "pct":  0.29,
+                           "value":  1133.1,
+                           "stocks":  21
+                       },
+                       {
+                           "name":  "Đường",
+                           "pct":  0.23,
+                           "value":  121.5,
+                           "stocks":  2
+                       },
+                       {
+                           "name":  "Họ Vingroup",
+                           "pct":  0.23,
+                           "value":  1323.7,
+                           "stocks":  4
+                       },
+                       {
+                           "name":  "Sữa",
+                           "pct":  0.18,
+                           "value":  64,
+                           "stocks":  2
+                       },
+                       {
+                           "name":  "Thủy sản",
+                           "pct":  0.17,
+                           "value":  24.2,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "Bán lẻ",
+                           "pct":  0.16,
+                           "value":  383.1,
+                           "stocks":  11
+                       },
+                       {
+                           "name":  "Công nghệ viễn thông",
+                           "pct":  0.12,
+                           "value":  462.1,
+                           "stocks":  7
+                       },
+                       {
+                           "name":  "Ngân hàng",
+                           "pct":  0.1,
+                           "value":  4412.7,
+                           "stocks":  22
+                       },
+                       {
+                           "name":  "Khu công nghiệp",
+                           "pct":  0.08,
+                           "value":  228.9,
+                           "stocks":  10
+                       },
+                       {
+                           "name":  "Vận tải biển hàng hóa",
+                           "pct":  0.06,
+                           "value":  45.9,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "Dịch vụ tiện ích",
+                           "pct":  0.06,
+                           "value":  9.5,
+                           "stocks":  4
+                       },
+                       {
+                           "name":  "Đa ngành",
+                           "pct":  0,
+                           "value":  0.7,
+                           "stocks":  1
+                       },
+                       {
+                           "name":  "Vật liệu xây dựng",
+                           "pct":  -0.11,
+                           "value":  112.7,
+                           "stocks":  21
+                       },
+                       {
+                           "name":  "Phân bón \u0026 thuốc BVTV",
+                           "pct":  -0.17,
+                           "value":  55.4,
+                           "stocks":  4
+                       },
+                       {
+                           "name":  "Thép",
+                           "pct":  -0.23,
+                           "value":  321.8,
+                           "stocks":  11
+                       },
+                       {
+                           "name":  "Nông nghiệp \u0026 thực phẩm",
+                           "pct":  -0.23,
+                           "value":  440.5,
+                           "stocks":  17
+                       },
+                       {
+                           "name":  "Dược phẩm \u0026 thiết bị y tế",
+                           "pct":  -0.26,
+                           "value":  63,
+                           "stocks":  14
+                       },
+                       {
+                           "name":  "Khai khoáng",
+                           "pct":  -0.38,
+                           "value":  2.2,
+                           "stocks":  5
+                       },
+                       {
+                           "name":  "Cao su",
+                           "pct":  -0.57,
+                           "value":  37.6,
+                           "stocks":  8
+                       },
+                       {
+                           "name":  "Bất động sản",
+                           "pct":  -0.83,
+                           "value":  691.1,
+                           "stocks":  43
+                       },
+                       {
+                           "name":  "Vận tải du lịch \u0026 đường bộ",
+                           "pct":  -1.39,
+                           "value":  24.4,
+                           "stocks":  7
+                       },
+                       {
+                           "name":  "Xây dựng",
+                           "pct":  -1.4,
+                           "value":  227.4,
+                           "stocks":  29
+                       },
+                       {
+                           "name":  "Bia \u0026 rượu",
+                           "pct":  -1.42,
+                           "value":  39.2,
+                           "stocks":  3
+                       },
+                       {
+                           "name":  "Gỗ",
+                           "pct":  -1.43,
+                           "value":  0.8,
+                           "stocks":  5
+                       },
+                       {
+                           "name":  "Ô tô \u0026 phụ tùng",
+                           "pct":  -1.71,
+                           "value":  24.9,
+                           "stocks":  7
+                       },
+                       {
+                           "name":  "Hóa chất",
+                           "pct":  -1.76,
+                           "value":  29.1,
+                           "stocks":  6
+                       },
+                       {
+                           "name":  "Bảo hiểm",
+                           "pct":  -1.91,
+                           "value":  43.1,
+                           "stocks":  4
+                       },
+                       {
+                           "name":  "Dầu khí",
+                           "pct":  -2.43,
+                           "value":  443.6,
+                           "stocks":  3
+                       },
+                       {
+                           "name":  "Truyền thông \u0026 VP phẩm",
+                           "pct":  -2.69,
+                           "value":  63.8,
+                           "stocks":  10
+                       }
+                   ],
+    "sectorScheme":  "SSStock"
+}
