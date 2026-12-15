@@ -20,6 +20,22 @@
   let refreshTimer = null;
 
   // ---------- tiện ích ----------
+  // Sao chép chữ: thử cách mới của trình duyệt, không được thì dùng cách cũ (chọn chữ rồi copy),
+  // vì nhiều trình duyệt (trình duyệt trong Zalo, khung xem trong ứng dụng, Safari cũ) chặn cách mới.
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* chuyển sang cách cũ */ }
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
   const esc = (s) => String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
@@ -325,8 +341,7 @@
   async function copyNewsList() {
     const items = filteredNews().slice(0, newsState.limit);
     const text = items.map((n) => '* ' + n.title).join('\n');
-    try { await navigator.clipboard.writeText(text); toast('Đã sao chép ' + items.length + ' tiêu đề'); }
-    catch (e) { toast('Trình duyệt chặn sao chép'); }
+    toast(await copyText(text) ? 'Đã sao chép ' + items.length + ' tiêu đề' : 'Trình duyệt chặn sao chép');
   }
 
   // ---------- cập nhật thị trường ----------
@@ -597,8 +612,8 @@
     const compose = () => { zOut.value = marketZaloText(m, main, others, introSuggestion(m, main), p); };
     document.getElementById('zReset').addEventListener('click', compose);
     document.getElementById('zCopy').addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(zOut.value); toast('Đã sao chép, dán vào Zalo được ngay'); }
-      catch (e) { zOut.select(); toast('Trình duyệt chặn sao chép, hãy bấm Ctrl+C'); }
+      if (await copyText(zOut.value)) toast('Đã sao chép, dán vào Zalo được ngay');
+      else { zOut.focus(); zOut.select(); toast('Đã bôi đen đoạn văn, bấm Ctrl+C (hoặc giữ tay chọn Sao chép) để copy'); }
     });
     compose();
     await drawImage();
@@ -817,7 +832,7 @@
     bindImageButtons(canvas, b.date, 'bDl', 'bCopy');
     document.getElementById('copyZalo').addEventListener('click', async () => {
       const text = b.title + '\n' + b.sections.map((s) => (s.icon ? s.icon + ' ' : '') + s.title.toUpperCase() + '\n\n' + s.items.map((it) => '* ' + (typeof it === 'string' ? it : it.text)).join('\n')).join('\n\n');
-      try { await navigator.clipboard.writeText(text); toast('Đã sao chép bản tin'); } catch (e) { toast('Trình duyệt chặn sao chép'); }
+      toast(await copyText(text) ? 'Đã sao chép bản tin' : 'Trình duyệt chặn sao chép');
     });
     await DigestImage.draw(canvas, digestPayload(digestState(b, news), win));
   }
