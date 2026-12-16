@@ -910,11 +910,38 @@
       ytd: pct(ytd), yoy: pct(base(t - 365 * DAY)), gap
     };
   }
-  function heatCell(v) {
+  function heatCell(v, note) {
     if (v == null || !isFinite(v)) return '<td class="num hc-na">–</td>';
     const a = Math.min(1, Math.abs(v) / 20) * 0.55 + (Math.abs(v) >= 0.005 ? 0.06 : 0);
     const bg = v > 0 ? `rgba(18,137,63,${a.toFixed(2)})` : v < 0 ? `rgba(209,44,44,${a.toFixed(2)})` : 'transparent';
-    return `<td class="num" style="background:${bg}">${signed(v, 2)}%</td>`;
+    return `<td class="num" style="background:${bg}"${note ? ` title="${esc(note)}"` : ''}>${note ? '<span class="approx">≈</span>' : ''}${signed(v, 2)}%</td>`;
+  }
+  // Lấp % từ đầu năm / % cùng kỳ khi lịch sử tự lưu chưa đủ dài:
+  // FRED (giá giao ngay hằng ngày) hoặc World Bank (giá bình quân tháng, nên là số ước tính)
+  function fillFromBase(it, goc) {
+    const c = it._c; if (!goc) return;
+    const last = c.last, y = Number(last.d.slice(0, 4)), mm = last.d.slice(5, 7);
+    const fred = ((goc.fred || {})[it.id] || []).map((p) => ({ d: String(p.d).slice(0, 10), v: p.v }));
+    const wb = (((goc.wb || {}).series || {})[it.id] || []);
+    const pct = (b) => (b ? (last.v / b - 1) * 100 : null);
+    const daily = (targetMs, tolDays) => {
+      let b = null;
+      for (let i = fred.length - 1; i >= 0; i--) { if (ymdMs(fred[i].d) <= targetMs) { b = fred[i]; break; } }
+      return b && (targetMs - ymdMs(b.d)) / DAY <= tolDays ? b.v : null;
+    };
+    const month = (m) => { const p = wb.find((x) => x.m === m); return p ? p.v : null; };
+    const fredNote = 'Tính so với giá giao ngay hằng ngày của EIA (nguồn FRED)';
+    const wbNote = (m) => `Ước tính: so với giá bình quân tháng ${m.slice(5)}/${m.slice(0, 4)} của World Bank`;
+    if (c.ytd == null) {
+      const f = daily(Date.UTC(y - 1, 11, 31), 7);
+      if (f != null) { c.ytd = pct(f); c.ytdNote = fredNote; }
+      else { const m = (y - 1) + '-12', v = month(m); if (v != null) { c.ytd = pct(v); c.ytdNote = wbNote(m); } }
+    }
+    if (c.yoy == null) {
+      const f = daily(ymdMs(last.d) - 365 * DAY, 7);
+      if (f != null) { c.yoy = pct(f); c.yoyNote = fredNote; }
+      else { const m = (y - 1) + '-' + mm, v = month(m); if (v != null) { c.yoy = pct(v); c.yoyNote = wbNote(m); } }
+    }
   }
   function kwRegex(list) {
     const w = (list || []).map((k) => norm(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).filter(Boolean);
@@ -941,9 +968,9 @@
 
   async function renderCommodities() {
     setTitle('Hàng hóa');
-    const [data, news] = await Promise.all([load('hang-hoa', true), loadNews()]);
+    const [data, news, goc] = await Promise.all([load('hang-hoa', true), loadNews(), load('hang-hoa-goc', true).catch(() => null)]);
     const items = data.items || [];
-    items.forEach((it) => { it._c = comChanges(it.history); it._rx = kwRegex(it.kw); });
+    items.forEach((it) => { it._c = comChanges(it.history); fillFromBase(it, goc); it._rx = kwRegex(it.kw); });
     const since = Date.now() - 7 * DAY;
     // Tin trong 7 ngày có tên hàng hóa trong tiêu đề
     const related = news.items.filter((n) => n._t > since).map((n) => {
@@ -964,7 +991,7 @@
             <td class="com-name"><span>${esc(i.name)}</span><small>${ddmm(i._c.last.d)}${i._c.gap > 2 ? ' · ' + (i._c.gap > 8 ? '10 ngày/kỳ' : 'tuần/kỳ') : ''}</small></td>
             <td class="muted">${esc(i.unit)}</td>
             <td class="num"><b>${fmtNum(i._c.last.v, i.decimals)}</b></td>
-            ${heatCell(i._c.day)}${heatCell(i._c.week)}${heatCell(i._c.month)}${heatCell(i._c.ytd)}${heatCell(i._c.yoy)}
+            ${heatCell(i._c.day)}${heatCell(i._c.week)}${heatCell(i._c.month)}${heatCell(i._c.ytd, i._c.ytdNote)}${heatCell(i._c.yoy, i._c.yoyNote)}
           </tr>`).join('')}</tbody>
         </table></div>
       </section>`;
@@ -981,7 +1008,7 @@
       <p class="muted" style="font-size:12.5px;margin:6px 2px 18px">
         Nguồn: <a href="https://dulieukinhte.com" target="_blank" rel="noopener">Dữ Liệu Kinh Tế</a> (giấy phép CC BY 4.0) và
         <a href="https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry World Container Index</a>.
-        Trang lưu giá mỗi ngày từ khi bắt đầu theo dõi, nên % từ đầu năm và % cùng kỳ hiện “–” cho tới khi đủ lịch sử.
+        % từ đầu năm và % cùng kỳ: tính từ lịch sử trang tự lưu mỗi ngày; khi lịch sử chưa đủ dài thì so với giá giao ngay của EIA (<a href="https://fred.stlouisfed.org" target="_blank" rel="noopener">FRED</a>) hoặc ước tính theo giá bình quân tháng của <a href="https://www.worldbank.org/en/research/commodity-markets" target="_blank" rel="noopener">World Bank</a> (CC BY 4.0), đánh dấu “≈”, rê chuột để xem cách tính. Hàng trong nước chưa có nguồn lịch sử nên các ô này hiện “–” tới khi trang lưu đủ dữ liệu.
         Mặt hàng ghi “10 ngày/kỳ” là giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
       <section class="card com-card">

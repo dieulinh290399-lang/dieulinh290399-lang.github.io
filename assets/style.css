@@ -382,3 +382,4 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .drphe-link { color: var(--brand); font-weight: 600; text-decoration: none; }
 .chips .drphe-link { font-size: 13px; border: 1px solid var(--line); background: #fff; padding: 6px 12px; border-radius: 999px; }
 .chips .drphe-link:hover { border-color: var(--brand); background: var(--brand-soft, #eef7f1); }
+.com-table .approx { color: #6b7a70; font-weight: 400; margin-right: 2px; }
