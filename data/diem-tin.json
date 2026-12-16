@@ -4,7 +4,7 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T16:01:04Z",
+      "updated": "2026-12-16T23:19:36Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,8 +39,8 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
-              "title": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
+              "text": "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
+              "title": "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/gia-vang-giam-khi-dong-usd-manh-len-do-ky-vong-fed-tang-lai-suat-2787016",
               "source": "Investing",
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
+              "title": "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/khi-nao-thi-truong-chung-khoan-buoc-vao-song-tang-moi-188261216221339046.chn",
+              "source": "CafeF",
+              "summary": "Giám đốc Trung tâm Phân tích SHS cho rằng từ quý 3/2027, các động lực hỗ trợ thị trường chứng khoán sẽ bắt đầu hội tụ, từ triển vọng lãi suất hạ nhiệt, bất định thuế quan được tháo gỡ đến sự cải thiện của dòng vốn ngoại.",
+              "score": 7.0
+            },
             {
               "text": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
               "title": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
@@ -100,21 +109,12 @@
               "score": 7.0
             },
             {
-              "text": "Tin vui cho tất cả cá nhân, hộ kinh doanh, doanh nghiệp có doanh thu dưới 10 tỷ đồng",
-              "title": "Tin vui cho tất cả cá nhân, hộ kinh doanh, doanh nghiệp có doanh thu dưới 10 tỷ đồng",
-              "ticker": "",
-              "link": "https://cafef.vn/tin-vui-cho-tat-ca-ca-nhan-ho-kinh-doanh-doanh-nghiep-co-doanh-thu-duoi-10-ty-dong-18826121617053662.chn",
+              "text": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
+              "title": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
+              "ticker": "PYN",
+              "link": "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
               "source": "CafeF",
-              "summary": "Nghị định 398/2026/NĐ-CP chính thức quy định giảm 30% thuế TNCN, TNDN trong năm 2026 - 2027 cho cá nhân, hộ kinh doanh và doanh nghiệp có doanh thu không quá 10 tỷ đồng.",
-              "score": 5.5
-            },
-            {
-              "text": "FTSE Russell vừa bất ngờ \"sửa\" số liệu chứng khoán Việt Nam, một chỉ tiêu gấp hơn 4 lần",
-              "title": "FTSE Russell vừa bất ngờ \"sửa\" số liệu chứng khoán Việt Nam, một chỉ tiêu gấp hơn 4 lần",
-              "ticker": "",
-              "link": "https://cafef.vn/ftse-russell-vua-bat-ngo-sua-so-lieu-chung-khoan-viet-nam-mot-chi-tieu-gap-hon-4-lan-188261216140950968.chn",
-              "source": "CafeF",
-              "summary": "FTSE Russell vừa cập nhật hàng loạt số liệu ngay trước thềm các quỹ ETF ngoại cơ cấu danh mục lần cuối trong năm 2026.",
+              "summary": "Theo lãnh đạo PYN Fund Management, tiềm năng tăng giá của cổ phiếu đang dần tích tụ và chỉ cần một hoặc hai năm thuận lợi cũng có thể đưa tỷ suất sinh lời bình quân hàng năm của quỹ trở lại mức hấp dẫn.",
               "score": 5.5
             }
           ]
@@ -132,6 +132,15 @@
               "source": "CafeF",
               "summary": "DIC Corp mới giải ngân gần 860,8 tỷ đồng trong tổng số gần 1.800 tỷ đồng thu ròng từ đợt chào bán 150 triệu cổ phiếu cho cổ đông hiện hữu năm 2025, còn lại hơn 938,8 tỷ đồng chưa được sử dụng.",
               "score": 6.5
+            },
+            {
+              "text": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
+              "title": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu này đã tăng hơn 60% trong vòng 7 tháng, đưa vốn hóa ngân hàng tiến sát mốc 50.000 tỷ đồng.",
+              "score": 6.0
             },
             {
               "text": "DCL: Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
@@ -179,21 +188,12 @@
               "score": 5.5
             },
             {
-              "text": "SSI: SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
-              "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
-              "ticker": "SSI",
-              "link": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+              "text": "DWT: Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
+              "title": "Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
+              "ticker": "DWT",
+              "link": "https://cafef.vn/mot-dia-phuong-chinh-thuc-chap-thuan-dau-tu-ben-cang-12800-ty-dong-co-the-don-tau-trong-tai-100000-dwt-du-kien-khoi-cong-vao-nam-2028-188261216145432064.chn",
               "source": "CafeF",
-              "summary": "Vừa qua, Công ty Cổ phần Chứng khoán SSI đã thu xếp thành công khoản vay quốc tế trị giá 15 triệu USD giữa Công ty Cổ phần Camimex Group (HOSE: CMX) và Proparco, định chế tài chính phát triển của Pháp trực thuộc Cơ quan Phát triển Pháp (…",
-              "score": 5.0
-            },
-            {
-              "text": "NVL: VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu",
-              "title": "VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu",
-              "ticker": "NVL",
-              "link": "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
-              "source": "CafeF",
-              "summary": "Trong kỳ cơ cấu ETF quý IV/2026, NVL dự kiến trở thành cổ phiếu được mua ròng nhiều nhất với khoảng 14,4 triệu đơn vị. Ở chiều ngược lại, SHB, VCI, BID, HSG và DIG nằm trong nhóm chịu áp lực bán lớn, trong khi DIG, FTS và HSG chính thức…",
+              "summary": "Theo Quyết định đã được phê duyệt, công suất thiết kế của bến cảng đạt khoảng 17-19 triệu tấn hàng hóa/năm.",
               "score": 5.0
             }
           ]
