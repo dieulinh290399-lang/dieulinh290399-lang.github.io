@@ -975,8 +975,8 @@
   }
 
   // Biểu đồ đường gọn cho hàng hóa: trục ngày theo thời gian thật, lưới ngang, một đường giá
-  function lineChartSVG(i) {
-    const h = i.chartHist || i.history;
+  function lineChartSVG(i, h) {
+    h = h || i.chartHist || i.history;
     const W = 980, H = 360, pl = 64, pr = 18, pt = 14, pb = 34;
     const t0 = ymdMs(h[0].d), t1 = ymdMs(h[h.length - 1].d);
     const vals = h.map((p) => p.v);
@@ -991,18 +991,70 @@
     const decY = stepY >= 1 ? 0 : stepY >= 0.1 ? 1 : 2;
     const x = (d) => pl + (t1 === t0 ? 0 : (ymdMs(d) - t0) / (t1 - t0)) * (W - pl - pr);
     const y = (v) => pt + (1 - (v - lo) / (hi - lo)) * (H - pt - pb);
-    const path = h.map((p, k) => (k ? 'L' : 'M') + x(p.d).toFixed(1) + ',' + y(p.v).toFixed(1)).join(' ');
+    const pts = h.map((p) => ({ x: x(p.d), y: y(p.v), p }));
+    const path = pts.map((q, k) => (k ? 'L' : 'M') + q.x.toFixed(1) + ',' + q.y.toFixed(1)).join(' ');
     const nX = Math.min(8, h.length);
     const ticksX = []; for (let k = 0; k < nX; k++) ticksX.push(t0 + (t1 - t0) * k / Math.max(1, nX - 1));
     const dmy = (ms) => { const d = new Date(ms); return String(d.getUTCDate()).padStart(2, '0') + '/' + String(d.getUTCMonth() + 1).padStart(2, '0') + '/' + d.getUTCFullYear(); };
-    const last = h[h.length - 1];
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ ${esc(i.name)}" class="lc-svg">
+    const last = pts[pts.length - 1];
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ ${esc(i.name)}" class="lc-svg">
       ${ticksY.map((v) => `<line x1="${pl}" x2="${W - pr}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#e8ecf2"/><text x="${pl - 10}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${fmtNum(v, decY)}</text>`).join('')}
       ${ticksX.map((t, k) => `<text x="${(pl + (W - pl - pr) * k / Math.max(1, nX - 1)).toFixed(1)}" y="${H - 10}" text-anchor="${k === 0 ? 'start' : k === nX - 1 ? 'end' : 'middle'}">${dmy(t)}</text>`).join('')}
       <path d="${path}" fill="none" stroke="#2c4a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle cx="${x(last.d).toFixed(1)}" cy="${y(last.v).toFixed(1)}" r="3.6" fill="#2c4a8a"/>
-      ${h.map((p) => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.v).toFixed(1)}" r="8" fill="transparent"><title>${p.m ? "Tháng " + p.d.slice(5, 7) + "/" + p.d.slice(0, 4) + " (bình quân tháng)" : fmtDateShort(p.d)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
+      <circle cx="${last.x.toFixed(1)}" cy="${last.y.toFixed(1)}" r="3.6" fill="#2c4a8a"/>
+      <rect class="lc-sel" x="0" y="${pt}" width="0" height="${H - pt - pb}" fill="#2c4a8a" opacity=".1" style="display:none"/>
+      <line class="lc-cross" x1="0" x2="0" y1="${pt}" y2="${H - pb}" stroke="#94a3b8" stroke-dasharray="4 4" style="display:none"/>
+      <circle class="lc-dot" r="5" fill="#fff" stroke="#2c4a8a" stroke-width="2.5" style="display:none"/>
+      <rect class="lc-hit" x="${pl}" y="${pt}" width="${W - pl - pr}" height="${H - pt - pb}" fill="transparent"/>
     </svg>`;
+    return { svg, geo: { W, pl, pr, pts, t0, t1 } };
+  }
+
+  // Chạm / rê chuột: hiện giá tại điểm gần nhất. Kéo ngang: phóng to khoảng đã chọn.
+  function setupLineChart(wrap, geo, i, onZoom) {
+    const svg = wrap.querySelector('svg'), hit = svg.querySelector('.lc-hit');
+    const cross = svg.querySelector('.lc-cross'), dot = svg.querySelector('.lc-dot'), sel = svg.querySelector('.lc-sel');
+    const tip = document.createElement('div'); tip.className = 'lc-tip'; tip.hidden = true; wrap.appendChild(tip);
+    const toX = (e) => { const r = svg.getBoundingClientRect(); return (e.clientX - r.left) * geo.W / r.width; };
+    const nearest = (sx) => { let b = geo.pts[0]; for (const q of geo.pts) if (Math.abs(q.x - sx) < Math.abs(b.x - sx)) b = q; return b; };
+    const show = (e) => {
+      const q = nearest(toX(e));
+      cross.setAttribute('x1', q.x); cross.setAttribute('x2', q.x); cross.style.display = '';
+      dot.setAttribute('cx', q.x); dot.setAttribute('cy', q.y); dot.style.display = '';
+      const p = q.p;
+      tip.innerHTML = `<div class="d">${p.m ? 'Tháng ' + p.d.slice(5, 7) + '/' + p.d.slice(0, 4) + ' · bình quân' : fmtDateShort(p.d)}</div><div class="v">${fmtNum(p.v, i.decimals)} <small>${esc(i.unit)}</small></div>`;
+      tip.hidden = false;
+      const r = svg.getBoundingClientRect(), wr = wrap.getBoundingClientRect();
+      const px = r.left - wr.left + q.x * r.width / geo.W, py = r.top - wr.top + q.y * r.width / geo.W;
+      const tw = tip.offsetWidth;
+      tip.style.left = Math.max(4, Math.min(wr.width - tw - 4, px - tw / 2)) + 'px';
+      tip.style.top = Math.max(0, py - tip.offsetHeight - 14) + 'px';
+    };
+    const hide = () => { cross.style.display = 'none'; dot.style.display = 'none'; tip.hidden = true; };
+    let x0 = null, moved = false;
+    hit.addEventListener('pointerdown', (e) => { x0 = toX(e); moved = false; hit.setPointerCapture(e.pointerId); show(e); });
+    hit.addEventListener('pointermove', (e) => {
+      show(e);
+      if (x0 == null) return;
+      const x1 = toX(e);
+      if (Math.abs(x1 - x0) > 12) {
+        moved = true;
+        sel.style.display = ''; sel.setAttribute('x', Math.min(x0, x1)); sel.setAttribute('width', Math.abs(x1 - x0));
+      }
+    });
+    hit.addEventListener('pointerup', (e) => {
+      const x1 = toX(e);
+      sel.style.display = 'none';
+      if (x0 != null && moved) {
+        const toT = (sx) => geo.t0 + (Math.max(geo.pl, Math.min(geo.W - geo.pr, sx)) - geo.pl) / (geo.W - geo.pl - geo.pr) * (geo.t1 - geo.t0);
+        const a = toT(Math.min(x0, x1)), b = toT(Math.max(x0, x1));
+        if (b - a > 2 * DAY) onZoom(a, b);
+      }
+      x0 = null;
+      if (e.pointerType === 'mouse') return;
+      setTimeout(hide, 2500);
+    });
+    hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && x0 == null) hide(); });
   }
 
 
@@ -1058,23 +1110,37 @@
     `;
 
     let showTable = false;
+    let rangeM = 24, zoom = null;   // khoảng xem: số tháng gần nhất, hoặc đoạn đã kéo chọn
+    const RANGES = [[1, '1T'], [3, '3T'], [6, '6T'], [12, '1N'], [24, '2N']];
     const drawChart = () => {
       const box = document.getElementById('comChart');
       const i = selected, c = i._c;
-      const rows = (i.chartHist || i.history).slice().reverse();
+      const full = i.chartHist || i.history;
+      const endMs = ymdMs(full[full.length - 1].d);
+      let view = zoom ? full.filter((p) => ymdMs(p.d) >= zoom[0] && ymdMs(p.d) <= zoom[1]) : full.filter((p) => ymdMs(p.d) >= endMs - rangeM * 30.5 * DAY);
+      if (view.length < 2) view = full.slice(-2);
+      const rows = view.slice().reverse();
+      const chart = !showTable && full.length > 1 ? lineChartSVG(i, view) : null;
       box.innerHTML = `
         <div class="lc-head">
           <div><h3>${esc(i.name)}</h3>
             <div class="sub">${esc(i.unit)} · cập nhật ${fmtDateShort(c.last.d)} · <b class="${cls(c.day)}">${fmtNum(c.last.v, i.decimals)}${c.day != null ? ' (' + signed(c.day, 2) + '%)' : ''}</b></div></div>
           <button class="lc-toggle" id="lcToggle">${showTable ? 'Xem biểu đồ' : 'Xem bảng'}</button>
         </div>
+        <div class="lc-ranges">${RANGES.map(([m, t]) => `<button class="lc-r ${!zoom && rangeM === m ? 'active' : ''}" data-m="${m}">${t}</button>`).join('')}
+          ${zoom ? '<button class="lc-r lc-reset" data-m="reset">Bỏ phóng to</button>' : '<span class="lc-hint">Kéo ngang trên biểu đồ để phóng to</span>'}</div>
         ${showTable
           ? `<div class="lc-table"><table class="mtable"><thead><tr><th>Ngày</th><th class="num">Giá (${esc(i.unit)})</th><th class="num">Thay đổi</th></tr></thead><tbody>
               ${rows.map((p, k) => { const prev = rows[k + 1]; const ch = prev && prev.v ? (p.v / prev.v - 1) * 100 : null; return `<tr><td>${p.m ? "T" + p.d.slice(5, 7) + "/" + p.d.slice(0, 4) + " (bình quân tháng)" : fmtDateShort(p.d)}</td><td class="num">${fmtNum(p.v, i.decimals)}</td><td class="num ${ch == null ? '' : cls(ch)}">${ch == null ? '' : signed(ch, 2) + '%'}</td></tr>`; }).join('')}
             </tbody></table></div>`
-          : ((i.chartHist || i.history).length > 1 ? `<div class="chart lc-chart">${lineChartSVG(i)}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
+          : (chart ? `<div class="chart lc-chart" id="lcWrap">${chart.svg}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
         <div class="src-note">Nguồn: ${esc(i.source)}${(i.chartHist || []).some((p) => p.m) ? ` · trước ${fmtDateShort(i.history[0].d)}: World Bank (giá bình quân tháng)` : ""}</div>`;
       document.getElementById('lcToggle').addEventListener('click', () => { showTable = !showTable; drawChart(); });
+      box.querySelectorAll('.lc-r').forEach((b) => b.addEventListener('click', () => {
+        if (b.dataset.m === 'reset') zoom = null; else { rangeM = Number(b.dataset.m); zoom = null; }
+        drawChart();
+      }));
+      if (chart) setupLineChart(document.getElementById('lcWrap'), chart.geo, i, (a, b) => { zoom = [a, b]; drawChart(); });
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
     const drawNews = () => {
@@ -1089,6 +1155,7 @@
     };
     const pick = (id) => {
       selected = items.find((i) => i.id === id) || selected;
+      zoom = null;
       drawChart();
       const rep = items.find((i) => (i.kw || []).join('|') === (selected.kw || []).join('|')) || selected;
       if (related.some((x) => x.ids.includes(rep.id))) { newsFilter = rep.id; drawNews(); }
