@@ -28,9 +28,9 @@ $notTickers = @('USD','VND','GDP','CPI','FED','FDI','ODA','ETF','IPO','CEO','CFO
 function Get-Category([string]$text, [string]$fallback) {
   if ($fallback -ne 'auto') { return $fallback }
   $t = $text.ToLowerInvariant()
-  if ($t -match 'fed|phố wall|mỹ|trung quốc|nhật bản|châu âu|ecb|opec|nvidia|trump|tập cận bình|dow jones|nasdaq|s&p|g20|nga|ukraine|toàn cầu|thế giới') { return 'the-gioi' }
-  if ($t -match 'cổ phiếu|vn-index|vnindex|chứng khoán|khối ngoại|tự doanh|thanh khoản') { return 'thi-truong' }
-  if ($t -match 'lãi suất|tỷ giá|gdp|cpi|lạm phát|xuất khẩu|nhập khẩu|fdi|ngân sách|thuế|nghị định|chính phủ|thủ tướng|quốc hội|bộ tài chính|ngân hàng nhà nước|đầu tư công') { return 'vi-mo' }
+  if ($t -match '(?<![\p{L}])(fed|phố wall|mỹ|trung quốc|nhật bản|châu âu|ecb|opec|nvidia|trump|tập cận bình|dow jones|nasdaq|s&p|g20|nga|ukraine|toàn cầu|thế giới)(?![\p{L}])') { return 'the-gioi' }
+  if ($t -match '(?<![\p{L}])(cổ phiếu|vn-index|vnindex|chứng khoán|khối ngoại|tự doanh|thanh khoản)(?![\p{L}])') { return 'thi-truong' }
+  if ($t -match '(?<![\p{L}])(lãi suất|tỷ giá|gdp|cpi|lạm phát|xuất khẩu|nhập khẩu|fdi|ngân sách|thuế|nghị định|chính phủ|thủ tướng|quốc hội|bộ tài chính|ngân hàng nhà nước|đầu tư công)(?![\p{L}])') { return 'vi-mo' }
   return 'doanh-nghiep'
 }
 
