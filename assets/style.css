@@ -379,3 +379,6 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
 .chip { font: inherit; font-size: 13px; border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
 .chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.drphe-link { color: var(--brand); font-weight: 600; text-decoration: none; }
+.chips .drphe-link { font-size: 13px; border: 1px solid var(--line); background: #fff; padding: 6px 12px; border-radius: 999px; }
+.chips .drphe-link:hover { border-color: var(--brand); background: var(--brand-soft, #eef7f1); }

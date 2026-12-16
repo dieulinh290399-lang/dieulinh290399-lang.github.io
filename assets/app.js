@@ -921,6 +921,24 @@
     return w.length ? new RegExp('(^|[^a-z0-9])(' + w.join('|') + ')([^a-z0-9]|$)') : null;
   }
 
+  // Link sang biểu đồ tương ứng trên drphe.github.io (trang đó tự tải dữ liệu, trang này chỉ dẫn link)
+  const DRPHE = 'https://drphe.github.io/BM/chart.html?code=';
+  const DRPHE_CODE = {
+    'heo-hoi': 'heo_hoi', 'ca-tra': 'ca_tra', 'vang-sjc-mua': 'vang', 'vang-sjc-ban': 'vang',
+    wti: 'crude-oil', brent: 'LCOc1', gas: 'natural_gas', than: 'than_newcastle', 'than-coc': 'than_coc',
+    'quang-sat': 'quang_sat', 'thep-thanh': 'thep_thanh_trung_quoc', bdi: 'baltic_dry',
+    'ure-tq': 'phan_urea_trung_quoc', 'ure-td': 'ure_trung_dong', xut: 'xut_naoh_trung_quoc', 'nhua-pe': 'nhua_lldpe',
+    duong: 'SBc1', 'cao-su': 'STFc1', 'vang-tg': 'gold_future'
+  };
+  const DRPHE_ONLY = [
+    { name: 'Phân Ure trong nước (Phú Mỹ, Cà Mau)', code: 'phan_ure' },
+    { name: 'Giá thép trong nước', code: 'thep' },
+    { name: 'Phốt pho vàng', code: 'phot_pho' },
+    { name: 'Hạt nhựa PVC Trung Quốc', code: 'nhua_pvc_trung_quoc' },
+    { name: 'Thép phế Anh', code: 'thep_phe_anh' }
+  ];
+  const drpheLink = (code, label) => `<a class="drphe-link" href="${DRPHE + encodeURIComponent(code)}" target="_blank" rel="noopener">${esc(label || 'Xem trên drphe')} ↗</a>`;
+
   async function renderCommodities() {
     setTitle('Hàng hóa');
     const [data, news] = await Promise.all([load('hang-hoa', true), loadNews()]);
@@ -966,6 +984,11 @@
         Trang lưu giá mỗi ngày từ khi bắt đầu theo dõi, nên % từ đầu năm và % cùng kỳ hiện “–” cho tới khi đủ lịch sử.
         Mặt hàng ghi “10 ngày/kỳ” là giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
+      <section class="card com-card">
+        <h2>Xem thêm trên drphe</h2>
+        <p class="muted" style="font-size:13px;margin:0 0 10px">Các mặt hàng chưa có nguồn số liệu tự động cho bảng. Bấm để mở biểu đồ trên trang drphe.github.io.</p>
+        <div class="chips">${DRPHE_ONLY.map((x) => drpheLink(x.code, x.name)).join('')}</div>
+      </section>
       <h2 class="section">Tin liên quan trong 7 ngày</h2>
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
@@ -975,7 +998,7 @@
       const i = selected, c = i._c;
       document.getElementById('comChart').innerHTML = `
         <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
-        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)} · Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a></div>
+        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)} · Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a>${DRPHE_CODE[i.id] ? ' · ' + drpheLink(DRPHE_CODE[i.id], 'Biểu đồ dài hạn trên drphe') : ''}</div>
         ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}`;
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
