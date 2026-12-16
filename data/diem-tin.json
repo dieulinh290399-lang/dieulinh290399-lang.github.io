@@ -4,7 +4,7 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T12:05:04Z",
+      "updated": "2026-12-16T13:26:26Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 8.0
+            },
+            {
+              "text": "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
+              "title": "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
+              "ticker": "UBS",
+              "link": "https://vn.investing.com/news/commodities-news/cac-ngan-hang-trung-uong-sap-tro-thanh-nguoi-ban-vang-rong-ubs-tra-loi-2787437",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Lợi suất trái phiếu eurozone ổn định trước khi ECB tăng lãi suất",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
-              "title": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giam-khi-dong-usd-manh-len-do-ky-vong-fed-tang-lai-suat-2787016",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
+              "title": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
+              "source": "Vietstock",
+              "summary": "VN-Index giảm 1.58 điểm về mức 1,657.6 điểm trong phiên 16/12, trong khi thanh khoản tại sàn HOSE chỉ ở mức 12.3 ngàn tỷ đồng, giảm đến 24.5% so với phiên trước đó. Giữa bối cảnh dòng tiền tương đối mỏng, khối tự doanh có ngày bán ròng t…",
+              "score": 7.0
+            },
             {
               "text": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
               "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
@@ -107,15 +116,6 @@
               "source": "CafeF",
               "summary": "FTSE Russell vừa cập nhật hàng loạt số liệu ngay trước thềm các quỹ ETF ngoại cơ cấu danh mục lần cuối trong năm 2026.",
               "score": 5.5
-            },
-            {
-              "text": "Thủ tướng tham quan công trình bán dẫn 1.800 tỷ đồng ở Đà Nẵng: Công suất 10 triệu sản phẩm/năm, vừa vận hành đã có hợp đồng đóng gói chip cho ô tô",
-              "title": "Thủ tướng tham quan công trình bán dẫn 1.800 tỷ đồng ở Đà Nẵng: Công suất 10 triệu sản phẩm/năm, vừa vận hành đã có hợp đồng đóng gói chip cho ô tô",
-              "ticker": "",
-              "link": "https://cafef.vn/thu-tuong-tham-quan-cong-trinh-ban-dan-1800-ty-dong-o-da-nang-cong-suat-10-trieu-san-pham-nam-vua-van-hanh-da-co-hop-dong-dong-goi-chip-cho-o-to-18826121609532151.chn",
-              "source": "CafeF",
-              "summary": "VSAP Lab được thành lập tại Đà Nẵng vào tháng 3/2025 bởi 9 chuyên gia người Việt Nam ở nước ngoài.",
-              "score": 5.0
             }
           ]
         },
