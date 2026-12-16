@@ -4,13 +4,23 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T00:57:32Z",
+      "updated": "2026-12-16T01:54:11Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Hợp đồng tương lai Mỹ giảm do lo ngại tăng lãi suất và cổ phiếu công nghệ lao dốc",
+              "title": "Hợp đồng tương lai Mỹ giảm do lo ngại tăng lãi suất và cổ phiếu công nghệ lao dốc",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/hop-dong-tuong-lai-my-giam-do-lo-ngai-tang-lai-suat-va-co-phieu-cong-nghe-lao-doc-2786959",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",

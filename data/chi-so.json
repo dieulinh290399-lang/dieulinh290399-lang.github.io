@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T00:57:33Z",
+  "updated": "2026-12-16T01:54:12Z",
   "source": "Vietstock",
   "indices": [
     {
       "code": "VNIndex",
       "name": "VN-Index",
       "value": 1659.18,
-      "change": -2.84,
-      "pct": -0.17
+      "change": 0.0,
+      "pct": 0.0
     },
     {
       "code": "VN30",
       "name": "VN30",
       "value": 1769.14,
-      "change": 3.74,
-      "pct": 0.21
+      "change": 0.0,
+      "pct": 0.0
     },
     {
       "code": "LargeCap",
