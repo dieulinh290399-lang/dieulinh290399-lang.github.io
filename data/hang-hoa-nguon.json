@@ -6,9 +6,9 @@
     { "id": "vang-sjc-mua", "scope": "trong-nuoc", "name": "Vàng miếng SJC – mua vào", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Mua vào", "kw": ["vang mieng", "gia vang", "sjc"] },
     { "id": "vang-sjc-ban", "scope": "trong-nuoc", "name": "Vàng miếng SJC – bán ra", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Bán ra", "kw": ["vang mieng", "gia vang", "sjc"] },
 
-    { "id": "wti", "scope": "the-gioi", "name": "Dầu thô WTI", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Crude Oil", "wb": "Crude oil, WTI", "fred": "DCOILWTICO", "kw": ["dau tho", "gia dau", "wti", "opec"] },
-    { "id": "brent", "scope": "the-gioi", "name": "Dầu Brent", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Brent", "wb": "Crude oil, Brent", "fred": "DCOILBRENTEU", "kw": ["dau brent", "gia dau", "brent", "opec"] },
-    { "id": "gas", "scope": "the-gioi", "name": "Khí tự nhiên", "unit": "USD/MMBtu", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Natural gas", "wb": "Natural gas, US", "fred": "DHHNGSP", "kw": ["khi tu nhien", "khi dot", "lng"] },
+    { "id": "wti", "scope": "the-gioi", "name": "Dầu thô WTI", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Crude Oil", "wb": "Crude oil, WTI", "kw": ["dau tho", "gia dau", "wti", "opec"] },
+    { "id": "brent", "scope": "the-gioi", "name": "Dầu Brent", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Brent", "wb": "Crude oil, Brent", "kw": ["dau brent", "gia dau", "brent", "opec"] },
+    { "id": "gas", "scope": "the-gioi", "name": "Khí tự nhiên", "unit": "USD/MMBtu", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Natural gas", "wb": "Natural gas, US", "kw": ["khi tu nhien", "khi dot", "lng"] },
     { "id": "than", "scope": "the-gioi", "name": "Than nhiệt (Newcastle)", "unit": "USD/tấn", "decimals": 1, "page": "gia-hang-hoa-340", "row": "Coal", "wb": "Coal, Australian", "kw": ["gia than", "than da", "than nhiet"] },
     { "id": "than-coc", "scope": "the-gioi", "name": "Than cốc (Trung Quốc)", "unit": "CNY/tấn", "decimals": 1, "page": "gia-tu-lieu-san-xuat-trung-quoc-671", "row": "Than cốc", "kw": ["than coc", "than luyen coc"] },
     { "id": "quang-sat", "scope": "the-gioi", "name": "Quặng sắt", "unit": "USD/tấn", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Iron One", "wb": "Iron ore, cfr spot", "kw": ["quang sat"] },

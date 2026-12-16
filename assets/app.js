@@ -876,13 +876,27 @@
     const y = (v) => pt + (1 - (v - min) / (max - min)) * (H - pt - pb);
     const pts = h.map((p, k) => x(k).toFixed(1) + ',' + y(p.v).toFixed(1)).join(' ');
     const area = `M${x(0)},${H - pb} L` + h.map((p, k) => x(k).toFixed(1) + ',' + y(p.v).toFixed(1)).join(' L') + ` L${x(h.length - 1)},${H - pb} Z`;
-    const ticks = [0, 0.5, 1].map((f) => min + f * (max - min));
+    const ticks = [0, 0.25, 0.5, 0.75, 1].map((f) => min + f * (max - min));
     const step = Math.max(1, Math.ceil(h.length / 8));
+    // Màu theo xu hướng cả kỳ: tăng xanh lá, giảm đỏ cam
+    const upTrend = h[h.length - 1].v >= h[0].v;
+    const col = upTrend ? '#12893f' : '#d0472f';
+    const gid = 'g' + Math.random().toString(36).slice(2, 8);
+    const lx = x(h.length - 1), ly = y(h[h.length - 1].v);
+    const label = fmtNum(h[h.length - 1].v, i.decimals);
+    const lw = label.length * 7.2 + 14;
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ ${esc(i.name)}">
-      ${ticks.map((v) => `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e6ee"/><text x="${pl - 8}" y="${y(v) + 4}" text-anchor="end">${fmtNum(v, i.decimals)}</text>`).join('')}
-      <path d="${area}" fill="var(--brand)" opacity=".07"/>
-      <polyline points="${pts}" fill="none" stroke="var(--brand)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-      ${h.map((p, k) => `<circle cx="${x(k)}" cy="${y(p.v)}" r="${k === h.length - 1 ? 4.5 : 3}" fill="${k === h.length - 1 ? 'var(--brand)' : '#fff'}" stroke="var(--brand)" stroke-width="1.6"><title>${esc(p.t)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
+      <defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="${col}" stop-opacity=".28"/><stop offset="100%" stop-color="${col}" stop-opacity="0"/>
+      </linearGradient></defs>
+      ${ticks.map((v) => `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#e6ece8" stroke-dasharray="3 4"/><text x="${pl - 8}" y="${y(v) + 4}" text-anchor="end">${fmtNum(v, i.decimals)}</text>`).join('')}
+      <path d="${area}" fill="url(#${gid})"/>
+      <polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      ${h.map((p, k) => `<circle cx="${x(k)}" cy="${y(p.v)}" r="7" fill="transparent"><title>${esc(p.t)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
+      <circle cx="${lx}" cy="${ly}" r="9" fill="var(--gold)" opacity=".25"/>
+      <circle cx="${lx}" cy="${ly}" r="4.8" fill="var(--gold)" stroke="#fff" stroke-width="2"/>
+      <rect x="${Math.min(lx - lw / 2, W - pr - lw)}" y="${Math.max(ly - 30, 2)}" width="${lw}" height="20" rx="10" fill="${col}"/>
+      <text x="${Math.min(lx, W - pr - lw / 2)}" y="${Math.max(ly - 30, 2) + 14}" text-anchor="middle" style="fill:#fff;font-weight:700;font-size:11.5px">${label}</text>
       ${h.map((p, k) => (k % step === 0 || k === h.length - 1) ? `<text x="${x(k)}" y="${H - 8}" text-anchor="middle">${esc(p.t)}</text>` : '').join('')}
     </svg>`;
   }
@@ -914,7 +928,7 @@
     if (v == null || !isFinite(v)) return '<td class="num hc-na">–</td>';
     const a = Math.min(1, Math.abs(v) / 20) * 0.55 + (Math.abs(v) >= 0.005 ? 0.06 : 0);
     const bg = v > 0 ? `rgba(18,137,63,${a.toFixed(2)})` : v < 0 ? `rgba(209,44,44,${a.toFixed(2)})` : 'transparent';
-    return `<td class="num" style="background:${bg}"${note ? ` title="${esc(note)}"` : ''}>${note ? '<span class="approx">≈</span>' : ''}${signed(v, 2)}%</td>`;
+    return `<td class="num" style="background:${bg}"${note ? ` title="${esc(note)}"` : ''}>${signed(v, 2)}%</td>`;
   }
   // Lấp % từ đầu năm / % cùng kỳ khi lịch sử tự lưu chưa đủ dài:
   // FRED (giá giao ngay hằng ngày) hoặc World Bank (giá bình quân tháng, nên là số ước tính)
@@ -1002,27 +1016,36 @@
         <div><h1>Giá hàng hóa</h1><p>Hàng hóa trong nước và thế giới. Bấm vào tên hàng hóa để xem biểu đồ giá.</p></div>
         <div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>
       </div>
-      <div class="card chart-card" id="comChart"></div>
+      <div class="card chart-card com-chart">
+        <div class="chips com-extra" id="extraChips"><span class="muted">Thêm:</span>${DRPHE_ONLY.map((x) => `<button class="chip" data-code="${esc(x.code)}">${esc(x.name)}</button>`).join('')}</div>
+        <div id="comChart"></div>
+      </div>
       ${table('trong-nuoc', 'Trong nước')}
       ${table('the-gioi', 'Thế giới')}
-      <section class="card com-card">
-        <h2>Biểu đồ bổ sung</h2>
-        <div class="chips" id="extraChips">${DRPHE_ONLY.map((x, k) => `<button class="chip ${k === 0 ? 'active' : ''}" data-code="${esc(x.code)}">${esc(x.name)}</button>`).join('')}</div>
-        <div class="extra-frame"><iframe id="extraFrame" src="${DRPHE + encodeURIComponent(DRPHE_ONLY[0].code)}" title="Biểu đồ bổ sung" loading="lazy"></iframe></div>
-        <div class="src-note">Biểu đồ: drphe.github.io</div>
-      </section>
       <h2 class="section">Tin liên quan trong 7 ngày</h2>
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
       <p class="src-note" style="margin-top:22px">
-        Nguồn: <a href="https://dulieukinhte.com" target="_blank" rel="noopener">Dữ Liệu Kinh Tế</a> (CC BY 4.0), <a href="https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry WCI</a>, <a href="https://www.worldbank.org/en/research/commodity-markets" target="_blank" rel="noopener">World Bank</a> (CC BY 4.0), <a href="https://fred.stlouisfed.org" target="_blank" rel="noopener">FRED</a>.
-        Ô có dấu “≈” là ước tính theo giá bình quân tháng hoặc giá giao ngay, rê chuột để xem cách tính. “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
+        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0), drphe.github.io.
+        % từ đầu năm và % cùng kỳ khi lịch sử trang tự lưu chưa đủ dài được tính so với giá bình quân tháng của World Bank (rê chuột vào ô để xem).
+        “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
     `;
 
+    let extraCode = '';
     const drawChart = () => {
+      const box = document.getElementById('comChart');
+      app.querySelectorAll('#extraChips .chip').forEach((x) => x.classList.toggle('active', x.dataset.code === extraCode));
+      if (extraCode) {
+        const ex = DRPHE_ONLY.find((x) => x.code === extraCode);
+        box.innerHTML = `<h3>${esc(ex.name)}</h3>
+          <div class="extra-frame"><iframe src="${DRPHE + encodeURIComponent(extraCode)}" title="${esc(ex.name)}" loading="lazy"></iframe></div>
+          <div class="src-note">Biểu đồ: drphe.github.io</div>`;
+        app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.remove('active'));
+        return;
+      }
       const i = selected, c = i._c;
-      document.getElementById('comChart').innerHTML = `
+      box.innerHTML = `
         <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
         <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
         ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
@@ -1040,6 +1063,7 @@
       app.querySelectorAll('#comChips .chip').forEach((b) => b.addEventListener('click', () => { newsFilter = b.dataset.f; drawNews(); }));
     };
     const pick = (id) => {
+      extraCode = '';
       selected = items.find((i) => i.id === id) || selected;
       drawChart();
       const rep = items.find((i) => (i.kw || []).join('|') === (selected.kw || []).join('|')) || selected;
@@ -1050,10 +1074,7 @@
       r.addEventListener('click', () => pick(r.dataset.id));
       r.addEventListener('keydown', (e) => { if (e.key === 'Enter') pick(r.dataset.id); });
     });
-    app.querySelectorAll('#extraChips .chip').forEach((b) => b.addEventListener('click', () => {
-      app.querySelectorAll('#extraChips .chip').forEach((x) => x.classList.toggle('active', x === b));
-      document.getElementById('extraFrame').src = DRPHE + encodeURIComponent(b.dataset.code);
-    }));
+    app.querySelectorAll('#extraChips .chip').forEach((b) => b.addEventListener('click', () => { extraCode = b.dataset.code; drawChart(); }));
     drawChart();
     drawNews();
   }
