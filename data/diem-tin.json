@@ -4,13 +4,22 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T05:04:59Z",
+      "updated": "2026-12-16T06:00:50Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
+              "title": "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
+              "ticker": "FPT",
+              "link": "https://vn.investing.com/news/stock-market-news/khoi-ngoai-quay-dau-ban-rong-fpt-sau-10-phien-mua-lien-tiep-2787042",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
             {
               "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
               "title": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
@@ -28,6 +37,15 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Tỷ giá hối đoái châu Á suy yếu khi đồng USD đạt đỉnh 21 tháng",
+              "title": "Tỷ giá hối đoái châu Á suy yếu khi đồng USD đạt đỉnh 21 tháng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-dong-usd-dat-dinh-21-thang-2787052",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             },
             {
               "text": "Hợp đồng tương lai Mỹ giảm do lo ngại tăng lãi suất và cổ phiếu công nghệ lao dốc",
@@ -78,6 +96,15 @@
               "source": "CafeF",
               "summary": "Bộ Tài chính đang dự thảo quy định tổng giá trị đầu tư vào trái phiếu doanh nghiệp (TPDN) của một tổ chức phát hành không được vượt quá 15% vốn chủ sở hữu của công ty chứng khoán.",
               "score": 5.5
+            },
+            {
+              "text": "FPT: Niềm vui kép của FPT",
+              "title": "Niềm vui kép của FPT",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
+              "source": "CafeF",
+              "summary": "Giữa lúc khối ngoại chi hơn 1.000 tỷ đồng mua ròng cổ phiếu trong 10 phiên liên tiếp, FPT đón thêm tin vui từ Mỹ.",
+              "score": 5.0
             },
             {
               "text": "PNJ: PNJ tím trần 4 phiên liên tiếp nhưng phải tăng gần 500% mới bằng đỉnh đầu năm",
