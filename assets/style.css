@@ -468,10 +468,12 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
   #comList { display: flex; overflow-x: auto; gap: 4px; width: 100%; }
 }
 /* Che phần tiêu đề + dòng ngày/giá ở đầu biểu đồ drphe (trang đó vẽ sẵn), tên/ngày/giá hiện ở khung tiêu đề của trang */
-.com-frame iframe { margin-top: -74px; height: calc(100% + 74px); }
+.com-frame iframe { margin-top: -36px; height: calc(100% + 36px); }
 .com-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; }
 .com-price .v { font-size: 24px; font-weight: 800; color: #16233f; letter-spacing: -.3px; }
 .com-price .u { font-size: 13px; color: var(--muted); }
 .com-price .c { font-size: 14px; font-weight: 700; }
 .com-price .c.up { color: #12893f; } .com-price .c.down { color: #d0472f; } .com-price .c.flat { color: #8a96a3; }
 .com-price .d { font-size: 13px; color: #98a49c; }
+.cs-val small { display: block; margin-top: 2px; }
+.cs-val { white-space: normal; }

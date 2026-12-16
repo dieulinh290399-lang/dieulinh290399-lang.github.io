@@ -1144,7 +1144,7 @@
         </nav>
         <section class="card com-view">
           <div class="com-view-head">
-            <div><span class="com-group" id="comGroup"></span><h2 id="comTitle"></h2><div class="com-price" id="comPrice"></div></div>
+            <div><span class="com-group" id="comGroup"></span><h2 id="comTitle"></h2></div>
             <div class="src-note" id="comSrc"></div>
           </div>
           <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
@@ -1152,24 +1152,14 @@
       </div>
       <h2 class="section" id="comNewsTitle">Tin liên quan trong 7 ngày</h2>
       <div class="news-list" id="comNews"></div>
-      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0). Biểu đồ: WiChart, Investing.com.</p>
+      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0), công bố chậm 1–2 ngày nên có thể lệch so với biểu đồ. Biểu đồ: WiChart, Investing.com.</p>
     `;
 
     const show = (code, push) => {
       cur = all.find((x) => x.code === code) || cur;
       document.getElementById('comTitle').textContent = cur.name;
       document.getElementById('comGroup').textContent = cur.group;
-      // Ngày + giá gần nhất: từ số trang tự lưu (nếu mặt hàng có), vì phần chữ trong biểu đồ nhúng đã được che
-      const it = byId[COM_DATA[cur.code]];
-      const priceBox = document.getElementById('comPrice');
-      if (it && it.history.length) {
-        const h = it.history, last = h[h.length - 1], prev = h[h.length - 2];
-        const ch = prev && prev.v ? (last.v / prev.v - 1) * 100 : null;
-        const c = ch == null || Math.abs(ch) < 0.005 ? 'flat' : ch > 0 ? 'up' : 'down';
-        priceBox.innerHTML = `<span class="v">${fmtNum(last.v, it.decimals)}</span><span class="u">${esc(it.unit)}</span>
-          ${ch == null ? '' : `<span class="c ${c}">${c === 'up' ? '▲' : c === 'down' ? '▼' : '■'} ${signed(ch, 2).replace('+', '')}%</span>`}
-          <span class="d">Cập nhật ${fmtDateShort(last.d)}</span>`;
-      } else priceBox.innerHTML = '';
+      // Ngày + giá mới nhất: để nguyên dòng "Ngày … giá" của chính biểu đồ (luôn khớp đường giá), chỉ che dòng tên
       document.getElementById('comFrame').src = DRPHE_URL + encodeURIComponent(cur.code);
       document.getElementById('comSrc').textContent = 'Nguồn: ' + (cur.src === 'inv' ? 'Investing.com' : 'WiChart');
       app.querySelectorAll('.com-nav-item').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
