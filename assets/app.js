@@ -971,6 +971,8 @@
     'ure-tq': 'phan_urea_trung_quoc', 'ure-td': 'ure_trung_dong', xut: 'xut_naoh_trung_quoc', 'nhua-pe': 'nhua_lldpe',
     duong: 'SBc1', 'cao-su': 'STFc1', 'vang-tg': 'gold_future'
   };
+  // Mã drphe lấy số từ Investing.com (còn lại là WiChart) - để ghi nguồn đúng dưới biểu đồ
+  const DRPHE_INVESTING = new Set(['crude-oil', 'LCOc1', 'natural_gas', 'SBc1', 'STFc1', 'SRUc1', 'gold_future', 'nhua_lldpe', 'baltic_dry', 'steel_rebar']);
   const DRPHE_ONLY = [
     { name: 'Phốt pho vàng', code: 'phot_pho' },
     { name: 'Phân Ure trong nước (Phú Mỹ, Cà Mau)', code: 'phan_ure' },
@@ -1026,7 +1028,7 @@
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
       <p class="src-note" style="margin-top:22px">
-        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0); biểu đồ bổ sung: WiChart.
+        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0); biểu đồ: WiChart, Investing.com.
         % từ đầu năm và % cùng kỳ khi lịch sử trang tự lưu chưa đủ dài được tính so với giá bình quân tháng của World Bank (rê chuột vào ô để xem).
         “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
@@ -1047,9 +1049,13 @@
       const i = selected, c = i._c;
       box.innerHTML = `
         <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
-        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
-        ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
-        <div class="src-note">Nguồn: ${esc(i.source)}</div>`;
+        ${DRPHE_CODE[i.id]
+          // Biểu đồ dài hạn của drphe.github.io (trang đó tự tải và vẽ)
+          ? `<div class="extra-frame"><iframe src="${DRPHE + encodeURIComponent(DRPHE_CODE[i.id])}" title="${esc(i.name)}" loading="lazy"></iframe></div>
+             <div class="src-note">Biểu đồ: ${DRPHE_INVESTING.has(DRPHE_CODE[i.id]) ? 'Investing.com' : 'WiChart'} · Giá trong bảng: ${esc(i.source)}</div>`
+          : `<div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
+             ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
+             <div class="src-note">Nguồn: ${esc(i.source)}</div>`}`;
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
     const drawNews = () => {
