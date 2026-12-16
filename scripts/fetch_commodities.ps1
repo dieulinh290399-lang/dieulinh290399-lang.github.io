@@ -16,7 +16,8 @@ $maxPoints = 800
 $old = $null
 if (Test-Path $outFile) { $old = [System.IO.File]::ReadAllText($outFile, [System.Text.Encoding]::UTF8) | ConvertFrom-Json }
 if (-not $Force -and $old -and $old.updated -and -not $old.sample) {
-  $age = [DateTimeOffset]::UtcNow - [DateTimeOffset]::Parse([string]$old.updated)
+  $upd = if ($old.updated -is [datetime]) { [DateTimeOffset]$old.updated.ToUniversalTime() } else { [DateTimeOffset]::Parse([string]$old.updated) }
+  $age = [DateTimeOffset]::UtcNow - $upd
   if ($age.TotalHours -lt 3) { Write-Host 'Giá hàng hóa vừa cập nhật, bỏ qua.'; exit 0 }
 }
 
@@ -123,7 +124,7 @@ foreach ($it in $cfg.items) {
   }
   $scale = if ($it.scale) { [double]$it.scale } else { 1.0 }
   $map = [ordered]@{}
-  if ($oldById.ContainsKey($it.id)) { foreach ($pt in $oldById[$it.id].history) { $map[[string]$pt.d] = [double]$pt.v } }
+  if ($oldById.ContainsKey($it.id)) { foreach ($pt in $oldById[$it.id].history) { $dk = if ($pt.d -is [datetime]) { $pt.d.ToString("yyyy-MM-dd") } else { [string]$pt.d }; $map[$dk] = [double]$pt.v } }
   foreach ($pt in $new) { $map[$pt.d] = [Math]::Round($pt.v / $scale, 4) }
   $hist = @($map.Keys | Sort-Object | ForEach-Object { [ordered]@{ d = $_; v = $map[$_] } })
   if ($hist.Count -gt $maxPoints) { $hist = $hist[($hist.Count - $maxPoints)..($hist.Count - 1)] }
