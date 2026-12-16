@@ -1026,7 +1026,7 @@
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
       <p class="src-note" style="margin-top:22px">
-        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0), drphe.github.io.
+        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0); biểu đồ bổ sung: WiChart.
         % từ đầu năm và % cùng kỳ khi lịch sử trang tự lưu chưa đủ dài được tính so với giá bình quân tháng của World Bank (rê chuột vào ô để xem).
         “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
@@ -1040,7 +1040,7 @@
         const ex = DRPHE_ONLY.find((x) => x.code === extraCode);
         box.innerHTML = `<h3>${esc(ex.name)}</h3>
           <div class="extra-frame"><iframe src="${DRPHE + encodeURIComponent(extraCode)}" title="${esc(ex.name)}" loading="lazy"></iframe></div>
-          <div class="src-note">Biểu đồ: drphe.github.io</div>`;
+          <div class="src-note">Nguồn: WiChart</div>`;
         app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.remove('active'));
         return;
       }
@@ -1049,7 +1049,7 @@
         <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
         <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
         ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
-        <div class="src-note">Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a>${DRPHE_CODE[i.id] ? ` · <a href="${DRPHE + encodeURIComponent(DRPHE_CODE[i.id])}" target="_blank" rel="noopener">biểu đồ dài hạn</a>` : ''}</div>`;
+        <div class="src-note">Nguồn: ${esc(i.source)}</div>`;
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
     const drawNews = () => {
