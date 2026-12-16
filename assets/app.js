@@ -1161,7 +1161,7 @@
       document.getElementById('comGroup').textContent = cur.group;
       // Ngày + giá mới nhất: để nguyên dòng "Ngày … giá" của chính biểu đồ (luôn khớp đường giá), chỉ che dòng tên
       document.getElementById('comFrame').src = DRPHE_URL + encodeURIComponent(cur.code);
-      document.getElementById('comSrc').textContent = 'Nguồn: ' + (cur.src === 'inv' ? 'Investing.com' : 'WiChart');
+      document.getElementById('comSrc').textContent = cur.src === 'inv' ? 'Nguồn: Investing.com' : '';
       app.querySelectorAll('.com-nav-item').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
       app.querySelectorAll('.com-stat').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
       const list = cur.rx ? recent.filter((n) => cur.rx.test(norm(n.title))).slice(0, 20) : [];
