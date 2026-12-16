@@ -1148,11 +1148,12 @@
             <div class="src-note" id="comSrc"></div>
           </div>
           <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
+          <div class="src-note">Giá trong các ô thống kê phía trên có thể chênh với biểu đồ vì: (1) lấy từ Dữ Liệu Kinh Tế, công bố chậm 1–2 ngày (giá đóng cửa phiên trước), còn biểu đồ cập nhật trong ngày; (2) một số mặt hàng khác loại giá, ví dụ biểu đồ dùng hợp đồng tương lai, ô dùng giá tham chiếu; vàng SJC khác thời điểm niêm yết trong ngày. Giá xăng dầu chỉ đổi theo kỳ điều hành nên giữ nguyên tới kỳ sau.</div>
         </section>
       </div>
       <h2 class="section" id="comNewsTitle">Tin liên quan trong 7 ngày</h2>
       <div class="news-list" id="comNews"></div>
-      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0), công bố chậm 1–2 ngày nên có thể lệch so với biểu đồ. Biểu đồ: WiChart, Investing.com.</p>
+      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0).</p>
     `;
 
     const show = (code, push) => {
