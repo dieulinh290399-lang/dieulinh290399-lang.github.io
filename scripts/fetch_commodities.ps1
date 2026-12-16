@@ -62,8 +62,10 @@ foreach ($p in @($cfg.items | Where-Object { $_.page } | ForEach-Object { $_.pag
       $cells = [string[]]@($raw | ForEach-Object { Get-CellText $_.Groups[1].Value })
       $rawName = [System.Net.WebUtility]::HtmlDecode(([regex]::Replace($raw[$nameIdx].Groups[1].Value, '<[^>]+>', ''))) -replace '\s+', ' '
       $rawName = $rawName.Trim()
-      $name = Get-RowName $rawName
-      $kids = 0; $mk = [regex]::Match($rawName, '(?<=[^\s\d])(\d+)$'); if ($mk.Success) { $kids = [int]$mk.Groups[1].Value }
+      # Số mục con nằm trong thẻ <span class="kid-count">; dùng thẻ đó nếu có (tên như "Vùng 1" + "10" không bị dính)
+      $kc = [regex]::Match($raw[$nameIdx].Groups[1].Value, '<span class="kid-count"[^>]*>(\d+)</span>')
+      if ($kc.Success) { $kids = [int]$kc.Groups[1].Value; $name = $cells[$nameIdx] }
+      else { $name = Get-RowName $rawName; $kids = 0; $mk = [regex]::Match($rawName, '(?<=[^\s\d])(\d+)$'); if ($mk.Success) { $kids = [int]$mk.Groups[1].Value } }
       $parent = if ($stack.Count) { $stack[$stack.Count - 1].name } else { '' }
       $pts = New-Object System.Collections.Generic.List[object]
       for ($c = $nameIdx + 1; $c -lt $hdr.Count -and $c -lt $cells.Count; $c++) {

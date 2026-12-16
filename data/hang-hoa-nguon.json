@@ -6,6 +6,9 @@
     { "id": "vang-sjc-mua", "scope": "trong-nuoc", "name": "Vàng miếng SJC – mua vào", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Mua vào", "kw": ["vang mieng", "gia vang", "sjc"] },
     { "id": "vang-sjc-ban", "scope": "trong-nuoc", "name": "Vàng miếng SJC – bán ra", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Bán ra", "kw": ["vang mieng", "gia vang", "sjc"] },
 
+    { "id": "xang-ron95", "scope": "trong-nuoc", "name": "Xăng RON 95 (E10)", "unit": "nghìn đồng/lít", "decimals": 2, "page": "gia-xang-dau-406", "parent": "Vùng 1", "row": "Xăng E10 RON 95-III", "scale": 1000, "kw": ["gia xang", "xang dau", "ron 95"] },
+    { "id": "dau-diesel", "scope": "trong-nuoc", "name": "Dầu diesel 0,05S", "unit": "nghìn đồng/lít", "decimals": 2, "page": "gia-xang-dau-406", "parent": "Vùng 1", "row": "Dầu Điêzen 0,05S", "scale": 1000, "kw": ["dau diesel", "xang dau"] },
+
     { "id": "wti", "scope": "the-gioi", "name": "Dầu thô WTI", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Crude Oil", "wb": "Crude oil, WTI", "kw": ["dau tho", "gia dau", "wti", "opec"] },
     { "id": "brent", "scope": "the-gioi", "name": "Dầu Brent", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Brent", "wb": "Crude oil, Brent", "kw": ["dau brent", "gia dau", "brent", "opec"] },
     { "id": "gas", "scope": "the-gioi", "name": "Khí tự nhiên", "unit": "USD/MMBtu", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Natural gas", "wb": "Natural gas, US", "kw": ["khi tu nhien", "khi dot", "lng"] },

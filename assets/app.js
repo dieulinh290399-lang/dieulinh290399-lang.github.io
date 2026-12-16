@@ -1076,7 +1076,7 @@
       ['quang_sat', 'Quặng sắt', 'wc', ['quang sat']], ['hrc_trung_quoc', 'Thép HRC Trung Quốc', 'wc', ['hrc', 'thep can nong']],
       ['thep_thanh_trung_quoc', 'Thép thanh Trung Quốc', 'wc', ['thep thanh']], ['thep_day_trung_quoc', 'Thép dây Trung Quốc', 'wc', ['thep day']],
       ['thep_phe_anh', 'Thép phế Anh', 'wc', ['thep phe']], ['dong', 'Đồng', 'wc', ['gia dong']], ['nhom', 'Nhôm', 'wc', ['gia nhom']],
-      ['niken', 'Niken', 'wc', ['niken']], ['bac', 'Bạc', 'wc', ['gia bac']] ] },
+      ['niken', 'Niken', 'wc', ['niken']], ['bac', 'Bạc', 'wc', ['gia bac']], ['gold_future', 'Vàng thế giới', 'inv', ['vang the gioi', 'gia vang']] ] },
     { name: 'Hóa chất & phân bón', items: [
       ['phot_pho', 'Phốt pho vàng', 'wc', ['phot pho', 'phospho']], ['ure_trung_dong', 'Ure Trung Đông', 'wc', ['ure', 'urea']],
       ['phan_urea_trung_quoc', 'Ure Trung Quốc', 'wc', ['ure', 'urea']], ['phan_dap_trung_quoc', 'DAP Trung Quốc', 'wc', ['dap']],
@@ -1089,29 +1089,63 @@
       ['baltic_dry', 'Baltic Dry Index', 'inv', ['baltic', 'bdi', 'cuoc van tai bien', 'hang roi']] ] }
   ];
 
+  // Ô thống kê đầu trang: giá tự lấy (data/hang-hoa.json), bấm vào mở biểu đồ tương ứng
+  const COM_STATS = [
+    ['vang-sjc-ban', 'Vàng SJC', 'vang'], ['vang-tg', 'Vàng thế giới', 'gold_future'], ['xang-ron95', 'Xăng RON 95', 'xang_dau'],
+    ['brent', 'Dầu Brent', 'LCOc1'], ['wti', 'Dầu WTI', 'dau_wti'], ['gas', 'Khí thiên nhiên', 'natural_gas']
+  ];
+  function sparkSVG(h, up) {
+    const W = 120, H = 36, v = h.map((p) => p.v);
+    const lo = Math.min(...v), hi = Math.max(...v), r = hi - lo || 1;
+    const pts = h.map((p, k) => (k * W / Math.max(1, h.length - 1)).toFixed(1) + ',' + (H - 3 - (p.v - lo) / r * (H - 6)).toFixed(1)).join(' ');
+    const col = up ? '#12893f' : '#d0472f';
+    return `<svg viewBox="0 0 ${W} ${H}" class="spark" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+
   async function renderCommodities(args) {
     setTitle('Hàng hóa');
-    const news = await loadNews();
-    const all = COM_GROUPS.flatMap((g) => g.items.map(([code, name, src, kw]) => ({ code, name, src, kw, group: g.name, rx: kwRegex(kw) })));
+    const [news, data] = await Promise.all([loadNews(), load('hang-hoa', true).catch(() => ({ items: [] }))]);
+    const all = COM_GROUPS.flatMap((g) => g.items.map(([code, name, src, kw]) => ({ code, name, src, kw, group: g.name, rx: kwRegex(kw), key: norm(name + ' ' + g.name) })));
     let cur = all.find((x) => x.code === (args && args[0])) || all.find((x) => x.code === 'LCOc1');
     const since = Date.now() - 7 * DAY;
     const recent = news.items.filter((n) => n._t > since);
+    const byId = {}; (data.items || []).forEach((it) => { byId[it.id] = it; });
+    const stats = COM_STATS.map(([id, label, code]) => ({ it: byId[id], label, code })).filter((s) => s.it && s.it.history.length);
 
     app.innerHTML = `
-      <div class="page-head"><div><h1>Giá hàng hóa</h1><p>Chọn mặt hàng để xem biểu đồ giá dài hạn.</p></div></div>
+      <div class="page-head"><div><h1>Giá hàng hóa</h1><p>Mặt hàng được quan tâm và biểu đồ giá dài hạn.</p></div>
+        ${data.updated ? `<div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>` : ''}</div>
+      ${stats.length ? `<section class="com-stats">${stats.map((s) => {
+        const h = s.it.history, last = h[h.length - 1], prev = h[h.length - 2];
+        const ch = prev && prev.v ? (last.v / prev.v - 1) * 100 : null;
+        const c = ch == null || Math.abs(ch) < 0.005 ? 'flat' : ch > 0 ? 'up' : 'down';
+        const tail = h.slice(-30);
+        return `<button class="card com-stat" data-code="${esc(s.code)}">
+          <div class="cs-name">${esc(s.label)}</div>
+          <div class="cs-val">${fmtNum(last.v, s.it.decimals)} <small>${esc(s.it.unit)}</small></div>
+          <div class="cs-foot"><span class="cs-chg ${c}">${c === 'up' ? '▲' : c === 'down' ? '▼' : '■'} ${ch == null ? '–' : signed(ch, 2).replace('+', '') + '%'}</span><span class="cs-date">${fmtDateShort(last.d)}</span></div>
+          ${tail.length > 1 ? sparkSVG(tail, tail[tail.length - 1].v >= tail[0].v) : ''}
+        </button>`; }).join('')}</section>` : ''}
       <div class="com-layout">
         <nav class="card com-nav" aria-label="Danh sách hàng hóa">
+          <div class="com-search"><input id="comQ" class="search" type="search" placeholder="Tìm hàng hóa: dầu, vàng, ure, thép…" autocomplete="off" aria-label="Tìm hàng hóa"></div>
+          <div id="comList">
           ${COM_GROUPS.map((g) => `<div class="com-nav-group"><div class="com-nav-title">${esc(g.name)}</div>
             ${g.items.map(([code, name]) => `<button class="com-nav-item" data-code="${esc(code)}">${esc(name)}</button>`).join('')}</div>`).join('')}
+          </div>
+          <div class="empty com-none" id="comNone" hidden>Không tìm thấy mặt hàng.</div>
         </nav>
         <section class="card com-view">
-          <div class="com-view-head"><h2 id="comTitle"></h2><span class="com-group" id="comGroup"></span></div>
+          <div class="com-view-head">
+            <div><span class="com-group" id="comGroup"></span><h2 id="comTitle"></h2></div>
+            <div class="src-note" id="comSrc"></div>
+          </div>
           <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
-          <div class="src-note" id="comSrc"></div>
         </section>
       </div>
       <h2 class="section" id="comNewsTitle">Tin liên quan trong 7 ngày</h2>
       <div class="news-list" id="comNews"></div>
+      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0). Biểu đồ: WiChart, Investing.com.</p>
     `;
 
     const show = (code, push) => {
@@ -1121,15 +1155,38 @@
       document.getElementById('comFrame').src = DRPHE_URL + encodeURIComponent(cur.code);
       document.getElementById('comSrc').textContent = 'Nguồn: ' + (cur.src === 'inv' ? 'Investing.com' : 'WiChart');
       app.querySelectorAll('.com-nav-item').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
+      app.querySelectorAll('.com-stat').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
       const list = cur.rx ? recent.filter((n) => cur.rx.test(norm(n.title))).slice(0, 20) : [];
       document.getElementById('comNewsTitle').textContent = 'Tin liên quan: ' + cur.name + ' (7 ngày)';
       document.getElementById('comNews').innerHTML = list.length ? list.map(newsItemHTML).join('') : '<div class="empty">Chưa có tin liên quan trong 7 ngày qua.</div>';
       if (push) history.replaceState(null, '', '#/hang-hoa/' + encodeURIComponent(cur.code));
     };
-    app.querySelectorAll('.com-nav-item').forEach((b) => b.addEventListener('click', () => {
-      show(b.dataset.code, true);
+    const go = (code) => {
+      show(code, true);
       if (window.innerWidth < 900) document.querySelector('.com-view').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }));
+    };
+    app.querySelectorAll('.com-nav-item, .com-stat').forEach((b) => b.addEventListener('click', () => go(b.dataset.code)));
+    // Tìm kiếm: không cần dấu, lọc danh sách; Enter mở mặt hàng đầu tiên
+    const q = document.getElementById('comQ');
+    q.addEventListener('input', () => {
+      const s = norm(q.value.trim());
+      let shown = 0;
+      app.querySelectorAll('.com-nav-group').forEach((g) => {
+        let n = 0;
+        g.querySelectorAll('.com-nav-item').forEach((b) => {
+          const it = all.find((x) => x.code === b.dataset.code);
+          const ok = !s || it.key.includes(s);
+          b.hidden = !ok; if (ok) n++;
+        });
+        g.hidden = n === 0; shown += n;
+      });
+      document.getElementById('comNone').hidden = shown > 0;
+    });
+    q.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      const b = [...app.querySelectorAll('.com-nav-item')].find((x) => !x.hidden);
+      if (b) go(b.dataset.code);
+    });
     show(cur.code, false);
   }
 
