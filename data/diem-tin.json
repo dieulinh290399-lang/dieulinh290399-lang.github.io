@@ -4,13 +4,31 @@
       "date": "2026-12-16",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 16/12",
       "draft": true,
-      "updated": "2026-12-15T16:22:37Z",
+      "updated": "2026-12-15T23:59:33Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
+              "title": "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
+              "ticker": "PPI",
+              "link": "https://vn.investing.com/news/commodities-news/vang-tang-khi-gia-dau-giam-xoa-diu-lo-ngai-lam-phat-2786161",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
+              "title": "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-nhan-dan-te-giam-usd-len-cao-nhat-21-thang-2786159",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
               "title": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
@@ -37,24 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 6.0
-            },
-            {
-              "text": "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
-              "title": "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
-              "ticker": "UBS",
-              "link": "https://vn.investing.com/news/commodities-news/trien-vong-kim-loai-quy-2027-cua-ubs-muc-tieu-gia-vang-va-bac-2786497",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Goldman Sachs giữ dự báo EUR/USD ở mức 1,08, chưa thấy đảo chiều",
-              "title": "Goldman Sachs giữ dự báo EUR/USD ở mức 1,08, chưa thấy đảo chiều",
-              "ticker": "EUR",
-              "link": "https://vn.investing.com/news/forex-news/goldman-sachs-giu-du-bao-eurusd-o-muc-108-chua-thay-dao-chieu-93CH-2786355",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
+              "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
+              "source": "CafeF",
+              "summary": "Theo SHS Research, định giá nhóm công ty chứng khoán đang có sự phân hóa theo hiệu quả sinh lời. Đáng chú ý, một số doanh nghiệp có ROE vượt bình quân ngành nhưng P/B vẫn ở mức tương đối thấp, cho thấy dư địa tái định giá khi thanh khoản…",
+              "score": 9.0
+            },
             {
               "text": "13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
               "title": "13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
@@ -91,13 +100,13 @@
               "score": 9.0
             },
             {
-              "text": "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
-              "title": "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
-              "ticker": "MBS",
-              "link": "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn",
+              "text": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
+              "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
               "source": "CafeF",
-              "summary": "VN-Index chỉ giảm khoảng 7% kể từ đầu năm 2026, song nhiều nhóm cổ phiếu đã mất từ 20% đến hơn 40% giá trị. Đáng chú ý, tính toán của Công ty CP Chứng khoán MB (MBS) cho thấy, nếu loại trừ ảnh hưởng của nhóm cổ phiếu Vingroup, mức giảm c…",
-              "score": 9.0
+              "summary": "Động lực từ sự trở lại của khối ngoại đẩy cổ phiếu FPT hồi phục lên mức cao nhất trong vòng 1 tháng.",
+              "score": 8.5
             },
             {
               "text": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
@@ -106,15 +115,6 @@
               "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
               "source": "CafeF",
               "summary": "Giao dịch của khối tự doanh công ty chứng khoán gây chú ý khi GMD bị bán ròng gần 166 tỷ đồng, chủ yếu qua kênh thỏa thuận.",
-              "score": 8.0
-            },
-            {
-              "text": "Hiệp định ART Việt Nam - Hoa Kỳ: Từ dấu mốc thương mại đến đòn bẩy nâng tầm nội lực quốc gia",
-              "title": "Hiệp định ART Việt Nam - Hoa Kỳ: Từ dấu mốc thương mại đến đòn bẩy nâng tầm nội lực quốc gia",
-              "ticker": "ART",
-              "link": "http://vietstock.vn/2026/12/hiep-dinh-art-viet-nam-hoa-ky-tu-dau-moc-thuong-mai-den-don-bay-nang-tam-noi-luc-quoc-gia-761-1523909.htm",
-              "source": "Vietstock",
-              "summary": "Việc Việt Nam và Hoa Kỳ công bố Tuyên bố chung về Hiệp định Thương mại đối ứng, công bằng và cân bằng (Hiệp định ART) là một dấu mốc đáng chú ý trong tiến trình phát triển quan hệ kinh tế, thương mại song phương. Sau hơn 1 năm rưỡi đàm p…",
               "score": 8.0
             }
           ]
@@ -170,21 +170,30 @@
               "score": 5.5
             },
             {
-              "text": "Hai lãnh đạo Hanoimilk 10 lần đăng ký giao dịch gần 89 triệu cổ phiếu, trị giá hơn 700 tỷ đồng: Cứ người này bán, người kia lại mua",
-              "title": "Hai lãnh đạo Hanoimilk 10 lần đăng ký giao dịch gần 89 triệu cổ phiếu, trị giá hơn 700 tỷ đồng: Cứ người này bán, người kia lại mua",
+              "text": "Nhà chứa máy bay có kèo thép vượt nhịp 138 m, đủ chỗ cho cùng lúc 4 máy bay: Doanh nghiệp Việt chi hơn 1.100 tỷ đồng dựng ngay sân bay lớn nhất Việt Nam",
+              "title": "Nhà chứa máy bay có kèo thép vượt nhịp 138 m, đủ chỗ cho cùng lúc 4 máy bay: Doanh nghiệp Việt chi hơn 1.100 tỷ đồng dựng ngay sân bay lớn nhất Việt Nam",
               "ticker": "",
-              "link": "https://cafef.vn/hai-lanh-dao-hanoimilk-10-lan-dang-ky-giao-dich-gan-89-trieu-co-phieu-tri-gia-hon-700-ty-dong-cu-nguoi-nay-ban-nguoi-kia-lai-mua-188261215114136352.chn",
+              "link": "https://cafef.vn/nha-chua-may-bay-co-keo-thep-vuot-nhip-138-m-du-cho-cho-cung-luc-4-may-bay-doanh-nghiep-viet-chi-hon-1100-ty-dong-dung-ngay-san-bay-lon-nhat-viet-nam-188261215225616618.chn",
               "source": "CafeF",
-              "summary": "Dù đăng ký mua bán lượng cổ phiếu gấp đôi số cổ phiếu đang lưu hành của Hanoimilk, tổng tỷ lệ sở hữu của hai lãnh đạo hãng sữa này vẫn gần như không đổi, quanh mức 23,5%.",
+              "summary": "Nhà chứa máy bay có kèo thép vượt nhịp 138 m, cao 34,5 m đang được gấp rút hoàn thiện tại sân bay Long Thành, đủ chỗ bảo dưỡng cùng lúc 2 máy bay thân rộng và 2 máy bay thân hẹp, trước mốc sân bay khai thác thương mại ngày 24/12.",
+              "score": 4.5
+            },
+            {
+              "text": "Một công ty bắt tay với cả Vietnam Airlines, Vietjet và Sun PhuQuoc Airways: Biến động cơ máy bay thành máy phát điện, nhận đơn hàng gần 1,5 tỷ USD",
+              "title": "Một công ty bắt tay với cả Vietnam Airlines, Vietjet và Sun PhuQuoc Airways: Biến động cơ máy bay thành máy phát điện, nhận đơn hàng gần 1,5 tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-cong-ty-bat-tay-voi-ca-vietnam-airlines-vietjet-va-sun-phuquoc-airways-bien-dong-co-may-bay-thanh-may-phat-dien-nhan-don-hang-gan-15-ty-usd-188261215225835478.chn",
+              "source": "CafeF",
+              "summary": "Sở hữu danh mục hơn 1.000 động cơ, doanh nghiệp Mỹ không chỉ kiếm tiền từ việc cho thuê, sửa chữa và trao đổi động cơ máy bay mà còn tìm ra cách đưa những thiết bị này vào một thị trường mới. Chưa đầy một năm, liên doanh của doanh nghiệp…",
               "score": 4.0
             },
             {
-              "text": "VFS: Chứng khoán Nhất Việt (VFS) được vinh danh tại CXP Most Trusted Brand Awards 2026",
-              "title": "Chứng khoán Nhất Việt (VFS) được vinh danh tại CXP Most Trusted Brand Awards 2026",
-              "ticker": "VFS",
-              "link": "http://vietstock.vn/2026/12/chung-khoan-nhat-viet-vfs-duoc-vinh-danh-tai-cxp-most-trusted-brand-awards-2026-830-1523893.htm",
-              "source": "Vietstock",
-              "summary": "Tối ngày 09/12/2026, Lễ trao giải CXP Most Trusted Brand Awards, Vietnam Chapter 2026 đã diễn ra tại TP.HCM. Trong ngành chứng khoán, Công ty Cổ phần Chứng khoán Nhất Việt (VFS) và Công ty Cổ phần Chứng khoán DNSE là hai đơn vị được vinh…",
+              "text": "Tỷ phú Trần Bá Dương tính chi 4,8 tỷ USD chế tạo cỗ máy khổng lồ, đóng tàu biển, xây cảng: 6 năm đầu tư gần bằng 23 năm qua ở Chu Lai",
+              "title": "Tỷ phú Trần Bá Dương tính chi 4,8 tỷ USD chế tạo cỗ máy khổng lồ, đóng tàu biển, xây cảng: 6 năm đầu tư gần bằng 23 năm qua ở Chu Lai",
+              "ticker": "",
+              "link": "https://cafef.vn/ty-phu-tran-ba-duong-tinh-chi-48-ty-usd-che-tao-co-may-khong-lo-dong-tau-bien-xay-cang-6-nam-dau-tu-gan-bang-23-nam-qua-o-chu-lai-188261215225721842.chn",
+              "source": "CafeF",
+              "summary": "Kể từ khi đặt chân đến Chu Lai năm 2003, THACO đã đầu tư hơn 5 tỷ USD, đưa vào sử dụng 450 ha đất, hơn 1 triệu m² nhà xưởng và tạo việc làm cho hơn 16.300 lao động. Như vậy, riêng tổ hợp công nghiệp nặng mới có diện tích gần gấp 1,8 lần…",
               "score": 4.0
             }
           ]
