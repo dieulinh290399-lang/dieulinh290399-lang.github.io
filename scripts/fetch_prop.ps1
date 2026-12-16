@@ -36,12 +36,21 @@ foreach ($it in $cands) {
     $txt = $html -replace '(?s)<script.*?</script>', ' ' -replace '(?s)<style.*?</style>', ' ' -replace '<[^>]+>', ' '
     $txt = [System.Net.WebUtility]::HtmlDecode($txt) -replace '\s+', ' '
 
-    # Ngày phiên và tổng ròng
+    # Ngày phiên và tổng ròng. CafeF có 2 kiểu trình bày:
+    #  - "Top 10 mua ròng và bán ròng · HoSE 15/12/2026" ... "Tự doanh bán ròng 201,28 tỷ đồng Top 10"
+    #  - "Top cổ phiếu mua/bán ròng của Tự doanh CTCK phiên 16/12" ... "khối tự doanh công ty chứng khoán bán ròng hơn 162 tỷ đồng"
+    $year = if ($it.date) { (Get-Utc $it.date).ToString('yyyy') } else { (Get-Date).ToString('yyyy') }
+    $date = $null
     $m = [regex]::Match($txt, 'Top 10 mua ròng và bán ròng · HoSE (\d{2})/(\d{2})/(\d{4})')
-    if (-not $m.Success) { Write-Host "Bỏ qua (không có bảng top 10): $($it.title)"; continue }
-    $date = "$($m.Groups[3].Value)-$($m.Groups[2].Value)-$($m.Groups[1].Value)"
-    $t = [regex]::Match($txt, 'Tự doanh (mua|bán) ròng ([\d\.,]+) tỷ đồng Top 10')
+    if ($m.Success) { $date = "$($m.Groups[3].Value)-$($m.Groups[2].Value)-$($m.Groups[1].Value)" }
+    else {
+      $m = [regex]::Match($txt, '(?i)Top cổ phiếu mua/bán ròng của Tự doanh CTCK phiên (\d{1,2})/(\d{1,2})(?:/(\d{4}))?')
+      if ($m.Success) { $y = if ($m.Groups[3].Success) { $m.Groups[3].Value } else { $year }; $date = '{0}-{1:00}-{2:00}' -f $y, [int]$m.Groups[2].Value, [int]$m.Groups[1].Value }
+    }
+    if (-not $date) { Write-Host "Bỏ qua (không thấy bảng top mã): $($it.title)"; continue }
     $net = $null
+    $t = [regex]::Match($txt, 'Tự doanh (mua|bán) ròng ([\d\.,]+) tỷ đồng Top 10')
+    if (-not $t.Success) { $t = [regex]::Match($txt, '(?i)tự doanh công ty chứng khoán (mua|bán) ròng (?:hơn |gần |khoảng |xấp xỉ )?([\d\.,]+) tỷ đồng') }
     if ($t.Success) { $net = (N $t.Groups[2].Value) * $(if ($t.Groups[1].Value -eq 'bán') { -1 } else { 1 }) }
 
     # Từng mã, gồm cả chứng chỉ quỹ ETF (E1VFVN30, FUEVFVND...): "TCB TCB Ngân hàng Techcombank Mua ròng: +18,35 tỷ đồng"
