@@ -4,7 +4,7 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T13:26:26Z",
+      "updated": "2026-12-16T14:15:53Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,24 +30,6 @@
               "score": 7.0
             },
             {
-              "text": "Lợi suất trái phiếu eurozone ổn định trước khi ECB tăng lãi suất",
-              "title": "Lợi suất trái phiếu eurozone ổn định trước khi ECB tăng lãi suất",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/loi-suat-trai-phieu-eurozone-on-dinh-truoc-khi-ecb-tang-lai-suat-2787202",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
-              "text": "Dollar giữ đỉnh 21 tháng nhờ kỳ vọng Fed tăng lãi suất; Bảng Anh trượt dài vì CPI Anh yếu",
-              "title": "Dollar giữ đỉnh 21 tháng nhờ kỳ vọng Fed tăng lãi suất; Bảng Anh trượt dài vì CPI Anh yếu",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-dong-usd-dat-dinh-21-thang-2787052",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
               "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
               "title": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
               "ticker": "",
@@ -55,6 +37,24 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
+              "title": "Giá vàng giảm do đồng USD mạnh lên và kỳ vọng Fed tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giam-khi-dong-usd-manh-len-do-ky-vong-fed-tang-lai-suat-2787016",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
+              "title": "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/dinh-gia-vnindex-thap-hon-trung-binh-5-nam-co-hoi-hoi-phuc-da-den-2787109",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             }
           ]
         },
