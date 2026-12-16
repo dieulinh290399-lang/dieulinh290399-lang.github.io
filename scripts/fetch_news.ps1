@@ -23,7 +23,7 @@ $feeds = @(
 )
 
 # Chữ viết hoa 3 ký tự không phải mã cổ phiếu
-$notTickers = @('USD','VND','GDP','CPI','FED','FDI','ODA','ETF','IPO','CEO','CFO','HSX','HNX','NHNN','SBV','ECB','BOJ','PMI','WTO','IMF','ASEAN','OPEC','EU','UBCK','VAT','BĐS','KCN','HĐQT','ĐHĐCĐ','TPHCM','TP','LNST','LNTT','ROE','ROA','NIM','EPS','USA','UAE','CNN','BBC','AI','GPU','EV','ESG','ATM','QR','SJC','DOJI','PNJX','WTI','OTC','M&A','NĐT','CTCK','CTCP','TNHH','KQKD','VCSH','MSCI','FTSE','VNI','NAV','API','APEC','RCEP','CPTPP','EVFTA','G20','G7','BRICS','JPM','IIP','PPP','BOT','BT','TTCK','VN30','HOSE','UPCOM','FOMC','PCE','NFP','ISM','SEC','DXY','TPP','VNĐ','KRX','GTGT','TNDN','TNCN','THE','AND','FOR','NEW','CEO','COO','CTO','ADB','WB','JCB','QĐ','NĐ','CP','LNG','OEM','ODM','IFC','DFC','HCM','ONE','TOP','KCX','CNC','KPI','MAX','LRT','MRT','BRT','VTV','EVN','PVN','TKV','JLL','SME','UBND','HĐND','MUA','BÁN','NAM','WSJ','NYT','FBI','NBA','UFC','VNX','PTKT')
+$notTickers = @('USD','VND','GDP','CPI','FED','FDI','ODA','ETF','IPO','CEO','CFO','HSX','HNX','NHNN','SBV','ECB','BOJ','PMI','WTO','IMF','ASEAN','OPEC','EU','UBCK','VAT','BĐS','KCN','HĐQT','ĐHĐCĐ','TPHCM','TP','LNST','LNTT','ROE','ROA','NIM','EPS','USA','UAE','CNN','BBC','AI','GPU','EV','ESG','ATM','QR','SJC','DOJI','PNJX','WTI','OTC','M&A','NĐT','CTCK','CTCP','TNHH','KQKD','VCSH','MSCI','FTSE','VNI','NAV','API','APEC','RCEP','CPTPP','EVFTA','G20','G7','BRICS','JPM','IIP','PPP','BOT','BT','TTCK','VN30','HOSE','UPCOM','FOMC','PCE','NFP','ISM','SEC','DXY','TPP','VNĐ','KRX','GTGT','TNDN','TNCN','THE','AND','FOR','NEW','CEO','COO','CTO','ADB','WB','JCB','QĐ','NĐ','CP','LNG','OEM','ODM','IFC','DFC','HCM','ONE','TOP','KCX','CNC','KPI','MAX','LRT','MRT','BRT','VTV','EVN','PVN','TKV','JLL','SME','UBND','HĐND','MUA','BÁN','NAM','WSJ','NYT','FBI','NBA','UFC','VNX','PTKT','ART','USTR','BTC','ETH','IMO','IEA','UNDP','FAO','OECD','NATO','SWIFT','LME','CME','HĐTV')
 
 function Get-Category([string]$text, [string]$fallback) {
   if ($fallback -ne 'auto') { return $fallback }
@@ -41,6 +41,34 @@ function Get-Tickers([string]$text) {
     if ($notTickers -notcontains $code -and -not $found.Contains($code)) { $found.Add($code) }
   }
   return ,$found.ToArray()
+}
+
+# ---------- tin doanh nghiệp: nhắc tới một doanh nghiệp / mã cổ phiếu cụ thể ----------
+# Mục Vĩ mô và Thị trường chỉ giữ tin chung; tin có doanh nghiệp hay mã cụ thể chuyển sang Doanh nghiệp.
+$companyNames = 'vingroup|vinhomes|vincom|vinfast|vinpearl|vinschool|vinmec|vietjet|vietnam airlines|bamboo airways|vietcombank|vietinbank|bidv|agribank|techcombank|vpbank|mb bank|mbbank|sacombank|hdbank|tpbank|lpbank|seabank|eximbank|nam a bank|abbank|bac a bank|pvcombank|kienlongbank|hòa phát|hoà phát|masan|wincommerce|fpt|viettel|vnpt|mobifone|pnj|thế giới di động|điện máy xanh|bách hóa xanh|bách hoá xanh|novaland|thaco|sun group|petrolimex|petrovietnam|pv gas|pv power|pvi|vinamilk|sabeco|habeco|đất xanh|khang điền|nam long|becamex|kinh bắc|gelex|hagl|hoàng anh gia lai|vndirect|vietcap|dohaco|aeon|samsung|toyota|honda|hyundai|grab|shopee|lazada|tiki|unilever|nestle|heineken|vinatex|vinacomin|geleximco|t&t group|hưng thịnh|phát đạt|ecopark|masterise|capitaland|lotte|gamuda|vietravel|tôn hoa sen|hoa sen group|nhựa bình minh|gemadept|vinaconex|coteccons|xây dựng hòa bình|fecon|đèo cả|imexpharm|traphaco|bảo việt|prudential|manulife|dai-ichi|vietsovpetro|lọc hóa dầu bình sơn|formosa|vsip|amata|idico|sonadezi|thaiholdings|vĩnh hoàn|nam việt|minh phú|dabaco|kido|nutifood|th true milk|highlands|phúc long|co\.opmart|saigon co\.op|momo|vnpay|zalopay|mixue|vinasun|vinspeed|boeing|airbus|central retail|go! việt nam|vng|xanh sm|gsm|vietlott|mường thanh|tasco|vietnam post|viettel post|ghn|ahamove|be group|cen land|danh khôi|văn phú|sudico|licogi|cienco|vnsteel|thép nam kim|tôn đông á|pomina|vicem|vissai|vinacapital|dragon capital|ssi am|mirae asset|kb securities'
+$companyRx = [regex]::new('(?<![\p{L}\d])(' + $companyNames + ')(?![\p{L}\d])', 'IgnoreCase')
+$companyGeneric = [regex]::new('(?<![\p{L}])(công ty|tập đoàn|ctcp|cổ đông|đhđcđ|hđqt|cổ tức|cổ phiếu thưởng|phát hành cổ phiếu|chào bán|niêm yết|hủy niêm yết|huỷ niêm yết|thoái vốn|thâu tóm|tổng giám đốc|lãi ròng|lợi nhuận sau thuế|kế hoạch kinh doanh|đại gia|giải chấp|kỳ lân|cá mập" [a-zđ])', 'IgnoreCase')
+function Test-Company([string]$title) {
+  if ((Get-Tickers $title).Count) { return $true }
+  if ($companyRx.IsMatch($title)) { return $true }
+  # "ngân hàng" + tên riêng (trừ Ngân hàng Nhà nước / trung ương / thế giới / Fed ...)
+  if ([regex]::IsMatch($title, '[Nn]gân hàng (?!(?i:nhà nước|trung ương|thế giới|thương mại|số|ngoại|bán lẻ|đầu tư|phát triển|trung ương|tái thiết|thanh toán quốc tế|dự trữ))[\p{Lu}]')) { return $true }
+  # "Chứng khoán Kafi", "Dược Cửu Long", "Thép Nam Kim"... : tên ngành viết liền tên riêng (phân biệt hoa/thường)
+  if ([regex]::IsMatch($title, '(?<![\p{L}])([Cc]hứng khoán|[Dd]ược|[Tt]hép|[Bb]ảo hiểm|[Đđ]iện lực|[Cc]ảng|[Nn]hựa|[Tt]hủy sản|[Xx]ây dựng|[Đđ]ịa ốc|[Bb]ất động sản) (?!Việt|Mỹ|Châu|Trung|Nhật|Hàn|Âu|Á|Hoa|Anh|Đức|Pháp|Ấn|TP|Hà Nội|Đà Nẵng)\p{Lu}\p{Ll}')) { return $true }
+  # Tỷ phú / lãnh đạo có tên, cổ phiếu được nhắc riêng lẻ ("một cổ phiếu ngân hàng..."), giao dịch nội bộ
+  if ([regex]::IsMatch($title, '([Tt]ỷ phú|[Ll]ãnh đạo|[Cc]hủ tịch|[Cc]ổ đông lớn|[Nn]gười nhà) \p{Lu}|(?i:một cổ phiếu|một mã|(giảm sàn|tăng trần|kịch trần|nằm sàn) \d+ phiên|đăng ký (mua|bán|giao dịch))', [System.Text.RegularExpressions.RegexOptions]::None)) { return $true }
+  return $companyGeneric.IsMatch($title)
+}
+function Get-FinalCategory([string]$title, [string]$summary, [string]$cat) {
+  if ($cat -eq 'the-gioi') { return $cat }
+  $isCo = Test-Company $title
+  if ($isCo) { return 'doanh-nghiep' }
+  if ($cat -eq 'doanh-nghiep') {
+    $c = Get-Category "$title $summary" 'auto'
+    if ($c -eq 'doanh-nghiep') { $c = 'vi-mo' }
+    return $c
+  }
+  return $cat
 }
 
 function Get-PlainText([string]$html) {
@@ -179,7 +207,7 @@ function Get-Hits([string]$text, $words) { $n = 0; foreach ($w in $words) { if (
 $rows = foreach ($i in $list) {
   [ordered]@{
     title = [string]$i.title; link = [string]$i.link; summary = [string]$i.summary; image = [string]$i.image
-    source = [string]$i.source; category = [string]$i.category; tickers = @($i.tickers | Where-Object { $_ }); date = [string]$i.date
+    source = [string]$i.source; category = (Get-FinalCategory ([string]$i.title) ([string]$i.summary) ([string]$i.category)); tickers = @($i.tickers | Where-Object { $_ }); date = [string]$i.date
     score = 0; important = $false; dup = $false; alsoIn = @()
     _t = [DateTimeOffset]::Parse([string]$i.date).ToUnixTimeSeconds(); _bg = Get-Bigrams ([string]$i.title)
   }
