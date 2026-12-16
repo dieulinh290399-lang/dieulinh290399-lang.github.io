@@ -958,9 +958,9 @@
     duong: 'SBc1', 'cao-su': 'STFc1', 'vang-tg': 'gold_future'
   };
   const DRPHE_ONLY = [
+    { name: 'Phốt pho vàng', code: 'phot_pho' },
     { name: 'Phân Ure trong nước (Phú Mỹ, Cà Mau)', code: 'phan_ure' },
     { name: 'Giá thép trong nước', code: 'thep' },
-    { name: 'Phốt pho vàng', code: 'phot_pho' },
     { name: 'Hạt nhựa PVC Trung Quốc', code: 'nhua_pvc_trung_quoc' },
     { name: 'Thép phế Anh', code: 'thep_phe_anh' }
   ];
@@ -1005,28 +1005,28 @@
       <div class="card chart-card" id="comChart"></div>
       ${table('trong-nuoc', 'Trong nước')}
       ${table('the-gioi', 'Thế giới')}
-      <p class="muted" style="font-size:12.5px;margin:6px 2px 18px">
-        Nguồn: <a href="https://dulieukinhte.com" target="_blank" rel="noopener">Dữ Liệu Kinh Tế</a> (giấy phép CC BY 4.0) và
-        <a href="https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry World Container Index</a>.
-        % từ đầu năm và % cùng kỳ: tính từ lịch sử trang tự lưu mỗi ngày; khi lịch sử chưa đủ dài thì so với giá giao ngay của EIA (<a href="https://fred.stlouisfed.org" target="_blank" rel="noopener">FRED</a>) hoặc ước tính theo giá bình quân tháng của <a href="https://www.worldbank.org/en/research/commodity-markets" target="_blank" rel="noopener">World Bank</a> (CC BY 4.0), đánh dấu “≈”, rê chuột để xem cách tính. Hàng trong nước chưa có nguồn lịch sử nên các ô này hiện “–” tới khi trang lưu đủ dữ liệu.
-        Mặt hàng ghi “10 ngày/kỳ” là giá thị trường Trung Quốc công bố 3 lần/tháng.
-      </p>
       <section class="card com-card">
-        <h2>Xem thêm trên drphe</h2>
-        <p class="muted" style="font-size:13px;margin:0 0 10px">Các mặt hàng chưa có nguồn số liệu tự động cho bảng. Bấm để mở biểu đồ trên trang drphe.github.io.</p>
-        <div class="chips">${DRPHE_ONLY.map((x) => drpheLink(x.code, x.name)).join('')}</div>
+        <h2>Biểu đồ bổ sung</h2>
+        <div class="chips" id="extraChips">${DRPHE_ONLY.map((x, k) => `<button class="chip ${k === 0 ? 'active' : ''}" data-code="${esc(x.code)}">${esc(x.name)}</button>`).join('')}</div>
+        <div class="extra-frame"><iframe id="extraFrame" src="${DRPHE + encodeURIComponent(DRPHE_ONLY[0].code)}" title="Biểu đồ bổ sung" loading="lazy"></iframe></div>
+        <div class="src-note">Biểu đồ: drphe.github.io</div>
       </section>
       <h2 class="section">Tin liên quan trong 7 ngày</h2>
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
+      <p class="src-note" style="margin-top:22px">
+        Nguồn: <a href="https://dulieukinhte.com" target="_blank" rel="noopener">Dữ Liệu Kinh Tế</a> (CC BY 4.0), <a href="https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry WCI</a>, <a href="https://www.worldbank.org/en/research/commodity-markets" target="_blank" rel="noopener">World Bank</a> (CC BY 4.0), <a href="https://fred.stlouisfed.org" target="_blank" rel="noopener">FRED</a>.
+        Ô có dấu “≈” là ước tính theo giá bình quân tháng hoặc giá giao ngay, rê chuột để xem cách tính. “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
+      </p>
     `;
 
     const drawChart = () => {
       const i = selected, c = i._c;
       document.getElementById('comChart').innerHTML = `
         <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
-        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)} · Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a>${DRPHE_CODE[i.id] ? ' · ' + drpheLink(DRPHE_CODE[i.id], 'Biểu đồ dài hạn trên drphe') : ''}</div>
-        ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}`;
+        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
+        ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
+        <div class="src-note">Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a>${DRPHE_CODE[i.id] ? ` · <a href="${DRPHE + encodeURIComponent(DRPHE_CODE[i.id])}" target="_blank" rel="noopener">biểu đồ dài hạn</a>` : ''}</div>`;
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
     const drawNews = () => {
@@ -1050,6 +1050,10 @@
       r.addEventListener('click', () => pick(r.dataset.id));
       r.addEventListener('keydown', (e) => { if (e.key === 'Enter') pick(r.dataset.id); });
     });
+    app.querySelectorAll('#extraChips .chip').forEach((b) => b.addEventListener('click', () => {
+      app.querySelectorAll('#extraChips .chip').forEach((x) => x.classList.toggle('active', x === b));
+      document.getElementById('extraFrame').src = DRPHE + encodeURIComponent(b.dataset.code);
+    }));
     drawChart();
     drawNews();
   }
