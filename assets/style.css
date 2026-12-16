@@ -411,3 +411,29 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .lc-tip .d { font-size: 11.5px; opacity: .8; }
 .lc-tip .v { font-size: 15px; font-weight: 700; }
 .lc-tip .v small { font-weight: 400; opacity: .8; font-size: 11px; }
+/* Hàng hóa: danh sách + biểu đồ */
+.com-layout { display: grid; grid-template-columns: 250px 1fr; gap: 18px; align-items: start; margin-bottom: 8px; }
+.com-nav { padding: 10px; max-height: 640px; overflow-y: auto; position: sticky; top: 84px; }
+.com-nav-group + .com-nav-group { margin-top: 8px; }
+.com-nav-title { font-size: 11.5px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; color: var(--brand-dark); padding: 8px 10px 4px; }
+.com-nav-item { display: block; width: 100%; text-align: left; font: inherit; font-size: 14px; color: var(--ink); background: none; border: 0; border-radius: 8px; padding: 7px 10px; cursor: pointer; }
+.com-nav-item:hover { background: var(--brand-soft, #eef7f1); }
+.com-nav-item.active { background: var(--brand); color: #fff; font-weight: 600; }
+.com-view { padding: 18px 20px; }
+.com-view-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+.com-view-head h2 { margin: 0; font-size: 20px; color: #16233f; }
+.com-group { font-size: 12px; color: var(--muted); background: #f1f4f9; border-radius: 999px; padding: 2px 10px; }
+.com-frame { width: 100%; height: 600px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.com-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+@media (max-width: 900px) {
+  .com-layout { grid-template-columns: 1fr; }
+  .com-nav { position: static; max-height: none; display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 4px; padding: 8px; }
+  .com-nav-group { display: flex; align-items: center; gap: 4px; flex: none; margin: 0 !important; }
+  .com-nav-title { padding: 0 6px; white-space: nowrap; }
+  .com-nav-item { width: auto; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+  .com-frame { height: 480px; }
+}
+/* Ẩn thanh chọn chỉ tiêu bên phải của trang drphe (rộng cố định ~320px) để chỉ còn biểu đồ */
+.com-frame { position: relative; height: 470px; background: #f7f7f7; }
+.com-frame iframe { width: calc(100% + 336px); max-width: none; }
+@media (max-width: 900px) { .com-frame { height: 440px; } }

@@ -104,7 +104,7 @@
     'diem-tin': renderBulletins,
     'anh-tin': renderDigest,
     'vi-mo': (args) => renderIndicators('vi-mo', args),
-    'hang-hoa': () => renderCommodities(),
+    'hang-hoa': (args) => renderCommodities(args),
     'bai-viet': renderPosts
   };
 
@@ -1058,115 +1058,79 @@
   }
 
 
-  async function renderCommodities() {
-    setTitle('Hàng hóa');
-    const [data, news, goc] = await Promise.all([load('hang-hoa', true), loadNews(), load('hang-hoa-goc', true).catch(() => null)]);
-    const items = data.items || [];
-    items.forEach((it) => { it._c = comChanges(it.history); fillFromBase(it, goc); it._rx = kwRegex(it.kw); it.chartHist = longHistory(it, goc); });
-    const since = Date.now() - 7 * DAY;
-    // Tin trong 7 ngày có tên hàng hóa trong tiêu đề
-    const related = news.items.filter((n) => n._t > since).map((n) => {
-      const t = norm(n.title);
-      return { n, ids: items.filter((it) => it._rx && it._rx.test(t)).map((it) => it.id) };
-    }).filter((x) => x.ids.length);
-    let selected = items.find((i) => i.id === 'brent') || items[0];
-    let newsFilter = '';
+  // ---------- Hàng hóa: biểu đồ từ drphe.github.io (nhúng nguyên trang biểu đồ, trang đó tự tải và vẽ) ----------
+  const DRPHE_URL = 'https://drphe.github.io/BM/chart.html?code=';
+  // src: 'wc' = WiChart, 'inv' = Investing.com (theo nguồn trang drphe dùng cho mã đó); kw = từ khoá tìm tin liên quan
+  const COM_GROUPS = [
+    { name: 'Trong nước', items: [
+      ['heo_hoi', 'Heo hơi', 'wc', ['heo hoi', 'gia heo', 'gia lon']], ['ca_tra', 'Cá tra', 'wc', ['ca tra']],
+      ['vang', 'Giá vàng', 'wc', ['gia vang', 'vang mieng', 'sjc']], ['thep', 'Giá thép', 'wc', ['gia thep', 'thep xay dung']],
+      ['phan_ure', 'Phân Ure (Phú Mỹ, Cà Mau)', 'wc', ['ure', 'urea', 'phan bon', 'phan dam']], ['xang_dau', 'Xăng dầu', 'wc', ['xang dau', 'gia xang']],
+      ['tom_the', 'Tôm thẻ', 'wc', ['tom the', 'gia tom']], ['ca_phe', 'Cà phê', 'wc', ['ca phe']], ['tieu', 'Hồ tiêu', 'wc', ['ho tieu', 'gia tieu']],
+      ['gao_tpxk', 'Gạo thành phẩm XK', 'wc', ['gia gao', 'xuat khau gao']], ['dien', 'Giá điện', 'wc', ['gia dien']] ] },
+    { name: 'Năng lượng', items: [
+      ['LCOc1', 'Dầu Brent', 'inv', ['dau brent', 'gia dau', 'brent', 'opec']], ['dau_wti', 'Dầu WTI', 'wc', ['dau wti', 'gia dau', 'wti']],
+      ['natural_gas', 'Khí thiên nhiên', 'inv', ['khi tu nhien', 'khi dot', 'lng']], ['than_newcastle', 'Than Newcastle', 'wc', ['gia than', 'than da']],
+      ['than_coc', 'Than cốc', 'wc', ['than coc']], ['khi_lpg_trung_quoc', 'Khí LPG Trung Quốc', 'wc', ['lpg']], ['mazut', 'Dầu Mazút', 'wc', ['mazut']] ] },
+    { name: 'Kim loại & thép', items: [
+      ['quang_sat', 'Quặng sắt', 'wc', ['quang sat']], ['hrc_trung_quoc', 'Thép HRC Trung Quốc', 'wc', ['hrc', 'thep can nong']],
+      ['thep_thanh_trung_quoc', 'Thép thanh Trung Quốc', 'wc', ['thep thanh']], ['thep_day_trung_quoc', 'Thép dây Trung Quốc', 'wc', ['thep day']],
+      ['thep_phe_anh', 'Thép phế Anh', 'wc', ['thep phe']], ['dong', 'Đồng', 'wc', ['gia dong']], ['nhom', 'Nhôm', 'wc', ['gia nhom']],
+      ['niken', 'Niken', 'wc', ['niken']], ['bac', 'Bạc', 'wc', ['gia bac']] ] },
+    { name: 'Hóa chất & phân bón', items: [
+      ['phot_pho', 'Phốt pho vàng', 'wc', ['phot pho', 'phospho']], ['ure_trung_dong', 'Ure Trung Đông', 'wc', ['ure', 'urea']],
+      ['phan_urea_trung_quoc', 'Ure Trung Quốc', 'wc', ['ure', 'urea']], ['phan_dap_trung_quoc', 'DAP Trung Quốc', 'wc', ['dap']],
+      ['xut_naoh_trung_quoc', 'Xút NaOH Trung Quốc', 'wc', ['xut', 'naoh']], ['luu_huynh', 'Lưu huỳnh', 'wc', ['luu huynh']] ] },
+    { name: 'Nhựa & nông sản', items: [
+      ['nhua_pvc_trung_quoc', 'Hạt nhựa PVC', 'wc', ['nhua pvc', 'pvc', 'hat nhua']], ['nhua_pp_trung_quoc', 'Hạt nhựa PP', 'wc', ['nhua pp', 'hat nhua']],
+      ['pet_trung_quoc', 'Hạt PET', 'wc', ['hat pet']], ['cao_su', 'Cao su', 'wc', ['cao su']], ['duong', 'Đường', 'wc', ['gia duong', 'mia duong']],
+      ['soi_coton', 'Sợi cotton', 'wc', ['soi', 'bong xo']], ['bot_giay', 'Bột giấy', 'wc', ['bot giay']] ] },
+    { name: 'Vận tải biển', items: [
+      ['baltic_dry', 'Baltic Dry Index', 'inv', ['baltic', 'bdi', 'cuoc van tai bien', 'hang roi']] ] }
+  ];
 
-    const table = (scope, title) => {
-      const list = items.filter((i) => i.scope === scope);
-      if (!list.length) return '';
-      return `<section class="card com-card">
-        <h2>${title}</h2>
-        <div class="table-wrap"><table class="com-table">
-          <thead><tr><th>Hàng hóa</th><th>Đơn vị</th><th class="num">Giá</th><th class="num">% Ngày</th><th class="num">% Tuần</th><th class="num">% Tháng</th><th class="num">% Từ đầu năm</th><th class="num">% Cùng kỳ</th></tr></thead>
-          <tbody>${list.map((i) => `<tr data-id="${esc(i.id)}" tabindex="0" title="Bấm để xem biểu đồ giá">
-            <td class="com-name"><span>${esc(i.name)}</span><small>${ddmm(i._c.last.d)}${i._c.gap > 2 ? ' · ' + (i._c.gap > 8 ? '10 ngày/kỳ' : 'tuần/kỳ') : ''}</small></td>
-            <td class="muted">${esc(i.unit)}</td>
-            <td class="num"><b>${fmtNum(i._c.last.v, i.decimals)}</b></td>
-            ${heatCell(i._c.day)}${heatCell(i._c.week)}${heatCell(i._c.month)}${heatCell(i._c.ytd, i._c.ytdNote)}${heatCell(i._c.yoy, i._c.yoyNote)}
-          </tr>`).join('')}</tbody>
-        </table></div>
-      </section>`;
-    };
+  async function renderCommodities(args) {
+    setTitle('Hàng hóa');
+    const news = await loadNews();
+    const all = COM_GROUPS.flatMap((g) => g.items.map(([code, name, src, kw]) => ({ code, name, src, kw, group: g.name, rx: kwRegex(kw) })));
+    let cur = all.find((x) => x.code === (args && args[0])) || all.find((x) => x.code === 'LCOc1');
+    const since = Date.now() - 7 * DAY;
+    const recent = news.items.filter((n) => n._t > since);
 
     app.innerHTML = `
-      <div class="page-head">
-        <div><h1>Giá hàng hóa</h1><p>Hàng hóa trong nước và thế giới. Bấm vào tên hàng hóa để xem biểu đồ giá.</p></div>
-        <div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>
+      <div class="page-head"><div><h1>Giá hàng hóa</h1><p>Chọn mặt hàng để xem biểu đồ giá dài hạn.</p></div></div>
+      <div class="com-layout">
+        <nav class="card com-nav" aria-label="Danh sách hàng hóa">
+          ${COM_GROUPS.map((g) => `<div class="com-nav-group"><div class="com-nav-title">${esc(g.name)}</div>
+            ${g.items.map(([code, name]) => `<button class="com-nav-item" data-code="${esc(code)}">${esc(name)}</button>`).join('')}</div>`).join('')}
+        </nav>
+        <section class="card com-view">
+          <div class="com-view-head"><h2 id="comTitle"></h2><span class="com-group" id="comGroup"></span></div>
+          <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
+          <div class="src-note" id="comSrc"></div>
+        </section>
       </div>
-      <div class="card chart-card com-chart">
-        <div id="comChart"></div>
-      </div>
-      ${table('trong-nuoc', 'Trong nước')}
-      ${table('the-gioi', 'Thế giới')}
-      <h2 class="section">Tin liên quan trong 7 ngày</h2>
-      <div class="chips" id="comChips"></div>
+      <h2 class="section" id="comNewsTitle">Tin liên quan trong 7 ngày</h2>
       <div class="news-list" id="comNews"></div>
-      <p class="src-note" style="margin-top:22px">
-        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0).
-        % từ đầu năm và % cùng kỳ khi lịch sử trang tự lưu chưa đủ dài được tính so với giá bình quân tháng của World Bank (rê chuột vào ô để xem).
-        “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
-      </p>
     `;
 
-    let showTable = false;
-    let rangeM = 24, zoom = null;   // khoảng xem: số tháng gần nhất, hoặc đoạn đã kéo chọn
-    const RANGES = [[1, '1T'], [3, '3T'], [6, '6T'], [12, '1N'], [24, '2N']];
-    const drawChart = () => {
-      const box = document.getElementById('comChart');
-      const i = selected, c = i._c;
-      const full = i.chartHist || i.history;
-      const endMs = ymdMs(full[full.length - 1].d);
-      let view = zoom ? full.filter((p) => ymdMs(p.d) >= zoom[0] && ymdMs(p.d) <= zoom[1]) : full.filter((p) => ymdMs(p.d) >= endMs - rangeM * 30.5 * DAY);
-      if (view.length < 2) view = full.slice(-2);
-      const rows = view.slice().reverse();
-      const chart = !showTable && full.length > 1 ? lineChartSVG(i, view) : null;
-      box.innerHTML = `
-        <div class="lc-head">
-          <div><h3>${esc(i.name)}</h3>
-            <div class="sub">${esc(i.unit)} · cập nhật ${fmtDateShort(c.last.d)} · <b class="${cls(c.day)}">${fmtNum(c.last.v, i.decimals)}${c.day != null ? ' (' + signed(c.day, 2) + '%)' : ''}</b></div></div>
-          <button class="lc-toggle" id="lcToggle">${showTable ? 'Xem biểu đồ' : 'Xem bảng'}</button>
-        </div>
-        <div class="lc-ranges">${RANGES.map(([m, t]) => `<button class="lc-r ${!zoom && rangeM === m ? 'active' : ''}" data-m="${m}">${t}</button>`).join('')}
-          ${zoom ? '<button class="lc-r lc-reset" data-m="reset">Bỏ phóng to</button>' : '<span class="lc-hint">Kéo ngang trên biểu đồ để phóng to</span>'}</div>
-        ${showTable
-          ? `<div class="lc-table"><table class="mtable"><thead><tr><th>Ngày</th><th class="num">Giá (${esc(i.unit)})</th><th class="num">Thay đổi</th></tr></thead><tbody>
-              ${rows.map((p, k) => { const prev = rows[k + 1]; const ch = prev && prev.v ? (p.v / prev.v - 1) * 100 : null; return `<tr><td>${p.m ? "T" + p.d.slice(5, 7) + "/" + p.d.slice(0, 4) + " (bình quân tháng)" : fmtDateShort(p.d)}</td><td class="num">${fmtNum(p.v, i.decimals)}</td><td class="num ${ch == null ? '' : cls(ch)}">${ch == null ? '' : signed(ch, 2) + '%'}</td></tr>`; }).join('')}
-            </tbody></table></div>`
-          : (chart ? `<div class="chart lc-chart" id="lcWrap">${chart.svg}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
-        <div class="src-note">Nguồn: ${esc(i.source)}${(i.chartHist || []).some((p) => p.m) ? ` · trước ${fmtDateShort(i.history[0].d)}: World Bank (giá bình quân tháng)` : ""}</div>`;
-      document.getElementById('lcToggle').addEventListener('click', () => { showTable = !showTable; drawChart(); });
-      box.querySelectorAll('.lc-r').forEach((b) => b.addEventListener('click', () => {
-        if (b.dataset.m === 'reset') zoom = null; else { rangeM = Number(b.dataset.m); zoom = null; }
-        drawChart();
-      }));
-      if (chart) setupLineChart(document.getElementById('lcWrap'), chart.geo, i, (a, b) => { zoom = [a, b]; drawChart(); });
-      app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
+    const show = (code, push) => {
+      cur = all.find((x) => x.code === code) || cur;
+      document.getElementById('comTitle').textContent = cur.name;
+      document.getElementById('comGroup').textContent = cur.group;
+      document.getElementById('comFrame').src = DRPHE_URL + encodeURIComponent(cur.code);
+      document.getElementById('comSrc').textContent = 'Nguồn: ' + (cur.src === 'inv' ? 'Investing.com' : 'WiChart');
+      app.querySelectorAll('.com-nav-item').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
+      const list = cur.rx ? recent.filter((n) => cur.rx.test(norm(n.title))).slice(0, 20) : [];
+      document.getElementById('comNewsTitle').textContent = 'Tin liên quan: ' + cur.name + ' (7 ngày)';
+      document.getElementById('comNews').innerHTML = list.length ? list.map(newsItemHTML).join('') : '<div class="empty">Chưa có tin liên quan trong 7 ngày qua.</div>';
+      if (push) history.replaceState(null, '', '#/hang-hoa/' + encodeURIComponent(cur.code));
     };
-    const drawNews = () => {
-      const ids = new Set(related.flatMap((x) => x.ids));
-      const seenKw = new Set();
-      const chips = items.filter((i) => ids.has(i.id)).filter((i) => { const k = (i.kw || []).join('|'); if (seenKw.has(k)) return false; seenKw.add(k); return true; });
-      document.getElementById('comChips').innerHTML = [`<button class="chip ${newsFilter ? '' : 'active'}" data-f="">Tất cả (${related.length})</button>`]
-        .concat(chips.map((i) => `<button class="chip ${newsFilter === i.id ? 'active' : ''}" data-f="${esc(i.id)}">${esc(i.name.replace(/ – (mua vào|bán ra)$/, ''))} (${related.filter((x) => x.ids.includes(i.id)).length})</button>`)).join('');
-      const list = related.filter((x) => !newsFilter || x.ids.includes(newsFilter)).slice(0, 40);
-      document.getElementById('comNews').innerHTML = list.length ? list.map((x) => newsItemHTML(x.n)).join('') : '<div class="empty">Chưa có tin liên quan trong 7 ngày qua.</div>';
-      app.querySelectorAll('#comChips .chip').forEach((b) => b.addEventListener('click', () => { newsFilter = b.dataset.f; drawNews(); }));
-    };
-    const pick = (id) => {
-      selected = items.find((i) => i.id === id) || selected;
-      zoom = null;
-      drawChart();
-      const rep = items.find((i) => (i.kw || []).join('|') === (selected.kw || []).join('|')) || selected;
-      if (related.some((x) => x.ids.includes(rep.id))) { newsFilter = rep.id; drawNews(); }
-      document.getElementById('comChart').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    };
-    app.querySelectorAll('.com-table tr[data-id]').forEach((r) => {
-      r.addEventListener('click', () => pick(r.dataset.id));
-      r.addEventListener('keydown', (e) => { if (e.key === 'Enter') pick(r.dataset.id); });
-    });
-    drawChart();
-    drawNews();
+    app.querySelectorAll('.com-nav-item').forEach((b) => b.addEventListener('click', () => {
+      show(b.dataset.code, true);
+      if (window.innerWidth < 900) document.querySelector('.com-view').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+    show(cur.code, false);
   }
 
   async function renderIndicators(kind, args) {
