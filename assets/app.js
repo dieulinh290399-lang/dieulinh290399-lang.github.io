@@ -962,9 +962,21 @@
     return w.length ? new RegExp('(^|[^a-z0-9])(' + w.join('|') + ')([^a-z0-9]|$)') : null;
   }
 
+  // Lịch sử 2 năm cho biểu đồ: giá bình quân tháng của World Bank cho phần trước khi trang bắt đầu lưu giá ngày
+  function longHistory(it, goc) {
+    const own = it.history;
+    const wb = (((goc || {}).wb || {}).series || {})[it.id] || [];
+    if (!wb.length) return own;
+    const firstOwn = own[0].d, lastMs = ymdMs(own[own.length - 1].d);
+    const fromMs = lastMs - 730 * DAY;
+    const months = wb.map((p) => ({ d: p.m + '-15', v: p.v, m: true }))
+      .filter((p) => p.d < firstOwn.slice(0, 7) + '-01' && ymdMs(p.d) >= fromMs);
+    return months.concat(own);
+  }
+
   // Biểu đồ đường gọn cho hàng hóa: trục ngày theo thời gian thật, lưới ngang, một đường giá
   function lineChartSVG(i) {
-    const h = i.history;
+    const h = i.chartHist || i.history;
     const W = 980, H = 360, pl = 64, pr = 18, pt = 14, pb = 34;
     const t0 = ymdMs(h[0].d), t1 = ymdMs(h[h.length - 1].d);
     const vals = h.map((p) => p.v);
@@ -989,7 +1001,7 @@
       ${ticksX.map((t, k) => `<text x="${(pl + (W - pl - pr) * k / Math.max(1, nX - 1)).toFixed(1)}" y="${H - 10}" text-anchor="${k === 0 ? 'start' : k === nX - 1 ? 'end' : 'middle'}">${dmy(t)}</text>`).join('')}
       <path d="${path}" fill="none" stroke="#2c4a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
       <circle cx="${x(last.d).toFixed(1)}" cy="${y(last.v).toFixed(1)}" r="3.6" fill="#2c4a8a"/>
-      ${h.map((p) => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.v).toFixed(1)}" r="8" fill="transparent"><title>${fmtDateShort(p.d)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
+      ${h.map((p) => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.v).toFixed(1)}" r="8" fill="transparent"><title>${p.m ? "Tháng " + p.d.slice(5, 7) + "/" + p.d.slice(0, 4) + " (bình quân tháng)" : fmtDateShort(p.d)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
     </svg>`;
   }
 
@@ -998,7 +1010,7 @@
     setTitle('Hàng hóa');
     const [data, news, goc] = await Promise.all([load('hang-hoa', true), loadNews(), load('hang-hoa-goc', true).catch(() => null)]);
     const items = data.items || [];
-    items.forEach((it) => { it._c = comChanges(it.history); fillFromBase(it, goc); it._rx = kwRegex(it.kw); });
+    items.forEach((it) => { it._c = comChanges(it.history); fillFromBase(it, goc); it._rx = kwRegex(it.kw); it.chartHist = longHistory(it, goc); });
     const since = Date.now() - 7 * DAY;
     // Tin trong 7 ngày có tên hàng hóa trong tiêu đề
     const related = news.items.filter((n) => n._t > since).map((n) => {
@@ -1049,7 +1061,7 @@
     const drawChart = () => {
       const box = document.getElementById('comChart');
       const i = selected, c = i._c;
-      const rows = i.history.slice().reverse();
+      const rows = (i.chartHist || i.history).slice().reverse();
       box.innerHTML = `
         <div class="lc-head">
           <div><h3>${esc(i.name)}</h3>
@@ -1058,10 +1070,10 @@
         </div>
         ${showTable
           ? `<div class="lc-table"><table class="mtable"><thead><tr><th>Ngày</th><th class="num">Giá (${esc(i.unit)})</th><th class="num">Thay đổi</th></tr></thead><tbody>
-              ${rows.map((p, k) => { const prev = rows[k + 1]; const ch = prev && prev.v ? (p.v / prev.v - 1) * 100 : null; return `<tr><td>${fmtDateShort(p.d)}</td><td class="num">${fmtNum(p.v, i.decimals)}</td><td class="num ${ch == null ? '' : cls(ch)}">${ch == null ? '' : signed(ch, 2) + '%'}</td></tr>`; }).join('')}
+              ${rows.map((p, k) => { const prev = rows[k + 1]; const ch = prev && prev.v ? (p.v / prev.v - 1) * 100 : null; return `<tr><td>${p.m ? "T" + p.d.slice(5, 7) + "/" + p.d.slice(0, 4) + " (bình quân tháng)" : fmtDateShort(p.d)}</td><td class="num">${fmtNum(p.v, i.decimals)}</td><td class="num ${ch == null ? '' : cls(ch)}">${ch == null ? '' : signed(ch, 2) + '%'}</td></tr>`; }).join('')}
             </tbody></table></div>`
-          : (i.history.length > 1 ? `<div class="chart lc-chart">${lineChartSVG(i)}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
-        <div class="src-note">Nguồn: ${esc(i.source)}</div>`;
+          : ((i.chartHist || i.history).length > 1 ? `<div class="chart lc-chart">${lineChartSVG(i)}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
+        <div class="src-note">Nguồn: ${esc(i.source)}${(i.chartHist || []).some((p) => p.m) ? ` · trước ${fmtDateShort(i.history[0].d)}: World Bank (giá bình quân tháng)` : ""}</div>`;
       document.getElementById('lcToggle').addEventListener('click', () => { showTable = !showTable; drawChart(); });
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
