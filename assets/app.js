@@ -962,25 +962,37 @@
     return w.length ? new RegExp('(^|[^a-z0-9])(' + w.join('|') + ')([^a-z0-9]|$)') : null;
   }
 
-  // Link sang biểu đồ tương ứng trên drphe.github.io (trang đó tự tải dữ liệu, trang này chỉ dẫn link)
-  const DRPHE = 'https://drphe.github.io/BM/chart.html?code=';
-  const DRPHE_CODE = {
-    'heo-hoi': 'heo_hoi', 'ca-tra': 'ca_tra', 'vang-sjc-mua': 'vang', 'vang-sjc-ban': 'vang',
-    wti: 'crude-oil', brent: 'LCOc1', gas: 'natural_gas', than: 'than_newcastle', 'than-coc': 'than_coc',
-    'quang-sat': 'quang_sat', 'thep-thanh': 'thep_thanh_trung_quoc', bdi: 'baltic_dry',
-    'ure-tq': 'phan_urea_trung_quoc', 'ure-td': 'ure_trung_dong', xut: 'xut_naoh_trung_quoc', 'nhua-pe': 'nhua_lldpe',
-    duong: 'SBc1', 'cao-su': 'STFc1', 'vang-tg': 'gold_future'
-  };
-  // Mã drphe lấy số từ Investing.com (còn lại là WiChart) - để ghi nguồn đúng dưới biểu đồ
-  const DRPHE_INVESTING = new Set(['crude-oil', 'LCOc1', 'natural_gas', 'SBc1', 'STFc1', 'SRUc1', 'gold_future', 'nhua_lldpe', 'baltic_dry', 'steel_rebar']);
-  const DRPHE_ONLY = [
-    { name: 'Phốt pho vàng', code: 'phot_pho' },
-    { name: 'Phân Ure trong nước (Phú Mỹ, Cà Mau)', code: 'phan_ure' },
-    { name: 'Giá thép trong nước', code: 'thep' },
-    { name: 'Hạt nhựa PVC Trung Quốc', code: 'nhua_pvc_trung_quoc' },
-    { name: 'Thép phế Anh', code: 'thep_phe_anh' }
-  ];
-  const drpheLink = (code, label) => `<a class="drphe-link" href="${DRPHE + encodeURIComponent(code)}" target="_blank" rel="noopener">${esc(label || 'Xem trên drphe')} ↗</a>`;
+  // Biểu đồ đường gọn cho hàng hóa: trục ngày theo thời gian thật, lưới ngang, một đường giá
+  function lineChartSVG(i) {
+    const h = i.history;
+    const W = 980, H = 360, pl = 64, pr = 18, pt = 14, pb = 34;
+    const t0 = ymdMs(h[0].d), t1 = ymdMs(h[h.length - 1].d);
+    const vals = h.map((p) => p.v);
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    // Mốc trục tung "đẹp" (1, 2, 2.5, 5 x 10^n)
+    const span = hi - lo || Math.abs(hi) || 1;
+    const raw = span / 4, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const stepY = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw);
+    lo = Math.floor(lo / stepY) * stepY; hi = Math.ceil(hi / stepY) * stepY;
+    if (lo === hi) hi = lo + stepY;
+    const ticksY = []; for (let v = lo; v <= hi + stepY / 2; v += stepY) ticksY.push(v);
+    const decY = stepY >= 1 ? 0 : stepY >= 0.1 ? 1 : 2;
+    const x = (d) => pl + (t1 === t0 ? 0 : (ymdMs(d) - t0) / (t1 - t0)) * (W - pl - pr);
+    const y = (v) => pt + (1 - (v - lo) / (hi - lo)) * (H - pt - pb);
+    const path = h.map((p, k) => (k ? 'L' : 'M') + x(p.d).toFixed(1) + ',' + y(p.v).toFixed(1)).join(' ');
+    const nX = Math.min(8, h.length);
+    const ticksX = []; for (let k = 0; k < nX; k++) ticksX.push(t0 + (t1 - t0) * k / Math.max(1, nX - 1));
+    const dmy = (ms) => { const d = new Date(ms); return String(d.getUTCDate()).padStart(2, '0') + '/' + String(d.getUTCMonth() + 1).padStart(2, '0') + '/' + d.getUTCFullYear(); };
+    const last = h[h.length - 1];
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ ${esc(i.name)}" class="lc-svg">
+      ${ticksY.map((v) => `<line x1="${pl}" x2="${W - pr}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#e8ecf2"/><text x="${pl - 10}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${fmtNum(v, decY)}</text>`).join('')}
+      ${ticksX.map((t, k) => `<text x="${(pl + (W - pl - pr) * k / Math.max(1, nX - 1)).toFixed(1)}" y="${H - 10}" text-anchor="${k === 0 ? 'start' : k === nX - 1 ? 'end' : 'middle'}">${dmy(t)}</text>`).join('')}
+      <path d="${path}" fill="none" stroke="#2c4a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="${x(last.d).toFixed(1)}" cy="${y(last.v).toFixed(1)}" r="3.6" fill="#2c4a8a"/>
+      ${h.map((p) => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.v).toFixed(1)}" r="8" fill="transparent"><title>${fmtDateShort(p.d)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
+    </svg>`;
+  }
+
 
   async function renderCommodities() {
     setTitle('Hàng hóa');
@@ -1019,7 +1031,6 @@
         <div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>
       </div>
       <div class="card chart-card com-chart">
-        <div class="chips com-extra" id="extraChips"><span class="muted">Thêm:</span>${DRPHE_ONLY.map((x) => `<button class="chip" data-code="${esc(x.code)}">${esc(x.name)}</button>`).join('')}</div>
         <div id="comChart"></div>
       </div>
       ${table('trong-nuoc', 'Trong nước')}
@@ -1028,34 +1039,30 @@
       <div class="chips" id="comChips"></div>
       <div class="news-list" id="comNews"></div>
       <p class="src-note" style="margin-top:22px">
-        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0); biểu đồ: WiChart, Investing.com.
+        Nguồn: Dữ Liệu Kinh Tế (CC BY 4.0), Drewry WCI, World Bank (CC BY 4.0).
         % từ đầu năm và % cùng kỳ khi lịch sử trang tự lưu chưa đủ dài được tính so với giá bình quân tháng của World Bank (rê chuột vào ô để xem).
         “10 ngày/kỳ”: giá thị trường Trung Quốc công bố 3 lần/tháng.
       </p>
     `;
 
-    let extraCode = '';
+    let showTable = false;
     const drawChart = () => {
       const box = document.getElementById('comChart');
-      app.querySelectorAll('#extraChips .chip').forEach((x) => x.classList.toggle('active', x.dataset.code === extraCode));
-      if (extraCode) {
-        const ex = DRPHE_ONLY.find((x) => x.code === extraCode);
-        box.innerHTML = `<h3>${esc(ex.name)}</h3>
-          <div class="extra-frame"><iframe src="${DRPHE + encodeURIComponent(extraCode)}" title="${esc(ex.name)}" loading="lazy"></iframe></div>
-          <div class="src-note">Nguồn: WiChart</div>`;
-        app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.remove('active'));
-        return;
-      }
       const i = selected, c = i._c;
+      const rows = i.history.slice().reverse();
       box.innerHTML = `
-        <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
-        ${DRPHE_CODE[i.id]
-          // Biểu đồ dài hạn của drphe.github.io (trang đó tự tải và vẽ)
-          ? `<div class="extra-frame"><iframe src="${DRPHE + encodeURIComponent(DRPHE_CODE[i.id])}" title="${esc(i.name)}" loading="lazy"></iframe></div>
-             <div class="src-note">Biểu đồ: ${DRPHE_INVESTING.has(DRPHE_CODE[i.id]) ? 'Investing.com' : 'WiChart'} · Giá trong bảng: ${esc(i.source)}</div>`
-          : `<div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)}</div>
-             ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}
-             <div class="src-note">Nguồn: ${esc(i.source)}</div>`}`;
+        <div class="lc-head">
+          <div><h3>${esc(i.name)}</h3>
+            <div class="sub">${esc(i.unit)} · cập nhật ${fmtDateShort(c.last.d)} · <b class="${cls(c.day)}">${fmtNum(c.last.v, i.decimals)}${c.day != null ? ' (' + signed(c.day, 2) + '%)' : ''}</b></div></div>
+          <button class="lc-toggle" id="lcToggle">${showTable ? 'Xem biểu đồ' : 'Xem bảng'}</button>
+        </div>
+        ${showTable
+          ? `<div class="lc-table"><table class="mtable"><thead><tr><th>Ngày</th><th class="num">Giá (${esc(i.unit)})</th><th class="num">Thay đổi</th></tr></thead><tbody>
+              ${rows.map((p, k) => { const prev = rows[k + 1]; const ch = prev && prev.v ? (p.v / prev.v - 1) * 100 : null; return `<tr><td>${fmtDateShort(p.d)}</td><td class="num">${fmtNum(p.v, i.decimals)}</td><td class="num ${ch == null ? '' : cls(ch)}">${ch == null ? '' : signed(ch, 2) + '%'}</td></tr>`; }).join('')}
+            </tbody></table></div>`
+          : (i.history.length > 1 ? `<div class="chart lc-chart">${lineChartSVG(i)}</div>` : '<div class="muted" style="margin:24px 0">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>')}
+        <div class="src-note">Nguồn: ${esc(i.source)}</div>`;
+      document.getElementById('lcToggle').addEventListener('click', () => { showTable = !showTable; drawChart(); });
       app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
     };
     const drawNews = () => {
@@ -1069,7 +1076,6 @@
       app.querySelectorAll('#comChips .chip').forEach((b) => b.addEventListener('click', () => { newsFilter = b.dataset.f; drawNews(); }));
     };
     const pick = (id) => {
-      extraCode = '';
       selected = items.find((i) => i.id === id) || selected;
       drawChart();
       const rep = items.find((i) => (i.kw || []).join('|') === (selected.kw || []).join('|')) || selected;
@@ -1080,7 +1086,6 @@
       r.addEventListener('click', () => pick(r.dataset.id));
       r.addEventListener('keydown', (e) => { if (e.key === 'Enter') pick(r.dataset.id); });
     });
-    app.querySelectorAll('#extraChips .chip').forEach((b) => b.addEventListener('click', () => { extraCode = b.dataset.code; drawChart(); }));
     drawChart();
     drawNews();
   }

@@ -392,3 +392,12 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
 .com-extra { margin: 0 0 12px; align-items: center; }
 .com-extra .muted { font-size: 13px; margin-right: 2px; }
 .com-extra .chip { font-size: 12.5px; padding: 5px 11px; }
+/* Biểu đồ hàng hóa kiểu gọn */
+.lc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.lc-head h3 { margin: 0; font-size: 18px; color: #16233f; }
+.lc-head .sub { margin-top: 4px; }
+.lc-toggle { font: inherit; font-weight: 600; font-size: 14px; color: #2c4a8a; background: none; border: 0; cursor: pointer; padding: 4px 0; white-space: nowrap; }
+.lc-toggle:hover { text-decoration: underline; }
+.lc-chart svg { margin-top: 14px; }
+.lc-chart text { font-size: 12px; fill: #4a5568; }
+.lc-table { max-height: 360px; overflow: auto; margin-top: 12px; }
