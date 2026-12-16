@@ -1,0 +1,27 @@
+{
+  "_huongDan": "Danh sách hàng hóa. page = trang dulieukinhte.com/du-lieu/<page> (giấy phép CC BY 4.0); row = tên dòng; parent = tên dòng cha (khi tên dòng bị trùng, vd Mua vào/Bán ra); agg = avg: lấy trung bình các dòng con (heo hơi các tỉnh); scale = chia giá trị cho số này; kw = từ khoá tìm tin liên quan (không dấu, viết thường). source drewry = chỉ số WCI của Drewry (trang công khai, mỗi tuần 1 số).",
+  "items": [
+    { "id": "heo-hoi", "scope": "trong-nuoc", "name": "Heo hơi (bình quân cả nước)", "unit": "nghìn đồng/kg", "decimals": 1, "page": "gia-heo-hoi-409", "agg": "avg", "scale": 1000, "kw": ["heo hoi", "gia heo", "gia lon"] },
+    { "id": "ca-tra", "scope": "trong-nuoc", "name": "Cá tra thịt trắng (0,7–1 kg/con)", "unit": "nghìn đồng/kg", "decimals": 1, "page": "gia-thuy-san-trong-nuoc-359", "row": "Cá tra thịt trắng 0,7 - 1,0 kg/con", "scale": 1000, "kw": ["ca tra"] },
+    { "id": "vang-sjc-mua", "scope": "trong-nuoc", "name": "Vàng miếng SJC – mua vào", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Mua vào", "kw": ["vang mieng", "gia vang", "sjc"] },
+    { "id": "vang-sjc-ban", "scope": "trong-nuoc", "name": "Vàng miếng SJC – bán ra", "unit": "triệu đồng/lượng", "decimals": 1, "page": "gia-vang-407", "parent": "Vàng miếng SJC", "row": "Bán ra", "kw": ["vang mieng", "gia vang", "sjc"] },
+
+    { "id": "wti", "scope": "the-gioi", "name": "Dầu thô WTI", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Crude Oil", "kw": ["dau tho", "gia dau", "wti", "opec"] },
+    { "id": "brent", "scope": "the-gioi", "name": "Dầu Brent", "unit": "USD/thùng", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Brent", "kw": ["dau brent", "gia dau", "brent", "opec"] },
+    { "id": "gas", "scope": "the-gioi", "name": "Khí tự nhiên", "unit": "USD/MMBtu", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Natural gas", "kw": ["khi tu nhien", "khi dot", "lng"] },
+    { "id": "than", "scope": "the-gioi", "name": "Than nhiệt (Newcastle)", "unit": "USD/tấn", "decimals": 1, "page": "gia-hang-hoa-340", "row": "Coal", "kw": ["gia than", "than da", "than nhiet"] },
+    { "id": "than-coc", "scope": "the-gioi", "name": "Than cốc (Trung Quốc)", "unit": "CNY/tấn", "decimals": 1, "page": "gia-tu-lieu-san-xuat-trung-quoc-671", "row": "Than cốc", "kw": ["than coc", "than luyen coc"] },
+    { "id": "quang-sat", "scope": "the-gioi", "name": "Quặng sắt", "unit": "USD/tấn", "decimals": 2, "page": "gia-hang-hoa-340", "row": "Iron One", "kw": ["quang sat"] },
+    { "id": "thep-hrc", "scope": "the-gioi", "name": "Thép HRC (Trung Quốc)", "unit": "CNY/tấn", "decimals": 1, "page": "gia-tu-lieu-san-xuat-trung-quoc-671", "row": "Thép cuộn cán nóng", "kw": ["thep hrc", "hrc", "thep can nong", "gia thep"] },
+    { "id": "thep-thanh", "scope": "the-gioi", "name": "Thép thanh vằn (SHFE)", "unit": "CNY/tấn", "decimals": 0, "page": "gia-hang-hoa-340", "row": "Steel Rebal", "kw": ["thep thanh", "thep xay dung", "gia thep"] },
+    { "id": "wci", "scope": "the-gioi", "name": "Cước container WCI (Drewry)", "unit": "USD/container 40ft", "decimals": 0, "source": "drewry", "kw": ["cuoc container", "cuoc van tai bien", "wci", "drewry", "gia cuoc"] },
+    { "id": "bdi", "scope": "the-gioi", "name": "Cước hàng rời Baltic (BDI)", "unit": "điểm", "decimals": 0, "page": "gia-hang-hoa-340", "row": "Baltic Exchange Dry Index (BDI)", "kw": ["baltic", "bdi", "hang roi"] },
+    { "id": "ure-tq", "scope": "the-gioi", "name": "Ure Trung Quốc (ZCE)", "unit": "CNY/tấn", "decimals": 0, "page": "gia-hang-hoa-340", "row": "Urea (ZCE)", "kw": ["ure", "urea", "phan bon", "phan dam"] },
+    { "id": "ure-td", "scope": "the-gioi", "name": "Ure Trung Đông", "unit": "USD/tấn", "decimals": 1, "page": "gia-hang-hoa-340", "row": "Urea", "kw": ["ure", "urea", "phan bon", "phan dam"] },
+    { "id": "xut", "scope": "the-gioi", "name": "Xút NaOH (Trung Quốc)", "unit": "CNY/tấn", "decimals": 1, "page": "gia-tu-lieu-san-xuat-trung-quoc-671", "row": "Xút (NaOH)", "kw": ["xut", "naoh", "xut ca"] },
+    { "id": "nhua-pe", "scope": "the-gioi", "name": "Hạt nhựa PE (Trung Quốc)", "unit": "CNY/tấn", "decimals": 1, "page": "gia-tu-lieu-san-xuat-trung-quoc-671", "row": "Nhựa PE (LLDPE)", "kw": ["hat nhua", "nhua pe", "nhua pvc", "pvc"] },
+    { "id": "duong", "scope": "the-gioi", "name": "Đường thô (ICE)", "unit": "USD/lb", "decimals": 3, "page": "gia-hang-hoa-340", "row": "Sugar", "kw": ["gia duong", "duong tho", "mia duong"] },
+    { "id": "cao-su", "scope": "the-gioi", "name": "Cao su", "unit": "US cent/kg", "decimals": 1, "page": "gia-hang-hoa-340", "row": "Rubber", "kw": ["cao su"] },
+    { "id": "vang-tg", "scope": "the-gioi", "name": "Vàng thế giới", "unit": "USD/ounce", "decimals": 1, "page": "gia-hang-hoa-340", "row": "Gold", "kw": ["gia vang", "vang the gioi"] }
+  ]
+}

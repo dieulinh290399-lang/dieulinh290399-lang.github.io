@@ -1,1890 +1,1951 @@
 {
-  "sample": false,
-  "updated": "2026-12-16T00:02:34Z",
-  "note": "Số liệu kinh tế vĩ mô Việt Nam.",
-  "source": "Dữ Liệu Kinh Tế",
-  "sourceUrl": "https://dulieukinhte.com",
-  "license": "CC BY 4.0",
-  "groups": [
-    "Tăng trưởng",
-    "Lạm phát",
-    "Lãi suất",
-    "PMI",
-    "Tín dụng",
-    "Huy động",
-    "Tiền tệ",
-    "FDI",
-    "Tiêu dùng",
-    "Đầu tư",
-    "Sản xuất",
-    "Xuất nhập khẩu",
-    "Vận tải",
-    "Bất động sản",
-    "Trái phiếu",
-    "Lao động"
-  ],
-  "items": [
-    {
-      "id": "gdp",
-      "group": "Tăng trưởng",
-      "key": true,
-      "name": "Tăng trưởng GDP (so cùng kỳ)",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/toc-do-tang-gdp-theo-quy-720",
-      "history": [
-        {
-          "t": "Q4/23",
-          "v": 6.72
-        },
-        {
-          "t": "Q1/24",
-          "v": 5.87
-        },
-        {
-          "t": "Q2/24",
-          "v": 7.09
-        },
-        {
-          "t": "Q3/24",
-          "v": 7.43
-        },
-        {
-          "t": "Q4/24",
-          "v": 7.55
-        },
-        {
-          "t": "Q1/25",
-          "v": 7.05
-        },
-        {
-          "t": "Q2/25",
-          "v": 8.19
-        },
-        {
-          "t": "Q3/25",
-          "v": 8.25
-        },
-        {
-          "t": "Q4/25",
-          "v": 8.46
-        },
-        {
-          "t": "Q1/26",
-          "v": 7.94
-        },
-        {
-          "t": "Q2/26",
-          "v": 8.81
-        },
-        {
-          "t": "Q3/26",
-          "v": 9.95
-        }
-      ]
-    },
-    {
-      "id": "cpi",
-      "group": "Lạm phát",
-      "key": true,
-      "name": "Lạm phát CPI (so cùng kỳ)",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/cpi-so-cung-ky-319",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 3.48
-        },
-        {
-          "t": "T1/26",
-          "v": 2.53
-        },
-        {
-          "t": "T2/26",
-          "v": 3.35
-        },
-        {
-          "t": "T3/26",
-          "v": 4.65
-        },
-        {
-          "t": "T4/26",
-          "v": 5.46
-        },
-        {
-          "t": "T5/26",
-          "v": 5.6
-        },
-        {
-          "t": "T6/26",
-          "v": 4.69
-        },
-        {
-          "t": "T7/26",
-          "v": 4.45
-        },
-        {
-          "t": "T8/26",
-          "v": 4.89
-        },
-        {
-          "t": "T9/26",
-          "v": 5.08
-        },
-        {
-          "t": "T10/26",
-          "v": 5.09
-        },
-        {
-          "t": "T11/26",
-          "v": 3.14
-        }
-      ]
-    },
-    {
-      "id": "cpi-food",
-      "group": "Lạm phát",
-      "key": false,
-      "name": "CPI hàng ăn và dịch vụ ăn uống",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/cpi-so-cung-ky-319",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 4.2
-        },
-        {
-          "t": "T1/26",
-          "v": 3.64
-        },
-        {
-          "t": "T2/26",
-          "v": 5.28
-        },
-        {
-          "t": "T3/26",
-          "v": 4.72
-        },
-        {
-          "t": "T4/26",
-          "v": 5.2
-        },
-        {
-          "t": "T5/26",
-          "v": 5.03
-        },
-        {
-          "t": "T6/26",
-          "v": 4.89
-        },
-        {
-          "t": "T7/26",
-          "v": 4.63
-        },
-        {
-          "t": "T8/26",
-          "v": 4.67
-        },
-        {
-          "t": "T9/26",
-          "v": 4.44
-        },
-        {
-          "t": "T10/26",
-          "v": 3.58
-        },
-        {
-          "t": "T11/26",
-          "v": 1.8
-        }
-      ]
-    },
-    {
-      "id": "on",
-      "group": "Lãi suất",
-      "key": false,
-      "name": "Lãi suất liên ngân hàng qua đêm",
-      "unit": "%/năm",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
-      "history": [
-        {
-          "t": "16/11",
-          "v": 4.99
-        },
-        {
-          "t": "17/11",
-          "v": 4.9
-        },
-        {
-          "t": "18/11",
-          "v": 4.47
-        },
-        {
-          "t": "19/11",
-          "v": 4.68
-        },
-        {
-          "t": "20/11",
-          "v": 5.26
-        },
-        {
-          "t": "23/11",
-          "v": 4.69
-        },
-        {
-          "t": "25/11",
-          "v": 4.84
-        },
-        {
-          "t": "26/11",
-          "v": 6.05
-        },
-        {
-          "t": "27/11",
-          "v": 5.91
-        },
-        {
-          "t": "30/11",
-          "v": 7.16
-        },
-        {
-          "t": "01/12",
-          "v": 4.8
-        },
-        {
-          "t": "02/12",
-          "v": 4.15
-        },
-        {
-          "t": "03/12",
-          "v": 5.24
-        },
-        {
-          "t": "04/12",
-          "v": 4.59
-        },
-        {
-          "t": "07/12",
-          "v": 4.05
-        },
-        {
-          "t": "08/12",
-          "v": 4.08
-        },
-        {
-          "t": "09/12",
-          "v": 4.52
-        },
-        {
-          "t": "10/12",
-          "v": 4.63
-        },
-        {
-          "t": "11/12",
-          "v": 5.11
-        },
-        {
-          "t": "14/12",
-          "v": 5.29
-        }
-      ]
-    },
-    {
-      "id": "dep12",
-      "group": "Lãi suất",
-      "key": false,
-      "name": "Lãi suất tiết kiệm 12 tháng (Vietcombank)",
-      "unit": "%/năm",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/lai-suat-huy-dong-vietcombank-376",
-      "history": [
-        {
-          "t": "01/04",
-          "v": 4.7
-        },
-        {
-          "t": "03/04",
-          "v": 4.6
-        },
-        {
-          "t": "01/05",
-          "v": 4.6
-        },
-        {
-          "t": "01/08",
-          "v": 4.8
-        },
-        {
-          "t": "01/09",
-          "v": 4.6
-        },
-        {
-          "t": "01/11",
-          "v": 4.7
-        },
-        {
-          "t": "01/12",
-          "v": 4.6
-        },
-        {
-          "t": "18/01",
-          "v": 5.2
-        },
-        {
-          "t": "01/04",
-          "v": 5.9
-        },
-        {
-          "t": "10/04",
-          "v": 5.9
-        },
-        {
-          "t": "11/07",
-          "v": 5.9
-        },
-        {
-          "t": "20/10",
-          "v": 5.4
-        }
-      ]
-    },
-    {
-      "id": "lend",
-      "group": "Lãi suất",
-      "key": false,
-      "name": "Lãi suất cho vay bình quân (Vietcombank)",
-      "unit": "%/năm",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/lai-suat-cho-vay-binh-quan-ngan-hang-700",
-      "history": [
-        {
-          "t": "T11/25",
-          "v": 5.7
-        },
-        {
-          "t": "T12/25",
-          "v": 5.8
-        },
-        {
-          "t": "T1/26",
-          "v": 6.1
-        },
-        {
-          "t": "T2/26",
-          "v": 6.4
-        },
-        {
-          "t": "T3/26",
-          "v": 6.6
-        },
-        {
-          "t": "T4/26",
-          "v": 6.9
-        },
-        {
-          "t": "T5/26",
-          "v": 7.2
-        },
-        {
-          "t": "T6/26",
-          "v": 7.5
-        },
-        {
-          "t": "T7/26",
-          "v": 7.4
-        },
-        {
-          "t": "T8/26",
-          "v": 7.4
-        },
-        {
-          "t": "T9/26",
-          "v": 7.4
-        },
-        {
-          "t": "T10/26",
-          "v": 7.3
-        }
-      ]
-    },
-    {
-      "id": "pmi",
-      "group": "PMI",
-      "key": true,
-      "name": "PMI sản xuất",
-      "unit": "điểm",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/pmi-271",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 53.0
-        },
-        {
-          "t": "T1/26",
-          "v": 52.5
-        },
-        {
-          "t": "T2/26",
-          "v": 54.3
-        },
-        {
-          "t": "T3/26",
-          "v": 51.2
-        },
-        {
-          "t": "T4/26",
-          "v": 50.5
-        },
-        {
-          "t": "T5/26",
-          "v": 52.8
-        },
-        {
-          "t": "T6/26",
-          "v": 51.8
-        },
-        {
-          "t": "T7/26",
-          "v": 52.9
-        },
-        {
-          "t": "T8/26",
-          "v": 53.3
-        },
-        {
-          "t": "T9/26",
-          "v": 51.9
-        },
-        {
-          "t": "T10/26",
-          "v": 52.3
-        },
-        {
-          "t": "T11/26",
-          "v": 52.1
-        }
-      ]
-    },
-    {
-      "id": "credit",
-      "group": "Tín dụng",
-      "key": false,
-      "name": "Tăng trưởng tín dụng (từ đầu năm)",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/tang-truong-tin-dung-toc-do-353",
-      "history": [
-        {
-          "t": "T10/25",
-          "v": 15.31
-        },
-        {
-          "t": "T11/25",
-          "v": 16.85
-        },
-        {
-          "t": "T12/25",
-          "v": 19.07
-        },
-        {
-          "t": "T1/26",
-          "v": 1.19
-        },
-        {
-          "t": "T2/26",
-          "v": 1.33
-        },
-        {
-          "t": "T3/26",
-          "v": 3.18
-        },
-        {
-          "t": "T4/26",
-          "v": 4.59
-        },
-        {
-          "t": "T5/26",
-          "v": 5.96
-        },
-        {
-          "t": "T6/26",
-          "v": 8.37
-        },
-        {
-          "t": "T7/26",
-          "v": 8.97
-        },
-        {
-          "t": "T8/26",
-          "v": 10.19
-        },
-        {
-          "t": "T9/26",
-          "v": 11.69
-        }
-      ]
-    },
-    {
-      "id": "dep-hh",
-      "group": "Huy động",
-      "key": false,
-      "name": "Tiền gửi của dân cư",
-      "unit": "nghìn tỷ",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
-      "history": [
-        {
-          "t": "T9/25",
-          "v": 7832.3996
-        },
-        {
-          "t": "T10/25",
-          "v": 10194.762
-        },
-        {
-          "t": "T11/25",
-          "v": 10224.973
-        },
-        {
-          "t": "T12/25",
-          "v": 10335.383
-        },
-        {
-          "t": "T1/26",
-          "v": 10381.508
-        },
-        {
-          "t": "T2/26",
-          "v": 10543.901
-        },
-        {
-          "t": "T3/26",
-          "v": 10561.351
-        },
-        {
-          "t": "T4/26",
-          "v": 10718.801
-        },
-        {
-          "t": "T5/26",
-          "v": 10826.998
-        },
-        {
-          "t": "T6/26",
-          "v": 11068.825
-        },
-        {
-          "t": "T7/26",
-          "v": 11220.486
-        },
-        {
-          "t": "T8/26",
-          "v": 11434.266
-        }
-      ]
-    },
-    {
-      "id": "dep-corp",
-      "group": "Huy động",
-      "key": false,
-      "name": "Tiền gửi của tổ chức kinh tế",
-      "unit": "nghìn tỷ",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
-      "history": [
-        {
-          "t": "T9/25",
-          "v": 8350.231
-        },
-        {
-          "t": "T10/25",
-          "v": 5714.809
-        },
-        {
-          "t": "T11/25",
-          "v": 5839.701
-        },
-        {
-          "t": "T12/25",
-          "v": 6180.504
-        },
-        {
-          "t": "T1/26",
-          "v": 6080.119
-        },
-        {
-          "t": "T2/26",
-          "v": 5871.211
-        },
-        {
-          "t": "T3/26",
-          "v": 6014.229
-        },
-        {
-          "t": "T4/26",
-          "v": 6074.86
-        },
-        {
-          "t": "T5/26",
-          "v": 6168.13
-        },
-        {
-          "t": "T6/26",
-          "v": 6371.536
-        },
-        {
-          "t": "T7/26",
-          "v": 6240.841
-        },
-        {
-          "t": "T8/26",
-          "v": 6337.186
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "group": "Tiền tệ",
-      "key": false,
-      "name": "Cung tiền M2",
-      "unit": "nghìn tỷ",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
-      "history": [
-        {
-          "t": "T10/25",
-          "v": 18728.084
-        },
-        {
-          "t": "T11/25",
-          "v": 18938.26
-        },
-        {
-          "t": "T12/25",
-          "v": 19444.476
-        },
-        {
-          "t": "T1/26",
-          "v": 19578.695
-        },
-        {
-          "t": "T2/26",
-          "v": 19641.068
-        },
-        {
-          "t": "T3/26",
-          "v": 19635.094
-        },
-        {
-          "t": "T4/26",
-          "v": 19818.534
-        },
-        {
-          "t": "T5/26",
-          "v": 19974.985
-        },
-        {
-          "t": "T6/26",
-          "v": 20414.616
-        },
-        {
-          "t": "T7/26",
-          "v": 20455.644
-        },
-        {
-          "t": "T8/26",
-          "v": 20774.696
-        },
-        {
-          "t": "T9/26",
-          "v": 21069.378
-        }
-      ]
-    },
-    {
-      "id": "usdvnd",
-      "group": "Tiền tệ",
-      "key": true,
-      "name": "Tỷ giá trung tâm USD/VND",
-      "unit": "đồng",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/ty-gia-usdvnd-cua-nhnn-427",
-      "history": [
-        {
-          "t": "19/11",
-          "v": 25646.0
-        },
-        {
-          "t": "20/11",
-          "v": 25659.0
-        },
-        {
-          "t": "21/11",
-          "v": 25659.0
-        },
-        {
-          "t": "23/11",
-          "v": 25668.0
-        },
-        {
-          "t": "24/11",
-          "v": 25668.0
-        },
-        {
-          "t": "25/11",
-          "v": 25679.0
-        },
-        {
-          "t": "26/11",
-          "v": 25676.0
-        },
-        {
-          "t": "27/11",
-          "v": 25687.0
-        },
-        {
-          "t": "28/11",
-          "v": 25687.0
-        },
-        {
-          "t": "30/11",
-          "v": 25682.0
-        },
-        {
-          "t": "01/12",
-          "v": 25685.0
-        },
-        {
-          "t": "02/12",
-          "v": 25700.0
-        },
-        {
-          "t": "03/12",
-          "v": 25700.0
-        },
-        {
-          "t": "04/12",
-          "v": 25700.0
-        },
-        {
-          "t": "05/12",
-          "v": 25700.0
-        },
-        {
-          "t": "07/12",
-          "v": 25695.0
-        },
-        {
-          "t": "08/12",
-          "v": 25689.0
-        },
-        {
-          "t": "09/12",
-          "v": 25694.0
-        },
-        {
-          "t": "10/12",
-          "v": 25692.0
-        },
-        {
-          "t": "11/12",
-          "v": 25689.0
-        }
-      ]
-    },
-    {
-      "id": "fdi",
-      "group": "FDI",
-      "key": false,
-      "name": "Vốn FDI đăng ký cấp mới (lũy kế)",
-      "unit": "tỷ USD",
-      "decimals": 2,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/von-fdi-dang-ky-cap-moi-405",
-      "history": [
-        {
-          "t": "T10/25",
-          "v": 14.0726
-        },
-        {
-          "t": "T11/25",
-          "v": 15.9567
-        },
-        {
-          "t": "T12/25",
-          "v": 17.3213
-        },
-        {
-          "t": "T1/26",
-          "v": 1.489
-        },
-        {
-          "t": "T2/26",
-          "v": 3.5396
-        },
-        {
-          "t": "T3/26",
-          "v": 10.2348
-        },
-        {
-          "t": "T4/26",
-          "v": 12.1487
-        },
-        {
-          "t": "T5/26",
-          "v": 14.8375
-        },
-        {
-          "t": "T6/26",
-          "v": 17.3894
-        },
-        {
-          "t": "T7/26",
-          "v": 21.046
-        },
-        {
-          "t": "T8/26",
-          "v": 21.7142
-        },
-        {
-          "t": "T9/26",
-          "v": 29.2351
-        }
-      ]
-    },
-    {
-      "id": "retail",
-      "group": "Tiêu dùng",
-      "key": false,
-      "name": "Tổng mức bán lẻ hàng hóa và dịch vụ",
-      "unit": "nghìn tỷ",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/ban-le-hang-hoa-va-dich-vu-273",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 616.3531
-        },
-        {
-          "t": "T1/26",
-          "v": 622.8929
-        },
-        {
-          "t": "T2/26",
-          "v": 633.032
-        },
-        {
-          "t": "T3/26",
-          "v": 635.6656
-        },
-        {
-          "t": "T4/26",
-          "v": 643.7651
-        },
-        {
-          "t": "T5/26",
-          "v": 658.6415
-        },
-        {
-          "t": "T6/26",
-          "v": 662.8375
-        },
-        {
-          "t": "T7/26",
-          "v": 668.9973
-        },
-        {
-          "t": "T8/26",
-          "v": 679.3695
-        },
-        {
-          "t": "T9/26",
-          "v": 688.3629
-        },
-        {
-          "t": "T10/26",
-          "v": 701.5346
-        },
-        {
-          "t": "T11/26",
-          "v": 718.0112
-        }
-      ]
-    },
-    {
-      "id": "retail-yoy",
-      "group": "Tiêu dùng",
-      "key": false,
-      "name": "Bán lẻ tăng so cùng kỳ",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/ban-le-hang-hoa-va-dich-vu-273",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 10.3743
-        },
-        {
-          "t": "T1/26",
-          "v": 8.173
-        },
-        {
-          "t": "T2/26",
-          "v": 12.7377
-        },
-        {
-          "t": "T3/26",
-          "v": 12.3857
-        },
-        {
-          "t": "T4/26",
-          "v": 12.4699
-        },
-        {
-          "t": "T5/26",
-          "v": 15.3056
-        },
-        {
-          "t": "T6/26",
-          "v": 16.213
-        },
-        {
-          "t": "T7/26",
-          "v": 16.6837
-        },
-        {
-          "t": "T8/26",
-          "v": 15.7275
-        },
-        {
-          "t": "T9/26",
-          "v": 15.2759
-        },
-        {
-          "t": "T10/26",
-          "v": 16.6809
-        },
-        {
-          "t": "T11/26",
-          "v": 18.7759
-        }
-      ]
-    },
-    {
-      "id": "invest",
-      "group": "Đầu tư",
-      "key": false,
-      "name": "Vốn đầu tư phát triển toàn xã hội",
-      "unit": "nghìn tỷ",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/von-dau-tu-phat-trien-xa-hoi-275",
-      "history": [
-        {
-          "t": "Q3/23",
-          "v": 901.35
-        },
-        {
-          "t": "Q4/23",
-          "v": 613.94
-        },
-        {
-          "t": "Q1/24",
-          "v": 617.08
-        },
-        {
-          "t": "Q2/24",
-          "v": 833.48
-        },
-        {
-          "t": "Q3/24",
-          "v": 967.06
-        },
-        {
-          "t": "Q4/24",
-          "v": 615.22
-        },
-        {
-          "t": "Q1/25",
-          "v": 672.95
-        },
-        {
-          "t": "Q3/25",
-          "v": 1102.87
-        },
-        {
-          "t": "Q4/25",
-          "v": 1445.93
-        },
-        {
-          "t": "Q1/26",
-          "v": 748.3
-        },
-        {
-          "t": "Q2/26",
-          "v": 1069.54
-        },
-        {
-          "t": "Q3/26",
-          "v": 1291.24
-        }
-      ]
-    },
-    {
-      "id": "public-inv",
-      "group": "Đầu tư",
-      "key": false,
-      "name": "Vốn đầu tư công từ ngân sách",
-      "unit": "nghìn tỷ",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/von-dau-tu-tu-nsnn-317",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 111.5381
-        },
-        {
-          "t": "T1/26",
-          "v": 44.6364
-        },
-        {
-          "t": "T2/26",
-          "v": 39.8409
-        },
-        {
-          "t": "T3/26",
-          "v": 48.2411
-        },
-        {
-          "t": "T4/26",
-          "v": 56.8394
-        },
-        {
-          "t": "T5/26",
-          "v": 64.9676
-        },
-        {
-          "t": "T6/26",
-          "v": 85.1775
-        },
-        {
-          "t": "T7/26",
-          "v": 97.7006
-        },
-        {
-          "t": "T8/26",
-          "v": 105.7492
-        },
-        {
-          "t": "T9/26",
-          "v": 114.3665
-        },
-        {
-          "t": "T10/26",
-          "v": 122.1828
-        },
-        {
-          "t": "T11/26",
-          "v": 129.2546
-        }
-      ]
-    },
-    {
-      "id": "iip",
-      "group": "Sản xuất",
-      "key": false,
-      "name": "Chỉ số sản xuất công nghiệp IIP (so cùng kỳ)",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/iip-277",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 10.1
-        },
-        {
-          "t": "T1/26",
-          "v": 21.54
-        },
-        {
-          "t": "T2/26",
-          "v": 0.96
-        },
-        {
-          "t": "T3/26",
-          "v": 6.9
-        },
-        {
-          "t": "T4/26",
-          "v": 9.88
-        },
-        {
-          "t": "T5/26",
-          "v": 8.79
-        },
-        {
-          "t": "T6/26",
-          "v": 12.71
-        },
-        {
-          "t": "T7/26",
-          "v": 14.47
-        },
-        {
-          "t": "T8/26",
-          "v": 14.41
-        },
-        {
-          "t": "T9/26",
-          "v": 16.65
-        },
-        {
-          "t": "T10/26",
-          "v": 14.98
-        },
-        {
-          "t": "T11/26",
-          "v": 18.55
-        }
-      ]
-    },
-    {
-      "id": "iip-mfg",
-      "group": "Sản xuất",
-      "key": false,
-      "name": "IIP chế biến, chế tạo (so cùng kỳ)",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/iip-277",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 10.88
-        },
-        {
-          "t": "T1/26",
-          "v": 23.58
-        },
-        {
-          "t": "T2/26",
-          "v": 2.34
-        },
-        {
-          "t": "T3/26",
-          "v": 7.46
-        },
-        {
-          "t": "T4/26",
-          "v": 9.99
-        },
-        {
-          "t": "T5/26",
-          "v": 9.04
-        },
-        {
-          "t": "T6/26",
-          "v": 12.58
-        },
-        {
-          "t": "T7/26",
-          "v": 15.0
-        },
-        {
-          "t": "T8/26",
-          "v": 14.59
-        },
-        {
-          "t": "T9/26",
-          "v": 17.12
-        },
-        {
-          "t": "T10/26",
-          "v": 15.73
-        },
-        {
-          "t": "T11/26",
-          "v": 19.31
-        }
-      ]
-    },
-    {
-      "id": "export",
-      "group": "Xuất nhập khẩu",
-      "key": false,
-      "name": "Kim ngạch xuất khẩu",
-      "unit": "tỷ USD",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/tong-xuat-khau-292",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 44.05
-        },
-        {
-          "t": "T1/26",
-          "v": 43.1896
-        },
-        {
-          "t": "T2/26",
-          "v": 33.09
-        },
-        {
-          "t": "T3/26",
-          "v": 46.4357
-        },
-        {
-          "t": "T4/26",
-          "v": 45.9862
-        },
-        {
-          "t": "T5/26",
-          "v": 46.9294
-        },
-        {
-          "t": "T6/26",
-          "v": 50.7872
-        },
-        {
-          "t": "T7/26",
-          "v": 53.0955
-        },
-        {
-          "t": "T8/26",
-          "v": 54.7948
-        },
-        {
-          "t": "T9/26",
-          "v": 59.5061
-        },
-        {
-          "t": "T10/26",
-          "v": 64.6704
-        },
-        {
-          "t": "T11/26",
-          "v": 65.3324
-        }
-      ]
-    },
-    {
-      "id": "import",
-      "group": "Xuất nhập khẩu",
-      "key": false,
-      "name": "Kim ngạch nhập khẩu",
-      "unit": "tỷ USD",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/tong-nhap-khau-293",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 44.6866
-        },
-        {
-          "t": "T1/26",
-          "v": 44.9741
-        },
-        {
-          "t": "T2/26",
-          "v": 34.1024
-        },
-        {
-          "t": "T3/26",
-          "v": 47.1126
-        },
-        {
-          "t": "T4/26",
-          "v": 49.9796
-        },
-        {
-          "t": "T5/26",
-          "v": 52.141
-        },
-        {
-          "t": "T6/26",
-          "v": 53.4317
-        },
-        {
-          "t": "T7/26",
-          "v": 56.6683
-        },
-        {
-          "t": "T8/26",
-          "v": 54.908
-        },
-        {
-          "t": "T9/26",
-          "v": 58.2066
-        },
-        {
-          "t": "T10/26",
-          "v": 57.3637
-        },
-        {
-          "t": "T11/26",
-          "v": 61.0816
-        }
-      ]
-    },
-    {
-      "id": "tradebal",
-      "group": "Xuất nhập khẩu",
-      "key": false,
-      "name": "Cán cân thương mại",
-      "unit": "tỷ USD",
-      "decimals": 2,
-      "changeType": "abs",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/can-can-thuong-mai-728",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": -0.6365
-        },
-        {
-          "t": "T1/26",
-          "v": -1.7844
-        },
-        {
-          "t": "T2/26",
-          "v": -1.0123
-        },
-        {
-          "t": "T3/26",
-          "v": -0.6768
-        },
-        {
-          "t": "T4/26",
-          "v": -3.9934
-        },
-        {
-          "t": "T5/26",
-          "v": -5.2117
-        },
-        {
-          "t": "T6/26",
-          "v": -2.6445
-        },
-        {
-          "t": "T7/26",
-          "v": -3.5728
-        },
-        {
-          "t": "T8/26",
-          "v": -0.1132
-        },
-        {
-          "t": "T9/26",
-          "v": 1.2996
-        },
-        {
-          "t": "T10/26",
-          "v": 7.3067
-        },
-        {
-          "t": "T11/26",
-          "v": 4.2508
-        }
-      ]
-    },
-    {
-      "id": "freight",
-      "group": "Vận tải",
-      "key": false,
-      "name": "Vận chuyển hàng hóa",
-      "unit": "triệu tấn",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/van-chuyen-hang-hoa-299",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 272.3015
-        },
-        {
-          "t": "T1/26",
-          "v": 279.0491
-        },
-        {
-          "t": "T2/26",
-          "v": 269.9724
-        },
-        {
-          "t": "T3/26",
-          "v": 272.5475
-        },
-        {
-          "t": "T4/26",
-          "v": 274.1669
-        },
-        {
-          "t": "T5/26",
-          "v": 275.8039
-        },
-        {
-          "t": "T6/26",
-          "v": 272.0543
-        },
-        {
-          "t": "T7/26",
-          "v": 294.282
-        },
-        {
-          "t": "T8/26",
-          "v": 324.0043
-        },
-        {
-          "t": "T9/26",
-          "v": 321.9105
-        },
-        {
-          "t": "T10/26",
-          "v": 313.7982
-        },
-        {
-          "t": "T11/26",
-          "v": 311.3147
-        }
-      ]
-    },
-    {
-      "id": "visitors",
-      "group": "Vận tải",
-      "key": false,
-      "name": "Khách quốc tế đến Việt Nam",
-      "unit": "nghìn lượt",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/khach-quoc-te-theo-loai-hinh-295",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 2021.62
-        },
-        {
-          "t": "T1/26",
-          "v": 2453.72
-        },
-        {
-          "t": "T2/26",
-          "v": 2228.37
-        },
-        {
-          "t": "T3/26",
-          "v": 2080.08
-        },
-        {
-          "t": "T4/26",
-          "v": 2031.52
-        },
-        {
-          "t": "T5/26",
-          "v": 1779.88
-        },
-        {
-          "t": "T6/26",
-          "v": 1678.28
-        },
-        {
-          "t": "T7/26",
-          "v": 1665.85
-        },
-        {
-          "t": "T8/26",
-          "v": 1994.47
-        },
-        {
-          "t": "T9/26",
-          "v": 1768.55
-        },
-        {
-          "t": "T10/26",
-          "v": 1854.68
-        },
-        {
-          "t": "T11/26",
-          "v": 2019.44
-        }
-      ]
-    },
-    {
-      "id": "re-stock",
-      "group": "Bất động sản",
-      "key": false,
-      "name": "Tồn kho bất động sản (căn, lô)",
-      "unit": "căn",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/tong-quan-thi-truong-bat-dong-san-ca-nuoc-368",
-      "history": [
-        {
-          "t": "Q4/25",
-          "v": 3967.0
-        },
-        {
-          "t": "Q1/26",
-          "v": 3835.0
-        },
-        {
-          "t": "Q2/26",
-          "v": 7401.0
-        },
-        {
-          "t": "Q3/26",
-          "v": 6277.0
-        }
-      ]
-    },
-    {
-      "id": "re-projects",
-      "group": "Bất động sản",
-      "key": false,
-      "name": "Số dự án được chấp thuận chủ trương đầu tư",
-      "unit": "dự án",
-      "decimals": 0,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/tong-quan-thi-truong-bat-dong-san-ca-nuoc-368",
-      "history": [
-        {
-          "t": "Q4/25",
-          "v": 2.0
-        },
-        {
-          "t": "Q1/26",
-          "v": 12.0
-        },
-        {
-          "t": "Q2/26",
-          "v": 123.0
-        },
-        {
-          "t": "Q3/26",
-          "v": 107.0
-        }
-      ]
-    },
-    {
-      "id": "gb10",
-      "group": "Trái phiếu",
-      "key": false,
-      "name": "Lợi suất trái phiếu Chính phủ 10 năm",
-      "unit": "%/năm",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/duong-cong-loi-suat-trai-phieu-chinh-phu-417",
-      "history": [
-        {
-          "t": "17/11",
-          "v": 4.53
-        },
-        {
-          "t": "18/11",
-          "v": 4.5
-        },
-        {
-          "t": "19/11",
-          "v": 4.53
-        },
-        {
-          "t": "20/11",
-          "v": 4.54
-        },
-        {
-          "t": "23/11",
-          "v": 4.49
-        },
-        {
-          "t": "25/11",
-          "v": 4.52
-        },
-        {
-          "t": "26/11",
-          "v": 4.49
-        },
-        {
-          "t": "27/11",
-          "v": 4.5
-        },
-        {
-          "t": "30/11",
-          "v": 4.49
-        },
-        {
-          "t": "01/12",
-          "v": 4.49
-        },
-        {
-          "t": "02/12",
-          "v": 4.5
-        },
-        {
-          "t": "03/12",
-          "v": 4.51
-        },
-        {
-          "t": "04/12",
-          "v": 4.5
-        },
-        {
-          "t": "07/12",
-          "v": 4.51
-        },
-        {
-          "t": "08/12",
-          "v": 4.51
-        },
-        {
-          "t": "09/12",
-          "v": 4.48
-        },
-        {
-          "t": "10/12",
-          "v": 4.52
-        },
-        {
-          "t": "11/12",
-          "v": 4.49
-        },
-        {
-          "t": "14/12",
-          "v": 4.5
-        },
-        {
-          "t": "15/12",
-          "v": 4.49
-        }
-      ]
-    },
-    {
-      "id": "gb-issue",
-      "group": "Trái phiếu",
-      "key": false,
-      "name": "Phát hành trái phiếu Chính phủ",
-      "unit": "nghìn tỷ",
-      "decimals": 1,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/thi-truong-trai-phieu-420",
-      "history": [
-        {
-          "t": "T12/25",
-          "v": 64.581
-        },
-        {
-          "t": "T1/26",
-          "v": 26.046
-        },
-        {
-          "t": "T2/26",
-          "v": 34.495
-        },
-        {
-          "t": "T3/26",
-          "v": 19.56
-        },
-        {
-          "t": "T4/26",
-          "v": 45.455
-        },
-        {
-          "t": "T5/26",
-          "v": 33.63
-        },
-        {
-          "t": "T6/26",
-          "v": 23.375
-        },
-        {
-          "t": "T7/26",
-          "v": 18.604
-        },
-        {
-          "t": "T8/26",
-          "v": 27.757
-        },
-        {
-          "t": "T9/26",
-          "v": 67.305
-        },
-        {
-          "t": "T10/26",
-          "v": 69.362
-        },
-        {
-          "t": "T11/26",
-          "v": 23.974
-        }
-      ]
-    },
-    {
-      "id": "unemp",
-      "group": "Lao động",
-      "key": false,
-      "name": "Tỷ lệ thất nghiệp trong độ tuổi lao động",
-      "unit": "%",
-      "decimals": 2,
-      "changeType": "pp",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/lao-dong-viec-lam-399",
-      "history": [
-        {
-          "t": "Q4/23",
-          "v": 2.26
-        },
-        {
-          "t": "Q1/24",
-          "v": 2.24
-        },
-        {
-          "t": "Q2/24",
-          "v": 2.29
-        },
-        {
-          "t": "Q3/24",
-          "v": 2.23
-        },
-        {
-          "t": "Q4/24",
-          "v": 2.22
-        },
-        {
-          "t": "Q1/25",
-          "v": 2.2
-        },
-        {
-          "t": "Q2/25",
-          "v": 2.24
-        },
-        {
-          "t": "Q3/25",
-          "v": 2.21
-        },
-        {
-          "t": "Q4/25",
-          "v": 2.22
-        },
-        {
-          "t": "Q1/26",
-          "v": 2.21
-        },
-        {
-          "t": "Q2/26",
-          "v": 2.23
-        },
-        {
-          "t": "Q3/26",
-          "v": 2.22
-        }
-      ]
-    },
-    {
-      "id": "labor",
-      "group": "Lao động",
-      "key": false,
-      "name": "Lực lượng lao động",
-      "unit": "triệu người",
-      "decimals": 2,
-      "changeType": "pct",
-      "source": "Dữ Liệu Kinh Tế",
-      "sourceUrl": "https://dulieukinhte.com/du-lieu/lao-dong-viec-lam-399",
-      "history": [
-        {
-          "t": "Q4/23",
-          "v": 52.5296
-        },
-        {
-          "t": "Q1/24",
-          "v": 52.3922
-        },
-        {
-          "t": "Q2/24",
-          "v": 52.5408
-        },
-        {
-          "t": "Q3/24",
-          "v": 52.7649
-        },
-        {
-          "t": "Q4/24",
-          "v": 53.1549
-        },
-        {
-          "t": "Q1/25",
-          "v": 52.9242
-        },
-        {
-          "t": "Q2/25",
-          "v": 53.094
-        },
-        {
-          "t": "Q3/25",
-          "v": 53.3562
-        },
-        {
-          "t": "Q4/25",
-          "v": 53.8449
-        },
-        {
-          "t": "Q1/26",
-          "v": 53.612
-        },
-        {
-          "t": "Q2/26",
-          "v": 53.7875
-        },
-        {
-          "t": "Q3/26",
-          "v": 54.0659
-        }
-      ]
-    }
-  ]
+    "sample":  false,
+    "updated":  "2026-12-16T06:30:44Z",
+    "note":  "Số liệu kinh tế vĩ mô Việt Nam.",
+    "source":  "Dữ Liệu Kinh Tế",
+    "sourceUrl":  "https://dulieukinhte.com",
+    "license":  "CC BY 4.0",
+    "groups":  [
+                   "Tăng trưởng",
+                   "Lạm phát",
+                   "Lãi suất",
+                   "PMI",
+                   "Tín dụng",
+                   "Huy động",
+                   "Tiền tệ",
+                   "FDI",
+                   "Tiêu dùng",
+                   "Đầu tư",
+                   "Sản xuất",
+                   "Xuất nhập khẩu",
+                   "Vận tải",
+                   "Bất động sản",
+                   "Trái phiếu",
+                   "Lao động"
+               ],
+    "items":  [
+                  {
+                      "id":  "gdp",
+                      "group":  "Tăng trưởng",
+                      "key":  true,
+                      "name":  "Tăng trưởng GDP (so cùng kỳ)",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/toc-do-tang-gdp-theo-quy-720",
+                      "history":  [
+                                      {
+                                          "t":  "Q4/23",
+                                          "v":  6.72
+                                      },
+                                      {
+                                          "t":  "Q1/24",
+                                          "v":  5.87
+                                      },
+                                      {
+                                          "t":  "Q2/24",
+                                          "v":  7.09
+                                      },
+                                      {
+                                          "t":  "Q3/24",
+                                          "v":  7.43
+                                      },
+                                      {
+                                          "t":  "Q4/24",
+                                          "v":  7.55
+                                      },
+                                      {
+                                          "t":  "Q1/25",
+                                          "v":  7.05
+                                      },
+                                      {
+                                          "t":  "Q2/25",
+                                          "v":  8.19
+                                      },
+                                      {
+                                          "t":  "Q3/25",
+                                          "v":  8.25
+                                      },
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  8.46
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  7.94
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  8.81
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  9.95
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cpi",
+                      "group":  "Lạm phát",
+                      "key":  true,
+                      "name":  "Lạm phát CPI (so cùng kỳ)",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/cpi-so-cung-ky-319",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  3.48
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  2.53
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  3.35
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  4.65
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  5.46
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  5.6
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  4.69
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  4.45
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  4.89
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  5.08
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  5.09
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  3.14
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cpi-food",
+                      "group":  "Lạm phát",
+                      "key":  false,
+                      "name":  "CPI hàng ăn và dịch vụ ăn uống",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/cpi-so-cung-ky-319",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  4.2
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  3.64
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  5.28
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  4.72
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  5.2
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  5.03
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  4.89
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  4.63
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  4.67
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  4.44
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  3.58
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  1.8
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "on",
+                      "group":  "Lãi suất",
+                      "key":  false,
+                      "name":  "Lãi suất liên ngân hàng qua đêm",
+                      "unit":  "%/năm",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+                      "history":  [
+                                      {
+                                          "t":  "16/11",
+                                          "v":  4.99
+                                      },
+                                      {
+                                          "t":  "17/11",
+                                          "v":  4.9
+                                      },
+                                      {
+                                          "t":  "18/11",
+                                          "v":  4.47
+                                      },
+                                      {
+                                          "t":  "19/11",
+                                          "v":  4.68
+                                      },
+                                      {
+                                          "t":  "20/11",
+                                          "v":  5.26
+                                      },
+                                      {
+                                          "t":  "23/11",
+                                          "v":  4.69
+                                      },
+                                      {
+                                          "t":  "25/11",
+                                          "v":  4.84
+                                      },
+                                      {
+                                          "t":  "26/11",
+                                          "v":  6.05
+                                      },
+                                      {
+                                          "t":  "27/11",
+                                          "v":  5.91
+                                      },
+                                      {
+                                          "t":  "30/11",
+                                          "v":  7.16
+                                      },
+                                      {
+                                          "t":  "01/12",
+                                          "v":  4.8
+                                      },
+                                      {
+                                          "t":  "02/12",
+                                          "v":  4.15
+                                      },
+                                      {
+                                          "t":  "03/12",
+                                          "v":  5.24
+                                      },
+                                      {
+                                          "t":  "04/12",
+                                          "v":  4.59
+                                      },
+                                      {
+                                          "t":  "07/12",
+                                          "v":  4.05
+                                      },
+                                      {
+                                          "t":  "08/12",
+                                          "v":  4.08
+                                      },
+                                      {
+                                          "t":  "09/12",
+                                          "v":  4.52
+                                      },
+                                      {
+                                          "t":  "10/12",
+                                          "v":  4.63
+                                      },
+                                      {
+                                          "t":  "11/12",
+                                          "v":  5.11
+                                      },
+                                      {
+                                          "t":  "14/12",
+                                          "v":  5.29
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dep12",
+                      "group":  "Lãi suất",
+                      "key":  false,
+                      "name":  "Lãi suất tiết kiệm 12 tháng (Vietcombank)",
+                      "unit":  "%/năm",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/lai-suat-huy-dong-vietcombank-376",
+                      "history":  [
+                                      {
+                                          "t":  "01/04",
+                                          "v":  4.7
+                                      },
+                                      {
+                                          "t":  "03/04",
+                                          "v":  4.6
+                                      },
+                                      {
+                                          "t":  "01/05",
+                                          "v":  4.6
+                                      },
+                                      {
+                                          "t":  "01/08",
+                                          "v":  4.8
+                                      },
+                                      {
+                                          "t":  "01/09",
+                                          "v":  4.6
+                                      },
+                                      {
+                                          "t":  "01/11",
+                                          "v":  4.7
+                                      },
+                                      {
+                                          "t":  "01/12",
+                                          "v":  4.6
+                                      },
+                                      {
+                                          "t":  "18/01",
+                                          "v":  5.2
+                                      },
+                                      {
+                                          "t":  "01/04",
+                                          "v":  5.9
+                                      },
+                                      {
+                                          "t":  "10/04",
+                                          "v":  5.9
+                                      },
+                                      {
+                                          "t":  "11/07",
+                                          "v":  5.9
+                                      },
+                                      {
+                                          "t":  "20/10",
+                                          "v":  5.4
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lend",
+                      "group":  "Lãi suất",
+                      "key":  false,
+                      "name":  "Lãi suất cho vay bình quân (Vietcombank)",
+                      "unit":  "%/năm",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/lai-suat-cho-vay-binh-quan-ngan-hang-700",
+                      "history":  [
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  5.7
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  5.8
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  6.1
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  6.4
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  6.6
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  6.9
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  7.2
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  7.5
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  7.4
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  7.4
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  7.4
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  7.3
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "pmi",
+                      "group":  "PMI",
+                      "key":  true,
+                      "name":  "PMI sản xuất",
+                      "unit":  "điểm",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/pmi-271",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  53
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  52.5
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  54.3
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  51.2
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  50.5
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  52.8
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  51.8
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  52.9
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  53.3
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  51.9
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  52.3
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  52.1
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "credit",
+                      "group":  "Tín dụng",
+                      "key":  false,
+                      "name":  "Tăng trưởng tín dụng (từ đầu năm)",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/tang-truong-tin-dung-toc-do-353",
+                      "history":  [
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  15.31
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  16.85
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  19.07
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  1.19
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  1.33
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  3.18
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  4.59
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  5.96
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  8.37
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  8.97
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  10.19
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  11.69
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "credit-bal",
+                      "group":  "Tín dụng",
+                      "key":  true,
+                      "name":  "Dư nợ tín dụng nền kinh tế",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/du-no-tin-dung-nen-kinh-te-375",
+                      "history":  [
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  18007.537
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  18247.613
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  18594.93
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  18815.8821
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  18842.357
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  19186.824
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  19447.521
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  19703.851
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  20150.411
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  20262.11
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  20489.434
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  20769.227
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dep-hh",
+                      "group":  "Huy động",
+                      "key":  false,
+                      "name":  "Tiền gửi của dân cư",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
+                      "history":  [
+                                      {
+                                          "t":  "T9/25",
+                                          "v":  7832.3996
+                                      },
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  10194.762
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  10224.973
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  10335.383
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  10381.508
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  10543.901
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  10561.351
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  10718.801
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  10826.998
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  11068.825
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  11220.486
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  11434.266
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dep-corp",
+                      "group":  "Huy động",
+                      "key":  false,
+                      "name":  "Tiền gửi của tổ chức kinh tế",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
+                      "history":  [
+                                      {
+                                          "t":  "T9/25",
+                                          "v":  8350.231
+                                      },
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  5714.809
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  5839.701
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  6180.504
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  6080.119
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  5871.211
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  6014.229
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  6074.86
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  6168.13
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  6371.536
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  6240.841
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  6337.186
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "m2",
+                      "group":  "Tiền tệ",
+                      "key":  false,
+                      "name":  "Cung tiền M2",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/cung-tien-m2-huy-dong-385",
+                      "history":  [
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  18728.084
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  18938.26
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  19444.476
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  19578.695
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  19641.068
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  19635.094
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  19818.534
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  19974.985
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  20414.616
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  20455.644
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  20774.696
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  21069.378
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "usdvnd",
+                      "group":  "Tiền tệ",
+                      "key":  true,
+                      "name":  "Tỷ giá trung tâm USD/VND",
+                      "unit":  "đồng",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/ty-gia-usdvnd-cua-nhnn-427",
+                      "history":  [
+                                      {
+                                          "t":  "19/11",
+                                          "v":  25646
+                                      },
+                                      {
+                                          "t":  "20/11",
+                                          "v":  25659
+                                      },
+                                      {
+                                          "t":  "21/11",
+                                          "v":  25659
+                                      },
+                                      {
+                                          "t":  "23/11",
+                                          "v":  25668
+                                      },
+                                      {
+                                          "t":  "24/11",
+                                          "v":  25668
+                                      },
+                                      {
+                                          "t":  "25/11",
+                                          "v":  25679
+                                      },
+                                      {
+                                          "t":  "26/11",
+                                          "v":  25676
+                                      },
+                                      {
+                                          "t":  "27/11",
+                                          "v":  25687
+                                      },
+                                      {
+                                          "t":  "28/11",
+                                          "v":  25687
+                                      },
+                                      {
+                                          "t":  "30/11",
+                                          "v":  25682
+                                      },
+                                      {
+                                          "t":  "01/12",
+                                          "v":  25685
+                                      },
+                                      {
+                                          "t":  "02/12",
+                                          "v":  25700
+                                      },
+                                      {
+                                          "t":  "03/12",
+                                          "v":  25700
+                                      },
+                                      {
+                                          "t":  "04/12",
+                                          "v":  25700
+                                      },
+                                      {
+                                          "t":  "05/12",
+                                          "v":  25700
+                                      },
+                                      {
+                                          "t":  "07/12",
+                                          "v":  25695
+                                      },
+                                      {
+                                          "t":  "08/12",
+                                          "v":  25689
+                                      },
+                                      {
+                                          "t":  "09/12",
+                                          "v":  25694
+                                      },
+                                      {
+                                          "t":  "10/12",
+                                          "v":  25692
+                                      },
+                                      {
+                                          "t":  "11/12",
+                                          "v":  25689
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "fdi",
+                      "group":  "FDI",
+                      "key":  false,
+                      "name":  "Vốn FDI đăng ký cấp mới (lũy kế)",
+                      "unit":  "tỷ USD",
+                      "decimals":  2,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/von-fdi-dang-ky-cap-moi-405",
+                      "history":  [
+                                      {
+                                          "t":  "T10/25",
+                                          "v":  14.0726
+                                      },
+                                      {
+                                          "t":  "T11/25",
+                                          "v":  15.9567
+                                      },
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  17.3213
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  1.489
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  3.5396
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  10.2348
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  12.1487
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  14.8375
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  17.3894
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  21.046
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  21.7142
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  29.2351
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "retail",
+                      "group":  "Tiêu dùng",
+                      "key":  false,
+                      "name":  "Tổng mức bán lẻ hàng hóa và dịch vụ",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/ban-le-hang-hoa-va-dich-vu-273",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  616.3531
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  622.8929
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  633.032
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  635.6656
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  643.7651
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  658.6415
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  662.8375
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  668.9973
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  679.3695
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  688.3629
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  701.5346
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  718.0112
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "retail-yoy",
+                      "group":  "Tiêu dùng",
+                      "key":  false,
+                      "name":  "Bán lẻ tăng so cùng kỳ",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/ban-le-hang-hoa-va-dich-vu-273",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  10.3743
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  8.173
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  12.7377
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  12.3857
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  12.4699
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  15.3056
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  16.213
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  16.6837
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  15.7275
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  15.2759
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  16.6809
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  18.7759
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "invest",
+                      "group":  "Đầu tư",
+                      "key":  false,
+                      "name":  "Vốn đầu tư phát triển toàn xã hội",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/von-dau-tu-phat-trien-xa-hoi-275",
+                      "history":  [
+                                      {
+                                          "t":  "Q3/23",
+                                          "v":  901.35
+                                      },
+                                      {
+                                          "t":  "Q4/23",
+                                          "v":  613.94
+                                      },
+                                      {
+                                          "t":  "Q1/24",
+                                          "v":  617.08
+                                      },
+                                      {
+                                          "t":  "Q2/24",
+                                          "v":  833.48
+                                      },
+                                      {
+                                          "t":  "Q3/24",
+                                          "v":  967.06
+                                      },
+                                      {
+                                          "t":  "Q4/24",
+                                          "v":  615.22
+                                      },
+                                      {
+                                          "t":  "Q1/25",
+                                          "v":  672.95
+                                      },
+                                      {
+                                          "t":  "Q3/25",
+                                          "v":  1102.87
+                                      },
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  1445.93
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  748.3
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  1069.54
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  1291.24
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "public-inv",
+                      "group":  "Đầu tư",
+                      "key":  false,
+                      "name":  "Vốn đầu tư công từ ngân sách",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/von-dau-tu-tu-nsnn-317",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  111.5381
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  44.6364
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  39.8409
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  48.2411
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  56.8394
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  64.9676
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  85.1775
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  97.7006
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  105.7492
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  114.3665
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  122.1828
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  129.2546
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "iip",
+                      "group":  "Sản xuất",
+                      "key":  false,
+                      "name":  "Chỉ số sản xuất công nghiệp IIP (so cùng kỳ)",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/iip-277",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  10.1
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  21.54
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  0.96
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  6.9
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  9.88
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  8.79
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  12.71
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  14.47
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  14.41
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  16.65
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  14.98
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  18.55
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "iip-mfg",
+                      "group":  "Sản xuất",
+                      "key":  false,
+                      "name":  "IIP chế biến, chế tạo (so cùng kỳ)",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/iip-277",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  10.88
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  23.58
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  2.34
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  7.46
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  9.99
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  9.04
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  12.58
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  15
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  14.59
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  17.12
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  15.73
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  19.31
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "export",
+                      "group":  "Xuất nhập khẩu",
+                      "key":  false,
+                      "name":  "Kim ngạch xuất khẩu",
+                      "unit":  "tỷ USD",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/tong-xuat-khau-292",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  44.05
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  43.1896
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  33.09
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  46.4357
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  45.9862
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  46.9294
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  50.7872
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  53.0955
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  54.7948
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  59.5061
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  64.6704
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  65.3324
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "import",
+                      "group":  "Xuất nhập khẩu",
+                      "key":  false,
+                      "name":  "Kim ngạch nhập khẩu",
+                      "unit":  "tỷ USD",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/tong-nhap-khau-293",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  44.6866
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  44.9741
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  34.1024
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  47.1126
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  49.9796
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  52.141
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  53.4317
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  56.6683
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  54.908
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  58.2066
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  57.3637
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  61.0816
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tradebal",
+                      "group":  "Xuất nhập khẩu",
+                      "key":  false,
+                      "name":  "Cán cân thương mại",
+                      "unit":  "tỷ USD",
+                      "decimals":  2,
+                      "changeType":  "abs",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/can-can-thuong-mai-728",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  -0.6365
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  -1.7844
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  -1.0123
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  -0.6768
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  -3.9934
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  -5.2117
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  -2.6445
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  -3.5728
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  -0.1132
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  1.2996
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  7.3067
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  4.2508
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "freight",
+                      "group":  "Vận tải",
+                      "key":  false,
+                      "name":  "Vận chuyển hàng hóa",
+                      "unit":  "triệu tấn",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/van-chuyen-hang-hoa-299",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  272.3015
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  279.0491
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  269.9724
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  272.5475
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  274.1669
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  275.8039
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  272.0543
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  294.282
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  324.0043
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  321.9105
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  313.7982
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  311.3147
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "visitors",
+                      "group":  "Vận tải",
+                      "key":  false,
+                      "name":  "Khách quốc tế đến Việt Nam",
+                      "unit":  "nghìn lượt",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/khach-quoc-te-theo-loai-hinh-295",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  2021.62
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  2453.72
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  2228.37
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  2080.08
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  2031.52
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  1779.88
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  1678.28
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  1665.85
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  1994.47
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  1768.55
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  1854.68
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  2019.44
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "re-stock",
+                      "group":  "Bất động sản",
+                      "key":  false,
+                      "name":  "Tồn kho bất động sản (căn, lô)",
+                      "unit":  "căn",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/tong-quan-thi-truong-bat-dong-san-ca-nuoc-368",
+                      "history":  [
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  3967
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  3835
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  7401
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  6277
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "re-projects",
+                      "group":  "Bất động sản",
+                      "key":  false,
+                      "name":  "Số dự án được chấp thuận chủ trương đầu tư",
+                      "unit":  "dự án",
+                      "decimals":  0,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/tong-quan-thi-truong-bat-dong-san-ca-nuoc-368",
+                      "history":  [
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  2
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  12
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  123
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  107
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "gb10",
+                      "group":  "Trái phiếu",
+                      "key":  false,
+                      "name":  "Lợi suất trái phiếu Chính phủ 10 năm",
+                      "unit":  "%/năm",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/duong-cong-loi-suat-trai-phieu-chinh-phu-417",
+                      "history":  [
+                                      {
+                                          "t":  "17/11",
+                                          "v":  4.53
+                                      },
+                                      {
+                                          "t":  "18/11",
+                                          "v":  4.5
+                                      },
+                                      {
+                                          "t":  "19/11",
+                                          "v":  4.53
+                                      },
+                                      {
+                                          "t":  "20/11",
+                                          "v":  4.54
+                                      },
+                                      {
+                                          "t":  "23/11",
+                                          "v":  4.49
+                                      },
+                                      {
+                                          "t":  "25/11",
+                                          "v":  4.52
+                                      },
+                                      {
+                                          "t":  "26/11",
+                                          "v":  4.49
+                                      },
+                                      {
+                                          "t":  "27/11",
+                                          "v":  4.5
+                                      },
+                                      {
+                                          "t":  "30/11",
+                                          "v":  4.49
+                                      },
+                                      {
+                                          "t":  "01/12",
+                                          "v":  4.49
+                                      },
+                                      {
+                                          "t":  "02/12",
+                                          "v":  4.5
+                                      },
+                                      {
+                                          "t":  "03/12",
+                                          "v":  4.51
+                                      },
+                                      {
+                                          "t":  "04/12",
+                                          "v":  4.5
+                                      },
+                                      {
+                                          "t":  "07/12",
+                                          "v":  4.51
+                                      },
+                                      {
+                                          "t":  "08/12",
+                                          "v":  4.51
+                                      },
+                                      {
+                                          "t":  "09/12",
+                                          "v":  4.48
+                                      },
+                                      {
+                                          "t":  "10/12",
+                                          "v":  4.52
+                                      },
+                                      {
+                                          "t":  "11/12",
+                                          "v":  4.49
+                                      },
+                                      {
+                                          "t":  "14/12",
+                                          "v":  4.5
+                                      },
+                                      {
+                                          "t":  "15/12",
+                                          "v":  4.49
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "gb-issue",
+                      "group":  "Trái phiếu",
+                      "key":  false,
+                      "name":  "Phát hành trái phiếu Chính phủ",
+                      "unit":  "nghìn tỷ",
+                      "decimals":  1,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/thi-truong-trai-phieu-420",
+                      "history":  [
+                                      {
+                                          "t":  "T12/25",
+                                          "v":  64.581
+                                      },
+                                      {
+                                          "t":  "T1/26",
+                                          "v":  26.046
+                                      },
+                                      {
+                                          "t":  "T2/26",
+                                          "v":  34.495
+                                      },
+                                      {
+                                          "t":  "T3/26",
+                                          "v":  19.56
+                                      },
+                                      {
+                                          "t":  "T4/26",
+                                          "v":  45.455
+                                      },
+                                      {
+                                          "t":  "T5/26",
+                                          "v":  33.63
+                                      },
+                                      {
+                                          "t":  "T6/26",
+                                          "v":  23.375
+                                      },
+                                      {
+                                          "t":  "T7/26",
+                                          "v":  18.604
+                                      },
+                                      {
+                                          "t":  "T8/26",
+                                          "v":  27.757
+                                      },
+                                      {
+                                          "t":  "T9/26",
+                                          "v":  67.305
+                                      },
+                                      {
+                                          "t":  "T10/26",
+                                          "v":  69.362
+                                      },
+                                      {
+                                          "t":  "T11/26",
+                                          "v":  23.974
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "unemp",
+                      "group":  "Lao động",
+                      "key":  false,
+                      "name":  "Tỷ lệ thất nghiệp trong độ tuổi lao động",
+                      "unit":  "%",
+                      "decimals":  2,
+                      "changeType":  "pp",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/lao-dong-viec-lam-399",
+                      "history":  [
+                                      {
+                                          "t":  "Q4/23",
+                                          "v":  2.26
+                                      },
+                                      {
+                                          "t":  "Q1/24",
+                                          "v":  2.24
+                                      },
+                                      {
+                                          "t":  "Q2/24",
+                                          "v":  2.29
+                                      },
+                                      {
+                                          "t":  "Q3/24",
+                                          "v":  2.23
+                                      },
+                                      {
+                                          "t":  "Q4/24",
+                                          "v":  2.22
+                                      },
+                                      {
+                                          "t":  "Q1/25",
+                                          "v":  2.2
+                                      },
+                                      {
+                                          "t":  "Q2/25",
+                                          "v":  2.24
+                                      },
+                                      {
+                                          "t":  "Q3/25",
+                                          "v":  2.21
+                                      },
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  2.22
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  2.21
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  2.23
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  2.22
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "labor",
+                      "group":  "Lao động",
+                      "key":  false,
+                      "name":  "Lực lượng lao động",
+                      "unit":  "triệu người",
+                      "decimals":  2,
+                      "changeType":  "pct",
+                      "source":  "Dữ Liệu Kinh Tế",
+                      "sourceUrl":  "https://dulieukinhte.com/du-lieu/lao-dong-viec-lam-399",
+                      "history":  [
+                                      {
+                                          "t":  "Q4/23",
+                                          "v":  52.5296
+                                      },
+                                      {
+                                          "t":  "Q1/24",
+                                          "v":  52.3922
+                                      },
+                                      {
+                                          "t":  "Q2/24",
+                                          "v":  52.5408
+                                      },
+                                      {
+                                          "t":  "Q3/24",
+                                          "v":  52.7649
+                                      },
+                                      {
+                                          "t":  "Q4/24",
+                                          "v":  53.1549
+                                      },
+                                      {
+                                          "t":  "Q1/25",
+                                          "v":  52.9242
+                                      },
+                                      {
+                                          "t":  "Q2/25",
+                                          "v":  53.094
+                                      },
+                                      {
+                                          "t":  "Q3/25",
+                                          "v":  53.3562
+                                      },
+                                      {
+                                          "t":  "Q4/25",
+                                          "v":  53.8449
+                                      },
+                                      {
+                                          "t":  "Q1/26",
+                                          "v":  53.612
+                                      },
+                                      {
+                                          "t":  "Q2/26",
+                                          "v":  53.7875
+                                      },
+                                      {
+                                          "t":  "Q3/26",
+                                          "v":  54.0659
+                                      }
+                                  ]
+                  }
+              ]
 }

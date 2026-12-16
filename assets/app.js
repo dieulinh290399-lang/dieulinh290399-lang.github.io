@@ -104,7 +104,7 @@
     'diem-tin': renderBulletins,
     'anh-tin': renderDigest,
     'vi-mo': (args) => renderIndicators('vi-mo', args),
-    'hang-hoa': () => renderIndicators('hang-hoa'),
+    'hang-hoa': () => renderCommodities(),
     'bai-viet': renderPosts
   };
 
@@ -143,7 +143,8 @@
     const b = bul.items[0];
     const keyStats = []
       .concat(macro.items.filter((i) => i.key).slice(0, 3))
-      .concat(com.groups.flatMap((g) => g.items).filter((i) => i.key).slice(0, 3));
+      .concat(['vang-sjc-ban', 'brent', 'heo-hoi'].map((id) => (com.items || []).find((i) => i.id === id)).filter(Boolean)
+        .map((i) => ({ id: i.id, name: i.name, unit: i.unit, decimals: i.decimals, changeType: 'pct', history: i.history.slice(-24).map((p) => ({ t: ddmm(p.d), v: p.v })) })));
 
     app.innerHTML = `
       <section class="hero">
@@ -884,6 +885,123 @@
       ${h.map((p, k) => `<circle cx="${x(k)}" cy="${y(p.v)}" r="${k === h.length - 1 ? 4.5 : 3}" fill="${k === h.length - 1 ? 'var(--brand)' : '#fff'}" stroke="var(--brand)" stroke-width="1.6"><title>${esc(p.t)}: ${fmtNum(p.v, i.decimals)} ${esc(i.unit)}</title></circle>`).join('')}
       ${h.map((p, k) => (k % step === 0 || k === h.length - 1) ? `<text x="${x(k)}" y="${H - 8}" text-anchor="middle">${esc(p.t)}</text>` : '').join('')}
     </svg>`;
+  }
+
+  // ---------- hàng hóa: bảng trong nước / thế giới, bấm tên để xem biểu đồ ----------
+  const DAY = 864e5;
+  const ymdMs = (d) => Date.parse(d + 'T00:00:00Z');
+  // % thay đổi so với điểm gần nhất ở (hoặc trước) mốc; bỏ nếu điểm gốc cách mốc quá xa
+  function comChanges(h) {
+    const n = h.length, last = h[n - 1], t = ymdMs(last.d);
+    const gap = n > 1 ? (t - ymdMs(h[0].d)) / (n - 1) / DAY : 1;   // khoảng cách trung bình giữa 2 kỳ (ngày)
+    const tol = Math.max(4, gap * 1.6);
+    const base = (target) => {
+      let b = null;
+      for (let i = n - 2; i >= 0; i--) { if (ymdMs(h[i].d) <= target) { b = h[i]; break; } }
+      return b && (target - ymdMs(b.d)) / DAY <= tol ? b : null;
+    };
+    const pct = (b) => (b && b.v ? (last.v / b.v - 1) * 100 : null);
+    const y = Number(last.d.slice(0, 4));
+    let ytd = base(Date.UTC(y - 1, 11, 31));
+    if (!ytd) { const first = h.find((p) => p.d.slice(0, 4) === String(y)); if (first && first !== last && (ymdMs(first.d) - Date.UTC(y, 0, 1)) / DAY <= Math.max(7, gap)) ytd = first; }
+    return {
+      last, day: n > 1 ? pct(h[n - 2]) : null, dayLabel: gap > 2 ? 'kỳ trước' : 'phiên trước',
+      week: gap <= 8 ? pct(base(t - 7 * DAY)) : null, month: pct(base(t - 30 * DAY)),
+      ytd: pct(ytd), yoy: pct(base(t - 365 * DAY)), gap
+    };
+  }
+  function heatCell(v) {
+    if (v == null || !isFinite(v)) return '<td class="num hc-na">–</td>';
+    const a = Math.min(1, Math.abs(v) / 20) * 0.55 + (Math.abs(v) >= 0.005 ? 0.06 : 0);
+    const bg = v > 0 ? `rgba(18,137,63,${a.toFixed(2)})` : v < 0 ? `rgba(209,44,44,${a.toFixed(2)})` : 'transparent';
+    return `<td class="num" style="background:${bg}">${signed(v, 2)}%</td>`;
+  }
+  function kwRegex(list) {
+    const w = (list || []).map((k) => norm(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).filter(Boolean);
+    return w.length ? new RegExp('(^|[^a-z0-9])(' + w.join('|') + ')([^a-z0-9]|$)') : null;
+  }
+
+  async function renderCommodities() {
+    setTitle('Hàng hóa');
+    const [data, news] = await Promise.all([load('hang-hoa', true), loadNews()]);
+    const items = data.items || [];
+    items.forEach((it) => { it._c = comChanges(it.history); it._rx = kwRegex(it.kw); });
+    const since = Date.now() - 7 * DAY;
+    // Tin trong 7 ngày có tên hàng hóa trong tiêu đề
+    const related = news.items.filter((n) => n._t > since).map((n) => {
+      const t = norm(n.title);
+      return { n, ids: items.filter((it) => it._rx && it._rx.test(t)).map((it) => it.id) };
+    }).filter((x) => x.ids.length);
+    let selected = items.find((i) => i.id === 'brent') || items[0];
+    let newsFilter = '';
+
+    const table = (scope, title) => {
+      const list = items.filter((i) => i.scope === scope);
+      if (!list.length) return '';
+      return `<section class="card com-card">
+        <h2>${title}</h2>
+        <div class="table-wrap"><table class="com-table">
+          <thead><tr><th>Hàng hóa</th><th>Đơn vị</th><th class="num">Giá</th><th class="num">% Ngày</th><th class="num">% Tuần</th><th class="num">% Tháng</th><th class="num">% Từ đầu năm</th><th class="num">% Cùng kỳ</th></tr></thead>
+          <tbody>${list.map((i) => `<tr data-id="${esc(i.id)}" tabindex="0" title="Bấm để xem biểu đồ giá">
+            <td class="com-name"><span>${esc(i.name)}</span><small>${ddmm(i._c.last.d)}${i._c.gap > 2 ? ' · ' + (i._c.gap > 8 ? '10 ngày/kỳ' : 'tuần/kỳ') : ''}</small></td>
+            <td class="muted">${esc(i.unit)}</td>
+            <td class="num"><b>${fmtNum(i._c.last.v, i.decimals)}</b></td>
+            ${heatCell(i._c.day)}${heatCell(i._c.week)}${heatCell(i._c.month)}${heatCell(i._c.ytd)}${heatCell(i._c.yoy)}
+          </tr>`).join('')}</tbody>
+        </table></div>
+      </section>`;
+    };
+
+    app.innerHTML = `
+      <div class="page-head">
+        <div><h1>Giá hàng hóa</h1><p>Hàng hóa trong nước và thế giới. Bấm vào tên hàng hóa để xem biểu đồ giá.</p></div>
+        <div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>
+      </div>
+      <div class="card chart-card" id="comChart"></div>
+      ${table('trong-nuoc', 'Trong nước')}
+      ${table('the-gioi', 'Thế giới')}
+      <p class="muted" style="font-size:12.5px;margin:6px 2px 18px">
+        Nguồn: <a href="https://dulieukinhte.com" target="_blank" rel="noopener">Dữ Liệu Kinh Tế</a> (giấy phép CC BY 4.0) và
+        <a href="https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry World Container Index</a>.
+        Trang lưu giá mỗi ngày từ khi bắt đầu theo dõi, nên % từ đầu năm và % cùng kỳ hiện “–” cho tới khi đủ lịch sử.
+        Mặt hàng ghi “10 ngày/kỳ” là giá thị trường Trung Quốc công bố 3 lần/tháng.
+      </p>
+      <h2 class="section">Tin liên quan trong 7 ngày</h2>
+      <div class="chips" id="comChips"></div>
+      <div class="news-list" id="comNews"></div>
+    `;
+
+    const drawChart = () => {
+      const i = selected, c = i._c;
+      document.getElementById('comChart').innerHTML = `
+        <h3>${esc(i.name)} <span class="${cls(c.day)}" style="font-size:15px">${fmtNum(c.last.v, i.decimals)} ${esc(i.unit)}${c.day != null ? ' · ' + signed(c.day, 2) + '% so với ' + c.dayLabel : ''}</span></h3>
+        <div class="sub">${i.history.length} kỳ, từ ${fmtDateShort(i.history[0].d)} đến ${fmtDateShort(c.last.d)} · Nguồn: <a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener">${esc(i.source)}</a></div>
+        ${i.history.length > 1 ? `<div class="chart">${chartSVG({ name: i.name, unit: i.unit, decimals: i.decimals, history: i.history.map((p) => ({ t: ddmm(p.d), v: p.v })) })}</div>` : '<div class="muted" style="margin-top:10px">Mới có 1 kỳ số liệu, biểu đồ sẽ hiện khi trang lưu thêm các kỳ sau.</div>'}`;
+      app.querySelectorAll('.com-table tr[data-id]').forEach((r) => r.classList.toggle('active', r.dataset.id === i.id));
+    };
+    const drawNews = () => {
+      const ids = new Set(related.flatMap((x) => x.ids));
+      const seenKw = new Set();
+      const chips = items.filter((i) => ids.has(i.id)).filter((i) => { const k = (i.kw || []).join('|'); if (seenKw.has(k)) return false; seenKw.add(k); return true; });
+      document.getElementById('comChips').innerHTML = [`<button class="chip ${newsFilter ? '' : 'active'}" data-f="">Tất cả (${related.length})</button>`]
+        .concat(chips.map((i) => `<button class="chip ${newsFilter === i.id ? 'active' : ''}" data-f="${esc(i.id)}">${esc(i.name.replace(/ – (mua vào|bán ra)$/, ''))} (${related.filter((x) => x.ids.includes(i.id)).length})</button>`)).join('');
+      const list = related.filter((x) => !newsFilter || x.ids.includes(newsFilter)).slice(0, 40);
+      document.getElementById('comNews').innerHTML = list.length ? list.map((x) => newsItemHTML(x.n)).join('') : '<div class="empty">Chưa có tin liên quan trong 7 ngày qua.</div>';
+      app.querySelectorAll('#comChips .chip').forEach((b) => b.addEventListener('click', () => { newsFilter = b.dataset.f; drawNews(); }));
+    };
+    const pick = (id) => {
+      selected = items.find((i) => i.id === id) || selected;
+      drawChart();
+      const rep = items.find((i) => (i.kw || []).join('|') === (selected.kw || []).join('|')) || selected;
+      if (related.some((x) => x.ids.includes(rep.id))) { newsFilter = rep.id; drawNews(); }
+      document.getElementById('comChart').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    app.querySelectorAll('.com-table tr[data-id]').forEach((r) => {
+      r.addEventListener('click', () => pick(r.dataset.id));
+      r.addEventListener('keydown', (e) => { if (e.key === 'Enter') pick(r.dataset.id); });
+    });
+    drawChart();
+    drawNews();
   }
 
   async function renderIndicators(kind, args) {

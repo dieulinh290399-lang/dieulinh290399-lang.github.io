@@ -358,3 +358,24 @@ h2.section a { font-size: 14px; font-weight: 500; color: var(--brand); text-deco
   .btn-ghost { margin-left: 0; margin-top: 8px; }
   .article, .bulletin { padding: 20px; }
 }
+
+/* Hàng hóa */
+.com-card { padding: 18px 20px; margin-bottom: 18px; }
+.com-card h2 { margin: 0 0 10px; font-size: 18px; color: var(--brand-dark); }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.com-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 760px; }
+.com-table th { text-align: left; font-size: 12.5px; font-weight: 700; color: #fff; background: var(--brand); padding: 8px 10px; white-space: nowrap; }
+.com-table th:first-child { border-top-left-radius: 8px; }
+.com-table th:last-child { border-top-right-radius: 8px; }
+.com-table td { padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.com-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.com-table td.num:not(:nth-child(3)) { font-weight: 600; color: #1f2d24; }
+.com-table .hc-na { color: #a4b0a8; font-weight: 400 !important; }
+.com-table tbody tr { cursor: pointer; }
+.com-table tbody tr:hover td:first-child, .com-table tbody tr.active td:first-child { color: var(--brand); }
+.com-table tbody tr.active { outline: 2px solid var(--gold); outline-offset: -2px; }
+.com-name span { font-weight: 600; display: block; }
+.com-name small { color: var(--muted); font-size: 11.5px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+.chip { font: inherit; font-size: 13px; border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+.chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
