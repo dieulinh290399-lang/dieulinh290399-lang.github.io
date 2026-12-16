@@ -1094,6 +1094,13 @@
     ['vang-sjc-ban', 'Vàng SJC', 'vang'], ['vang-tg', 'Vàng thế giới', 'gold_future'], ['xang-ron95', 'Xăng RON 95', 'xang_dau'],
     ['brent', 'Dầu Brent', 'LCOc1'], ['wti', 'Dầu WTI', 'dau_wti'], ['gas', 'Khí thiên nhiên', 'natural_gas']
   ];
+  // Mã biểu đồ drphe -> mã giá trang tự lưu (data/hang-hoa.json), để hiện ngày + giá ở khung tiêu đề
+  const COM_DATA = {
+    vang: 'vang-sjc-ban', gold_future: 'vang-tg', xang_dau: 'xang-ron95', heo_hoi: 'heo-hoi', ca_tra: 'ca-tra',
+    LCOc1: 'brent', dau_wti: 'wti', natural_gas: 'gas', than_newcastle: 'than', than_coc: 'than-coc', quang_sat: 'quang-sat',
+    hrc_trung_quoc: 'thep-hrc', phan_urea_trung_quoc: 'ure-tq', ure_trung_dong: 'ure-td', xut_naoh_trung_quoc: 'xut',
+    cao_su: 'cao-su', duong: 'duong', baltic_dry: 'bdi'
+  };
   function sparkSVG(h, up) {
     const W = 120, H = 36, v = h.map((p) => p.v);
     const lo = Math.min(...v), hi = Math.max(...v), r = hi - lo || 1;
@@ -1137,7 +1144,7 @@
         </nav>
         <section class="card com-view">
           <div class="com-view-head">
-            <div><span class="com-group" id="comGroup"></span><h2 id="comTitle"></h2></div>
+            <div><span class="com-group" id="comGroup"></span><h2 id="comTitle"></h2><div class="com-price" id="comPrice"></div></div>
             <div class="src-note" id="comSrc"></div>
           </div>
           <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
@@ -1152,6 +1159,17 @@
       cur = all.find((x) => x.code === code) || cur;
       document.getElementById('comTitle').textContent = cur.name;
       document.getElementById('comGroup').textContent = cur.group;
+      // Ngày + giá gần nhất: từ số trang tự lưu (nếu mặt hàng có), vì phần chữ trong biểu đồ nhúng đã được che
+      const it = byId[COM_DATA[cur.code]];
+      const priceBox = document.getElementById('comPrice');
+      if (it && it.history.length) {
+        const h = it.history, last = h[h.length - 1], prev = h[h.length - 2];
+        const ch = prev && prev.v ? (last.v / prev.v - 1) * 100 : null;
+        const c = ch == null || Math.abs(ch) < 0.005 ? 'flat' : ch > 0 ? 'up' : 'down';
+        priceBox.innerHTML = `<span class="v">${fmtNum(last.v, it.decimals)}</span><span class="u">${esc(it.unit)}</span>
+          ${ch == null ? '' : `<span class="c ${c}">${c === 'up' ? '▲' : c === 'down' ? '▼' : '■'} ${signed(ch, 2).replace('+', '')}%</span>`}
+          <span class="d">Cập nhật ${fmtDateShort(last.d)}</span>`;
+      } else priceBox.innerHTML = '';
       document.getElementById('comFrame').src = DRPHE_URL + encodeURIComponent(cur.code);
       document.getElementById('comSrc').textContent = 'Nguồn: ' + (cur.src === 'inv' ? 'Investing.com' : 'WiChart');
       app.querySelectorAll('.com-nav-item').forEach((b) => b.classList.toggle('active', b.dataset.code === cur.code));
