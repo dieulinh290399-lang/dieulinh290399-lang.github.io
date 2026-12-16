@@ -105,11 +105,13 @@
     'anh-tin': renderDigest,
     'vi-mo': (args) => renderIndicators('vi-mo', args),
     'hang-hoa': (args) => renderCommodities(args),
+    'danh-muc': renderPortfolio,
     'bai-viet': renderPosts
   };
 
   async function router() {
     clearInterval(refreshTimer);
+    app.classList.remove("wrap-wide");
     const parts = location.hash.replace(/^#\/?/, '').split('/');
     const key = parts[0] || '';
     const navKey = key === 'anh-tin' ? 'diem-tin' : key;
@@ -1057,6 +1059,262 @@
     hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && x0 == null) hide(); });
   }
 
+
+  // ---------- Danh mục đầu tư: lưu trên trình duyệt (localStorage), giá từ data/gia-cp.json ----------
+  const PF_KEY = 'dl-portfolio-v1';
+  const PF_COLORS = ['#1f9d55', '#2c4a8a', '#f5b800', '#d0472f', '#7c4dff', '#00a3bf', '#e67e22', '#8e44ad', '#16a085', '#c0392b'];
+  const pfLoad = () => { const d = lsGet(PF_KEY) || {}; return { positions: d.positions || [], watch: d.watch || [], history: d.history || [] }; };
+  const pfSave = (d) => lsSet(PF_KEY, d);
+  const fmtP = (v) => (v == null || !isFinite(v) ? '–' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 2 }));
+  const fmtV = (v) => (v == null || !isFinite(v) ? '–' : Math.round(v).toLocaleString('vi-VN'));
+  const pfId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+  function donutSVG(parts, count) {
+    const R = 44, C = 2 * Math.PI * R;
+    let off = 0;
+    const arcs = parts.length ? parts.map((p) => {
+      const len = p.w * C; const s = `<circle r="${R}" cx="60" cy="60" fill="none" stroke="${p.color}" stroke-width="14" stroke-dasharray="${len.toFixed(2)} ${(C - len).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"/>`;
+      off += len; return s; }).join('') : `<circle r="${R}" cx="60" cy="60" fill="none" stroke="#e8ecf2" stroke-width="14"/>`;
+    return `<svg viewBox="0 0 120 120" class="pf-donut" aria-hidden="true">${arcs}<text x="60" y="58" text-anchor="middle" class="n">${count}</text><text x="60" y="76" text-anchor="middle" class="l">mã</text></svg>`;
+  }
+
+  async function renderPortfolio() {
+    setTitle('Danh mục');
+    app.classList.add('wrap-wide');
+    let px = { p: {}, n: {} };
+    try { px = await load('gia-cp', true); } catch (e) { /* chưa có bảng giá */ }
+    const P = px.p || {}, NM = px.n || {};
+    const syms = Object.keys(NM).length ? Object.keys(NM) : Object.keys(P);
+    let db = pfLoad();
+    let sort = { k: 'value', dir: -1 };
+    const price = (s) => (P[s] ? P[s][0] : null);
+    const pct = (s) => (P[s] ? P[s][1] : null);
+    const priceTime = (s) => {
+      if (!P[s]) return '';
+      const d = P[s][2];
+      return d === dayKey(new Date().toISOString()) && px.intraday ? fmtTime(px.updated) + ' hôm nay' : fmtDateShort(d);
+    };
+
+    app.innerHTML = `
+      <section class="card pf-top">
+        <div class="pf-top-head"><h1>Danh mục đầu tư</h1>
+          <div class="pf-top-actions"><button class="btn btn-outline pf-sm" id="pfHist">Lịch sử danh mục</button></div></div>
+        <div class="pf-sum" id="pfSum"></div>
+      </section>
+      <div class="pf-grid">
+        <section class="card pf-main">
+          <div class="pf-bar">
+            <div><h2>Danh mục đã mua <span class="muted" id="pfCount"></span></h2>
+              <p class="muted pf-hint">Đơn vị tiền: kVND (nghìn đồng). Nhập mã rồi bấm Thêm vị thế. Bấm vào ô Chốt lời, Cắt lỗ, Ghi chú để sửa, Enter để lưu.</p></div>
+            <div class="pf-add">${pfSearchHTML('pfQ', 'Tìm mã để thêm')}<button class="btn btn-primary" id="pfAddBtn">Thêm vị thế</button></div>
+          </div>
+          <div class="table-wrap"><table class="pf-table" id="pfTable"></table></div>
+        </section>
+        <aside class="card pf-watch">
+          <h2>Watchlist <span class="muted" id="pfWCount"></span></h2>
+          <p class="muted pf-hint">Báo khi giá đạt mục tiêu (hiện ngay trên trang).</p>
+          <div class="pf-add">${pfSearchHTML('pfWQ', 'Tìm mã để theo dõi')}<button class="btn btn-outline pf-sm" id="pfWAdd">+</button></div>
+          <div class="table-wrap"><table class="pf-table pf-wtable" id="pfWTable"></table></div>
+        </aside>
+      </div>
+      <p class="src-note">Danh mục được lưu trên trình duyệt của máy này (không gửi đi đâu). Giá: SSI FastConnect, cập nhật khoảng 30 phút một lần trong phiên${px.updated ? ' · lần gần nhất ' + fmtTime(px.updated) + ' ' + fmtDateShort(dayKey(px.updated)) : ''}.
+        <button class="linkish" id="pfExport">Tải bản sao danh mục</button> · <label class="linkish">Khôi phục từ bản sao<input type="file" id="pfImport" accept=".json" hidden></label></p>
+      <div class="pf-modal" id="pfModal" hidden></div>
+    `;
+
+    // ---- ô tìm mã có gợi ý ----
+    function setupSearch(id, onPick) {
+      const inp = document.getElementById(id), list = document.getElementById(id + 'L');
+      let idx = 0, items = [];
+      const draw = () => {
+        const q = inp.value.trim().toUpperCase(), qn = norm(inp.value.trim());
+        if (!q) { list.hidden = true; return; }
+        items = syms.filter((s) => s.startsWith(q)).concat(syms.filter((s) => !s.startsWith(q) && NM[s] && norm(NM[s]).includes(qn))).slice(0, 8);
+        idx = 0;
+        list.innerHTML = items.length ? items.map((s, k) => `<div class="pf-opt ${k === 0 ? 'on' : ''}" data-s="${esc(s)}"><b>${esc(s)}</b><span>${esc(NM[s] || '')}</span><em>${fmtP(price(s))}</em></div>`).join('') : '<div class="pf-opt none">Không tìm thấy mã</div>';
+        list.hidden = false;
+        list.querySelectorAll('.pf-opt[data-s]').forEach((o) => o.addEventListener('mousedown', (e) => { e.preventDefault(); inp.value = o.dataset.s; list.hidden = true; onPick(o.dataset.s); }));
+      };
+      inp.addEventListener('input', draw);
+      inp.addEventListener('keydown', (e) => {
+        const opts = list.querySelectorAll('.pf-opt[data-s]');
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!opts.length) return; idx = (idx + (e.key === 'ArrowDown' ? 1 : -1) + opts.length) % opts.length; opts.forEach((o, k) => o.classList.toggle('on', k === idx)); }
+        else if (e.key === 'Enter') { e.preventDefault(); const s = items[idx] || inp.value.trim().toUpperCase(); if (s) { inp.value = s; list.hidden = true; onPick(s); } }
+        else if (e.key === 'Escape') list.hidden = true;
+      });
+      inp.addEventListener('blur', () => setTimeout(() => { list.hidden = true; }, 150));
+    }
+
+    // ---- hộp Thêm vị thế ----
+    const modal = document.getElementById('pfModal');
+    function openAdd(sym, edit) {
+      sym = (sym || '').toUpperCase();
+      const pos = edit ? db.positions.find((p) => p.id === edit) : null;
+      modal.innerHTML = `<div class="pf-dialog card" role="dialog" aria-modal="true" aria-label="Thêm vị thế">
+        <div class="pf-dhead"><h3>${pos ? 'Sửa vị thế' : 'Thêm vị thế'}</h3><button class="pf-x" data-close aria-label="Đóng">×</button></div>
+        <label>Mã<input id="fSym" value="${esc(pos ? pos.sym : sym)}" autocomplete="off" ${pos ? 'readonly' : ''}></label>
+        <div class="muted pf-cur" id="fCur"></div>
+        <label>Số lượng<input id="fQty" type="number" min="0" step="100" inputmode="numeric" value="${pos ? pos.qty : ''}" placeholder="VD: 1000"></label>
+        <label>Giá vốn<span class="pf-unit"><input id="fCost" type="number" min="0" step="0.05" inputmode="decimal" value="${pos ? pos.cost : ''}" placeholder="VD: 20,5"><i>kVND</i></span><small class="muted">Đơn vị kVND, ví dụ 20.500 đồng nhập 20,5</small></label>
+        <label>Ghi chú<input id="fNote" value="${esc(pos ? pos.note || '' : '')}" placeholder="Không bắt buộc"></label>
+        <div class="pf-dfoot"><button class="btn btn-outline" data-close>Huỷ</button><button class="btn btn-primary" id="fSave">Lưu</button></div>
+      </div>`;
+      modal.hidden = false;
+      const fSym = document.getElementById('fSym'), fCur = document.getElementById('fCur'), fCost = document.getElementById('fCost');
+      const showCur = () => {
+        const s = fSym.value.trim().toUpperCase();
+        fCur.innerHTML = P[s] ? `${esc(NM[s] || s)} · giá hiện tại <b>${fmtP(price(s))}</b> (${signed(pct(s), 2)}%) · ${priceTime(s)}` : (s ? 'Chưa có giá của mã này' : '');
+      };
+      showCur(); fSym.addEventListener('input', showCur);
+      if (!pos && P[sym] && !fCost.value) fCost.value = price(sym);
+      (pos ? document.getElementById('fQty') : (sym ? document.getElementById('fQty') : fSym)).focus();
+      modal.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => { modal.hidden = true; }));
+      modal.onkeydown = (e) => { if (e.key === 'Escape') modal.hidden = true; if (e.key === 'Enter') document.getElementById('fSave').click(); };
+      document.getElementById('fSave').addEventListener('click', () => {
+        const s = fSym.value.trim().toUpperCase();
+        const qty = Number(document.getElementById('fQty').value), cost = Number(fCost.value);
+        const note = document.getElementById('fNote').value.trim();
+        if (!s) { toast('Nhập mã cổ phiếu'); return; }
+        if (!(qty > 0)) {   // không nhập số lượng: đưa vào Watchlist
+          if (!db.watch.some((w) => w.sym === s)) db.watch.push({ sym: s, target: null });
+          pfSave(db); modal.hidden = true; toast('Đã thêm ' + s + ' vào Watchlist'); drawAll(); return;
+        }
+        if (!(cost > 0)) { toast('Nhập giá vốn (kVND)'); return; }
+        if (pos) { Object.assign(pos, { qty, cost, note }); db.history.unshift({ t: Date.now(), type: 'edit', sym: s, qty, price: cost }); }
+        else {
+          const same = db.positions.find((p) => p.sym === s);
+          if (same) {   // mua thêm: tính lại giá vốn bình quân
+            const tq = same.qty + qty; same.cost = Math.round((same.qty * same.cost + qty * cost) / tq * 1000) / 1000; same.qty = tq; if (note) same.note = note;
+          } else db.positions.push({ id: pfId(), sym: s, qty, cost, tp: null, sl: null, note, added: Date.now() });
+          db.history.unshift({ t: Date.now(), type: 'buy', sym: s, qty, price: cost });
+        }
+        pfSave(db); modal.hidden = true; toast('Đã lưu ' + s); drawAll();
+      });
+    }
+    modal.addEventListener('mousedown', (e) => { if (e.target === modal) modal.hidden = true; });
+
+    // ---- vẽ ----
+    function drawAll() {
+      const rows = db.positions.map((p) => {
+        const pr = price(p.sym), inv = p.qty * p.cost, val = pr != null ? p.qty * pr : null;
+        return { ...p, pr, inv, val, pnl: val != null ? val - inv : null, pnlPct: val != null && inv ? (val / inv - 1) * 100 : null };
+      });
+      const totInv = rows.reduce((t, r) => t + r.inv, 0);
+      const totVal = rows.reduce((t, r) => t + (r.val != null ? r.val : r.inv), 0);
+      const pnl = totVal - totInv, pnlPct = totInv ? pnl / totInv * 100 : 0;
+      const parts = rows.filter((r) => r.val != null && r.val > 0).sort((a, b) => b.val - a.val).map((r, k) => ({ sym: r.sym, w: r.val / totVal, color: PF_COLORS[k % PF_COLORS.length] }));
+      document.getElementById('pfSum').innerHTML = `
+        <div class="pf-nums">
+          <div><div class="k">Tổng vốn</div><div class="v">${fmtV(totInv)} <small>kVND</small></div></div>
+          <div><div class="k">Giá trị hiện tại</div><div class="v">${fmtV(totVal)} <small>kVND</small></div></div>
+          <div><div class="k">Lãi / lỗ tạm tính</div><div class="v ${cls(pnl)}">${pnl > 0 ? '+' : ''}${fmtV(pnl)} <small>kVND</small></div><div class="p ${cls(pnl)}">${signed(pnlPct, 2)}%</div></div>
+          <p class="muted pf-note">Tỷ trọng theo giá trị hiện tại của các vị thế đã có giá.</p>
+        </div>
+        <div class="pf-alloc">${donutSVG(parts, rows.length)}
+          <div><div class="k">Phân bổ danh mục</div>
+            ${parts.length ? parts.map((p) => `<div class="pf-leg"><i style="background:${p.color}"></i><b>${esc(p.sym)}</b><span>${(p.w * 100).toFixed(1).replace('.', ',')}%</span></div>`).join('') : '<div class="muted" style="font-size:13px">Chưa có vị thế.</div>'}</div></div>`;
+      document.getElementById('pfCount').textContent = rows.length + ' mã';
+      const key = { sym: (r) => r.sym, qty: (r) => r.qty, cost: (r) => r.cost, pr: (r) => r.pr, value: (r) => r.val, pnl: (r) => r.pnl }[sort.k];
+      rows.sort((a, b) => { const x = key(a), y = key(b); return (x == null ? -Infinity : typeof x === 'string' ? 0 : x) - (y == null ? -Infinity : typeof y === 'string' ? 0 : y) || String(x).localeCompare(String(y)); });
+      if (sort.k === 'sym') rows.sort((a, b) => a.sym.localeCompare(b.sym));
+      if (sort.dir < 0) rows.reverse();
+      const th = (k, t, c) => `<th class="${c || ''} ${k ? 'sortable' : ''}" ${k ? `data-k="${k}"` : ''}>${t}${k ? (sort.k === k ? (sort.dir < 0 ? ' ↓' : ' ↑') : ' ↕') : ''}</th>`;
+      document.getElementById('pfTable').innerHTML = `<thead><tr>${th('sym', 'Mã')}${th('qty', 'SL', 'num')}${th('cost', 'Giá vốn', 'num')}${th('pr', 'Giá hiện tại', 'num')}${th('', 'Vốn đầu tư', 'num')}${th('value', 'Thành tiền', 'num')}${th('pnl', 'Lãi / lỗ', 'num')}${th('', 'Chốt lời', 'num')}${th('', 'Cắt lỗ', 'num')}${th('', 'Ghi chú')}${th('', '')}</tr></thead>
+        <tbody>${rows.length ? rows.map((r) => {
+          const hitTp = r.tp && r.pr != null && r.pr >= r.tp, hitSl = r.sl && r.pr != null && r.pr <= r.sl;
+          return `<tr data-id="${r.id}" class="${hitTp ? 'hit-tp' : hitSl ? 'hit-sl' : ''}">
+            <td><b class="pf-sym">${esc(r.sym)}</b>${hitTp ? '<span class="pf-tag up">Đạt chốt lời</span>' : hitSl ? '<span class="pf-tag down">Chạm cắt lỗ</span>' : ''}</td>
+            <td class="num">${fmtV(r.qty)}</td><td class="num">${fmtP(r.cost)}</td>
+            <td class="num"><b>${fmtP(r.pr)}</b><small class="${cls(pct(r.sym))}">${pct(r.sym) != null ? signed(pct(r.sym), 2) + '% · ' : ''}${priceTime(r.sym)}</small></td>
+            <td class="num">${fmtV(r.inv)}</td><td class="num">${fmtV(r.val)}</td>
+            <td class="num ${cls(r.pnl)}"><b>${r.pnl != null ? (r.pnl > 0 ? '+' : '') + fmtV(r.pnl) : '–'}</b><small>${r.pnlPct != null ? signed(r.pnlPct, 2) + '%' : ''}</small></td>
+            <td class="num"><input class="pf-in" data-f="tp" type="number" step="0.05" value="${r.tp ?? ''}" placeholder="–"></td>
+            <td class="num"><input class="pf-in" data-f="sl" type="number" step="0.05" value="${r.sl ?? ''}" placeholder="–"></td>
+            <td><input class="pf-in pf-note-in" data-f="note" value="${esc(r.note || '')}" placeholder="+ Ghi chú"></td>
+            <td class="pf-act"><button class="pf-ib" data-a="edit" title="Sửa / mua thêm">✎</button><button class="pf-ib" data-a="sell" title="Bán (đóng vị thế)">⇥</button><button class="pf-ib" data-a="del" title="Xoá">🗑</button></td>
+          </tr>`; }).join('') : `<tr><td colspan="11" class="pf-empty">Chưa có vị thế. Gõ mã vào ô "Tìm mã để thêm" rồi bấm Thêm vị thế.</td></tr>`}</tbody>`;
+      // Watchlist
+      document.getElementById('pfWCount').textContent = db.watch.length;
+      document.getElementById('pfWTable').innerHTML = `<thead><tr><th>Mã</th><th class="num">Giá</th><th class="num">Mục tiêu</th><th></th></tr></thead><tbody>${db.watch.length ? db.watch.map((w, k) => {
+        const pr = price(w.sym), hit = w.target && pr != null && pr >= w.target;
+        return `<tr data-w="${k}" class="${hit ? 'hit-tp' : ''}"><td><b class="pf-sym">${esc(w.sym)}</b>${hit ? '<span class="pf-tag up">Đạt mục tiêu</span>' : ''}</td>
+          <td class="num"><b>${fmtP(pr)}</b><small class="${cls(pct(w.sym))}">${pct(w.sym) != null ? signed(pct(w.sym), 2) + '%' : ''}</small></td>
+          <td class="num"><input class="pf-in" data-wf="target" type="number" step="0.05" value="${w.target ?? ''}" placeholder="–"></td>
+          <td class="pf-act"><button class="pf-ib" data-wa="buy" title="Thêm vào danh mục">＋</button><button class="pf-ib" data-wa="del" title="Bỏ theo dõi">×</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="pf-empty">Tìm mã để thêm vào Watchlist.</td></tr>'}</tbody>`;
+      bindTable();
+    }
+
+    function bindTable() {
+      app.querySelectorAll('#pfTable th.sortable').forEach((t) => t.addEventListener('click', () => { const k = t.dataset.k; sort = { k, dir: sort.k === k ? -sort.dir : (k === 'sym' ? 1 : -1) }; drawAll(); }));
+      app.querySelectorAll('#pfTable .pf-in').forEach((inp) => {
+        const save = () => {
+          const pos = db.positions.find((p) => p.id === inp.closest('tr').dataset.id); if (!pos) return;
+          const f = inp.dataset.f, v = f === 'note' ? inp.value.trim() : (inp.value === '' ? null : Number(inp.value));
+          if (pos[f] === v) return; pos[f] = v; pfSave(db); drawAll();
+        };
+        inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') inp.blur(); if (e.key === 'Escape') { drawAll(); } });
+        inp.addEventListener('change', save);
+      });
+      app.querySelectorAll('#pfTable .pf-ib').forEach((b) => b.addEventListener('click', () => {
+        const id = b.closest('tr').dataset.id, pos = db.positions.find((p) => p.id === id); if (!pos) return;
+        if (b.dataset.a === 'edit') return openAdd(pos.sym, id);
+        if (b.dataset.a === 'del') { if (!confirm('Xoá ' + pos.sym + ' khỏi danh mục? (không ghi vào lịch sử lãi/lỗ)')) return; db.positions = db.positions.filter((p) => p.id !== id); db.history.unshift({ t: Date.now(), type: 'del', sym: pos.sym, qty: pos.qty, price: pos.cost }); }
+        if (b.dataset.a === 'sell') {
+          const pr = price(pos.sym);
+          const ans = prompt(`Bán ${pos.sym}: nhập "số lượng giá bán" (kVND). Mặc định bán hết theo giá hiện tại.`, `${pos.qty} ${pr ?? pos.cost}`);
+          if (ans == null) return;
+          const [q, p] = ans.trim().replace(',', '.').split(/\s+/).map(Number);
+          const qty = Math.min(pos.qty, q > 0 ? q : pos.qty), sp = p > 0 ? p : (pr ?? pos.cost);
+          const realized = qty * (sp - pos.cost);
+          db.history.unshift({ t: Date.now(), type: 'sell', sym: pos.sym, qty, price: sp, cost: pos.cost, pnl: realized });
+          pos.qty -= qty; if (pos.qty <= 0) db.positions = db.positions.filter((x) => x.id !== id);
+          toast(`Đã bán ${fmtV(qty)} ${pos.sym}, lãi/lỗ ${realized > 0 ? '+' : ''}${fmtV(realized)} kVND`);
+        }
+        pfSave(db); drawAll();
+      }));
+      app.querySelectorAll('#pfWTable .pf-in').forEach((inp) => inp.addEventListener('change', () => {
+        const w = db.watch[+inp.closest('tr').dataset.w]; if (!w) return; w.target = inp.value === '' ? null : Number(inp.value); pfSave(db); drawAll();
+      }));
+      app.querySelectorAll('#pfWTable .pf-ib').forEach((b) => b.addEventListener('click', () => {
+        const k = +b.closest('tr').dataset.w, w = db.watch[k]; if (!w) return;
+        if (b.dataset.wa === 'buy') return openAdd(w.sym);
+        db.watch.splice(k, 1); pfSave(db); drawAll();
+      }));
+    }
+
+    // ---- lịch sử ----
+    document.getElementById('pfHist').addEventListener('click', () => {
+      const lab = { buy: 'Mua', sell: 'Bán', del: 'Xoá', edit: 'Sửa' };
+      const realized = db.history.filter((h) => h.type === 'sell').reduce((t, h) => t + (h.pnl || 0), 0);
+      modal.innerHTML = `<div class="pf-dialog card pf-hist" role="dialog" aria-modal="true" aria-label="Lịch sử danh mục">
+        <div class="pf-dhead"><h3>Lịch sử danh mục</h3><button class="pf-x" data-close aria-label="Đóng">×</button></div>
+        <div class="muted" style="font-size:13px;margin-bottom:8px">Lãi/lỗ đã chốt (các lệnh bán): <b class="${cls(realized)}">${realized > 0 ? '+' : ''}${fmtV(realized)} kVND</b></div>
+        <div class="table-wrap"><table class="pf-table"><thead><tr><th>Thời gian</th><th>Lệnh</th><th>Mã</th><th class="num">SL</th><th class="num">Giá</th><th class="num">Lãi/lỗ</th></tr></thead><tbody>
+          ${db.history.length ? db.history.slice(0, 200).map((h) => `<tr><td>${fmtTime(new Date(h.t).toISOString())} ${fmtDateShort(dayKey(new Date(h.t).toISOString()))}</td><td>${lab[h.type] || h.type}</td><td><b>${esc(h.sym)}</b></td><td class="num">${fmtV(h.qty)}</td><td class="num">${fmtP(h.price)}</td><td class="num ${cls(h.pnl)}">${h.pnl != null ? (h.pnl > 0 ? '+' : '') + fmtV(h.pnl) : ''}</td></tr>`).join('') : '<tr><td colspan="6" class="pf-empty">Chưa có lịch sử.</td></tr>'}
+        </tbody></table></div></div>`;
+      modal.hidden = false;
+      modal.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => { modal.hidden = true; }));
+    });
+
+    // ---- sao lưu ----
+    document.getElementById('pfExport').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'danh-muc-' + dayKey(new Date().toISOString()) + '.json'; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    });
+    document.getElementById('pfImport').addEventListener('change', async (e) => {
+      const f = e.target.files[0]; if (!f) return;
+      try { const d = JSON.parse(await f.text()); if (!Array.isArray(d.positions)) throw 0; db = { positions: d.positions, watch: d.watch || [], history: d.history || [] }; pfSave(db); drawAll(); toast('Đã khôi phục danh mục'); }
+      catch (err) { toast('File không đúng định dạng'); }
+    });
+
+    setupSearch('pfQ', (s) => openAdd(s));
+    setupSearch('pfWQ', (s) => { if (!db.watch.some((w) => w.sym === s)) { db.watch.push({ sym: s, target: null }); pfSave(db); drawAll(); } document.getElementById('pfWQ').value = ''; });
+    document.getElementById('pfAddBtn').addEventListener('click', () => openAdd(document.getElementById('pfQ').value.trim()));
+    document.getElementById('pfWAdd').addEventListener('click', () => { const s = document.getElementById('pfWQ').value.trim().toUpperCase(); if (s && !db.watch.some((w) => w.sym === s)) { db.watch.push({ sym: s, target: null }); pfSave(db); drawAll(); } document.getElementById('pfWQ').value = ''; });
+    drawAll();
+  }
+  const pfSearchHTML = (id, ph) => `<div class="pf-search"><input id="${id}" class="search" autocomplete="off" placeholder="${ph}" aria-label="${ph}"><div class="pf-opts" id="${id}L" hidden></div></div>`;
 
   // ---------- Hàng hóa: biểu đồ từ drphe.github.io (nhúng nguyên trang biểu đồ, trang đó tự tải và vẽ) ----------
   const DRPHE_URL = 'https://drphe.github.io/BM/chart.html?code=';
