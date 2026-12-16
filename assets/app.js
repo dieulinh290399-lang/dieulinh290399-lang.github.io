@@ -1117,22 +1117,17 @@
     const since = Date.now() - 7 * DAY;
     const recent = news.items.filter((n) => n._t > since);
     const byId = {}; (data.items || []).forEach((it) => { byId[it.id] = it; });
-    const stats = COM_STATS.map(([id, label, code]) => ({ it: byId[id], label, code })).filter((s) => s.it && s.it.history.length);
 
     app.innerHTML = `
       <div class="page-head"><div><h1>Giá hàng hóa</h1><p>Mặt hàng được quan tâm và biểu đồ giá dài hạn.</p></div>
-        ${data.updated ? `<div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>` : ''}</div>
-      ${stats.length ? `<section class="com-stats">${stats.map((s) => {
-        const h = s.it.history, last = h[h.length - 1], prev = h[h.length - 2];
-        const ch = prev && prev.v ? (last.v / prev.v - 1) * 100 : null;
-        const c = ch == null || Math.abs(ch) < 0.005 ? 'flat' : ch > 0 ? 'up' : 'down';
-        const tail = h.slice(-30);
-        return `<button class="card com-stat" data-code="${esc(s.code)}">
-          <div class="cs-name">${esc(s.label)}</div>
-          <div class="cs-val">${fmtNum(last.v, s.it.decimals)} <small>${esc(s.it.unit)}</small></div>
-          <div class="cs-foot"><span class="cs-chg ${c}">${c === 'up' ? '▲' : c === 'down' ? '▼' : '■'} ${ch == null ? '–' : signed(ch, 2).replace('+', '') + '%'}</span><span class="cs-date">${fmtDateShort(last.d)}</span></div>
-          ${tail.length > 1 ? sparkSVG(tail, tail[tail.length - 1].v >= tail[0].v) : ''}
-        </button>`; }).join('')}</section>` : ''}
+      </div>
+      <section class="com-stats">${COM_STATS.map(([, label, code]) => {
+        const g = all.find((x) => x.code === code);
+        return `<button class="card com-stat" data-code="${esc(code)}">
+          <div class="cs-group">${esc(g ? g.group : '')}</div>
+          <div class="cs-name">${esc(label)}</div>
+          <div class="cs-go">Xem biểu đồ →</div>
+        </button>`; }).join('')}</section>
       <div class="com-layout">
         <nav class="card com-nav" aria-label="Danh sách hàng hóa">
           <div class="com-search"><input id="comQ" class="search" type="search" placeholder="Tìm hàng hóa: dầu, vàng, ure, thép…" autocomplete="off" aria-label="Tìm hàng hóa"></div>
@@ -1148,12 +1143,12 @@
             <div class="src-note" id="comSrc"></div>
           </div>
           <div class="com-frame"><iframe id="comFrame" title="Biểu đồ giá" loading="lazy"></iframe></div>
-          <div class="src-note">Giá trong các ô thống kê phía trên có thể chênh với biểu đồ vì: (1) lấy từ Dữ Liệu Kinh Tế, công bố chậm 1–2 ngày (giá đóng cửa phiên trước), còn biểu đồ cập nhật trong ngày; (2) một số mặt hàng khác loại giá, ví dụ biểu đồ dùng hợp đồng tương lai, ô dùng giá tham chiếu; vàng SJC khác thời điểm niêm yết trong ngày. Giá xăng dầu chỉ đổi theo kỳ điều hành nên giữ nguyên tới kỳ sau.</div>
+
         </section>
       </div>
       <h2 class="section" id="comNewsTitle">Tin liên quan trong 7 ngày</h2>
       <div class="news-list" id="comNews"></div>
-      <p class="src-note">Giá trong các ô thống kê: Dữ Liệu Kinh Tế (CC BY 4.0).</p>
+      
     `;
 
     const show = (code, push) => {
