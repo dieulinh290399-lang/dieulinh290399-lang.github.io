@@ -4,7 +4,7 @@
       "date": "2026-12-17",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
       "draft": true,
-      "updated": "2026-12-16T00:55:42Z",
+      "updated": "2026-12-16T00:57:32Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -22,7 +22,17 @@
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "KDC: Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
+              "title": "Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
+              "ticker": "KDC",
+              "link": "https://cafef.vn/mot-thanh-vien-hdqt-kido-dang-ky-mua-1-trieu-co-phieu-kdc-188261216065629791.chn",
+              "source": "CafeF",
+              "summary": "Ông Vương Ngọc Xiềm - Thành viên HĐQT kiêm Phó Tổng giám đốc Kido đăng ký mua 1 triệu cổ phiếu KDC.",
+              "score": 6.0
+            }
+          ]
         }
       ]
     },
