@@ -4,13 +4,22 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T01:28:12Z",
+      "updated": "2026-12-17T02:10:15Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Vàng tăng nhẹ, nhưng đồng USD mạnh và kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
+              "title": "Vàng tăng nhẹ, nhưng đồng USD mạnh và kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/vang-tang-nhe-nhung-dong-usd-manh-va-ky-vong-fed-tang-lai-suat-han-che-da-tang-2787975",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027",
               "title": "Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027",
@@ -69,6 +78,24 @@
               "source": "CafeF",
               "summary": "Rút khỏi Campuchia với khoản lỗ lũy kế khoảng 700 tỷ đồng, Điện Máy Xanh đang có kết quả khác hẳn ở Indonesia. Chuỗi EraBlue vừa đón nhà đầu tư mới, nhắm tới hình thành hơn 1.000 cửa hàng, doanh thu 1 tỷ USD và tính chuyện IPO trước năm…",
               "score": 6.0
+            },
+            {
+              "text": "SHS: Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
+              "title": "Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
+              "source": "CafeF",
+              "summary": "Trên nền tảng các hoạt động kinh doanh hiện hữu, SHS định hướng phát triển theo mô hình Full-Service Wealth Management – cung cấp các giải pháp tài chính toàn diện từ môi giới khách hàng cá nhân & tổ chức; quản lý tài sản; ngân hàng đầu…",
+              "score": 5.5
+            },
+            {
+              "text": "FPT: FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
+              "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
+              "source": "CafeF",
+              "summary": "FPT công bố kết quả kinh doanh 11 tháng năm 2026 với doanh thu đạt 49.911 tỷ đồng, tăng 12% so với cùng kỳ; lợi nhuận trước thuế đạt 11.019 tỷ đồng, tăng 16,1%. Với kết quả này, FPT đã hoàn thành 94,4% kế hoạch lợi nhuận năm.",
+              "score": 5.0
             }
           ]
         }
