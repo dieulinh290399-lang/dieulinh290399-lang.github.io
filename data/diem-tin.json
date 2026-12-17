@@ -4,7 +4,7 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T12:38:25Z",
+      "updated": "2026-12-17T13:45:13Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -16,15 +16,6 @@
               "title": "Lợi suất trái phiếu eurozone ổn định trước thềm ECB và BoE tăng lãi suất",
               "ticker": "",
               "link": "https://vn.investing.com/news/forex-news/loi-suat-trai-phieu-eurozone-on-dinh-truoc-them-ecb-va-boe-tang-lai-suat-2788183",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
-              "text": "Cổ phiếu châu Âu tăng mạnh, chấm dứt chuỗi giảm 5 phiên trước thềm ECB và BoE tăng lãi suất",
-              "title": "Cổ phiếu châu Âu tăng mạnh, chấm dứt chuỗi giảm 5 phiên trước thềm ECB và BoE tăng lãi suất",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/co-phieu-chau-au-tang-manh-cham-dut-chuoi-5-phien-giam-truoc-them-ecb-va-boe-tang-lai-suat-2788136",
               "source": "Investing",
               "summary": "",
               "score": 7.0
@@ -55,6 +46,15 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Citi dự báo USD/JPY giảm xuống ¥145 vào cuối năm 2027",
+              "title": "Citi dự báo USD/JPY giảm xuống ¥145 vào cuối năm 2027",
+              "ticker": "JPY",
+              "link": "https://vn.investing.com/news/forex-news/citi-du-bao-usdjpy-giam-xuong-145-vao-cuoi-nam-2027-93CH-2788206",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             }
           ]
         },
@@ -143,6 +143,15 @@
               "score": 6.5
             },
             {
+              "text": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
+              "title": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
+              "ticker": "",
+              "link": "https://cafef.vn/tong-giam-doc-samsung-viet-nam-he-lo-ket-qua-kinh-doanh-sau-11-thang-doanh-thu-va-kim-ngach-xuat-khau-deu-tang-2-con-so-188261217195354393.chn",
+              "source": "CafeF",
+              "summary": "Thông tin được ông Na Ki Hong, Tổng Giám đốc Samsung Việt Nam tiết lộ trong cuộc gặp với lãnh đạo Chính phủ Việt Nam.",
+              "score": 6.0
+            },
+            {
               "text": "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
               "title": "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
               "ticker": "",
@@ -186,15 +195,6 @@
               "source": "CafeF",
               "summary": "FPT công bố kết quả kinh doanh 11 tháng năm 2026 với doanh thu đạt 49.911 tỷ đồng, tăng 12% so với cùng kỳ; lợi nhuận trước thuế đạt 11.019 tỷ đồng, tăng 16,1%. Với kết quả này, FPT đã hoàn thành 94,4% kế hoạch lợi nhuận năm.",
               "score": 5.0
-            },
-            {
-              "text": "RAM: Giữa cơn sốt giá RAM toàn cầu, lãnh đạo Kingston chỉ ra một thị trường đầy tiềm năng tại Việt Nam, dự báo tăng trưởng 21% mỗi năm",
-              "title": "Giữa cơn sốt giá RAM toàn cầu, lãnh đạo Kingston chỉ ra một thị trường đầy tiềm năng tại Việt Nam, dự báo tăng trưởng 21% mỗi năm",
-              "ticker": "RAM",
-              "link": "https://cafef.vn/giua-con-sot-gia-ram-toan-cau-lanh-dao-kingston-chi-ra-mot-thi-truong-day-tiem-nang-tai-viet-nam-du-bao-tang-truong-21-moi-nam-188261217102000587.chn",
-              "source": "CafeF",
-              "summary": "Làn sóng đầu tư vào các nhà máy công nghệ cao tại Việt Nam đang mở ra cơ hội cho một thị trường được dự báo có quy mô gần 16.000 tỷ đồng vào năm 2034.",
-              "score": 4.5
             }
           ]
         }
