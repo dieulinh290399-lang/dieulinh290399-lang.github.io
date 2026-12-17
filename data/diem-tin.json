@@ -4,13 +4,31 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T09:12:27Z",
+      "updated": "2026-12-17T10:09:56Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lợi suất trái phiếu eurozone ổn định trước thềm ECB và BoE tăng lãi suất",
+              "title": "Lợi suất trái phiếu eurozone ổn định trước thềm ECB và BoE tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/loi-suat-trai-phieu-eurozone-on-dinh-truoc-them-ecb-va-boe-tang-lai-suat-2788183",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Cổ phiếu châu Âu tăng mạnh, chấm dứt chuỗi 5 phiên giảm trước thềm ECB và BoE tăng lãi suất",
+              "title": "Cổ phiếu châu Âu tăng mạnh, chấm dứt chuỗi 5 phiên giảm trước thềm ECB và BoE tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/co-phieu-chau-au-tang-manh-cham-dut-chuoi-5-phien-giam-truoc-them-ecb-va-boe-tang-lai-suat-2788136",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Dollar ổn định gần mức cao nhất 21 tháng, tỷ giá hối đoái châu Á đi ngang trước loạt cuộc họp ngân hàng trung ương",
               "title": "Dollar ổn định gần mức cao nhất 21 tháng, tỷ giá hối đoái châu Á đi ngang trước loạt cuộc họp ngân hàng trung ương",
@@ -37,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Hàng tỷ USD từ WB, ADB hướng vào hạ tầng Việt Nam",
-              "title": "Hàng tỷ USD từ WB, ADB hướng vào hạ tầng Việt Nam",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/hang-ty-usd-tu-wb-adb-huong-vao-ha-tang-viet-nam-2788081",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -54,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+              "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
+              "source": "CafeF",
+              "summary": "Chiều mua, FPT dẫn đầu chiều mua ròng với giá trị khoảng 103 tỷ đồng, vượt xa các mã còn lại.",
+              "score": 10.0
+            },
             {
               "text": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
               "title": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
@@ -73,6 +91,15 @@
               "score": 7.0
             },
             {
+              "text": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+              "title": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+              "ticker": "KIM",
+              "link": "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn",
+              "source": "CafeF",
+              "summary": "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
+              "score": 6.5
+            },
+            {
               "text": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
               "title": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
               "ticker": "ACB",
@@ -82,15 +109,6 @@
               "score": 6.0
             },
             {
-              "text": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
-              "title": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
-              "ticker": "KIM",
-              "link": "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn",
-              "source": "CafeF",
-              "summary": "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
-              "score": 5.0
-            },
-            {
               "text": "Cách Hà Nội chỉ 30 km, Việt Nam và Nhật Bản cùng xây một phòng thí nghiệm để khai thác “kho báu” 700 tỷ USD",
               "title": "Cách Hà Nội chỉ 30 km, Việt Nam và Nhật Bản cùng xây một phòng thí nghiệm để khai thác “kho báu” 700 tỷ USD",
               "ticker": "",
@@ -98,15 +116,6 @@
               "source": "CafeF",
               "summary": "Phòng thí nghiệm này vừa chính thức ra mắt tại Hòa Lạc, Hà Nội.",
               "score": 5.0
-            },
-            {
-              "text": "Nhiều người dân, kiều bào gặp khó về tạm hoãn xuất cảnh, Phó Thủ tướng ra chỉ đạo mới",
-              "title": "Nhiều người dân, kiều bào gặp khó về tạm hoãn xuất cảnh, Phó Thủ tướng ra chỉ đạo mới",
-              "ticker": "",
-              "link": "https://cafef.vn/nhieu-nguoi-dan-kieu-bao-gap-kho-ve-tam-hoan-xuat-canh-pho-thu-tuong-ra-chi-dao-moi-188261217145615516.chn",
-              "source": "CafeF",
-              "summary": "Phó Thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính phối hợp với Bộ Tư pháp nghiên cứu phương án tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết số 63 của Quốc hội, thời hạn đề xuất đến hết tháng 6/2028,…",
-              "score": 4.5
             }
           ]
         },
@@ -141,6 +150,15 @@
               "source": "CafeF",
               "summary": "Trên nền tảng các hoạt động kinh doanh hiện hữu, SHS định hướng phát triển theo mô hình Full-Service Wealth Management – cung cấp các giải pháp tài chính toàn diện từ môi giới khách hàng cá nhân & tổ chức; quản lý tài sản; ngân hàng đầu…",
               "score": 5.5
+            },
+            {
+              "text": "DMX: Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
+              "title": "Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
+              "ticker": "DMX",
+              "link": "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
+              "source": "Vietstock",
+              "summary": "Chỉ sau bốn năm phát triển tại Indonesia, EraBlue đã thu hút sự tham gia của CDH Investments, một trong những quỹ đầu tư hàng đầu châu Á. Thương vụ không chỉ mở ra một chặng đường tăng trưởng mới cho chuỗi bán lẻ điện máy này, mà còn man…",
+              "score": 5.0
             },
             {
               "text": "PNJ: Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
