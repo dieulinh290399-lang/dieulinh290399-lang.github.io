@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-16T23:23:16Z",
+  "updated": "2026-12-17T23:22:09Z",
   "note": "Số liệu kinh tế vĩ mô Việt Nam.",
   "source": "Dữ Liệu Kinh Tế",
   "sourceUrl": "https://dulieukinhte.com",
@@ -219,10 +219,6 @@
       "sourceUrl": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "history": [
         {
-          "t": "17/11",
-          "v": 4.9
-        },
-        {
           "t": "18/11",
           "v": 4.47
         },
@@ -297,6 +293,10 @@
         {
           "t": "15/12",
           "v": 4.34
+        },
+        {
+          "t": "16/12",
+          "v": 3.43
         }
       ]
     },
@@ -1660,14 +1660,6 @@
         {
           "t": "Q1/26",
           "v": 12.0
-        },
-        {
-          "t": "Q2/26",
-          "v": 123.0
-        },
-        {
-          "t": "Q3/26",
-          "v": 107.0
         }
       ]
     },
@@ -1682,10 +1674,6 @@
       "source": "Dữ Liệu Kinh Tế",
       "sourceUrl": "https://dulieukinhte.com/du-lieu/duong-cong-loi-suat-trai-phieu-chinh-phu-417",
       "history": [
-        {
-          "t": "18/11",
-          "v": 4.5
-        },
         {
           "t": "19/11",
           "v": 4.53
@@ -1761,6 +1749,10 @@
         {
           "t": "16/12",
           "v": 4.49
+        },
+        {
+          "t": "17/12",
+          "v": 4.5
         }
       ]
     },

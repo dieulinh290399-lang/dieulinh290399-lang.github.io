@@ -4,7 +4,7 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T16:04:39Z",
+      "updated": "2026-12-17T23:18:40Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,15 +30,6 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng tăng nhẹ nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
-              "title": "Giá vàng tăng nhẹ nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/vang-tang-nhe-nhung-dong-usd-manh-va-ky-vong-fed-tang-lai-suat-han-che-da-tang-2787975",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
               "text": "Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027",
               "title": "Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027",
               "ticker": "",
@@ -46,6 +37,15 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Đồng đô la Canada hướng đến ngày tăng mạnh nhất trong hơn hai tuần",
+              "title": "Đồng đô la Canada hướng đến ngày tăng mạnh nhất trong hơn hai tuần",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/dong-do-la-canada-huong-den-ngay-tang-manh-nhat-trong-hon-hai-tuan-2788747",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             },
             {
               "text": "Citi dự báo USD/JPY giảm xuống ¥145 vào cuối năm 2027",
@@ -134,6 +134,15 @@
               "score": 8.5
             },
             {
+              "text": "FPT: \"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+              "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+              "source": "CafeF",
+              "summary": "Từng là một trong những khoản đầu tư lớn nhất trong danh mục của PYN Elite Fund, cổ phiếu FPT đã được quỹ ngoại bán toàn bộ để chuyển vốn sang những cơ hội đầu tư khác.",
+              "score": 7.0
+            },
+            {
               "text": "HDS: HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
               "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
               "ticker": "HDS",
@@ -141,6 +150,15 @@
               "source": "CafeF",
               "summary": "Lượng đăng ký mua cổ phiếu HD Securities (HDS) cao gấp 3,39 lần lượng chào bán, mức cao nhất trên thị trường IPO Việt Nam trong ít nhất 5 năm qua. Hơn 20.000 nhà đầu tư, trong đó có các quỹ nước ngoài như Samsung, các quỹ do Dragon Capit…",
               "score": 6.5
+            },
+            {
+              "text": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+              "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+              "source": "CafeF",
+              "summary": "Công ty chứng khoán đã nâng 38% dự báo giá trị backlog mảng cơ khí và xây dựng giai đoạn 2026-2030 lên 9,7 tỷ USD.",
+              "score": 6.0
             },
             {
               "text": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
@@ -176,24 +194,6 @@
               "link": "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
               "source": "Vietstock",
               "summary": "Chỉ sau bốn năm phát triển tại Indonesia, EraBlue đã thu hút sự tham gia của CDH Investments, một trong những quỹ đầu tư hàng đầu châu Á. Thương vụ không chỉ mở ra một chặng đường tăng trưởng mới cho chuỗi bán lẻ điện máy này, mà còn man…",
-              "score": 5.0
-            },
-            {
-              "text": "PNJ: Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-              "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-              "source": "CafeF",
-              "summary": "Giá vàng miếng sáng nay ghi nhận lần thứ 7 đứng ở mốc giá 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
-              "score": 5.0
-            },
-            {
-              "text": "FPT: FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-              "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-              "ticker": "FPT",
-              "link": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-              "source": "CafeF",
-              "summary": "FPT công bố kết quả kinh doanh 11 tháng năm 2026 với doanh thu đạt 49.911 tỷ đồng, tăng 12% so với cùng kỳ; lợi nhuận trước thuế đạt 11.019 tỷ đồng, tăng 16,1%. Với kết quả này, FPT đã hoàn thành 94,4% kế hoạch lợi nhuận năm.",
               "score": 5.0
             }
           ]
