@@ -1,0 +1,736 @@
+{
+    "updated":  "2026-12-17T23:38:23Z",
+    "source":  "VIS Rating",
+    "sourceUrl":  "https://visrating.com/nghien-cuu",
+    "items":  [
+                  {
+                      "date":  "2026-12-07",
+                      "title":  "Tổng quan thị trường trái phiếu Doanh nghiệp - Tháng 11/2026",
+                      "summary":  "Những điểm nhấn của Thị trường Trái phiếu Doanh nghiệp tháng 11/2026",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-11-2026.371.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-summary-november-2026.371.html"
+                  },
+                  {
+                      "date":  "2026-11-19",
+                      "title":  "Ngành Ngân hàng - Cập nhật 9T2026",
+                      "summary":  "Mặt bằng lãi suất cao làm gia tăng rủi ro tài sản và chi phí tín dụng toàn ngành; nhu cầu vốn cho cơ sở hạ tầng duy trì áp lực huy động vốn",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-9t2026.370.html",
+                      "en":  "https://visrating.com/research/banking-sector-9m2026-update.370.html"
+                  },
+                  {
+                      "date":  "2026-11-06",
+                      "title":  "Tổng quan thị trường trái phiếu Doanh nghiệp - Tháng 10/2026",
+                      "summary":  "Những điểm nhấn của Thị trường Trái phiếu Doanh nghiệp tháng 10/2026",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-10-2026.369.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-summary-october-2026.369.html"
+                  },
+                  {
+                      "date":  "2026-10-19",
+                      "title":  "Xếp hạng tín nhiệm trái phiếu ngân hàng tại Việt Nam còn hạn chế so với khu vực, gây khó khăn cho việc đánh giá rủi ro của các trái phiếu thứ cấp có cấu trúc phức tạp",
+                      "summary":  "Việc có rất ít trái phiếu ngân hàng tại Việt Nam được xếp hạng tín nhiệm khiến nhà đầu tư khó so sánh mức độ rủi ro giữa các ngân hàng — nhóm phát hành trái phiếu doanh nghiệp lớn nhất tại Việt Nam",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/xep-hang-tin-nhiem-trai-phieu-ngan-hang-tai-viet-nam-con-han-che-so-voi-khu-vuc-gay-kho-khan-cho-viec-danh-gia-rui-ro-cua-cac-trai-phieu-thu-cap-co-cau-truc-phuc-tap.368.html",
+                      "en":  "https://visrating.com/research/vietnam-s-bank-debt-rating-coverage-lags-peers-challenges-risk-assessment-of-complex-deeply-subordinated-bonds.368.html"
+                  },
+                  {
+                      "date":  "2026-10-12",
+                      "title":  "Tổng quan Thị trường Trái phiếu doanh nghiệp - Q3 2026",
+                      "summary":  "Trái phiếu ngân hàng thứ cấp và bất động sản dẫn dắt tăng trưởng, rủi ro tái cấp vốn vẫn hiện hữu",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-q3-2026.367.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-q3-2026.367.html"
+                  },
+                  {
+                      "date":  "2026-09-07",
+                      "title":  "Tổng quan thị trường trái phiếu Doanh nghiệp - Tháng 8/2026",
+                      "summary":  "Những điểm nhấn của Thị trường Trái phiếu Doanh nghiệp tháng 8/2026",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-8-2026.359.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-summary-august-2026.359.html"
+                  },
+                  {
+                      "date":  "2026-08-24",
+                      "title":  "Ngành Ngân hàng - Cập nhật 6T2026",
+                      "summary":  "Hồ Sơ Tín Nhiệm Ngày Càng Phân Hóa Khi Rủi Ro Tài Sản Và Nguồn Vốn Gia Tăng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-6t2026.351.html",
+                      "en":  "https://visrating.com/research/banking-sector-6m2026-update.351.html"
+                  },
+                  {
+                      "date":  "2026-08-11",
+                      "title":  "Tổng quan thị trường trái phiếu Doanh nghiệp - Tháng 7/2026",
+                      "summary":  "Những điểm nhấn của Thị trường Trái phiếu Doanh nghiệp tháng 7/2026",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-7-2026.352.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-summary-july-2026.352.html"
+                  },
+                  {
+                      "date":  "2026-07-23",
+                      "title":  "Tổng quan Thị trường Trái phiếu doanh nghiệp - Q2 2026",
+                      "summary":  "Khung pháp lý dần hoàn thiện, áp lực thanh khoản và lãi suất cao gia tăng rủi ro tái cấp vốn",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-q2-2026.356.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-q2-2026.356.html"
+                  },
+                  {
+                      "date":  "2026-07-06",
+                      "title":  "Ngành ngân hàng - Sửa đổi quy định về thanh khoản",
+                      "summary":  "Nới Trần Tỷ lệ SMLR Làm Tăng Rủi Ro Nguồn Vốn Và Thanh Khoản Đối Với Các Ngân Hàng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-sua-doi-quy-dinh-ve-thanh-khoan.355.html",
+                      "en":  "https://visrating.com/research/banking-sector-liquidity-reforms.355.html"
+                  },
+                  {
+                      "date":  "2026-06-19",
+                      "title":  "Khuôn khổ pháp lý chặt chẽ hơn, nhưng khả năng định giá dựa trên rủi ro còn hạn chế",
+                      "summary":  "Nghị định 200 – có hiệu lực từ ngày 5/6/2026 – có tác động tích cực đến chất lượng tín nhiệm nhờ siết chặt điều kiện phát hành, tăng tính minh bạch và bảo vệ tốt hơn cho nhà đầu tư trên thị trường trái phiếu riêng lẻ – vốn chiếm khoảng 90% giá trị phát hành",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/khuon-kho-phap-ly-chat-che-hon-nhung-kha-nang-dinh-gia-dua-tren-rui-ro-con-han-che.353.html",
+                      "en":  "https://visrating.com/research/stronger-rules-weak-risk-pricing-vietnam-s-bond-reform-remains-incomplete.353.html"
+                  },
+                  {
+                      "date":  "2026-06-02",
+                      "title":  "Tổng quan thị trường trái phiếu Doanh nghiệp - Tháng 5/2026",
+                      "summary":  "Những điểm nhấn của Thị trường Trái phiếu Doanh nghiệp tháng 5/2026",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-5-2026.357.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-summary-may-2026.357.html"
+                  },
+                  {
+                      "date":  "2026-05-25",
+                      "title":  "Ngành Ngân hàng - Cập nhật 3T2026",
+                      "summary":  "Thanh khoản thắt chặt, rủi ro gia tăng: Ngành ngân hàng đối mặt với nhiều thách thức hơn trong năm 2026",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-3t2026.358.html",
+                      "en":  "https://visrating.com/research/banking-sector-3m2026-update.358.html"
+                  },
+                  {
+                      "date":  "2026-04-02",
+                      "title":  "Tổng quan Thị trường Trái phiếu doanh nghiệp - Q1 2026",
+                      "summary":  "Phát hành giảm tốc trước môi trường tín nhiệm nhiều thách thức",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-q1-2026.347.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-q1-2026-review.347.html"
+                  },
+                  {
+                      "date":  "2026-03-02",
+                      "title":  "Ngành Ngân hàng - Cập nhật 2025",
+                      "summary":  "Chất lượng tài sản và lợi nhuận phân hóa: Ngân hàng lớn duy trì ổn định, trong khi ngân hàng nhỏ và vừa đối mặt với áp lực thanh khoản gia tăng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-2025.337.html",
+                      "en":  "https://visrating.com/research/banking-sector-fy2025-update.337.html"
+                  },
+                  {
+                      "date":  "2026-01-16",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Năm 2025",
+                      "summary":  "Nhìn lại 2025 – Nền tảng vững vàng cho 2026 bứt phá",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-nam-2025.334.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-2025-annual-report.334.html"
+                  },
+                  {
+                      "date":  "2025-11-18",
+                      "title":  "Ngành Ngân Hàng - Cập nhật 9T2025",
+                      "summary":  "Ngân hàng lớn dẫn đầu về lợi nhuận và cải thiện chất lượng tài sản trong khi rủi ro thanh khoản vẫn tiếp diễn đối với các ngân hàng nhỏ",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-9t2025.328.html",
+                      "en":  "https://visrating.com/research/banking-sector-9m2025-update.328.html"
+                  },
+                  {
+                      "date":  "2025-11-12",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 10/2025",
+                      "summary":  "Phát hành trái phiếu tháng 10 tăng mạnh ở nhóm Bất động sản, sự kiện HBC chậm thanh toán nhấn mạnh sự cần thiết của giám sát rủi ro thanh khoản",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-10-2025.326.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-october-2025.326.html"
+                  },
+                  {
+                      "date":  "2025-11-11",
+                      "title":  "Thúc đẩy đầu tư hạ tầng bền vững tại Việt Nam",
+                      "summary":  "Công cụ bảo lãnh tín dụng - Câu chuyện thành công và Tiềm năng bứt phá",
+                      "type":  "Tóm tắt sau hội thảo",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/thuc-day-dau-tu-ha-tang-ben-vung-tai-viet-nam.325.html",
+                      "en":  "https://visrating.com/research/accelerating-sustainable-infrastructure-in-vietnam-event-recap-and-reflections.325.html"
+                  },
+                  {
+                      "date":  "2025-10-30",
+                      "title":  "Việt Nam cải cách thị trường trái phiếu doanh nghiệp, tăng cường bảo vệ nhà đầu tư và minh bạch thông tin nhằm khôi phục niềm tin thị trường",
+                      "summary":  "Công bố kết luận của Thanh tra Chính Phủ - Bước tiếp nối quá trình siết chặt kỷ luật thị trường bắt đầu từ năm 2023",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/viet-nam-cai-cach-thi-truong-trai-phieu-doanh-nghiep-tang-cuong-bao-ve-nha-dau-tu-va-minh-bach-thong-tin-nham-khoi-phuc-niem-tin-thi-truong.324.html",
+                      "en":  "https://visrating.com/research/vietnam-enforces-corporate-bond-market-reform-reinforcing-investor-protection-and-transparency-to-rebuild-market-confidence.324.html"
+                  },
+                  {
+                      "date":  "2025-10-15",
+                      "title":  "Quy định mới về phát hành trái phiếu ra công chúng: Thúc đẩy phát hành và đa dạng hóa doanh nghiệp, nhưng tiêu chuẩn đánh giá rủi ro vẫn là một điểm nghẽn",
+                      "summary":  "Nghị định 245/2025 và ảnh hưởng đến thị trường trái phiếu Việt Nam",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/quy-dinh-moi-ve-phat-hanh-trai-phieu-ra-cong-chung-thuc-day-phat-hanh-va-da-dang-hoa-doanh-nghiep-nhung-tieu-chuan-danh-gia-rui-ro-van-la-mot-diem-nghen.320.html",
+                      "en":  "https://visrating.com/research/new-public-bond-rules-a-boost-for-issuance-and-issuer-diversity-but-risk-standards-still-undermine-market-resilience.320.html"
+                  },
+                  {
+                      "date":  "2025-10-15",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 09/2025",
+                      "summary":  "Phát hành tăng và phân hóa rủi ro qua lãi suất rõ ràng hơn: Một bước tiến tích cực",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-09-2025.322.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-september-2025.322.html"
+                  },
+                  {
+                      "date":  "2025-09-19",
+                      "title":  "Hội nghị Trái phiếu và Tín nhiệm Việt Nam 2025 – Tổng kết sự kiện và góc nhìn chuyên sâu",
+                      "summary":  "Khai mở các giải pháp tài chính mới, thúc đẩy các cơ hội tiềm năng",
+                      "type":  "Tóm tắt sau hội thảo",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/hoi-nghi-trai-phieu-va-tin-nhiem-viet-nam-2025-tong-ket-su-kien-va-goc-nhin-chuyen-sau.318.html",
+                      "en":  "https://visrating.com/research/vietnam-bonds-credit-conference-2025-event-recap-reflections.318.html"
+                  },
+                  {
+                      "date":  "2025-09-11",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 08/2025",
+                      "summary":  "Thị trường trái phiếu sôi động nhờ tốc độ phát hành nhanh và tỷ lệ thu hồi nợ gốc chậm trả được cải thiện",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-08-2025.317.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-august-2025.317.html"
+                  },
+                  {
+                      "date":  "2025-08-19",
+                      "title":  "Ngành Ngân hàng - Cập nhật 6T2025",
+                      "summary":  "Ngân hàng nhỏ tụt lại giữa đà phục hồi của ngành khi áp lực thanh khoản gia tăng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-6t2025.313.html",
+                      "en":  "https://visrating.com/research/banking-sector-6m2025-update.313.html"
+                  },
+                  {
+                      "date":  "2025-08-06",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 07/2025",
+                      "summary":  "Phát hành ra công chúng đạt kỷ lục mới, rủi ro chậm trả vẫn tập trung ở ngành bất động sản",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-07-2025.312.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-july-2025.312.html"
+                  },
+                  {
+                      "date":  "2025-07-25",
+                      "title":  "VIS Rating x CGIF - Báo cáo: Hội nghị Trái phiếu và Tín nhiệm Việt Nam 2025",
+                      "summary":  "Dòng vốn cho tương lai: Thúc đẩy đổi mới thị trường trái phiếu nhằm kiến tạo cơ sở hạ tầng tại Việt Nam",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/vis-rating-x-cgif-bao-cao-hoi-nghi-trai-phieu-va-tin-nhiem-viet-nam-2025.310.html",
+                      "en":  "https://visrating.com/research/vis-rating-x-cgif-report-vietnam-bonds-credit-conference-2025.310.html"
+                  },
+                  {
+                      "date":  "2025-07-25",
+                      "title":  "Cơ bản về trái phiếu doanh nghiệp: Phần 1",
+                      "summary":  "Từ khủng hoảng đến cải cách: Kỷ nguyên mới đòi hỏi nhà đầu tư cảnh giác hơn",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/co-ban-ve-trai-phieu-doanh-nghiep-phan-1.311.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-essentials-part-1.311.html"
+                  },
+                  {
+                      "date":  "2025-07-23",
+                      "title":  "Ngành Ngân hàng - Mở rộng Dịch vụ Chứng khoán",
+                      "summary":  "Lợi nhuận và rủi ro: Mở rộng dịch vụ chứng khoán thúc đẩy tăng trưởng lợi nhuận, nhưng làm gia tăng rủi ro tín dụng tập trung",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-mo-rong-dich-vu-chung-khoan.309.html",
+                      "en":  "https://visrating.com/research/banking-sector-expansion-into-securities-operations.309.html"
+                  },
+                  {
+                      "date":  "2025-07-15",
+                      "title":  "Ngành Ngân hàng",
+                      "summary":  "Niêm yết nâng cao khả năng tiếp cận vốn trong dài hạn, trái phiếu thứ cấp vẫn là kênh bù đắp vốn quan trọng cho ngân hàng nhỏ",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang.308.html",
+                      "en":  "https://visrating.com/research/banking-sector.308.html"
+                  },
+                  {
+                      "date":  "2025-07-03",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 06/2025",
+                      "summary":  "Phát hành trái phiếu đạt kỷ lục, hoạt động thi hành án giúp cải thiện tình hình thu hồi trái phiếu chậm trả",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-06-2025.304.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-june-2025.304.html"
+                  },
+                  {
+                      "date":  "2025-06-27",
+                      "title":  "Luật Các tổ chức tín dụng sửa đổi",
+                      "summary":  "Luật sửa đổi mang lại tín hiệu tích cực cho các ngân hàng nhờ tăng cường hoạt động xử lý nợ xấu và hỗ trợ của cơ quan quản lý",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/luat-cac-to-chuc-tin-dung-sua-doi.299.html",
+                      "en":  "https://visrating.com/research/revised-credit-institution-law.299.html"
+                  },
+                  {
+                      "date":  "2025-06-26",
+                      "title":  "Luật Doanh Nghiệp Sửa Đổi 2025",
+                      "summary":  "Giới hạn tỉ lệ đòn bẩy mới không cản trở hoạt động phát hành trái phiếu, nhà đầu tư vẫn cần đánh giá kỹ khả năng trả nợ",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/luat-doanh-nghiep-sua-doi-2025.297.html",
+                      "en":  "https://visrating.com/research/amended-enterprise-law-2025.297.html"
+                  },
+                  {
+                      "date":  "2025-06-20",
+                      "title":  "Phân tích Tổ chức phát hành - Ngân hàng TMCP Lộc Phát Việt Nam - 2025",
+                      "summary":  "",
+                      "type":  "Phân tích Tổ chức phát hành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/phan-tich-to-chuc-phat-hanh-ngan-hang-tmcp-loc-phat-viet-nam-2025.339.html",
+                      "en":  "https://visrating.com/research/issuer-analysis-fortune-vietnam-joint-stock-commercial-bank-2025.339.html"
+                  },
+                  {
+                      "date":  "2025-06-16",
+                      "title":  "Trái phiếu thứ cấp",
+                      "summary":  "Nhận định rủi ro và triển vọng thông qua xếp hạng tín nhiệm",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/trai-phieu-thu-cap.292.html",
+                      "en":  "https://visrating.com/research/subordinated-bonds.292.html"
+                  },
+                  {
+                      "date":  "2025-06-12",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 05/2025",
+                      "summary":  "Xu hướng phân hóa tín nhiệm: Phát hành trái phiếu ngân hàng tăng mạnh, áp lực đối với trái phiếu Bất động sản",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-05-2025.290.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-may-2025.290.html"
+                  },
+                  {
+                      "date":  "2025-05-27",
+                      "title":  "Ngành Ngân hàng - Cập nhật 3T2025",
+                      "summary":  "Thanh khoản thắt chặt khi chất lượng tài sản suy giảm ở các ngân hàng quy mô vừa và ngân hàng quốc doanh",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-3t2025.288.html",
+                      "en":  "https://visrating.com/research/banking-sector-3m2025-update.288.html"
+                  },
+                  {
+                      "date":  "2025-05-21",
+                      "title":  "Ngành Ngân hàng - Giới hạn tỷ lệ sở hữu nước ngoài",
+                      "summary":  "Tăng tỷ lệ sở hữu nước ngoài sẽ giúp các ngân hàng theo đuổi mục tiêu tăng trưởng mạnh mẽ",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-gioi-han-ty-le-so-huu-nuoc-ngoai.287.html",
+                      "en":  "https://visrating.com/research/banking-sector-foreign-ownership-limit.287.html"
+                  },
+                  {
+                      "date":  "2025-05-13",
+                      "title":  "Doanh nghiệp phi tài chính: Phát hành trái phiếu năm 2025",
+                      "summary":  "Rủi ro thuế quan đe dọa triển vọng mở rộng kinh doanh, phát hành mới chủ yếu nhằm tái cơ cấu nợ",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/doanh-nghiep-phi-tai-chinh-phat-hanh-trai-phieu-nam-2025.286.html",
+                      "en":  "https://visrating.com/research/non-financial-institution-corporates-bond-issuance-in-2025.286.html"
+                  },
+                  {
+                      "date":  "2025-05-07",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 04/2025",
+                      "summary":  "Các đợt phát hành riêng lẻ chiếm ưu thế so với phát hành ra công chúng trong bối cảnh thị trường đang chờ đợi các quy định mới",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-04-2025.285.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-april-2025.285.html"
+                  },
+                  {
+                      "date":  "2025-04-04",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Q1/2025",
+                      "summary":  "Phát hành trái phiếu mới chậm lại trong Quý 1/2025",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-q1-2025.283.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-q1-2025.283.html"
+                  },
+                  {
+                      "date":  "2025-03-05",
+                      "title":  "Diễn đàn Trái phiếu và Tín nhiệm Việt Nam – Tháng 2 năm 2025",
+                      "summary":  "Các câu hỏi thường gặp về triển vọng tín nhiệm năm 2025",
+                      "type":  "Tóm tắt sau hội thảo",
+                      "sector":  "Kinh tế vĩ mô",
+                      "link":  "https://visrating.com/nghien-cuu/dien-dan-trai-phieu-va-tin-nhiem-viet-nam-thang-2-nam-2025.274.html",
+                      "en":  "https://visrating.com/research/vietnam-bonds-credit-forum-february-2025.274.html"
+                  },
+                  {
+                      "date":  "2025-03-05",
+                      "title":  "Ngành Ngân hàng - Chuyển giao bắt buộc",
+                      "summary":  "Các ngân hàng lớn có đủ nguồn lực để hấp thụ và quản lý các ngân hàng mới được chuyển giao",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-chuyen-giao-bat-buoc.275.html",
+                      "en":  "https://visrating.com/research/banking-sector-mandatory-transfer.275.html"
+                  },
+                  {
+                      "date":  "2025-02-20",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Năm 2024",
+                      "summary":  "Thị trường trái phiếu doanh nghiệp Việt Nam năm 2024 đã phục hồi mạnh mẽ sau cuộc khủng hoảng năm 2022-2023 đánh dấu bằng số trái phiếu chậm trả phát sinh mới giảm mạnh",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-nam-2024.272.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-2024-annual-report.272.html"
+                  },
+                  {
+                      "date":  "2025-02-19",
+                      "title":  "Ngành Ngân hàng - Cập nhật 2024",
+                      "summary":  "Ngân hàng lớn khép lại năm 2024 với lợi nhuận và chất lượng tài sản cải thiện, trong khi ngân hàng nhỏ chịu tác động bởi chi phí huy động và chi phí tín dụng tăng cao",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-2024.271.html",
+                      "en":  "https://visrating.com/research/banking-sector-fy2024-update.271.html"
+                  },
+                  {
+                      "date":  "2025-01-22",
+                      "title":  "Ngành Ngân hàng - Triển vọng 2025",
+                      "summary":  "Điều kiện kinh doanh mạnh mẽ sẽ giúp cải thiện chất lượng tài sản và khả năng sinh lời trong năm 2025",
+                      "type":  "Triển vọng Ngành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-trien-vong-2025.269.html",
+                      "en":  "https://visrating.com/research/banking-sector-2025-outlook.269.html"
+                  },
+                  {
+                      "date":  "2025-01-09",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 12/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-12-2024.266.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-december-2024.266.html"
+                  },
+                  {
+                      "date":  "2025-01-06",
+                      "title":  "Ngành Ngân hàng - Góc nhìn tín nhiệm - 01/2025",
+                      "summary":  "Hầu hết ngân hàng sẽ duy trì rủi ro tài sản ổn định trong năm 2025 khi Thông tư 02 hết hiệu lực",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-goc-nhin-tin-nhiem-01-2025.265.html",
+                      "en":  "https://visrating.com/research/banking-sector-credit-insights-january-2025.265.html"
+                  },
+                  {
+                      "date":  "2024-12-10",
+                      "title":  "Luật Chứng khoán sửa đổi - 12/2024",
+                      "summary":  "Luật chứng khoán sửa đổi sẽ hạn chế hoạt động đầu tư có rủi ro cao và cải thiện hành vi thị trường, mang lại lợi ích cho trái chủ",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/luat-chung-khoan-sua-doi-12-2024.263.html",
+                      "en":  "https://visrating.com/research/amendments-to-the-securities-law-december-2024.263.html"
+                  },
+                  {
+                      "date":  "2024-12-05",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 11/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-11-2024.262.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-november-2024.262.html"
+                  },
+                  {
+                      "date":  "2024-11-20",
+                      "title":  "Ngành Ngân hàng - Cập nhật 9T2024",
+                      "summary":  "Rủi ro tài sản được kiểm soát nhờ quy mô cho vay hạn chế với khu vực bị ảnh hưởng bởi bão, các ngân hàng nhỏ chịu tác động lớn nhất từ áp lực biên lãi ròng và chi phí tín dụng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-9t2024.259.html",
+                      "en":  "https://visrating.com/research/banking-sector-9m2024-update.259.html"
+                  },
+                  {
+                      "date":  "2024-11-07",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 10/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-10-2024.253.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-october-2024.253.html"
+                  },
+                  {
+                      "date":  "2024-10-29",
+                      "title":  "Phân tích Tổ chức phát hành - Ngân hàng TMCP An Bình - 2024",
+                      "summary":  "",
+                      "type":  "Phân tích Tổ chức phát hành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/phan-tich-to-chuc-phat-hanh-ngan-hang-tmcp-an-binh-2024.342.html",
+                      "en":  "https://visrating.com/research/issuer-analysis-an-binh-commercial-joint-stock-bank-2024.342.html"
+                  },
+                  {
+                      "date":  "2024-10-17",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 09/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-09-2024.250.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-september-2024.250.html"
+                  },
+                  {
+                      "date":  "2024-09-30",
+                      "title":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp - 09/2024",
+                      "summary":  "Nâng cao nhận thức về rủi ro và tăng cường sự hiện diện của nhà đầu tư tổ chức là chìa khóa cho đoạn phát triển mới",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/goc-nhin-thi-truong-trai-phieu-doanh-nghiep-09-2024.249.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-september-2024.249.html"
+                  },
+                  {
+                      "date":  "2024-09-12",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 08/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-08-2024.247.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-august-2024.247.html"
+                  },
+                  {
+                      "date":  "2024-08-26",
+                      "title":  "Ngành Ngân hàng: Các câu hỏi thường gặp về xếp hạng tín nhiệm ngân hàng",
+                      "summary":  "Các câu hỏi thường gặp về xếp hạng tín nhiệm ngân hàng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cac-cau-hoi-thuong-gap-ve-xep-hang-tin-nhiem-ngan-hang.246.html",
+                      "en":  "https://visrating.com/research/banking-sector-frequently-asked-questions-on-credit-ratings-for-banks.246.html"
+                  },
+                  {
+                      "date":  "2024-08-19",
+                      "title":  "Ngành Ngân hàng - Cập nhật 6T2024",
+                      "summary":  "Rủi ro tài sản và khả năng sinh lời nhìn chung vẫn ổn định, các ngân hàng nhỏ phải đối mặt với nhiều vấn đề về nợ xấu và thanh khoản",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-6t2024-.245.html",
+                      "en":  "https://visrating.com/research/banking-sector-6m2024-update.245.html"
+                  },
+                  {
+                      "date":  "2024-08-14",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 07/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-07-2024.244.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-july-2024.244.html"
+                  },
+                  {
+                      "date":  "2024-08-08",
+                      "title":  "Phân tích Tổ chức phát hành - Ngân hàng TMCP Tiên Phong - 2024",
+                      "summary":  "",
+                      "type":  "Phân tích Tổ chức phát hành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/phan-tich-to-chuc-phat-hanh-ngan-hang-tmcp-tien-phong-2024.343.html",
+                      "en":  "https://visrating.com/research/issuer-analysis-tien-phong-commercial-joint-stock-bank-2024.343.html"
+                  },
+                  {
+                      "date":  "2024-07-15",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 06/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-06-2024.242.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-june-2024.242.html"
+                  },
+                  {
+                      "date":  "2024-06-17",
+                      "title":  "Nhận định Ngành Ngân hàng - Tháng 6/2024",
+                      "summary":  "Các ngân hàng sẽ cần 283 nghìn tỷ đồng trái phiếu tăng vốn cấp 2 trong ba năm tới để bổ sung nguồn vốn và an toàn vốn",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nhan-dinh-nganh-ngan-hang-thang-6-2024.240.html",
+                      "en":  "https://visrating.com/research/banking-sector-comment-june-2024.240.html"
+                  },
+                  {
+                      "date":  "2024-06-12",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 05/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-05-2024.239.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-may-2024.239.html"
+                  },
+                  {
+                      "date":  "2024-06-10",
+                      "title":  "Phân tích Tổ chức phát hành - Ngân hàng TMCP Phương Đông - 2024",
+                      "summary":  "",
+                      "type":  "Phân tích Tổ chức phát hành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/phan-tich-to-chuc-phat-hanh-ngan-hang-tmcp-phuong-dong-2024.345.html",
+                      "en":  "https://visrating.com/research/issuer-analysis-orient-commercial-joint-stock-bank-2024.345.html"
+                  },
+                  {
+                      "date":  "2024-05-24",
+                      "title":  "Ngành Ngân hàng - Cập nhật 3T2024",
+                      "summary":  "Lợi nhuận sẽ tăng trong năm 2024 do chi phí tín dụng thấp hơn và biên lợi nhuận cải thiện, giúp củng cố bộ đệm rủi ro còn yếu của các ngân hàng",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-3t2024.235.html",
+                      "en":  "https://visrating.com/research/banking-sector-3m2024-update.235.html"
+                  },
+                  {
+                      "date":  "2024-05-13",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 04/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-04-2024.234.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-april-2024.234.html"
+                  },
+                  {
+                      "date":  "2024-05-10",
+                      "title":  "Phân tích Tổ chức phát hành - Ngân hàng TMCP Lộc Phát Việt Nam - 2024",
+                      "summary":  "",
+                      "type":  "Phân tích Tổ chức phát hành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/phan-tich-to-chuc-phat-hanh-ngan-hang-tmcp-loc-phat-viet-nam-2024.346.html",
+                      "en":  "https://visrating.com/research/issuer-analysis-fortune-vietnam-joint-stock-commercial-bank-2024.346.html"
+                  },
+                  {
+                      "date":  "2024-04-08",
+                      "title":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp - Tháng 03/2024",
+                      "summary":  "Báo cáo hàng tháng tóm tắt những quan sát và phân tích của chúng tôi về những diễn biến chính trên thị trường trái phiếu doanh nghiệp (TPDN)",
+                      "type":  "Tổng quan Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/tong-quan-thi-truong-trai-phieu-doanh-nghiep-thang-03-2024.233.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-review-march-2024.233.html"
+                  },
+                  {
+                      "date":  "2024-03-19",
+                      "title":  "Ngành Ngân hàng - Triển vọng 2024",
+                      "summary":  "Triển vọng cải thiện nhờ môi trường kinh doanh tốt hơn và lãi suất thấp giúp giảm rủi ro tài sản và tăng cường khả năng sinh lời",
+                      "type":  "Triển vọng Ngành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-trien-vong-2024.231.html",
+                      "en":  "https://visrating.com/research/banking-sector-2024-outlook.231.html"
+                  },
+                  {
+                      "date":  "2024-02-27",
+                      "title":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp - Tháng 2/2024",
+                      "summary":  "Xây dựng kỷ luật chặt chẽ hơn trên thị trường trái phiếu là điều kiện cần thiết để giá trị phát hành mới tăng trưởng bền vững và giảm dần tỉ lệ chậm trả gốc/lãi trong giai đoạn phát triển mới",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/goc-nhin-thi-truong-trai-phieu-doanh-nghiep-thang-2-2024.229.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-february-2024.229.html"
+                  },
+                  {
+                      "date":  "2024-02-19",
+                      "title":  "Ngành Ngân hàng - Luật Các Tổ chức Tín dụng mới 2024",
+                      "summary":  "Luật Các Tổ chức Tín dụng mới sẽ tăng cường quản trị rủi ro ngân hàng và trao quyền cho cơ quan quản lý hành động nhanh chóng để duy trì ổn định của hệ thống tài chính",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-luat-cac-to-chuc-tin-dung-moi-2024.228.html",
+                      "en":  "https://visrating.com/research/banking-sector-new-credit-institution-law-2024.228.html"
+                  },
+                  {
+                      "date":  "2023-12-12",
+                      "title":  "Triển vọng tín dụng 2024",
+                      "summary":  "Lãi suất thấp và các biện pháp chính sách sẽ hỗ trợ sự phục hồi của điều kiện hoạt động trong nước và giảm bớt tác động của những bất ổn từ bên ngoài",
+                      "type":  "Triển vọng Tín nhiệm",
+                      "sector":  "Kinh tế vĩ mô",
+                      "link":  "https://visrating.com/nghien-cuu/trien-vong-tin-dung-2024.226.html",
+                      "en":  "https://visrating.com/research/2024-credit-outlook.226.html"
+                  },
+                  {
+                      "date":  "2023-11-13",
+                      "title":  "Ngành Ngân hàng - Cập nhật 9T2023",
+                      "summary":  "Lợi nhuận 9T2023 giảm từ đỉnh 2022, nhưng tín hiệu phục hồi đang dần rõ nét khi biên lãi thuần và tín dụng được cải thiện",
+                      "type":  "Nhận định Thị trường",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-cap-nhat-9t2023.224.html",
+                      "en":  "https://visrating.com/research/banking-sector-9m2023-update.224.html"
+                  },
+                  {
+                      "date":  "2023-10-10",
+                      "title":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp - 10/2023",
+                      "summary":  "Chủ động đàm phán với trái chủ sẽ làm giảm tỉ lệ chậm trả gốc/lãi trong năm 2024, mở ra chu kỳ mới với sự hồi phục của hoạt động phát hành trái phiếu",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/goc-nhin-thi-truong-trai-phieu-doanh-nghiep-10-2023.222.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-october-2023.222.html"
+                  },
+                  {
+                      "date":  "2023-04-12",
+                      "title":  "Ngành Ngân hàng: Bài học từ sự đổ vỡ của SVB",
+                      "summary":  "Sự hỗ trợ từ cơ quan quản lý là chìa khóa quan trọng để duy trì sự ổn định trong hệ thống ngân hàng tại Việt Nam",
+                      "type":  "Góc nhìn Tín nhiệm",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-bai-hoc-tu-su-do-vo-cua-svb.218.html",
+                      "en":  "https://visrating.com/research/banking-sector-reflections-on-svb-s-downfall.218.html"
+                  },
+                  {
+                      "date":  "2023-04-06",
+                      "title":  "Thị trường Trái phiếu doanh nghiệp - Tháng 4/2023",
+                      "summary":  "Khó khăn thanh khoản trong lĩnh vực kinh doanh bất động sản làm gia tăng giá trị trái phiếu doanh nghiệp không đáp ứng được các nghĩa vụ thanh toán trong năm 2023, quy định mới tạo hướng xử lý cho 113 nghìn tỷ đồng trái phiếu rủi ro",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/thi-truong-trai-phieu-doanh-nghiep-thang-4-2023.217.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-april-2023.217.html"
+                  },
+                  {
+                      "date":  "2023-02-28",
+                      "title":  "Ngành Ngân hàng - Triển vọng 2023 (Bản thuyết trình, cập nhật báo cáo tài chính cả năm 2022)",
+                      "summary":  "Điều kiện kinh doanh bất lợi sẽ ảnh hưởng khả năng sinh lời, thanh khoản bình ổn nhưng ngân hàng vừa và nhỏ vẫn đối mặt rủi ro",
+                      "type":  "Thuyết trình",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-trien-vong-2023-ban-thuyet-trinh-cap-nhat-bao-cao-tai-chinh-ca-nam-2022-.214.html",
+                      "en":  "https://visrating.com/research/banking-sector-2023-outlook-presentation-updated-with-2022-full-year-financial-data.214.html"
+                  },
+                  {
+                      "date":  "2023-01-31",
+                      "title":  "Ngành Ngân hàng - Triển vọng 2023 (Bản thuyết trình)",
+                      "summary":  "Điều kiện kinh doanh bất lợi sẽ ảnh hưởng khả năng sinh lời, thanh khoản bình ổn nhưng ngân hàng vừa và nhỏ vẫn đối mặt rủi ro",
+                      "type":  "Thuyết trình",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-trien-vong-2023-ban-thuyet-trinh-.213.html",
+                      "en":  "https://visrating.com/research/banking-sector-2023-outlook-presentation.213.html"
+                  },
+                  {
+                      "date":  "2023-01-10",
+                      "title":  "Ngành Ngân hàng - Triển vọng 2023",
+                      "summary":  "Điều kiện kinh doanh bất lợi sẽ ảnh hưởng khả năng sinh lời, thanh khoản bình ổn nhưng ngân hàng vừa và nhỏ vẫn đối mặt rủi ro",
+                      "type":  "Triển vọng Ngành",
+                      "sector":  "Ngân hàng",
+                      "link":  "https://visrating.com/nghien-cuu/nganh-ngan-hang-trien-vong-2023.212.html",
+                      "en":  "https://visrating.com/research/banking-sector-2023-outlook.212.html"
+                  },
+                  {
+                      "date":  "2022-11-11",
+                      "title":  "Góc nhìn Thị Trường Trái phiếu Doanh nghiệp - Nghị định 65/2022/NĐ-CP (Bản thuyết trình)",
+                      "summary":  "Quy định mới sẽ định hướng trái phiếu doanh nghiệp tăng trưởng ổn định, nhưng trái phiếu phát hành mới có thể giảm cho đến nửa cuối năm 2023",
+                      "type":  "Thuyết trình",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/goc-nhin-thi-truong-trai-phieu-doanh-nghiep-nghi-dinh-65-2022-nd-cp-ban-thuyet-trinh-.210.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-implication-of-decree-65-2022-nd-cp-presentation.210.html"
+                  },
+                  {
+                      "date":  "2022-11-11",
+                      "title":  "Góc nhìn Thị Trường Trái phiếu Doanh nghiệp - Nghị định 65/2022/NĐ-CP",
+                      "summary":  "Quy định mới sẽ định hướng trái phiếu doanh nghiệp tăng trưởng ổn định, nhưng trái phiếu phát hành mới có thể giảm cho đến nửa cuối năm 2023",
+                      "type":  "Góc nhìn Thị trường Trái phiếu Doanh nghiệp",
+                      "sector":  "Trái phiếu doanh nghiệp",
+                      "link":  "https://visrating.com/nghien-cuu/goc-nhin-thi-truong-trai-phieu-doanh-nghiep-nghi-dinh-65-2022-nd-cp.211.html",
+                      "en":  "https://visrating.com/research/corporate-bond-market-perspective-implication-of-decree-65-2022-nd-cp.211.html"
+                  }
+              ]
+}

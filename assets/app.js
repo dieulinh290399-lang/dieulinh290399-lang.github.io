@@ -106,6 +106,7 @@
     'vi-mo': (args) => renderIndicators('vi-mo', args),
     'hang-hoa': (args) => renderCommodities(args),
     'danh-muc': renderPortfolio,
+    'bao-cao': renderReports,
     'bai-viet': renderPosts
   };
 
@@ -1059,6 +1060,52 @@
     hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && x0 == null) hide(); });
   }
 
+
+  // ---------- Báo cáo: danh sách báo cáo nghiên cứu VIS Rating về trái phiếu, ngân hàng (data/bao-cao.json) ----------
+  async function renderReports() {
+    setTitle('Báo cáo');
+    let data = { items: [] };
+    try { data = await load('bao-cao', true); } catch (e) { /* chưa có dữ liệu */ }
+    const all = (data.items || []).map((x) => ({ ...x, topic: /ngân hàng/i.test(x.sector) ? 'nh' : /trái phiếu/i.test(x.sector) ? 'tp' : 'khac', key: norm(x.title + ' ' + x.summary + ' ' + x.type + ' ' + x.sector) }));
+    const types = [...new Set(all.map((x) => x.type).filter(Boolean))];
+    const st = { topic: 'all', type: '', q: '' };
+    app.innerHTML = `
+      <div class="page-head"><div><h1>Báo cáo</h1><p>Báo cáo nghiên cứu về thị trường trái phiếu và ngành ngân hàng của VIS Rating, tự cập nhật khi có báo cáo mới.</p></div>
+        ${data.updated ? `<div class="update-info"><span class="live-dot"></span>Cập nhật ${fmtTime(data.updated)} · ${fmtDateShort(dayKey(data.updated))}</div>` : ''}</div>
+      <div class="card rp-bar">
+        <div class="chips" id="rpTopic">
+          <button class="chip active" data-t="all">Tất cả (${all.length})</button>
+          <button class="chip" data-t="tp">Trái phiếu (${all.filter((x) => x.topic === 'tp').length})</button>
+          <button class="chip" data-t="nh">Ngân hàng (${all.filter((x) => x.topic === 'nh').length})</button>
+        </div>
+        <div class="rp-tools">
+          <select id="rpType" class="select"><option value="">Mọi loại báo cáo</option>${types.map((t) => `<option>${esc(t)}</option>`).join('')}</select>
+          <input id="rpQ" class="search" type="search" placeholder="Tìm báo cáo: lãi suất, bất động sản, tháng 11…" autocomplete="off">
+        </div>
+      </div>
+      <div class="rp-list" id="rpList"></div>
+      <p class="src-note">Nguồn: <a href="https://visrating.com/nghien-cuu" target="_blank" rel="noopener">VIS Rating</a>. Bấm vào báo cáo để đọc bản đầy đủ trên trang VIS Rating.</p>`;
+    const draw = () => {
+      const q = norm(st.q.trim());
+      const list = all.filter((x) => (st.topic === 'all' || x.topic === st.topic) && (!st.type || x.type === st.type) && (!q || x.key.includes(q)));
+      document.getElementById('rpList').innerHTML = list.length ? list.map((x) => `
+        <article class="card rp-item">
+          <div class="rp-date"><b>${x.date.slice(8, 10)}</b><span>Th${Number(x.date.slice(5, 7))}/${x.date.slice(0, 4)}</span></div>
+          <div class="rp-body">
+            <div class="rp-meta"><span class="rp-tag ${x.topic}">${esc(x.sector || 'Khác')}</span><span class="rp-type">${esc(x.type)}</span></div>
+            <h3><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
+            ${x.summary ? `<p>${esc(x.summary)}</p>` : ''}
+            <div class="rp-links"><a href="${esc(x.link)}" target="_blank" rel="noopener">Đọc báo cáo ↗</a>${x.en ? ` · <a href="${esc(x.en)}" target="_blank" rel="noopener">Bản tiếng Anh</a>` : ''}</div>
+          </div>
+        </article>`).join('') : '<div class="empty">Không có báo cáo phù hợp.</div>';
+    };
+    app.querySelectorAll('#rpTopic .chip').forEach((b) => b.addEventListener('click', () => {
+      st.topic = b.dataset.t; app.querySelectorAll('#rpTopic .chip').forEach((x) => x.classList.toggle('active', x === b)); draw();
+    }));
+    document.getElementById('rpType').addEventListener('change', (e) => { st.type = e.target.value; draw(); });
+    document.getElementById('rpQ').addEventListener('input', (e) => { st.q = e.target.value; draw(); });
+    draw();
+  }
 
   // ---------- Danh mục đầu tư: lưu trên trình duyệt (localStorage), giá từ data/gia-cp.json ----------
   const PF_KEY = 'dl-portfolio-v1';
