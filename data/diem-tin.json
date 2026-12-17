@@ -4,7 +4,7 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T03:06:01Z",
+      "updated": "2026-12-17T04:04:25Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -55,6 +55,15 @@
               "score": 7.0
             },
             {
+              "text": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "title": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "ticker": "ACB",
+              "link": "http://vietstock.vn/2026/12/ngay-17122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1524442.htm",
+              "source": "Vietstock",
+              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACB, CTD, FPT, GAS, KHG, PLX, STB, SHB, VNM, VJC.",
+              "score": 6.0
+            },
+            {
               "text": "Hà Nội: Hàng nghìn tỷ đồng chậm giải ngân; đề nghị thanh tra toàn diện đối tượng hưởng chế độ 178",
               "title": "Hà Nội: Hàng nghìn tỷ đồng chậm giải ngân; đề nghị thanh tra toàn diện đối tượng hưởng chế độ 178",
               "ticker": "",
@@ -98,6 +107,15 @@
               "score": 5.5
             },
             {
+              "text": "PNJ: Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
+              "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
+              "source": "CafeF",
+              "summary": "Giá vàng miếng sáng nay ghi nhận lần thứ 7 đứng ở mốc giá 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
+              "score": 5.0
+            },
+            {
               "text": "FPT: FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
               "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
               "ticker": "FPT",
@@ -105,6 +123,15 @@
               "source": "CafeF",
               "summary": "FPT công bố kết quả kinh doanh 11 tháng năm 2026 với doanh thu đạt 49.911 tỷ đồng, tăng 12% so với cùng kỳ; lợi nhuận trước thuế đạt 11.019 tỷ đồng, tăng 16,1%. Với kết quả này, FPT đã hoàn thành 94,4% kế hoạch lợi nhuận năm.",
               "score": 5.0
+            },
+            {
+              "text": "RAM: Giữa cơn sốt giá RAM toàn cầu, lãnh đạo Kingston chỉ ra một thị trường đầy tiềm năng tại Việt Nam, dự báo tăng trưởng 21% mỗi năm",
+              "title": "Giữa cơn sốt giá RAM toàn cầu, lãnh đạo Kingston chỉ ra một thị trường đầy tiềm năng tại Việt Nam, dự báo tăng trưởng 21% mỗi năm",
+              "ticker": "RAM",
+              "link": "https://cafef.vn/giua-con-sot-gia-ram-toan-cau-lanh-dao-kingston-chi-ra-mot-thi-truong-day-tiem-nang-tai-viet-nam-du-bao-tang-truong-21-moi-nam-188261217102000587.chn",
+              "source": "CafeF",
+              "summary": "Làn sóng đầu tư vào các nhà máy công nghệ cao tại Việt Nam đang mở ra cơ hội cho một thị trường được dự báo có quy mô gần 16.000 tỷ đồng vào năm 2034.",
+              "score": 4.5
             }
           ]
         }
