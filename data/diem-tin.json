@@ -4,13 +4,22 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T04:04:25Z",
+      "updated": "2026-12-17T05:08:26Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Dollar ổn định gần mức cao nhất 21 tháng, tỷ giá hối đoái châu Á đi ngang trước loạt cuộc họp ngân hàng trung ương",
+              "title": "Dollar ổn định gần mức cao nhất 21 tháng, tỷ giá hối đoái châu Á đi ngang trước loạt cuộc họp ngân hàng trung ương",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/dollar-on-dinh-gan-muc-cao-nhat-21-thang-ty-gia-hoi-doai-chau-a-di-ngang-truoc-loat-cuoc-hop-ngan-hang-trung-uong-2788035",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Vàng tăng nhẹ, nhưng đồng USD mạnh và kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
               "title": "Vàng tăng nhẹ, nhưng đồng USD mạnh và kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
@@ -131,6 +140,15 @@
               "link": "https://cafef.vn/giua-con-sot-gia-ram-toan-cau-lanh-dao-kingston-chi-ra-mot-thi-truong-day-tiem-nang-tai-viet-nam-du-bao-tang-truong-21-moi-nam-188261217102000587.chn",
               "source": "CafeF",
               "summary": "Làn sóng đầu tư vào các nhà máy công nghệ cao tại Việt Nam đang mở ra cơ hội cho một thị trường được dự báo có quy mô gần 16.000 tỷ đồng vào năm 2034.",
+              "score": 4.5
+            },
+            {
+              "text": "PVI: Bảo hiểm PVI đạt doanh thu kỷ lục",
+              "title": "Bảo hiểm PVI đạt doanh thu kỷ lục",
+              "ticker": "PVI",
+              "link": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
+              "source": "VnExpress",
+              "summary": "Tổng doanh thu của Bảo hiểm PVI đạt 30.000 tỷ đồng mức cao nhất trong 30 năm hoạt động của doanh nghiệp.",
               "score": 4.5
             }
           ]
