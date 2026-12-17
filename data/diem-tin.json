@@ -4,7 +4,7 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T14:36:09Z",
+      "updated": "2026-12-17T15:28:09Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,8 +30,8 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng nhích lên nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
-              "title": "Giá vàng nhích lên nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
+              "text": "Giá vàng tăng nhẹ nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
+              "title": "Giá vàng tăng nhẹ nhờ đồng USD suy yếu và thị trường chứng khoán phục hồi",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/vang-tang-nhe-nhung-dong-usd-manh-va-ky-vong-fed-tang-lai-suat-han-che-da-tang-2787975",
               "source": "Investing",
@@ -73,6 +73,15 @@
               "score": 10.0
             },
             {
+              "text": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+              "title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+              "ticker": "",
+              "link": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "source": "VnExpress",
+              "summary": "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, với khối lượng đăng ký mua hợp lệ cao gấp 3,39 lần lượng chào bán.",
+              "score": 7.0
+            },
+            {
               "text": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
               "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
               "ticker": "",
@@ -107,15 +116,6 @@
               "source": "CafeF",
               "summary": "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
               "score": 6.5
-            },
-            {
-              "text": "Nhịp đập Thị trường 17/12: Cổ phiếu trụ kéo lùi điểm số, dòng tiền tìm đến Small Cap",
-              "title": "Nhịp đập Thị trường 17/12: Cổ phiếu trụ kéo lùi điểm số, dòng tiền tìm đến Small Cap",
-              "ticker": "",
-              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1712-co-phieu-tru-keo-lui-diem-so-dong-tien-tim-den-small-cap-1636-1524660.htm",
-              "source": "Vietstock",
-              "summary": "Thị trường tiếp tục diễn biến phân hóa trong phiên giao dịch chiều 17/12. Dù lực cầu có thời điểm xuất hiện ở nhiều cổ phiếu giúp VN-Index hồi phục lên 1,655 điểm, chỉ số vẫn không thể lấy lại sắc xanh trước sức ép từ nhóm vốn hóa lớn.",
-              "score": 6.0
             }
           ]
         },
