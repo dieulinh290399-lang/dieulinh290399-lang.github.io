@@ -4,7 +4,7 @@
       "date": "2026-12-18",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
       "draft": true,
-      "updated": "2026-12-17T11:59:29Z",
+      "updated": "2026-12-17T12:38:25Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -73,6 +73,15 @@
               "score": 10.0
             },
             {
+              "text": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+              "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+              "ticker": "",
+              "link": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+              "source": "CafeF",
+              "summary": "VN-Index giảm gần 9 điểm trong phiên giao dịch hôm nay (17/12), lùi xuống dưới mốc 1.650 điểm. Áp lực bán tập trung ở nhóm cổ phiếu ngân hàng vốn hóa lớn.",
+              "score": 7.0
+            },
+            {
               "text": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
               "title": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
               "ticker": "",
@@ -107,15 +116,6 @@
               "source": "Vietstock",
               "summary": "Thị trường tiếp tục diễn biến phân hóa trong phiên giao dịch chiều 17/12. Dù lực cầu có thời điểm xuất hiện ở nhiều cổ phiếu giúp VN-Index hồi phục lên 1,655 điểm, chỉ số vẫn không thể lấy lại sắc xanh trước sức ép từ nhóm vốn hóa lớn.",
               "score": 6.0
-            },
-            {
-              "text": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "title": "Ngày 17/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "ticker": "ACB",
-              "link": "http://vietstock.vn/2026/12/ngay-17122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1524442.htm",
-              "source": "Vietstock",
-              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACB, CTD, FPT, GAS, KHG, PLX, STB, SHB, VNM, VJC.",
-              "score": 6.0
             }
           ]
         },
@@ -124,6 +124,15 @@
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
+            {
+              "text": "GEX: Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+              "title": "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+              "ticker": "GEX",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
+              "source": "Vietstock",
+              "summary": "Khoản mua ròng hơn 305 tỷ đồng GEX không đủ cân bằng lượng bán ra của khối tự doanh, trong phiên khối ngoại cũng rút ròng gần 760 tỷ đồng.",
+              "score": 8.5
+            },
             {
               "text": "HDS: HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
               "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
@@ -185,15 +194,6 @@
               "link": "https://cafef.vn/giua-con-sot-gia-ram-toan-cau-lanh-dao-kingston-chi-ra-mot-thi-truong-day-tiem-nang-tai-viet-nam-du-bao-tang-truong-21-moi-nam-188261217102000587.chn",
               "source": "CafeF",
               "summary": "Làn sóng đầu tư vào các nhà máy công nghệ cao tại Việt Nam đang mở ra cơ hội cho một thị trường được dự báo có quy mô gần 16.000 tỷ đồng vào năm 2034.",
-              "score": 4.5
-            },
-            {
-              "text": "PVI: Bảo hiểm PVI đạt doanh thu kỷ lục",
-              "title": "Bảo hiểm PVI đạt doanh thu kỷ lục",
-              "ticker": "PVI",
-              "link": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
-              "source": "VnExpress",
-              "summary": "Tổng doanh thu của Bảo hiểm PVI đạt 30.000 tỷ đồng mức cao nhất trong 30 năm hoạt động của doanh nghiệp.",
               "score": 4.5
             }
           ]
