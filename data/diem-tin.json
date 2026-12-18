@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T09:31:48Z",
+      "updated": "2026-12-18T10:28:55Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,6 +30,15 @@
               "score": 10.0
             },
             {
+              "text": "ECB có thể tăng lãi suất vào năm 2027, ông Kocher cho biết",
+              "title": "ECB có thể tăng lãi suất vào năm 2027, ông Kocher cho biết",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/ecb-co-the-tang-lai-suat-vao-nam-2027-ong-kocher-cho-biet-93CH-2789123",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
               "title": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
               "ticker": "",
@@ -43,15 +52,6 @@
               "title": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/boj-tang-lai-suat-them-25-bps-lan-thu-ba-trong-nam-nay-2788979",
-              "source": "Investing",
-              "summary": "",
-              "score": 8.0
-            },
-            {
-              "text": "Vàng hướng đến tuần giảm thứ hai khi kỳ vọng Fed tăng lãi suất gây sức ép",
-              "title": "Vàng hướng đến tuần giảm thứ hai khi kỳ vọng Fed tăng lãi suất gây sức ép",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giu-da-tang-khi-dong-usd-ha-nhiet-co-phieu-cong-nghe-hoi-phuc-2788937",
               "source": "Investing",
               "summary": "",
               "score": 8.0
@@ -82,6 +82,15 @@
               "score": 8.0
             },
             {
+              "text": "Cổ phiếu bất động sản bị bán tháo, dầu khí “rực sáng” trong phiên cuối tuần",
+              "title": "Cổ phiếu bất động sản bị bán tháo, dầu khí “rực sáng” trong phiên cuối tuần",
+              "ticker": "",
+              "link": "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn",
+              "source": "CafeF",
+              "summary": "Áp lực bán gia tăng mạnh vào cuối phiên 18/12, đặc biệt tại nhóm cổ phiếu bất động sản và vốn hóa lớn, khiến VN-Index đảo chiều giảm hơn 5 điểm. Ngược dòng thị trường, nhóm dầu khí đồng loạt bứt phá, trong khi khối ngoại quay lại mua ròn…",
+              "score": 7.0
+            },
+            {
               "text": "Lọt Top 500 doanh nghiệp lớn nhất Đông Nam Á, Vinachem đặt mục tiêu doanh thu 100.000 tỷ đồng, xuất khẩu 1 tỷ USD",
               "title": "Lọt Top 500 doanh nghiệp lớn nhất Đông Nam Á, Vinachem đặt mục tiêu doanh thu 100.000 tỷ đồng, xuất khẩu 1 tỷ USD",
               "ticker": "",
@@ -91,6 +100,15 @@
               "score": 7.0
             },
             {
+              "text": "Một thế lực bất ngờ tung hơn 1.000 tỷ đồng gom 2 cổ phiếu trong phiên cơ cấu cuối tuần",
+              "title": "Một thế lực bất ngờ tung hơn 1.000 tỷ đồng gom 2 cổ phiếu trong phiên cơ cấu cuối tuần",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-the-luc-bat-ngo-tung-hon-1000-ty-dong-gom-2-co-phieu-trong-phien-co-cau-cuoi-tuan-188261218170949215.chn",
+              "source": "CafeF",
+              "summary": "Hai cổ phiếu thuộc nhóm ngân hàng và tiêu dùng thu hút dòng tiền nghìn tỷ từ khối tự doanh trong phiên giao dịch cuối tuần.",
+              "score": 6.5
+            },
+            {
               "text": "Data centre mở chu kỳ đầu tư mới, nguồn điện định giá bất động sản",
               "title": "Data centre mở chu kỳ đầu tư mới, nguồn điện định giá bất động sản",
               "ticker": "",
@@ -98,24 +116,6 @@
               "source": "CafeF",
               "summary": "Thị trường data centre Việt Nam còn nhiều dư địa tăng trưởng, nhưng khả năng tiếp cận nguồn điện ổn định sẽ quyết định sức hút dòng vốn và tiến độ triển khai dự án.",
               "score": 5.5
-            },
-            {
-              "text": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
-              "title": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
-              "ticker": "",
-              "link": "https://cafef.vn/dap-be-tong-nut-dai-100m-nhung-quyet-khong-dung-thi-cong-cong-trinh-23-ty-usd-hien-dai-nhat-viet-nam-tao-thanh-cong-lon-cong-nghe-xay-dung-dinh-the-nao-188261218123756213.chn",
-              "source": "CafeF",
-              "summary": "Công trình 60.000 tỷ đồng lớn nhất Việt Nam được xây dựng bằng công nghệ nào?",
-              "score": 5.5
-            },
-            {
-              "text": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
-              "title": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
-              "ticker": "SBT",
-              "link": "https://cafef.vn/hon-5-nam-dong-hanh-cung-agris-quy-singapore-ghi-nhan-hieu-qua-dau-tu-noi-bat-188261217191109292.chn",
-              "source": "CafeF",
-              "summary": "Một khoản đầu tư trị giá khoảng 684 tỷ đồng vào cổ phiếu SBT trong tháng 7/2024 hiện có giá trị thị trường ước tính hơn 1.316 tỷ đồng, tương ứng mức tăng hơn 92% sau hơn 2 năm.",
-              "score": 4.0
             }
           ]
         },
