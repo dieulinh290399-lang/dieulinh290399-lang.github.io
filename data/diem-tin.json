@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T07:34:20Z",
+      "updated": "2026-12-18T08:35:41Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,6 +30,15 @@
               "score": 10.0
             },
             {
+              "text": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
+              "title": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/ecb-co-dung-tang-lai-suat-deutsche-bank-thay-rao-can-ngay-cang-cao-cho-dong-thai-thang-3-2789095",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
               "title": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
               "ticker": "",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 8.0
-            },
-            {
-              "text": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-              "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-              "ticker": "",
-              "link": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
-              "source": "VnExpress",
-              "summary": "Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.",
-              "score": 7.0
             }
           ]
         },
@@ -152,6 +152,15 @@
               "score": 6.5
             },
             {
+              "text": "PNJ: Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
+              "title": "Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131721803.chn",
+              "source": "CafeF",
+              "summary": "Lúc 9h30 ngày 18/12/2026, giá vàng 9999 PNJ loại nhẫn trơn ở mức 12,65 - 13,1 triệu đồng/chỉ (mua vào - bán ra), tăng 100.000 - 150.000 đồng/chỉ so với sáng qua.",
+              "score": 5.0
+            },
+            {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "ticker": "MCH",
@@ -176,15 +185,6 @@
               "link": "https://cafef.vn/tasco-mua-lai-coc-coc-188261218111724698.chn",
               "source": "CafeF",
               "summary": "Ngày 18 tháng 12 năm 2026, Công ty Cổ phần Lotus Digital Platform (LDP), đơn vị thành viên của Công ty Cổ phần Tasco (HNX: HUT), đã hoàn tất đầu tư vào Công ty cổ phần đầu tư công nghệ và đổi mới Việt (VTII) và Công ty Cổ phần Cốc Cốc (C…",
-              "score": 4.5
-            },
-            {
-              "text": "Vimico sắp chi hơn 500 tỷ đồng trả cổ tức năm 2024",
-              "title": "Vimico sắp chi hơn 500 tỷ đồng trả cổ tức năm 2024",
-              "ticker": "",
-              "link": "https://cafef.vn/vimico-sap-chi-hon-500-ty-dong-tra-co-tuc-nam-2024-188261218081558035.chn",
-              "source": "CafeF",
-              "summary": "Ngày 30/12/2026 tới đây, Vimico sẽ chốt danh sách cổ đông để trả cổ tức năm 2024 bằng tiền mặt với tỷ lệ 17,1343%.",
               "score": 4.5
             }
           ]
