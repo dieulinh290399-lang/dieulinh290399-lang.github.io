@@ -1,316 +1,399 @@
 {
-    "source":  "CafeF",
-    "updated":  "2026-12-18T00:09:01Z",
-    "sessions":  {
-                     "2026-12-14":  {
-                                        "date":  "2026-12-14",
-                                        "net":  null,
-                                        "source":  "Vietstock",
-                                        "topBuy":  [
-                                                       {
-                                                           "code":  "GEE",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "GMD",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "STB",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "FPT",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "PNJ",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "VJC",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "MBB",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "SHB",
-                                                           "v":  null
-                                                       }
-                                                   ],
-                                        "topSell":  [
-                                                        {
-                                                            "code":  "HDB",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "VRE",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "VHM",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "CTG",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "MSN",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "HPG",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "SHS",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "MCH",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "BID",
-                                                            "v":  null
-                                                        }
-                                                    ],
-                                        "title":  "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
-                                        "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm"
-                                    },
-                     "2026-12-15":  {
-                                        "date":  "2026-12-15",
-                                        "net":  -201.28,
-                                        "topBuy":  [
-                                                       {
-                                                           "code":  "TCB",
-                                                           "v":  18.35
-                                                       },
-                                                       {
-                                                           "code":  "HPG",
-                                                           "v":  14.29
-                                                       },
-                                                       {
-                                                           "code":  "VPB",
-                                                           "v":  8.27
-                                                       },
-                                                       {
-                                                           "code":  "STB",
-                                                           "v":  6.33
-                                                       },
-                                                       {
-                                                           "code":  "VRE",
-                                                           "v":  4.62
-                                                       },
-                                                       {
-                                                           "code":  "SHB",
-                                                           "v":  4.47
-                                                       },
-                                                       {
-                                                           "code":  "VNM",
-                                                           "v":  4.36
-                                                       },
-                                                       {
-                                                           "code":  "MSN",
-                                                           "v":  4.27
-                                                       },
-                                                       {
-                                                           "code":  "VJC",
-                                                           "v":  1.98
-                                                       },
-                                                       {
-                                                           "code":  "MWG",
-                                                           "v":  1.97
-                                                       }
-                                                   ],
-                                        "topSell":  [
-                                                        {
-                                                            "code":  "GMD",
-                                                            "v":  -165.78
-                                                        },
-                                                        {
-                                                            "code":  "E1VFVN30",
-                                                            "v":  -36.6
-                                                        },
-                                                        {
-                                                            "code":  "VHM",
-                                                            "v":  -22.93
-                                                        },
-                                                        {
-                                                            "code":  "ACB",
-                                                            "v":  -11.66
-                                                        },
-                                                        {
-                                                            "code":  "VIC",
-                                                            "v":  -9.17
-                                                        },
-                                                        {
-                                                            "code":  "HDB",
-                                                            "v":  -6.23
-                                                        },
-                                                        {
-                                                            "code":  "NT2",
-                                                            "v":  -5.06
-                                                        },
-                                                        {
-                                                            "code":  "VIX",
-                                                            "v":  -3.74
-                                                        },
-                                                        {
-                                                            "code":  "VCB",
-                                                            "v":  -2.6
-                                                        },
-                                                        {
-                                                            "code":  "FPT",
-                                                            "v":  -2.32
-                                                        }
-                                                    ],
-                                        "title":  "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
-                                        "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn"
-                                    },
-                     "2026-12-16":  {
-                                        "date":  "2026-12-16",
-                                        "net":  -162,
-                                        "topBuy":  [
-                                                       {
-                                                           "code":  "MWG",
-                                                           "v":  11.95
-                                                       },
-                                                       {
-                                                           "code":  "FRT",
-                                                           "v":  11.46
-                                                       },
-                                                       {
-                                                           "code":  "TCB",
-                                                           "v":  9.09
-                                                       },
-                                                       {
-                                                           "code":  "MSN",
-                                                           "v":  6.16
-                                                       },
-                                                       {
-                                                           "code":  "STB",
-                                                           "v":  2.44
-                                                       },
-                                                       {
-                                                           "code":  "VIB",
-                                                           "v":  2.22
-                                                       },
-                                                       {
-                                                           "code":  "HHV",
-                                                           "v":  1.79
-                                                       },
-                                                       {
-                                                           "code":  "TAL",
-                                                           "v":  0.96
-                                                       },
-                                                       {
-                                                           "code":  "TLG",
-                                                           "v":  0.49
-                                                       },
-                                                       {
-                                                           "code":  "FUEVN100",
-                                                           "v":  0.39
-                                                       }
-                                                   ],
-                                        "topSell":  [
-                                                        {
-                                                            "code":  "SAM",
-                                                            "v":  -55.29
-                                                        },
-                                                        {
-                                                            "code":  "VHM",
-                                                            "v":  -31.14
-                                                        },
-                                                        {
-                                                            "code":  "HPG",
-                                                            "v":  -20.91
-                                                        },
-                                                        {
-                                                            "code":  "VIC",
-                                                            "v":  -12.99
-                                                        },
-                                                        {
-                                                            "code":  "FPT",
-                                                            "v":  -8.03
-                                                        },
-                                                        {
-                                                            "code":  "HDB",
-                                                            "v":  -6.75
-                                                        },
-                                                        {
-                                                            "code":  "VNM",
-                                                            "v":  -6.49
-                                                        },
-                                                        {
-                                                            "code":  "VPB",
-                                                            "v":  -5.69
-                                                        },
-                                                        {
-                                                            "code":  "SHB",
-                                                            "v":  -5.59
-                                                        },
-                                                        {
-                                                            "code":  "VJC",
-                                                            "v":  -5.07
-                                                        }
-                                                    ],
-                                        "title":  "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
-                                        "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn"
-                                    },
-                     "2026-12-17":  {
-                                        "date":  "2026-12-17",
-                                        "net":  null,
-                                        "source":  "Vietstock",
-                                        "topBuy":  [
-                                                       {
-                                                           "code":  "GEX",
-                                                           "v":  null
-                                                       },
-                                                       {
-                                                           "code":  "NT2",
-                                                           "v":  null
-                                                       }
-                                                   ],
-                                        "topSell":  [
-                                                        {
-                                                            "code":  "MWG",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "FRT",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "TCB",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "HPG",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "VHM",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "MSN",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "VIC",
-                                                            "v":  null
-                                                        },
-                                                        {
-                                                            "code":  "FPT",
-                                                            "v":  null
-                                                        }
-                                                    ],
-                                        "title":  "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
-                                        "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm"
-                                    }
-                 }
+  "source": "CafeF",
+  "updated": "2026-12-18T12:40:45Z",
+  "sessions": {
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "net": null,
+      "source": "Vietstock",
+      "topBuy": [
+        {
+          "code": "GEE",
+          "v": null
+        },
+        {
+          "code": "GMD",
+          "v": null
+        },
+        {
+          "code": "STB",
+          "v": null
+        },
+        {
+          "code": "FPT",
+          "v": null
+        },
+        {
+          "code": "PNJ",
+          "v": null
+        },
+        {
+          "code": "VJC",
+          "v": null
+        },
+        {
+          "code": "MBB",
+          "v": null
+        },
+        {
+          "code": "SHB",
+          "v": null
+        }
+      ],
+      "topSell": [
+        {
+          "code": "HDB",
+          "v": null
+        },
+        {
+          "code": "VRE",
+          "v": null
+        },
+        {
+          "code": "VHM",
+          "v": null
+        },
+        {
+          "code": "CTG",
+          "v": null
+        },
+        {
+          "code": "MSN",
+          "v": null
+        },
+        {
+          "code": "HPG",
+          "v": null
+        },
+        {
+          "code": "SHS",
+          "v": null
+        },
+        {
+          "code": "MCH",
+          "v": null
+        },
+        {
+          "code": "BID",
+          "v": null
+        }
+      ],
+      "title": "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
+      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "net": -201.28,
+      "topBuy": [
+        {
+          "code": "TCB",
+          "v": 18.35
+        },
+        {
+          "code": "HPG",
+          "v": 14.29
+        },
+        {
+          "code": "VPB",
+          "v": 8.27
+        },
+        {
+          "code": "STB",
+          "v": 6.33
+        },
+        {
+          "code": "VRE",
+          "v": 4.62
+        },
+        {
+          "code": "SHB",
+          "v": 4.47
+        },
+        {
+          "code": "VNM",
+          "v": 4.36
+        },
+        {
+          "code": "MSN",
+          "v": 4.27
+        },
+        {
+          "code": "VJC",
+          "v": 1.98
+        },
+        {
+          "code": "MWG",
+          "v": 1.97
+        }
+      ],
+      "topSell": [
+        {
+          "code": "GMD",
+          "v": -165.78
+        },
+        {
+          "code": "E1VFVN30",
+          "v": -36.6
+        },
+        {
+          "code": "VHM",
+          "v": -22.93
+        },
+        {
+          "code": "ACB",
+          "v": -11.66
+        },
+        {
+          "code": "VIC",
+          "v": -9.17
+        },
+        {
+          "code": "HDB",
+          "v": -6.23
+        },
+        {
+          "code": "NT2",
+          "v": -5.06
+        },
+        {
+          "code": "VIX",
+          "v": -3.74
+        },
+        {
+          "code": "VCB",
+          "v": -2.6
+        },
+        {
+          "code": "FPT",
+          "v": -2.32
+        }
+      ],
+      "title": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+      "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn"
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "net": -162,
+      "topBuy": [
+        {
+          "code": "MWG",
+          "v": 11.95
+        },
+        {
+          "code": "FRT",
+          "v": 11.46
+        },
+        {
+          "code": "TCB",
+          "v": 9.09
+        },
+        {
+          "code": "MSN",
+          "v": 6.16
+        },
+        {
+          "code": "STB",
+          "v": 2.44
+        },
+        {
+          "code": "VIB",
+          "v": 2.22
+        },
+        {
+          "code": "HHV",
+          "v": 1.79
+        },
+        {
+          "code": "TAL",
+          "v": 0.96
+        },
+        {
+          "code": "TLG",
+          "v": 0.49
+        },
+        {
+          "code": "FUEVN100",
+          "v": 0.39
+        }
+      ],
+      "topSell": [
+        {
+          "code": "SAM",
+          "v": -55.29
+        },
+        {
+          "code": "VHM",
+          "v": -31.14
+        },
+        {
+          "code": "HPG",
+          "v": -20.91
+        },
+        {
+          "code": "VIC",
+          "v": -12.99
+        },
+        {
+          "code": "FPT",
+          "v": -8.03
+        },
+        {
+          "code": "HDB",
+          "v": -6.75
+        },
+        {
+          "code": "VNM",
+          "v": -6.49
+        },
+        {
+          "code": "VPB",
+          "v": -5.69
+        },
+        {
+          "code": "SHB",
+          "v": -5.59
+        },
+        {
+          "code": "VJC",
+          "v": -5.07
+        }
+      ],
+      "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+      "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn"
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "net": null,
+      "source": "Vietstock",
+      "topBuy": [
+        {
+          "code": "GEX",
+          "v": null
+        },
+        {
+          "code": "NT2",
+          "v": null
+        }
+      ],
+      "topSell": [
+        {
+          "code": "MWG",
+          "v": null
+        },
+        {
+          "code": "FRT",
+          "v": null
+        },
+        {
+          "code": "TCB",
+          "v": null
+        },
+        {
+          "code": "HPG",
+          "v": null
+        },
+        {
+          "code": "VHM",
+          "v": null
+        },
+        {
+          "code": "MSN",
+          "v": null
+        },
+        {
+          "code": "VIC",
+          "v": null
+        },
+        {
+          "code": "FPT",
+          "v": null
+        }
+      ],
+      "title": "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm"
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "net": null,
+      "source": "Vietstock",
+      "topBuy": [
+        {
+          "code": "STB",
+          "v": null
+        },
+        {
+          "code": "MCH",
+          "v": null
+        },
+        {
+          "code": "HPG",
+          "v": null
+        },
+        {
+          "code": "BID",
+          "v": null
+        },
+        {
+          "code": "ACB",
+          "v": null
+        },
+        {
+          "code": "MSB",
+          "v": null
+        },
+        {
+          "code": "VCB",
+          "v": null
+        },
+        {
+          "code": "FPT",
+          "v": null
+        },
+        {
+          "code": "BWE",
+          "v": null
+        },
+        {
+          "code": "VIB",
+          "v": null
+        }
+      ],
+      "topSell": [
+        {
+          "code": "MBB",
+          "v": null
+        },
+        {
+          "code": "TCB",
+          "v": null
+        },
+        {
+          "code": "SHB",
+          "v": null
+        },
+        {
+          "code": "VIC",
+          "v": null
+        },
+        {
+          "code": "DIG",
+          "v": null
+        },
+        {
+          "code": "HSG",
+          "v": null
+        },
+        {
+          "code": "FRT",
+          "v": null
+        },
+        {
+          "code": "FILI",
+          "v": null
+        }
+      ],
+      "title": "Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH",
+      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm"
+    }
+  }
 }
