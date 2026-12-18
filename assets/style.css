@@ -597,3 +597,11 @@ tr.hit-tp td { background: #f3fbf6; } tr.hit-sl td { background: #fff5f3; }
 /* Menu 9 mục: không xuống dòng giữa chữ, thu gọn khoảng cách ở màn hình vừa */
 .nav a { white-space: nowrap; }
 @media (max-width: 1180px) { .nav a { padding: 8px 8px; font-size: 14px; } .topbar-inner { gap: 12px; } }
+/* Ô dán số tự doanh */
+.td-paste { padding: 12px 16px; margin: 0 0 18px; }
+.td-paste summary { cursor: pointer; font-weight: 700; font-size: 14px; color: #2c4a8a; }
+.td-paste p { font-size: 12.5px; margin: 8px 0; }
+.td-paste code { background: #f1f4f9; border-radius: 4px; padding: 1px 5px; font-size: 12px; }
+.td-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.td-row .search { flex: 1 1 360px; }
+.td-preview { font-size: 13px; margin-top: 8px; }

@@ -424,7 +424,40 @@
       p.topBuy = (a.topBuy || []).slice(0, 3); p.topSell = (a.topSell || []).slice(0, 3);
       p.auto = { source: a.source || 'CafeF', link: a.link };
     }
+    // Số tự doanh theo mã bạn dán vào (từ SSStock), lưu trên trình duyệt theo ngày phiên: ưu tiên hơn số tự lấy
+    const man = lsGet('td-paste-' + m.date);
+    if (man && ((man.buy || []).length || (man.sell || []).length)) {
+      p.topBuy = (man.buy || []).slice(0, 3); p.topSell = (man.sell || []).slice(0, 3);
+      if (p.date !== m.date && man.net != null) { p.date = m.date; p.net = man.net; p.buy = null; p.sell = null; }
+      p.auto = { source: 'SSStock (nhập tay)', link: '' };
+      p.pasted = true;
+    }
     return p;
+  }
+  // Đọc chuỗi dán: "GEX 305, NT2 5.03, HDB 3.91 / MWG -202, FRT -188, TCB -91.2" (có thể kèm "Tổng -293")
+  function parsePropPaste(txt) {
+    const s = String(txt || '').replace(/−/g, '-');
+    const [left, right] = s.includes('/') ? s.split('/') : [s, ''];
+    const read = (part, side) => {
+      const out = [];
+      const rx = /([A-Za-z][A-Za-z0-9]{2,9})\s*[:=]?\s*([+-]?\d+(?:[.,]\d+)*)/g;
+      let mm;
+      while ((mm = rx.exec(part))) {
+        const code = mm[1].toUpperCase();
+        if (/^(TONG|TỔNG|NET|RONG)$/i.test(code)) continue;
+        let v = Number(mm[2].replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.'));
+        if (!isFinite(v)) continue;
+        if (side === 'sell') v = -Math.abs(v);
+        out.push({ code, v: Math.round(v * 100) / 100 });
+      }
+      return out;
+    };
+    const all = right ? read(left, 'auto').concat(read(right, 'sell')) : read(left, 'auto');
+    const tm = s.match(/t[ổo]ng\s*[:=]?\s*([+-]?\d+(?:[.,]\d+)*)/i);
+    const net = tm ? Number(tm[1].replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.')) : null;
+    const buy = all.filter((x) => x.v > 0).sort((a, b) => b.v - a.v);
+    const sell = all.filter((x) => x.v < 0).sort((a, b) => a.v - b.v);
+    return { buy, sell, net: isFinite(net) ? net : null };
   }
 
   function introSuggestion(m, main) {
@@ -590,6 +623,13 @@
 
       <h2 class="section">Dòng tiền ${srcBadge(manualTxt, isSsi)}</h2>
       <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}<div id="propCard"></div></div>
+      <details class="card td-paste" ${lsGet('td-paste-' + m.date) ? 'open' : ''}>
+        <summary>Dán số tự doanh theo mã (từ SSStock) cho phiên ${ddmm(m.date)}</summary>
+        <p class="muted">Gõ hoặc dán theo mẫu: <code>GEX 305, NT2 5.03, HDB 3.91 / MWG -202, FRT -188, TCB -91.2</code> (bên trái dấu / là mua ròng, bên phải là bán ròng, đơn vị tỷ đồng). Có thể thêm <code>Tổng -293</code>. Số dán vào sẽ thay số tự lấy trong bảng Tự doanh, ảnh tổng hợp và đoạn gửi Zalo; chỉ lưu trên trình duyệt này.</p>
+        <div class="td-row"><input id="tdPaste" class="search" autocomplete="off" placeholder="GEX 305, NT2 5.03, HDB 3.91 / MWG -202, FRT -188, TCB -91.2">
+          <button class="btn btn-primary" id="tdSave">Lưu</button><button class="btn btn-outline" id="tdClear">Xoá, dùng số tự lấy</button></div>
+        <div class="td-preview muted" id="tdPrev"></div>
+      </details>
 
       <h2 class="section">Biến động nhóm ngành ${srcBadge(isSsi ? (m.sectorScheme === 'SSStock' ? 'nhóm kiểu SSStock' : 'ngành ICB') + ' · SSI · phiên ' + fmtDateShort(m.date) : manualTxt, isSsi)}</h2>
       <div class="grid grid-2">${sectorListHTML('Ngành tăng mạnh', m.sectorsUp, true)}${sectorListHTML('Ngành giảm mạnh', m.sectorsDown, false)}</div>
@@ -619,6 +659,25 @@
       if (await copyText(zOut.value)) toast('Đã sao chép, dán vào Zalo được ngay');
       else { zOut.focus(); zOut.select(); toast('Đã bôi đen đoạn văn, bấm Ctrl+C (hoặc giữ tay chọn Sao chép) để copy'); }
     });
+    // Ô dán số tự doanh (SSStock)
+    const tdKey = 'td-paste-' + m.date, tdIn = document.getElementById('tdPaste'), tdPrev = document.getElementById('tdPrev');
+    const tdSaved = lsGet(tdKey);
+    if (tdSaved && tdSaved.raw) tdIn.value = tdSaved.raw;
+    const tdShow = () => {
+      const r = parsePropPaste(tdIn.value);
+      const f = (l) => l.map((x) => `${x.code} ${signed(x.v, 2)}`).join(', ') || '–';
+      tdPrev.innerHTML = tdIn.value.trim() ? `Mua ròng: <b class="up">${esc(f(r.buy))}</b> · Bán ròng: <b class="down">${esc(f(r.sell))}</b>${r.net != null ? ' · Tổng: <b>' + signed(r.net, 1) + ' tỷ</b>' : ''}` : (tdSaved ? 'Đang dùng số đã dán.' : 'Chưa dán số, trang đang dùng số tự lấy.');
+    };
+    tdIn.addEventListener('input', tdShow);
+    tdIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') document.getElementById('tdSave').click(); });
+    document.getElementById('tdSave').addEventListener('click', () => {
+      const r = parsePropPaste(tdIn.value);
+      if (!r.buy.length && !r.sell.length) { toast('Chưa đọc được mã nào, kiểm tra lại theo mẫu'); return; }
+      lsSet(tdKey, { raw: tdIn.value.trim(), buy: r.buy, sell: r.sell, net: r.net, at: Date.now() });
+      toast('Đã lưu số tự doanh phiên ' + ddmm(m.date)); renderMarket();
+    });
+    document.getElementById('tdClear').addEventListener('click', () => { localStorage.removeItem(tdKey); toast('Đã xoá, dùng lại số tự lấy'); renderMarket(); });
+    tdShow();
     compose();
     await drawImage();
   }
