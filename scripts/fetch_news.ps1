@@ -19,7 +19,9 @@ $feeds = @(
   @{ source = 'VnExpress';   url = 'https://vnexpress.net/rss/kinh-doanh.rss';                  category = 'auto' },
   @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_1.rss';                   category = 'the-gioi' },  # tỷ giá, lãi suất
   @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_11.rss';                  category = 'the-gioi' },  # hàng hóa
-  @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_285.rss';                 category = 'the-gioi' }   # nhận định
+  @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_285.rss';                 category = 'the-gioi' },  # nhận định
+  @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_14.rss';                  category = 'the-gioi' },  # tin kinh tế: ngân hàng trung ương, lạm phát
+  @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_95.rss';                  category = 'the-gioi' }   # chỉ báo kinh tế
 )
 
 # Chữ viết hoa 3 ký tự không phải mã cổ phiếu
@@ -242,6 +244,8 @@ foreach ($r in $rows) {
   if (@($r.tickers | Where-Object { [int]$freq[$_] -ge 3 }).Count) { $s += 1 }
   if ($r.category -eq 'thi-truong') { $s += 1 }
   if (($r.category -eq 'the-gioi' -or $r.category -eq 'vi-mo') -and $th -gt 0) { $s += 1 }
+  # Quyết định / tín hiệu lãi suất của ngân hàng trung ương (Fed, ECB, BoJ, BoE, PBoC, NHNN...) luôn là tin quan trọng
+  if ($tl -match '(?<![\p{L}])(fed|ecb|boj|boe|pboc|ngân hàng nhà nước|nhnn|ngân hàng trung ương châu âu|ngân hàng trung ương nhật bản|ngân hàng trung ương anh|ngân hàng trung ương trung quốc|cục dự trữ liên bang)(?![\p{L}])' -and $tl -match 'lãi suất|tăng lãi|hạ lãi|cắt giảm lãi|giữ nguyên|chính sách tiền tệ|nới lỏng|thắt chặt|lạm phát') { $s += 3 }
   $s += [Math]::Min($r.alsoIn.Count * 1.5, 3)
   $s -= [Math]::Min((Get-Hits $all $soft) * 3, 6)
   $r.score = [Math]::Round($s, 1)
