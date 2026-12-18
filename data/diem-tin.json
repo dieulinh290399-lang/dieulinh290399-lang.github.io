@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T05:09:30Z",
+      "updated": "2026-12-18T06:01:45Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,13 +39,13 @@
               "score": 8.0
             },
             {
-              "text": "Giá vàng giữ đà tăng khi đồng USD hạ nhiệt, cổ phiếu công nghệ hồi phục",
-              "title": "Giá vàng giữ đà tăng khi đồng USD hạ nhiệt, cổ phiếu công nghệ hồi phục",
+              "text": "Vàng hướng đến tuần giảm thứ hai khi kỳ vọng Fed tăng lãi suất gây sức ép",
+              "title": "Vàng hướng đến tuần giảm thứ hai khi kỳ vọng Fed tăng lãi suất gây sức ép",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/gia-vang-giu-da-tang-khi-dong-usd-ha-nhiet-co-phieu-cong-nghe-hoi-phuc-2788937",
               "source": "Investing",
               "summary": "",
-              "score": 7.0
+              "score": 8.0
             },
             {
               "text": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
@@ -82,6 +82,15 @@
               "score": 7.0
             },
             {
+              "text": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
+              "title": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
+              "ticker": "",
+              "link": "https://cafef.vn/dap-be-tong-nut-dai-100m-nhung-quyet-khong-dung-thi-cong-cong-trinh-23-ty-usd-hien-dai-nhat-viet-nam-tao-thanh-cong-lon-cong-nghe-xay-dung-dinh-the-nao-188261218123756213.chn",
+              "source": "CafeF",
+              "summary": "Công trình 60.000 tỷ đồng lớn nhất Việt Nam được xây dựng bằng công nghệ nào?",
+              "score": 5.5
+            },
+            {
               "text": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
               "title": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
               "ticker": "SBT",
@@ -98,6 +107,15 @@
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
             {
+              "text": "DCL: Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
+              "title": "Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
+              "ticker": "DCL",
+              "link": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
+              "source": "CafeF",
+              "summary": "Ngay cả tại mức giá trần, thị giá DCL vẫn thấp hơn khoảng 76% so với thời điểm trước khi chuỗi giảm sàn bắt đầu.",
+              "score": 7.5
+            },
+            {
               "text": "BSR: Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
               "title": "Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
               "ticker": "BSR",
@@ -105,15 +123,6 @@
               "source": "CafeF",
               "summary": "Vin Oil & Gas, doanh nghiệp mới được Vingroup thành lập, là một trong bốn nhà đầu tư tiềm năng được Chứng khoán Vietcap đề cập trong thương vụ thoái vốn tại BSR.",
               "score": 7.0
-            },
-            {
-              "text": "DCL: Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
-              "title": "Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
-              "ticker": "DCL",
-              "link": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
-              "source": "CafeF",
-              "summary": "Ngay cả tại mức giá trần, thị giá DCL vẫn thấp hơn khoảng 76% so với thời điểm trước khi chuỗi giảm sàn bắt đầu.",
-              "score": 6.5
             },
             {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
