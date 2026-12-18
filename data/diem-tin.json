@@ -4,13 +4,22 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T10:28:55Z",
+      "updated": "2026-12-18T11:07:35Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lợi suất trái phiếu Eurozone trên đà tăng tuần do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "title": "Lợi suất trái phiếu Eurozone trên đà tăng tuần do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/loi-suat-trai-phieu-eurozone-tren-da-tang-tuan-do-ky-vong-ecb-tiep-tuc-nang-lai-suat-2789170",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Tỷ giá hối đoái châu Á: Yên tiếp đà phục hồi sau khi BOJ tăng lãi suất, đồng đô la hạ nhiệt từ đỉnh 21 tháng",
               "title": "Tỷ giá hối đoái châu Á: Yên tiếp đà phục hồi sau khi BOJ tăng lãi suất, đồng đô la hạ nhiệt từ đỉnh 21 tháng",
@@ -30,28 +39,19 @@
               "score": 10.0
             },
             {
+              "text": "Thành viên BoE Mann ủng hộ tăng lãi suất sớm để kiềm chế lạm phát",
+              "title": "Thành viên BoE Mann ủng hộ tăng lãi suất sớm để kiềm chế lạm phát",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/thanh-vien-boe-mann-ung-ho-tang-lai-suat-som-de-kiem-che-lam-phat-93CH-2789171",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "ECB có thể tăng lãi suất vào năm 2027, ông Kocher cho biết",
               "title": "ECB có thể tăng lãi suất vào năm 2027, ông Kocher cho biết",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/ecb-co-the-tang-lai-suat-vao-nam-2027-ong-kocher-cho-biet-93CH-2789123",
-              "source": "Investing",
-              "summary": "",
-              "score": 8.0
-            },
-            {
-              "text": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
-              "title": "ECB có dừng tăng lãi suất? Deutsche Bank thấy rào cản ngày càng cao cho động thái tháng 3",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/ecb-co-dung-tang-lai-suat-deutsche-bank-thay-rao-can-ngay-cang-cao-cho-dong-thai-thang-3-2789095",
-              "source": "Investing",
-              "summary": "",
-              "score": 8.0
-            },
-            {
-              "text": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
-              "title": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/boj-tang-lai-suat-them-25-bps-lan-thu-ba-trong-nam-nay-2788979",
               "source": "Investing",
               "summary": "",
               "score": 8.0
@@ -125,6 +125,24 @@
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
             {
+              "text": "BMS: Một cá nhân vừa mua thêm 9 triệu cổ phiếu BMS, trở thành cổ đông lớn tại Chứng khoán Bảo Minh",
+              "title": "Một cá nhân vừa mua thêm 9 triệu cổ phiếu BMS, trở thành cổ đông lớn tại Chứng khoán Bảo Minh",
+              "ticker": "BMS",
+              "link": "https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn",
+              "source": "CafeF",
+              "summary": "Bà Đoàn Thị Đẹp vừa mua vào 9 triệu cổ phiếu BMS của Chứng khoán Bảo Minh trong phiên 14/12/2026 để nâng sở hữu từ 3,14 triệu cổ phiếu (tỷ lệ 1,46%) lên mức 12,14 triệu cổ phiếu (tỷ lệ 5,64%).",
+              "score": 8.0
+            },
+            {
+              "text": "STB: Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên",
+              "title": "Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên",
+              "ticker": "STB",
+              "link": "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
+              "source": "Vietstock",
+              "summary": "Phiên 18/12, thị trường ghi nhận hơn 9 triệu cp Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK, HOSE: STB) được giao dịch thỏa thuận, giá trị hơn 588 tỷ đồng, tương đương 65,000 đồng/cp, thấp hơn 6% so với thị giá kết phiên.",
+              "score": 8.0
+            },
+            {
               "text": "BSC: BSC trình cổ đông phương án tăng vốn vượt 4.000 tỷ đồng",
               "title": "BSC trình cổ đông phương án tăng vốn vượt 4.000 tỷ đồng",
               "ticker": "BSC",
@@ -161,15 +179,6 @@
               "score": 6.5
             },
             {
-              "text": "PNJ: Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
-              "title": "Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131721803.chn",
-              "source": "CafeF",
-              "summary": "Lúc 9h30 ngày 18/12/2026, giá vàng 9999 PNJ loại nhẫn trơn ở mức 12,65 - 13,1 triệu đồng/chỉ (mua vào - bán ra), tăng 100.000 - 150.000 đồng/chỉ so với sáng qua.",
-              "score": 5.0
-            },
-            {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "ticker": "MCH",
@@ -185,15 +194,6 @@
               "link": "https://cafef.vn/gee-tiep-tuc-tam-ung-co-tuc-dot-3-nam-2026-188261218131222524.chn",
               "source": "CafeF",
               "summary": "Ngày 30/12/2026 tới đây, GEE sẽ tạm ứng cổ tức đợt 3 năm 2026 cho cổ đông bằng tiền mặt với tỷ lệ 5%.",
-              "score": 4.5
-            },
-            {
-              "text": "LDP: Tasco mua lại Cốc Cốc",
-              "title": "Tasco mua lại Cốc Cốc",
-              "ticker": "LDP",
-              "link": "https://cafef.vn/tasco-mua-lai-coc-coc-188261218111724698.chn",
-              "source": "CafeF",
-              "summary": "Ngày 18 tháng 12 năm 2026, Công ty Cổ phần Lotus Digital Platform (LDP), đơn vị thành viên của Công ty Cổ phần Tasco (HNX: HUT), đã hoàn tất đầu tư vào Công ty cổ phần đầu tư công nghệ và đổi mới Việt (VTII) và Công ty Cổ phần Cốc Cốc (C…",
               "score": 4.5
             }
           ]
