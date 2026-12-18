@@ -1,7 +1,86 @@
 {
     "source":  "CafeF",
-    "updated":  "2026-12-16T23:24:17Z",
+    "updated":  "2026-12-18T00:09:01Z",
     "sessions":  {
+                     "2026-12-14":  {
+                                        "date":  "2026-12-14",
+                                        "net":  null,
+                                        "source":  "Vietstock",
+                                        "topBuy":  [
+                                                       {
+                                                           "code":  "GEE",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "GMD",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "STB",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "FPT",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "PNJ",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "VJC",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "MBB",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "SHB",
+                                                           "v":  null
+                                                       }
+                                                   ],
+                                        "topSell":  [
+                                                        {
+                                                            "code":  "HDB",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "VRE",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "VHM",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "CTG",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "MSN",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "HPG",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "SHS",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "MCH",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "BID",
+                                                            "v":  null
+                                                        }
+                                                    ],
+                                        "title":  "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
+                                        "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm"
+                                    },
                      "2026-12-15":  {
                                         "date":  "2026-12-15",
                                         "net":  -201.28,
@@ -181,6 +260,57 @@
                                                     ],
                                         "title":  "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
                                         "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn"
+                                    },
+                     "2026-12-17":  {
+                                        "date":  "2026-12-17",
+                                        "net":  null,
+                                        "source":  "Vietstock",
+                                        "topBuy":  [
+                                                       {
+                                                           "code":  "GEX",
+                                                           "v":  null
+                                                       },
+                                                       {
+                                                           "code":  "NT2",
+                                                           "v":  null
+                                                       }
+                                                   ],
+                                        "topSell":  [
+                                                        {
+                                                            "code":  "MWG",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "FRT",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "TCB",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "HPG",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "VHM",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "MSN",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "VIC",
+                                                            "v":  null
+                                                        },
+                                                        {
+                                                            "code":  "FPT",
+                                                            "v":  null
+                                                        }
+                                                    ],
+                                        "title":  "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+                                        "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm"
                                     }
                  }
 }

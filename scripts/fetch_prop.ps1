@@ -62,7 +62,7 @@ foreach ($it in $cands) {
     }
     if (-not $buy.Count -and -not $sell.Count) { Write-Host "Bỏ qua (không tách được mã): $($it.title)"; continue }
     $store.sessions[$date] = [ordered]@{
-      date = $date; net = $net
+      date = $date; net = $net; source = 'CafeF'
       topBuy = @($buy | Sort-Object { $_.v } -Descending)
       topSell = @($sell | Sort-Object { $_.v })
       title = $it.title; link = $it.link
@@ -72,6 +72,65 @@ foreach ($it in $cands) {
   } catch { Write-Warning "Không đọc được bài $($it.link): $($_.Exception.Message)" }
 }
 
+
+# ---------- Dự phòng: bài "Theo dấu dòng tiền cá mập dd/mm" của Vietstock (khi CafeF không đăng bài phiên đó) ----------
+# Bài viết dạng văn xuôi: lấy các mã được nêu trong phần nói về tự doanh (trước đoạn khối ngoại),
+# xếp vào mua hay bán theo từ khoá gần nhất phía trước mã (mua ròng, gom, giải ngân / bán ròng, rút vốn, xả).
+$notCodes = @('CTCK', 'VND', 'USD', 'HOSE', 'HNX', 'ETF', 'TCTD', 'NĐT', 'GDP')
+$vsCands = @($news.items | Where-Object {
+  $_.link -match 'vietstock\.vn' -and $_.title -match '(?i)cá mập' -and $_.title -match '(?i)tự doanh' -and $seen -notcontains $_.link -and
+  (-not $_.date -or (Get-Utc $_.date) -gt $cut)
+} | Select-Object -First 4)
+foreach ($it in $vsCands) {
+  try {
+    $md = [regex]::Match($it.title, 'cá mập (\d{1,2})/(\d{1,2})')
+    if (-not $md.Success) { continue }
+    $year = if ($it.date) { (Get-Utc $it.date).ToString('yyyy') } else { (Get-Date).ToString('yyyy') }
+    $date = '{0}-{1:00}-{2:00}' -f $year, [int]$md.Groups[2].Value, [int]$md.Groups[1].Value
+    if ($store.sessions.Contains($date) -and $store.sessions[$date].source -ne 'Vietstock') { continue }   # đã có bài CafeF (có số tiền từng mã)
+    Start-Sleep -Seconds 2
+    $r = Invoke-WebRequest $it.link -UseBasicParsing -UserAgent 'Mozilla/5.0 (compatible; DieuLinhTaiChinh/1.0)' -TimeoutSec 30
+    $html = [System.Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray())
+    $i = $html.IndexOf('id="vst_detail"'); if ($i -lt 0) { Write-Host "Bỏ qua (không thấy nội dung): $($it.title)"; continue }
+    $body = [System.Net.WebUtility]::HtmlDecode(($html.Substring($i, [Math]::Min(40000, $html.Length - $i)) -replace '(?s)<script.*?</script>', ' ' -replace '<[^>]+>', ' ')) -replace '\s+', ' '
+    $stop = [regex]::Match($body, '(?i)Về phía (nhà đầu tư nước ngoài|khối ngoại)|Top 10 mã tự doanh|MÃ CHỨNG KHOÁN LIÊN QUAN| - \d{1,2}:\d{2} \d{1,2}/\d{1,2}/\d{4}')
+    if ($stop.Success) { $body = $body.Substring(0, $stop.Index) }
+    $buyRx = '(?i)(mua ròng|gom|giải ngân|dòng tiền mua|được mua|mua vào)'
+    $sellRx = '(?i)(bán ròng|rút vốn|rút ròng|xả|bị bán|bán ra|bán mạnh)'
+    $buy = New-Object System.Collections.Generic.List[string]; $sell = New-Object System.Collections.Generic.List[string]
+    $ctx = ''
+    foreach ($sent in ($body -split '(?<=[\.!?])\s+')) {
+      # Câu chỉ nói về khối ngoại (không nhắc tự doanh): bỏ qua, tránh lẫn mã của khối ngoại
+      if ($sent -match '(?i)khối ngoại|nước ngoài' -and $sent -notmatch '(?i)tự doanh|CTCK') { continue }
+      foreach ($mm in [regex]::Matches($sent, '(?<![\p{L}\d])([A-Z][A-Z0-9]{2,7})(?![\p{L}\d])')) {
+        $code = $mm.Groups[1].Value
+        if ($notCodes -contains $code) { continue }
+        $before = $sent.Substring(0, $mm.Index)
+        $lb = [regex]::Matches($before, $buyRx); $ls = [regex]::Matches($before, $sellRx)
+        $pb = if ($lb.Count) { $lb[$lb.Count - 1].Index } else { -1 }; $ps = if ($ls.Count) { $ls[$ls.Count - 1].Index } else { -1 }
+        if ($pb -gt $ps) { $ctx = 'buy' } elseif ($ps -gt $pb) { $ctx = 'sell' }
+        else {
+          # KhÃ´ng cÃ³ tá»« khoÃ¡ phÃ­a trÆ°á»›c: dÃ¹ng tá»« khoÃ¡ gáº§n nháº¥t phÃ­a sau trong cÃ¹ng cÃ¢u; khÃ´ng cÃ³ thÃ¬ giá»¯ chiá»u cá»§a cÃ¢u trÆ°á»›c
+          $after = $sent.Substring($mm.Index)
+          $ab = [regex]::Match($after, $buyRx); $as = [regex]::Match($after, $sellRx)
+          if ($ab.Success -and (-not $as.Success -or $ab.Index -lt $as.Index)) { $ctx = 'buy' }
+          elseif ($as.Success) { $ctx = 'sell' }
+        }
+        if ($buy.Contains($code) -or $sell.Contains($code)) { continue }
+        if ($ctx -eq 'buy') { $buy.Add($code) } elseif ($ctx -eq 'sell') { $sell.Add($code) }
+      }
+    }
+    if (-not $buy.Count -and -not $sell.Count) { Write-Host "Bỏ qua (không tách được mã): $($it.title)"; continue }
+    $store.sessions[$date] = [ordered]@{
+      date = $date; net = $null; source = 'Vietstock'
+      topBuy = @($buy | ForEach-Object { [ordered]@{ code = $_; v = $null } })
+      topSell = @($sell | ForEach-Object { [ordered]@{ code = $_; v = $null } })
+      title = $it.title; link = $it.link
+    }
+    $added++
+    Write-Host ("Tự doanh {0} (Vietstock): mua {1} | bán {2}" -f $date, ($buy -join ','), ($sell -join ','))
+  } catch { Write-Warning "Không đọc được bài $($it.link): $($_.Exception.Message)" }
+}
 # Giữ 30 phiên gần nhất
 $keep = [ordered]@{}
 foreach ($k in @($store.sessions.Keys | Sort-Object -Descending | Select-Object -First 30 | Sort-Object)) { $keep[$k] = $store.sessions[$k] }

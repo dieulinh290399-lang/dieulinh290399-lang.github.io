@@ -422,7 +422,7 @@
         }
       }
       p.topBuy = (a.topBuy || []).slice(0, 3); p.topSell = (a.topSell || []).slice(0, 3);
-      p.auto = { source: 'CafeF', link: a.link };
+      p.auto = { source: a.source || 'CafeF', link: a.link };
     }
     return p;
   }
@@ -556,7 +556,7 @@
       </section>
       <section class="card zalo-card">
         <h2>Bản tin thị trường gửi Zalo</h2>
-        <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}${p0.auto ? ', tự doanh theo <a href="' + esc(p0.auto.link) + '" target="_blank" rel="noopener">CafeF</a>' : ''}. Bạn sửa thẳng trong ô rồi bấm sao chép.</p>
+        <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}${p0.auto ? ', tự doanh theo <a href="' + esc(p0.auto.link) + '" target="_blank" rel="noopener">' + esc(p0.auto.source) + '</a>' : ''}. Bạn sửa thẳng trong ô rồi bấm sao chép.</p>
         <textarea id="zOut" class="zalo-out" rows="22" spellcheck="false"></textarea>
         <div class="img-actions">
           <button class="btn btn-primary" id="zCopy">Sao chép để gửi Zalo</button>
@@ -612,7 +612,7 @@
       brand: 'DIỆU LINH TÀI CHÍNH', footer: 'Diệu Linh - ID MBS: B225'
     });
     const p = propWithManual(m);
-    document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p, p.auto ? '<div class="muted" style="font-size:12px;margin-top:8px">Top mã tự doanh theo <a href="' + esc(p.auto.link) + '" target="_blank" rel="noopener">CafeF</a> (HOSE)</div>' : '') + '</div>';
+    document.getElementById('propCard').outerHTML = '<div id="propCard">' + flowCardHTML('Tự doanh' + (p.date && p.date !== m.date ? ' (phiên ' + ddmm(p.date) + ')' : ''), p, p.auto ? '<div class="muted" style="font-size:12px;margin-top:8px">Top mã tự doanh theo <a href="' + esc(p.auto.link) + '" target="_blank" rel="noopener">' + esc(p.auto.source) + '</a></div>' : '') + '</div>';
     const compose = () => { zOut.value = marketZaloText(m, main, others, introSuggestion(m, main), p); };
     document.getElementById('zReset').addEventListener('click', compose);
     document.getElementById('zCopy').addEventListener('click', async () => {
