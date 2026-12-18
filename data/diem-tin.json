@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T03:08:27Z",
+      "updated": "2026-12-18T04:11:10Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
+              "title": "BOJ tăng lãi suất thêm 25 bps, lần thứ ba trong năm nay",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/boj-tang-lai-suat-them-25-bps-lan-thu-ba-trong-nam-nay-2788979",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
             },
             {
               "text": "Giá vàng giữ đà tăng khi đồng USD hạ nhiệt, cổ phiếu công nghệ hồi phục",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "ACB được vinh danh “Ngân hàng nổi bật về minh bạch, bản lĩnh quản trị” tại Vietnam ESG Awards 2026",
-              "title": "ACB được vinh danh “Ngân hàng nổi bật về minh bạch, bản lĩnh quản trị” tại Vietnam ESG Awards 2026",
-              "ticker": "ACB",
-              "link": "https://vn.investing.com/news/economy-news/acb-duoc-vinh-danh-ngan-hang-noi-bat-ve-minh-bach-ban-linh-quan-tri-tai-vietnam-esg-awards-2026-2788963",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -71,6 +71,15 @@
               "source": "CafeF",
               "summary": "Số hóa tài chính, với trọng tâm là minh bạch dòng tiền và kết nối dữ liệu, góp phần khơi thông nguồn vốn, cải thiện khả năng tiếp cận tín dụng của doanh nghiệp, nâng cao hiệu quả quản trị và tạo thêm động lực cho tăng trưởng.",
               "score": 8.0
+            },
+            {
+              "text": "Lọt Top 500 doanh nghiệp lớn nhất Đông Nam Á, Vinachem đặt mục tiêu doanh thu 100.000 tỷ đồng, xuất khẩu 1 tỷ USD",
+              "title": "Lọt Top 500 doanh nghiệp lớn nhất Đông Nam Á, Vinachem đặt mục tiêu doanh thu 100.000 tỷ đồng, xuất khẩu 1 tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/lot-top-500-doanh-nghiep-lon-nhat-dong-nam-a-vinachem-dat-muc-tieu-doanh-thu-100000-ty-dong-xuat-khau-1-ty-usd-18826121809415777.chn",
+              "source": "CafeF",
+              "summary": "Tập đoàn Hóa chất Việt Nam (Vinachem) đặt mục tiêu duy trì tăng trưởng hai con số, đồng thời hoàn thiện hệ thống quản trị doanh nghiệp theo các chuẩn mực quốc tế.",
+              "score": 7.0
             },
             {
               "text": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
