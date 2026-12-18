@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T06:01:45Z",
+      "updated": "2026-12-18T07:34:20Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -12,8 +12,8 @@
           "title": "Thế giới",
           "items": [
             {
-              "text": "Tỷ giá hối đoái châu Á: Yên giữ đà tăng sau khi BOJ nâng lãi suất",
-              "title": "Tỷ giá hối đoái châu Á: Yên giữ đà tăng sau khi BOJ nâng lãi suất",
+              "text": "Tỷ giá hối đoái châu Á: Yên tiếp đà phục hồi sau khi BOJ tăng lãi suất, đồng đô la hạ nhiệt từ đỉnh 21 tháng",
+              "title": "Tỷ giá hối đoái châu Á: Yên tiếp đà phục hồi sau khi BOJ tăng lãi suất, đồng đô la hạ nhiệt từ đỉnh 21 tháng",
               "ticker": "",
               "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-giu-da-tang-sau-khi-boj-nang-lai-suat-2788993",
               "source": "Investing",
@@ -82,6 +82,15 @@
               "score": 7.0
             },
             {
+              "text": "Data centre mở chu kỳ đầu tư mới, nguồn điện định giá bất động sản",
+              "title": "Data centre mở chu kỳ đầu tư mới, nguồn điện định giá bất động sản",
+              "ticker": "",
+              "link": "https://cafef.vn/data-centre-mo-chu-ky-dau-tu-moi-nguon-dien-dinh-gia-bat-dong-san-188261218135559374.chn",
+              "source": "CafeF",
+              "summary": "Thị trường data centre Việt Nam còn nhiều dư địa tăng trưởng, nhưng khả năng tiếp cận nguồn điện ổn định sẽ quyết định sức hút dòng vốn và tiến độ triển khai dự án.",
+              "score": 5.5
+            },
+            {
               "text": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
               "title": "Đập bê tông nứt dài 100m nhưng quyết không dừng thi công, công trình 2,3 tỷ USD hiện đại nhất Việt Nam tạo thành công lớn, công nghệ xây dựng đỉnh thế nào?",
               "ticker": "",
@@ -107,6 +116,15 @@
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
             {
+              "text": "BSC: BSC trình cổ đông phương án tăng vốn vượt 4.000 tỷ đồng",
+              "title": "BSC trình cổ đông phương án tăng vốn vượt 4.000 tỷ đồng",
+              "ticker": "BSC",
+              "link": "https://cafef.vn/bsc-trinh-co-dong-phuong-an-tang-von-vuot-4000-ty-dong-188261218131335506.chn",
+              "source": "CafeF",
+              "summary": "BSC trình cổ đông thông qua phương án chào bán 134,95 triệu cổ phiếu cho cổ đông để tăng vốn vượt 4.000 tỷ đồng.",
+              "score": 8.0
+            },
+            {
               "text": "DCL: Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
               "title": "Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
               "ticker": "DCL",
@@ -125,6 +143,15 @@
               "score": 7.0
             },
             {
+              "text": "LCG: Một thành viên HĐQT rời ghế cổ đông lớn Lizen",
+              "title": "Một thành viên HĐQT rời ghế cổ đông lớn Lizen",
+              "ticker": "LCG",
+              "link": "https://cafef.vn/mot-thanh-vien-hdqt-roi-ghe-co-dong-lon-lizen-188261218131429956.chn",
+              "source": "CafeF",
+              "summary": "Ông Nguyễn Văn Nghĩa - Thành viên HĐQT Lizen đã bán ra 8 triệu cổ phiếu LCG như đăng ký bằng phương thức thỏa thuận, qua đó không còn là cổ đông lớn của công ty.",
+              "score": 6.5
+            },
+            {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "ticker": "MCH",
@@ -132,6 +159,24 @@
               "source": "CafeF",
               "summary": "Với tốc độ tăng trưởng gấp 2–3 lần thị trường hàng tiêu dùng nhanh và doanh thu thuần 10 tháng đầu năm 2026 tăng 13%, Masan Consumer (HOSE: MCH) đang phát huy sức mạnh của các thương hiệu chủ lực và mạng lưới phân phối rộng khắp.",
               "score": 5.0
+            },
+            {
+              "text": "GEE: GEE tiếp tục tạm ứng cổ tức đợt 3 năm 2026",
+              "title": "GEE tiếp tục tạm ứng cổ tức đợt 3 năm 2026",
+              "ticker": "GEE",
+              "link": "https://cafef.vn/gee-tiep-tuc-tam-ung-co-tuc-dot-3-nam-2026-188261218131222524.chn",
+              "source": "CafeF",
+              "summary": "Ngày 30/12/2026 tới đây, GEE sẽ tạm ứng cổ tức đợt 3 năm 2026 cho cổ đông bằng tiền mặt với tỷ lệ 5%.",
+              "score": 4.5
+            },
+            {
+              "text": "LDP: Tasco mua lại Cốc Cốc",
+              "title": "Tasco mua lại Cốc Cốc",
+              "ticker": "LDP",
+              "link": "https://cafef.vn/tasco-mua-lai-coc-coc-188261218111724698.chn",
+              "source": "CafeF",
+              "summary": "Ngày 18 tháng 12 năm 2026, Công ty Cổ phần Lotus Digital Platform (LDP), đơn vị thành viên của Công ty Cổ phần Tasco (HNX: HUT), đã hoàn tất đầu tư vào Công ty cổ phần đầu tư công nghệ và đổi mới Việt (VTII) và Công ty Cổ phần Cốc Cốc (C…",
+              "score": 4.5
             },
             {
               "text": "Vimico sắp chi hơn 500 tỷ đồng trả cổ tức năm 2024",
