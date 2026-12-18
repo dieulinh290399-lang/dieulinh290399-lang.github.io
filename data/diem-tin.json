@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T14:34:02Z",
+      "updated": "2026-12-18T15:27:58Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -100,10 +100,10 @@
               "score": 7.0
             },
             {
-              "text": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận tái đầu tư",
-              "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận tái đầu tư",
+              "text": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
+              "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
               "ticker": "BSR",
-              "link": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-tai-dau-tu-5157716.html",
+              "link": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html",
               "source": "VnExpress",
               "summary": "BSR, chủ nhà máy lọc dầu Dung Quất, kiến nghị được giữ lại lợi nhuận, vay tín dụng dài hạn đặc thù để có nguồn lực đầu tư các dự án lọc hóa dầu, năng lượng quy mô lớn.",
               "score": 6.5
@@ -179,6 +179,15 @@
               "score": 6.5
             },
             {
+              "text": "PNJ: Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
+              "title": "Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131721803.chn",
+              "source": "CafeF",
+              "summary": "Lúc 9h30 ngày 18/12/2026, giá vàng 9999 PNJ loại nhẫn trơn ở mức 12,65 - 13,1 triệu đồng/chỉ (mua vào - bán ra), tăng 100.000 - 150.000 đồng/chỉ so với sáng qua.",
+              "score": 5.0
+            },
+            {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "ticker": "MCH",
@@ -186,15 +195,6 @@
               "source": "CafeF",
               "summary": "Với tốc độ tăng trưởng gấp 2–3 lần thị trường hàng tiêu dùng nhanh và doanh thu thuần 10 tháng đầu năm 2026 tăng 13%, Masan Consumer (HOSE: MCH) đang phát huy sức mạnh của các thương hiệu chủ lực và mạng lưới phân phối rộng khắp.",
               "score": 5.0
-            },
-            {
-              "text": "GEE: GEE tiếp tục tạm ứng cổ tức đợt 3 năm 2026",
-              "title": "GEE tiếp tục tạm ứng cổ tức đợt 3 năm 2026",
-              "ticker": "GEE",
-              "link": "https://cafef.vn/gee-tiep-tuc-tam-ung-co-tuc-dot-3-nam-2026-188261218131222524.chn",
-              "source": "CafeF",
-              "summary": "Ngày 30/12/2026 tới đây, GEE sẽ tạm ứng cổ tức đợt 3 năm 2026 cho cổ đông bằng tiền mặt với tỷ lệ 5%.",
-              "score": 4.5
             }
           ]
         }
