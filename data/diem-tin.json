@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T00:37:04Z",
+      "updated": "2026-12-18T01:28:21Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -12,13 +12,31 @@
           "title": "Thế giới",
           "items": [
             {
-              "text": "Lạm phát lõi Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
-              "title": "Lạm phát lõi Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
+              "text": "Lạm phát lõi của Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
+              "title": "Lạm phát lõi của Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
               "ticker": "",
               "link": "https://vn.investing.com/news/economic-indicators/lam-phat-loi-nhat-ban-tang-toc-trong-thang-11-cung-co-kha-nang-boj-tang-lai-suat-2788905",
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
+              "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
+              "ticker": "",
+              "link": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
+              "source": "VnExpress",
+              "summary": "Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.",
+              "score": 7.0
+            },
+            {
+              "text": "Thương mại Việt Nam-Malaysia vượt mục tiêu 20 tỷ USD trước 4 năm",
+              "title": "Thương mại Việt Nam-Malaysia vượt mục tiêu 20 tỷ USD trước 4 năm",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/thuong-mai-viet-nammalaysia-vuot-muc-tieu-20-ty-usd-truoc-4-nam-2788912",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             }
           ]
         },
@@ -26,13 +44,51 @@
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
-          "items": []
+          "items": [
+            {
+              "text": "Doanh nghiệp báo lỗ với cơ quan thuế, nhưng lại báo lãi với ngân hàng",
+              "title": "Doanh nghiệp báo lỗ với cơ quan thuế, nhưng lại báo lãi với ngân hàng",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-nghiep-bao-lo-voi-co-quan-thue-nhung-lai-bao-lai-voi-ngan-hang-188261218075031188.chn",
+              "source": "CafeF",
+              "summary": "Số hóa tài chính, với trọng tâm là minh bạch dòng tiền và kết nối dữ liệu, góp phần khơi thông nguồn vốn, cải thiện khả năng tiếp cận tín dụng của doanh nghiệp, nâng cao hiệu quả quản trị và tạo thêm động lực cho tăng trưởng.",
+              "score": 6.5
+            },
+            {
+              "text": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
+              "title": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
+              "ticker": "SBT",
+              "link": "https://cafef.vn/hon-5-nam-dong-hanh-cung-agris-quy-singapore-ghi-nhan-hieu-qua-dau-tu-noi-bat-188261217191109292.chn",
+              "source": "CafeF",
+              "summary": "Một khoản đầu tư trị giá khoảng 684 tỷ đồng vào cổ phiếu SBT trong tháng 7/2024 hiện có giá trị thị trường ước tính hơn 1.316 tỷ đồng, tương ứng mức tăng hơn 92% sau hơn 2 năm.",
+              "score": 4.0
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
+              "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
+              "ticker": "MCH",
+              "link": "https://cafef.vn/tang-truong-gap-23-lan-thi-truong-masan-consumer-thu-hut-nha-dau-tu-nhat-ban-188261217141526965.chn",
+              "source": "CafeF",
+              "summary": "Với tốc độ tăng trưởng gấp 2–3 lần thị trường hàng tiêu dùng nhanh và doanh thu thuần 10 tháng đầu năm 2026 tăng 13%, Masan Consumer (HOSE: MCH) đang phát huy sức mạnh của các thương hiệu chủ lực và mạng lưới phân phối rộng khắp.",
+              "score": 5.0
+            },
+            {
+              "text": "Vimico sắp chi hơn 500 tỷ đồng trả cổ tức năm 2024",
+              "title": "Vimico sắp chi hơn 500 tỷ đồng trả cổ tức năm 2024",
+              "ticker": "",
+              "link": "https://cafef.vn/vimico-sap-chi-hon-500-ty-dong-tra-co-tuc-nam-2024-188261218081558035.chn",
+              "source": "CafeF",
+              "summary": "Ngày 30/12/2026 tới đây, Vimico sẽ chốt danh sách cổ đông để trả cổ tức năm 2024 bằng tiền mặt với tỷ lệ 17,1343%.",
+              "score": 4.5
+            }
+          ]
         }
       ]
     },
