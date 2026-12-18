@@ -4,13 +4,22 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T04:11:10Z",
+      "updated": "2026-12-18T05:09:30Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tỷ giá hối đoái châu Á: Yên giữ đà tăng sau khi BOJ nâng lãi suất",
+              "title": "Tỷ giá hối đoái châu Á: Yên giữ đà tăng sau khi BOJ nâng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-giu-da-tang-sau-khi-boj-nang-lai-suat-2788993",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Lạm phát lõi của Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
               "title": "Lạm phát lõi của Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
@@ -45,15 +54,6 @@
               "link": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
               "source": "VnExpress",
               "summary": "Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street.",
-              "score": 7.0
-            },
-            {
-              "text": "Thương mại Việt Nam-Malaysia vượt mục tiêu 20 tỷ USD trước 4 năm",
-              "title": "Thương mại Việt Nam-Malaysia vượt mục tiêu 20 tỷ USD trước 4 năm",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/thuong-mai-viet-nammalaysia-vuot-muc-tieu-20-ty-usd-truoc-4-nam-2788912",
-              "source": "Investing",
-              "summary": "",
               "score": 7.0
             }
           ]
@@ -97,6 +97,24 @@
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
+            {
+              "text": "BSR: Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
+              "title": "Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
+              "ticker": "BSR",
+              "link": "https://cafef.vn/vietcap-cong-ty-dau-khi-cua-vingroup-la-nha-dau-tu-tiem-nang-trong-vu-dau-gia-co-phan-mua-bsr-uoc-tinh-2400-ty-dong-188261218104653805.chn",
+              "source": "CafeF",
+              "summary": "Vin Oil & Gas, doanh nghiệp mới được Vingroup thành lập, là một trong bốn nhà đầu tư tiềm năng được Chứng khoán Vietcap đề cập trong thương vụ thoái vốn tại BSR.",
+              "score": 7.0
+            },
+            {
+              "text": "DCL: Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
+              "title": "Một cổ phiếu HoSE bất ngờ được \"giải cứu\" sau chuỗi lau sàn hàng chục phiên liên tiếp",
+              "ticker": "DCL",
+              "link": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
+              "source": "CafeF",
+              "summary": "Ngay cả tại mức giá trần, thị giá DCL vẫn thấp hơn khoảng 76% so với thời điểm trước khi chuỗi giảm sàn bắt đầu.",
+              "score": 6.5
+            },
             {
               "text": "MCH: Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
               "title": "Tăng trưởng gấp 2–3 lần thị trường, Masan Consumer thu hút nhà đầu tư Nhật Bản",
