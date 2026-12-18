@@ -1,955 +1,959 @@
 {
-    "items":  [
-                  {
-                      "date":  "2026-12-19",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
-                      "draft":  true,
-                      "updated":  "2026-12-18T00:02:57Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-
-                                                     ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "date":  "2026-12-18",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
-                      "draft":  false,
-                      "updated":  "2026-12-18T00:02:57Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Các quan chức ECB cân nhắc tăng lãi suất thêm vào năm 2027 khi lạm phát dai dẳng",
-                                                             "title":  "Các quan chức ECB cân nhắc tăng lãi suất thêm vào năm 2027 khi lạm phát dai dẳng",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/cac-quan-chuc-ecb-can-nhac-tang-lai-suat-them-vao-nam-2027-khi-lam-phat-dai-dang-2788675",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  10
-                                                         },
-                                                         {
-                                                             "text":  "Lợi suất Mỹ lên cao nhất 1 tuần khi Fed và ECB thổi bùng lo ngại lạm phát",
-                                                             "title":  "Lợi suất Mỹ lên cao nhất 1 tuần khi Fed và ECB thổi bùng lo ngại lạm phát",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/forex-news/loi-suat-trai-phieu-eurozone-on-dinh-truoc-them-ecb-va-boe-tang-lai-suat-2788183",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  10
-                                                         },
-                                                         {
-                                                             "text":  "Goolsbee của Fed cảnh báo nhu cầu AI đang thúc đẩy rủi ro lạm phát",
-                                                             "title":  "Goolsbee của Fed cảnh báo nhu cầu AI đang thúc đẩy rủi ro lạm phát",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/goolsbee-cua-fed-canh-bao-nhu-cau-ai-dang-thuc-day-rui-ro-lam-phat-2788657",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "Chủ tịch Fed Cleveland cảnh báo nguy cơ hình thành tâm lý lạm phát",
-                                                             "title":  "Chủ tịch Fed Cleveland cảnh báo nguy cơ hình thành tâm lý lạm phát",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/chu-tich-fed-cleveland-canh-bao-nguy-co-hinh-thanh-tam-ly-lam-phat-2788486",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "ECB tăng lãi suất giữa cú sốc giá năng lượng \"dai dẳng\"",
-                                                             "title":  "ECB tăng lãi suất giữa cú sốc giá năng lượng \"dai dẳng\"",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/ecb-tang-lai-suat-giua-cu-soc-gia-nang-luong-dai-dang-2788459",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  8
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
-                                                             "title":  "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
-                                                             "ticker":  "FPT",
-                                                             "link":  "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Chiều mua, FPT dẫn đầu chiều mua ròng với giá trị khoảng 103 tỷ đồng, vượt xa các mã còn lại.",
-                                                             "score":  10
-                                                         },
-                                                         {
-                                                             "text":  "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
-                                                             "title":  "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, với khối lượng đăng ký mua hợp lệ cao gấp 3,39 lần lượng chào bán.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
-                                                             "title":  "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "VN-Index giảm gần 9 điểm trong phiên giao dịch hôm nay (17/12), lùi xuống dưới mốc 1.650 điểm. Áp lực bán tập trung ở nhóm cổ phiếu ngân hàng vốn hóa lớn.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
-                                                             "title":  "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/lo-dien-dia-phuong-duy-nhat-ghi-nhan-luong-von-fdi-cao-ky-luc-hon-20-ty-usd-trong-11-thang-2026-bo-xa-toan-bo-33-tinh-thanh-con-lai-188261217092840398.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Theo số liệu của Cục Đầu tư nước ngoài (Bộ Tài chính), tính trong 11 tháng năm 2026, tổng vốn đầu tư đăng ký mới, điều chỉnh và góp vốn mua cổ phần, mua phần vốn góp (GVMCP) của nhà ĐTNN đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ. Vốn t…",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
-                                                             "title":  "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
-                                                             "title":  "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
-                                                             "ticker":  "KIM",
-                                                             "link":  "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
-                                                             "score":  6.5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-                                                         {
-                                                             "text":  "GEX: Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
-                                                             "title":  "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
-                                                             "ticker":  "GEX",
-                                                             "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Khoản mua ròng hơn 305 tỷ đồng GEX không đủ cân bằng lượng bán ra của khối tự doanh, trong phiên khối ngoại cũng rút ròng gần 760 tỷ đồng.",
-                                                             "score":  8.5
-                                                         },
-                                                         {
-                                                             "text":  "FPT: \"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
-                                                             "title":  "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
-                                                             "ticker":  "FPT",
-                                                             "link":  "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Từng là một trong những khoản đầu tư lớn nhất trong danh mục của PYN Elite Fund, cổ phiếu FPT đã được quỹ ngoại bán toàn bộ để chuyển vốn sang những cơ hội đầu tư khác.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "HDS: HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
-                                                             "title":  "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
-                                                             "ticker":  "HDS",
-                                                             "link":  "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Lượng đăng ký mua cổ phiếu HD Securities (HDS) cao gấp 3,39 lần lượng chào bán, mức cao nhất trên thị trường IPO Việt Nam trong ít nhất 5 năm qua. Hơn 20.000 nhà đầu tư, trong đó có các quỹ nước ngoài như Samsung, các quỹ do Dragon Capit…",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
-                                                             "title":  "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Công ty chứng khoán đã nâng 38% dự báo giá trị backlog mảng cơ khí và xây dựng giai đoạn 2026-2030 lên 9,7 tỷ USD.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
-                                                             "title":  "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/tong-giam-doc-samsung-viet-nam-he-lo-ket-qua-kinh-doanh-sau-11-thang-doanh-thu-va-kim-ngach-xuat-khau-deu-tang-2-con-so-188261217195354393.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Thông tin được ông Na Ki Hong, Tổng Giám đốc Samsung Việt Nam tiết lộ trong cuộc gặp với lãnh đạo Chính phủ Việt Nam.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
-                                                             "title":  "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/ceo-doan-van-hieu-em-mong-lan-toi-anh-tai-tro-lai-indonesia-chung-ta-se-cung-chuc-mung-ipo-va-niem-yet-erablue-188261217080934619.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Rút khỏi Campuchia với khoản lỗ lũy kế khoảng 700 tỷ đồng, Điện Máy Xanh đang có kết quả khác hẳn ở Indonesia. Chuỗi EraBlue vừa đón nhà đầu tư mới, nhắm tới hình thành hơn 1.000 cửa hàng, doanh thu 1 tỷ USD và tính chuyện IPO trước năm…",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "SHS: Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
-                                                             "title":  "Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
-                                                             "ticker":  "SHS",
-                                                             "link":  "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Trên nền tảng các hoạt động kinh doanh hiện hữu, SHS định hướng phát triển theo mô hình Full-Service Wealth Management – cung cấp các giải pháp tài chính toàn diện từ môi giới khách hàng cá nhân \u0026 tổ chức; quản lý tài sản; ngân hàng đầu…",
-                                                             "score":  5.5
-                                                         },
-                                                         {
-                                                             "text":  "DMX: Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
-                                                             "title":  "Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
-                                                             "ticker":  "DMX",
-                                                             "link":  "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Chỉ sau bốn năm phát triển tại Indonesia, EraBlue đã thu hút sự tham gia của CDH Investments, một trong những quỹ đầu tư hàng đầu châu Á. Thương vụ không chỉ mở ra một chặng đường tăng trưởng mới cho chuỗi bán lẻ điện máy này, mà còn man…",
-                                                             "score":  5
-                                                         }
-                                                     ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "date":  "2026-12-17",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
-                      "draft":  false,
-                      "updated":  "2026-12-17T00:23:52Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
-                                                             "title":  "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
-                                                             "ticker":  "FPT",
-                                                             "link":  "https://vn.investing.com/news/stock-market-news/khoi-ngoai-quay-dau-ban-rong-fpt-sau-10-phien-mua-lien-tiep-2787042",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  8.0
-                                                         },
-                                                         {
-                                                             "text":  "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
-                                                             "title":  "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
-                                                             "ticker":  "UBS",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/cac-ngan-hang-trung-uong-sap-tro-thanh-nguoi-ban-vang-rong-ubs-tra-loi-2787437",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
-                                                             "title":  "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/gia-vang-trong-nuoc-di-ngang-ty-gia-tai-ngan-hang-thuong-mai-giam-manh-2787012",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
-                                                             "title":  "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/gia-vang-giam-khi-dong-usd-manh-len-do-ky-vong-fed-tang-lai-suat-2787016",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
-                                                             "title":  "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/stock-market-news/dinh-gia-vnindex-thap-hon-trung-binh-5-nam-co-hoi-hoi-phuc-da-den-2787109",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  5.0
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
-                                                             "title":  "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
-                                                             "ticker":  "SHS",
-                                                             "link":  "https://cafef.vn/khi-nao-thi-truong-chung-khoan-buoc-vao-song-tang-moi-188261216221339046.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Giám đốc Trung tâm Phân tích SHS cho rằng từ quý 3/2027, các động lực hỗ trợ thị trường chứng khoán sẽ bắt đầu hội tụ, từ triển vọng lãi suất hạ nhiệt, bất định thuế quan được tháo gỡ đến sự cải thiện của dòng vốn ngoại.",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
-                                                             "title":  "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
-                                                             "ticker":  "",
-                                                             "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "VN-Index giảm 1.58 điểm về mức 1,657.6 điểm trong phiên 16/12, trong khi thanh khoản tại sàn HOSE chỉ ở mức 12.3 ngàn tỷ đồng, giảm đến 24.5% so với phiên trước đó. Giữa bối cảnh dòng tiền tương đối mỏng, khối tự doanh có ngày bán ròng t…",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
-                                                             "title":  "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Giao dịch của khối ngoại tiếp tục là điểm trừ khi bán ròng 569 tỷ đồng toàn thị trường.",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
-                                                             "title":  "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Bất chấp làn sóng bán ròng mạnh mẽ của nhà đầu tư nước ngoài tại nhóm cổ phiếu ngân hàng trong năm 2026, hai cổ phiếu vẫn âm thầm hút dòng vốn ngoại với tổng giá trị mua ròng gần 2.900 tỷ đồng.",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
-                                                             "title":  "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/mot-thanh-pho-dat-muc-tieu-hut-5-ty-usd-von-fdi-tien-toi-tro-thanh-trung-tam-tai-chinh-quoc-te-va-logistics-cua-dong-nam-a-188261216143239881.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Thành phố này cũng đặt mục tiêu trở thành trung tâm đổi mới sáng tạo, công nghệ cao, tài chính quốc tế và logistics của khu vực Đông Nam Á.",
-                                                             "score":  7.0
-                                                         },
-                                                         {
-                                                             "text":  "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
-                                                             "title":  "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
-                                                             "ticker":  "PYN",
-                                                             "link":  "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Theo lãnh đạo PYN Fund Management, tiềm năng tăng giá của cổ phiếu đang dần tích tụ và chỉ cần một hoặc hai năm thuận lợi cũng có thể đưa tỷ suất sinh lời bình quân hàng năm của quỹ trở lại mức hấp dẫn.",
-                                                             "score":  5.5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-                                                         {
-                                                             "text":  "DIC: DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
-                                                             "title":  "DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
-                                                             "ticker":  "DIC",
-                                                             "link":  "https://cafef.vn/dic-corp-con-gan-939-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2025-188261216132645329.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "DIC Corp mới giải ngân gần 860,8 tỷ đồng trong tổng số gần 1.800 tỷ đồng thu ròng từ đợt chào bán 150 triệu cổ phiếu cho cổ đông hiện hữu năm 2025, còn lại hơn 938,8 tỷ đồng chưa được sử dụng.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
-                                                             "title":  "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Cổ phiếu này đã tăng hơn 60% trong vòng 7 tháng, đưa vốn hóa ngân hàng tiến sát mốc 50.000 tỷ đồng.",
-                                                             "score":  6.0
-                                                         },
-                                                         {
-                                                             "text":  "DCL: Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
-                                                             "title":  "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
-                                                             "ticker":  "DCL",
-                                                             "link":  "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Từ mức 44.000 đồng/cổ phiếu trước khi bước vào chuỗi giảm sàn, DCL của Dược phẩm Cửu Long đã mất hơn 76% thị giá chỉ sau khoảng một tháng. Doanh nghiệp vừa có lần thứ ba giải trình về diễn biến bất thường này.",
-                                                             "score":  6.0
-                                                         },
-                                                         {
-                                                             "text":  "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
-                                                             "title":  "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Trong phiên VN-Index giảm nhẹ, khối ngoại và tự doanh công ty chứng khoán đồng loạt bán ròng trên HoSE.",
-                                                             "score":  6.0
-                                                         },
-                                                         {
-                                                             "text":  "Chứng khoán HD tiếp tục chào bán cổ phiếu chưa được phân phối hết trong đợt IPO",
-                                                             "title":  "Chứng khoán HD tiếp tục chào bán cổ phiếu chưa được phân phối hết trong đợt IPO",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/chung-khoan-hd-tiep-tuc-chao-ban-co-phieu-chua-duoc-phan-phoi-het-trong-dot-ipo-188261216133044339.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Chứng khoán HD tiếp tục phân phối 77.106 cổ phiếu còn lại trong đợt IPO cho 2 cá nhân.",
-                                                             "score":  6.0
-                                                         },
-                                                         {
-                                                             "text":  "KDC: Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
-                                                             "title":  "Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
-                                                             "ticker":  "KDC",
-                                                             "link":  "https://cafef.vn/mot-thanh-vien-hdqt-kido-dang-ky-mua-1-trieu-co-phieu-kdc-188261216065629791.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Ông Vương Ngọc Xiềm - Thành viên HĐQT kiêm Phó Tổng giám đốc Kido đăng ký mua 1 triệu cổ phiếu KDC.",
-                                                             "score":  6.0
-                                                         },
-                                                         {
-                                                             "text":  "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?",
-                                                             "title":  "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Bộ Tài chính đang dự thảo quy định tổng giá trị đầu tư vào trái phiếu doanh nghiệp (TPDN) của một tổ chức phát hành không được vượt quá 15% vốn chủ sở hữu của công ty chứng khoán.",
-                                                             "score":  5.5
-                                                         },
-                                                         {
-                                                             "text":  "DWT: Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
-                                                             "title":  "Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
-                                                             "ticker":  "DWT",
-                                                             "link":  "https://cafef.vn/mot-dia-phuong-chinh-thuc-chap-thuan-dau-tu-ben-cang-12800-ty-dong-co-the-don-tau-trong-tai-100000-dwt-du-kien-khoi-cong-vao-nam-2028-188261216145432064.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Theo Quyết định đã được phê duyệt, công suất thiết kế của bến cảng đạt khoảng 17-19 triệu tấn hàng hóa/năm.",
-                                                             "score":  5.0
-                                                         }
-                                                     ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "date":  "2026-12-16",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 16/12",
-                      "draft":  false,
-                      "updated":  "2026-12-16T00:03:58Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
-                                                             "title":  "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
-                                                             "ticker":  "PPI",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/vang-tang-khi-gia-dau-giam-xoa-diu-lo-ngai-lam-phat-2786161",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
-                                                             "title":  "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-nhan-dan-te-giam-usd-len-cao-nhat-21-thang-2786159",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
-                                                             "title":  "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-giam-khi-co-phieu-chip-lao-doc-lo-ngai-ai-lan-at-ket-qua-oracle-2786078",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ",
-                                                             "title":  "Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
-                                                             "title":  "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
-                                                             "ticker":  "UBS",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/trien-vong-kim-loai-quy-2027-cua-ubs-muc-tieu-gia-vang-va-bac-2786497",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-                                                         {
-                                                             "text":  "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
-                                                             "title":  "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
-                                                             "ticker":  "MBS",
-                                                             "link":  "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "VN-Index chỉ giảm khoảng 7% kể từ đầu năm 2026, song nhiều nhóm cổ phiếu đã mất từ 20% đến hơn 40% giá trị. Đáng chú ý, tính toán của Công ty CP Chứng khoán MB (MBS) cho thấy, nếu loại trừ ảnh hưởng của nhóm cổ phiếu Vingroup, mức giảm c…",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
-                                                             "title":  "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Nhiều cổ phiếu vốn hóa vừa và nhỏ tăng hết biên độ trong phiên giao dịch ngày 15/12, nhưng không đủ sức giúp VN-Index giữ sắc xanh. Thanh khoản cải thiện, khối ngoại đảo chiều mua ròng sau nhiều phiên bán mạnh.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
-                                                             "title":  "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Gần 288 triệu cổ phiếu ngân hàng được giao dịch thỏa thuận trong phiên 15/12, tương ứng giá trị hơn 6.500 tỷ đồng.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
-                                                             "title":  "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Động thái bán ròng mạnh tay của SPDR Gold Trust diễn ra trong bối cảnh giá vàng thế giới lao dốc, xuyên thủng mốc 3.700 USD/ounce trước sức ép từ đồng USD và kỳ vọng Fed tiếp tục tăng lãi suất.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
-                                                             "title":  "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế, trong bối cảnh nhu cầu vốn đầu tư giai đoạn 2026-2030 dự kiến khoảng 1.480 tỷ USD.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Nhóm chứng khoán có tuần hút tiền, ngân hàng lại bị rút tiền mạnh",
-                                                             "title":  "Nhóm chứng khoán có tuần hút tiền, ngân hàng lại bị rút tiền mạnh",
-                                                             "ticker":  "",
-                                                             "link":  "http://vietstock.vn/2026/12/nhom-chung-khoan-co-tuan-hut-tien-ngan-hang-lai-bi-rut-tien-manh-830-1523643.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Thanh khoản cải thiện đáng kể trong tuần giao dịch 07 - 11/12. Dòng tiền tập trung ở nhóm chứng khoán và rút mạnh khỏi nhóm ngân hàng. Song song đó, nhóm xây dựng cũng hút tiền. Trong khi nhiều mã thuộc nhóm bất động sản lại giảm mạnh th…",
-                                                             "score":  6.5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-                                                         {
-                                                             "text":  "FPT: Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT",
-                                                             "title":  "Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT",
-                                                             "ticker":  "FPT",
-                                                             "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Khối ngoại mua ròng nhẹ trong khi tự doanh công ty chứng khoán có phiên bán ròng.",
-                                                             "score":  9
-                                                         },
-                                                         {
-                                                             "text":  "LPB: Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
-                                                             "title":  "Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
-                                                             "ticker":  "LPB",
-                                                             "link":  "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Phiên 15/12, thị trường ghi nhận dòng tiền thỏa thuận sôi động tại nhóm cổ phiếu ngân hàng với gần 274 triệu cp, đạt tổng giá trị hơn 6,351 tỷ đồng. Trong đó, riêng các mã LPB, STB và MSB đóng góp hơn 4,785 tỷ đồng, chiếm trên 75% tổng g…",
-                                                             "score":  9
-                                                         },
-                                                         {
-                                                             "text":  "SHS: Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-                                                             "title":  "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-                                                             "ticker":  "SHS",
-                                                             "link":  "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Theo SHS Research, định giá nhóm công ty chứng khoán đang có sự phân hóa theo hiệu quả sinh lời. Đáng chú ý, một số doanh nghiệp có ROE vượt bình quân ngành nhưng P/B vẫn ở mức tương đối thấp, cho thấy dư địa tái định giá khi thanh khoản…",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "DMX: 13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
-                                                             "title":  "13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
-                                                             "ticker":  "DMX",
-                                                             "link":  "https://cafef.vn/13-co-dong-nam-gan-265-trieu-co-phieu-khong-tan-thanh-ke-hoach-sua-phuong-an-trai-phieu-cua-dien-may-xanh-dmx-co-gi-dac-biet-188261215203655932.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Có 13 cổ đông sở hữu gần 26,5 triệu cổ phiếu DMX bỏ phiếu không tán thành phương án sửa đổi, bổ sung kế hoạch phát hành trái phiếu kèm chứng quyền riêng lẻ của Điện Máy Xanh. Đáng chú ý, phương án mới bổ sung tài sản bảo đảm và có thể mở…",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "DHC: Dohaco (DHC) chuẩn bị phát hành cổ phiếu thưởng, nâng vốn điều lệ lên 1.169 tỷ đồng",
-                                                             "title":  "Dohaco (DHC) chuẩn bị phát hành cổ phiếu thưởng, nâng vốn điều lệ lên 1.169 tỷ đồng",
-                                                             "ticker":  "DHC",
-                                                             "link":  "https://cafef.vn/dohaco-dhc-chuan-bi-phat-hanh-co-phieu-thuong-nang-von-dieu-le-len-1169-ty-dong-188261215203508071.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Dohaco dự kiến phát hành gần 10,6 triệu cổ phiếu thưởng cho cổ đông với tỷ lệ 10%, đồng thời nâng vốn điều lệ lên gần 1.169 tỷ đồng.",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "DIC: DIC Group (DIG) chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng",
-                                                             "title":  "DIC Group (DIG) chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng",
-                                                             "ticker":  "DIC",
-                                                             "link":  "https://cafef.vn/dic-group-dig-chua-giai-ngan-gan-939-ty-dong-tu-dot-phat-hanh-co-phieu-1800-ty-dong-188261215203239129.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "DIC Group (DIG) đã giải ngân hơn 860,7 tỷ đồng từ đợt phát hành 150 triệu cổ phiếu cho cổ đông hiện hữu, song vẫn còn gần 939 tỷ đồng chưa được sử dụng, chủ yếu dành cho hai dự án bất động sản.",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "GMD: Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
-                                                             "title":  "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
-                                                             "ticker":  "GMD",
-                                                             "link":  "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Giao dịch của khối tự doanh công ty chứng khoán gây chú ý khi GMD bị bán ròng gần 166 tỷ đồng, chủ yếu qua kênh thỏa thuận.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "VAC: Vốn hóa DatViet VAC Group Holdings \u0027bốc hơi\u0027 hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn",
-                                                             "title":  "Vốn hóa DatViet VAC Group Holdings \u0027bốc hơi\u0027 hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn",
-                                                             "ticker":  "VAC",
-                                                             "link":  "https://cafef.vn/von-hoa-datviet-vac-group-holdings-boc-hoi-hon-3000-ty-dong-sau-hon-1-thang-len-san-188261215143008799.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Cổ phiếu DVV sụt giảm gần 1 nửa khiến vốn hóa DatViet VAC Group Holdings \"bốc hơi\" hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn.",
-                                                             "score":  6.5
-                                                         }
-                                                     ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "date":  "2026-12-15",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 15/12",
-                      "draft":  false,
-                      "updated":  "2026-12-15T04:29:23Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Đồng đô la Canada giảm sau khi CPI tháng 11 ghi nhận mức giảm hàng tháng lớn nhất kể từ tháng 12/2022",
-                                                             "title":  "Đồng đô la Canada giảm sau khi CPI tháng 11 ghi nhận mức giảm hàng tháng lớn nhất kể từ tháng 12/2022",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/forex-news/dong-do-la-canada-giam-sau-khi-cpi-thang-11-ghi-nhan-muc-giam-hang-thang-lon-nhat-ke-tu-thang-122022-2785953",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "WSJ: Rủi ro suy thoái Mỹ gia tăng khi Fed chưa thể dừng tăng lãi suất",
-                                                             "title":  "WSJ: Rủi ro suy thoái Mỹ gia tăng khi Fed chưa thể dừng tăng lãi suất",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/wsj-rui-ro-suy-thoai-my-gia-tang-khi-fed-chua-the-dung-tang-lai-suat-2785570",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Ông Trump và ông Tập sẽ gặp nhau tại Florida vào thứ Ba trong bối cảnh căng thẳng thương mại Mỹ-Trung vẫn tiếp diễn",
-                                                             "title":  "Ông Trump và ông Tập sẽ gặp nhau tại Florida vào thứ Ba trong bối cảnh căng thẳng thương mại Mỹ-Trung vẫn tiếp diễn",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/economy-news/ong-trump-va-ong-tap-se-gap-nhau-tai-florida-vao-thu-ba-trong-boi-canh-cang-thang-thuong-mai-van-leo-thang-2785479",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Vàng giảm khi đồng USD mạnh hơn và Fed duy trì lập trường diều hâu",
-                                                             "title":  "Vàng giảm khi đồng USD mạnh hơn và Fed duy trì lập trường diều hâu",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/commodities-news/vang-giam-khi-dong-usd-manh-hon-va-fed-giu-lap-truong-dieu-hau-2785428",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng",
-                                                             "title":  "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/viet-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156158.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "Sau hơn 20 tháng đàm phán, Việt Nam và Mỹ thống nhất nội dung Hiệp định thương mại đối ứng, chuẩn bị ký kết và thực thi thỏa thuận này.",
-                                                             "score":  6.5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
-                                                             "title":  "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
-                                                             "ticker":  "SGI",
-                                                             "link":  "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "SGI Capital dẫn lại bài học từ thị trường Thái Lan và Trung Quốc, nơi định giá cổ phiếu ngân hàng đã giảm rất sâu về một nền thấp mới sau chu kỳ bùng nổ tín dụng và bất động sản.",
-                                                             "score":  10
-                                                         },
-                                                         {
-                                                             "text":  "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
-                                                             "title":  "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
-                                                             "ticker":  "VIC",
-                                                             "link":  "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Nhiều cổ phiếu vốn hóa lớn như VIC, VCB, HPG, FPT, VNM, MSN, MWG có tên trong danh sách dự kiến được xếp vào Bảng Chính (Prime Board). Trong khi đó, một số cái tên như GVR, HVN, DGC, BCM và GEE nằm trong Bảng Tiêu chuẩn (Standard Board).",
-                                                             "score":  10
-                                                         },
-                                                         {
-                                                             "text":  "PNJ tăng trần, VN-Index hụt hơi cuối phiên",
-                                                             "title":  "PNJ tăng trần, VN-Index hụt hơi cuối phiên",
-                                                             "ticker":  "PNJ",
-                                                             "link":  "https://cafef.vn/pnj-tang-tran-vn-index-hut-hoi-cuoi-phien-188261214170201944.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Thị trường chứng khoán ngày 14/12 có thời điểm tăng hơn 18 điểm nhưng không giữ được đà đi lên trước áp lực bán tại nhóm cổ phiếu vốn hóa lớn. Trong khi PNJ tiếp tục tăng trần phiên thứ hai liên tiếp, cổ phiếu HDB bị nhà đầu tư nước ngoà…",
-                                                             "score":  9.5
-                                                         },
-                                                         {
-                                                             "text":  "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
-                                                             "title":  "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
-                                                             "ticker":  "KLB",
-                                                             "link":  "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Thị trường chứng khoán phân hóa mạnh trong phiên giao dịch ngày 14/12, khi VN-Index chỉ tăng nhẹ 1,92 điểm. Đáng chú ý, cổ phiếu KLB của KienlongBank và PNJ của Vàng bạc Đá quý Phú Nhuận đồng loạt tăng trần, rơi vào trạng thái “trắng bên…",
-                                                             "score":  7.5
-                                                         },
-                                                         {
-                                                             "text":  "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
-                                                             "title":  "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Làn sóng IPO và niêm yết mới với quy mô huy động khoảng 61.000 tỷ đồng, cùng dòng vốn ngoại ước tính 2,2 tỷ USD từ nâng hạng FTSE được kỳ vọng mở ra dư địa tăng trưởng cho nhiều mảng kinh doanh của các công ty chứng khoán.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
-                                                             "title":  "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Trong khi định giá thị trường đã chiết khấu đáng kể, Dragon Capital nhận thấy những chuyển động đáng chú ý trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa.",
-                                                             "score":  7
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-                                                         {
-                                                             "text":  "GEE: Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
-                                                             "title":  "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
-                                                             "ticker":  "GEE",
-                                                             "link":  "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "GEE và HDB trở thành hai thái cực trong phiên đầu tuần. Tự doanh mua ròng mạnh nhất từ đầu tháng 12, còn khối ngoại nối dài chuỗi bán ròng sang phiên thứ 3.",
-                                                             "score":  9
-                                                         },
-                                                         {
-                                                             "text":  "F88: F88 tiến thêm một bước lên HoSE, đăng ký niêm yết hơn 231 triệu cổ phiếu",
-                                                             "title":  "F88 tiến thêm một bước lên HoSE, đăng ký niêm yết hơn 231 triệu cổ phiếu",
-                                                             "ticker":  "F88",
-                                                             "link":  "https://cafef.vn/f88-tien-them-mot-buoc-len-hose-dang-ky-niem-yet-hon-231-trieu-co-phieu-188261214161804803.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Sở Giao dịch Chứng khoán TP.HCM (HoSE) vừa tiếp nhận hồ sơ đăng ký niêm yết hơn 231,26 triệu cổ phiếu của CTCP Đầu tư F88, sau khi doanh nghiệp hoàn tất đợt IPO và huy động gần 782 tỷ đồng trong tháng 8/2026.",
-                                                             "score":  8
-                                                         },
-                                                         {
-                                                             "text":  "VNG: Vừa rộ tin IPO, Chủ tịch VNG Lê Hồng Minh xuất hiện tại Mỹ, ký thỏa thuận với sàn chứng khoán lớn nhất thế giới",
-                                                             "title":  "Vừa rộ tin IPO, Chủ tịch VNG Lê Hồng Minh xuất hiện tại Mỹ, ký thỏa thuận với sàn chứng khoán lớn nhất thế giới",
-                                                             "ticker":  "VNG",
-                                                             "link":  "https://cafef.vn/vua-ro-tin-ipo-chu-tich-vng-le-hong-minh-xuat-hien-tai-my-ky-thoa-thuan-voi-san-chung-khoan-lon-nhat-the-gioi-188261215064746988.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Cái bắt tay diễn ra chỉ 10 ngày sau khi truyền thông quốc tế tiết lộ công ty mẹ của Zalo đang làm việc với ba ông lớn Phố Wall để huy động gần 8.000 tỷ đồng.",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "DCL: Dược Cửu Long giảm sàn 19 phiên liên tiếp",
-                                                             "title":  "Dược Cửu Long giảm sàn 19 phiên liên tiếp",
-                                                             "ticker":  "DCL",
-                                                             "link":  "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Phiên sáng 14/12, cổ phiếu của CTCP Dược phẩm Cửu Long (Dược Cửu Long, HOSE: DCL) đang được giao dịch ở mức giá sàn. Đây là phiên thứ 19 liên tiếp mã dược phẩm này giảm sàn, và Doanh nghiệp đã 3 lần đưa giải trình với cùng nội dung.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Liên doanh dầu khí Việt - Nga sắp cán mốc hơn 3 tỷ USD doanh thu, muốn lấn sân điện gió ngoài khơi",
-                                                             "title":  "Liên doanh dầu khí Việt - Nga sắp cán mốc hơn 3 tỷ USD doanh thu, muốn lấn sân điện gió ngoài khơi",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/lien-doanh-dau-khi-viet-nga-sap-can-moc-hon-3-ty-usd-doanh-thu-muon-lan-san-dien-gio-ngoai-khoi-188261214095446371.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Vietsovpetro hoàn thành kế hoạch khai thác dầu và condensate tại Lô 09-1 trước 19 ngày, đồng thời đặt mục tiêu khai thác hơn 3 triệu tấn trong năm 2027.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "SPA: Sun PhuQuoc Airways ký thỏa thuận mua 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, sắp bay thẳng tới Mỹ",
-                                                             "title":  "Sun PhuQuoc Airways ký thỏa thuận mua 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, sắp bay thẳng tới Mỹ",
-                                                             "ticker":  "SPA",
-                                                             "link":  "https://cafef.vn/sun-phuquoc-airways-ky-thoa-thuan-mua-20-may-bay-boeing-777x-tri-gia-195-ty-usd-sap-bay-thang-toi-my-188261214075641645.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "SPA trở thành hãng hàng không đầu tiên tại Việt Nam và thứ hai tại Đông Nam Á khai thác Boeing 777X.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "Đã nắm 15% thị phần xuất khẩu nước dừa toàn cầu, công ty Việt Nam đầu tư nhà máy 1.700 tỷ đồng, muốn vươn lên số 1 thế giới",
-                                                             "title":  "Đã nắm 15% thị phần xuất khẩu nước dừa toàn cầu, công ty Việt Nam đầu tư nhà máy 1.700 tỷ đồng, muốn vươn lên số 1 thế giới",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/da-nam-15-thi-phan-xuat-khau-nuoc-dua-toan-cau-cong-ty-viet-nam-dau-tu-nha-may-1700-ty-dong-muon-vuon-len-so-1-the-gioi-1882612141529482.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Nhà máy mới có tới 85% máy móc được thiết kế tự động hóa, dự kiến đi vào hoạt động năm 2027. Công ty này cũng đặt mục tiêu đạt định giá trên 1 tỷ USD vào năm 2030.",
-                                                             "score":  5.5
-                                                         },
-                                                         {
-                                                             "text":  "FPT: Gỡ nút thắt giá điện cho Data center, nhóm cổ phiếu công nghệ có lấy lại xu hướng tăng?",
-                                                             "title":  "Gỡ nút thắt giá điện cho Data center, nhóm cổ phiếu công nghệ có lấy lại xu hướng tăng?",
-                                                             "ticker":  "FPT",
-                                                             "link":  "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
-                                                             "source":  "Vietstock",
-                                                             "summary":  "Khi các doanh nghiệp như Viettel, FPT, CMC phải vận hành hệ thống 24/7, sự thiếu nhất quán trong cơ chế tính giá điện không chỉ bào mòn biên lợi nhuận mà còn đặt dấu hỏi về sức hấp dẫn của Việt Nam trong cuộc đua thu hút dòng vốn hạ tầng…",
-                                                             "score":  5.5
-                                                         }
-                                                     ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "date":  "2026-12-14",
-                      "title":  "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 14/12",
-                      "draft":  false,
-                      "updated":  "2026-12-14T14:15:41Z",
-                      "sections":  [
-                                       {
-                                           "key":  "the-gioi",
-                                           "icon":  "🌍",
-                                           "title":  "Thế giới",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Goldman Sachs giải thích cách định vị tỷ giá hối đoái khi tăng trưởng bất ổn",
-                                                             "title":  "Goldman Sachs giải thích cách định vị tỷ giá hối đoái khi tăng trưởng bất ổn",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/forex-news/goldman-sachs-giai-thich-cach-dinh-vi-ty-gia-hoi-doai-khi-tang-truong-bat-on-2785307",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  5
-                                                         },
-                                                         {
-                                                             "text":  "Chiến lược tỷ giá hối đoái của Citi sau FOMC: 2 đồng tiền nên bán so với USD",
-                                                             "title":  "Chiến lược tỷ giá hối đoái của Citi sau FOMC: 2 đồng tiền nên bán so với USD",
-                                                             "ticker":  "",
-                                                             "link":  "https://vn.investing.com/news/forex-news/chien-luoc-ty-gia-hoi-doai-cua-citi-sau-fomc-2-dong-tien-nen-ban-so-voi-usd-2785304",
-                                                             "source":  "Investing",
-                                                             "summary":  "",
-                                                             "score":  5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "trong-nuoc",
-                                           "icon":  "🇻🇳",
-                                           "title":  "Vĩ mô / Thị trường",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Dòng tiền hờ hững, chứng khoán cán đích năm 2026 ra sao?",
-                                                             "title":  "Dòng tiền hờ hững, chứng khoán cán đích năm 2026 ra sao?",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/dong-tien-ho-hung-chung-khoan-can-dich-nam-2026-ra-sao-188261213214303589.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "VN-Index được dự báo nhiều khả năng tiếp tục tích lũy trong vùng 1.630-1.690 điểm khi bước vào những tuần giao dịch cuối cùng của năm 2026. Thanh khoản suy yếu, khối ngoại duy trì bán ròng và dòng tiền phân hóa khiến thị trường khó bứt p…",
-                                                             "score":  7
-                                                         },
-                                                         {
-                                                             "text":  "SGI Capital: Nhu cầu tiền mặt khiến nhà đầu tư chấp nhận bán chứng khoán để trang trải",
-                                                             "title":  "SGI Capital: Nhu cầu tiền mặt khiến nhà đầu tư chấp nhận bán chứng khoán để trang trải",
-                                                             "ticker":  "SGI",
-                                                             "link":  "https://cafef.vn/sgi-capital-khong-ban-duoc-bat-dong-san-mot-bo-phan-nha-dau-tu-phai-ban-chung-khoan-de-trang-trai-188261213223227343.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Theo các chuyên gia, sự suy giảm của thị trường bất động sản đang tạo ra những tác động chéo lên thị trường chứng khoán.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Chứng khoán UP lên kế hoạch chào bán lại 67,6 triệu cổ phiếu riêng lẻ",
-                                                             "title":  "Chứng khoán UP lên kế hoạch chào bán lại 67,6 triệu cổ phiếu riêng lẻ",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/chung-khoan-up-len-ke-hoach-chao-ban-lai-676-trieu-co-phieu-rieng-le-188261213085634495.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "CTCP Chứng khoán UP vừa thông qua nghị quyết HĐQT về việc tiếp tục triển khai thủ tục để phát hành lại 67,6 triệu cổ phiếu riêng lẻ đã chào bán bất thành trước đó.",
-                                                             "score":  6.5
-                                                         },
-                                                         {
-                                                             "text":  "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-                                                             "title":  "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Lãi suất kỳ vọng xác lập đỉnh trong nửa đầu năm và hạ nhiệt từ Quý 3/2027, tạo động lực tái định giá thị trường. P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "Góc nhìn chuyên gia: Áp lực từ Fed dần phản ánh vào giá, 3 nhóm cổ phiếu có cơ hội đón đầu nhịp hồi cuối năm",
-                                                             "title":  "Góc nhìn chuyên gia: Áp lực từ Fed dần phản ánh vào giá, 3 nhóm cổ phiếu có cơ hội đón đầu nhịp hồi cuối năm",
-                                                             "ticker":  "",
-                                                             "link":  "https://cafef.vn/goc-nhin-chuyen-gia-ap-luc-tu-fed-dan-phan-anh-vao-gia-3-nhom-co-phieu-co-co-hoi-don-dau-nhip-hoi-cuoi-nam-188261213155831453.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Các chuyên gia đã đưa ra những góc nhìn về xu hướng VN-Index, điều kiện để kích hoạt dòng tiền cũng như chiến lược đầu tư trong giai đoạn chuyển giao sang năm mới.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "Chủ tịch bị bán giải chấp cổ phiếu",
-                                                             "title":  "Chủ tịch bị bán giải chấp cổ phiếu",
-                                                             "ticker":  "RYG",
-                                                             "link":  "https://cafef.vn/chu-tich-bi-ban-giai-chap-co-phieu-188261213124133781.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Ông Đinh Việt Anh - Chủ tịch Hội đồng quản trị (mã chứng khoán: RYG) kiêm thành viên Ủy ban Kiểm toán Công ty CP Royal Invest - vừa bị công ty chứng khoán bán giải chấp 119.600 cổ phiếu RYG để giảm sở hữu về 22,29% vốn điều lệ.",
-                                                             "score":  5.5
-                                                         }
-                                                     ]
-                                       },
-                                       {
-                                           "key":  "doanh-nghiep",
-                                           "icon":  "⭐",
-                                           "title":  "Cổ phiếu / Doanh nghiệp",
-                                           "items":  [
-                                                         {
-                                                             "text":  "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
-                                                             "title":  "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
-                                                             "ticker":  "",
-                                                             "link":  "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
-                                                             "source":  "VnExpress",
-                                                             "summary":  "Tính đến ngày 30/9, dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng, tương đương 4,3 tỷ USD, trong đó Vinhomes chiếm 84% mức tăng này.",
-                                                             "score":  6
-                                                         },
-                                                         {
-                                                             "text":  "LCG: Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu",
-                                                             "title":  "Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu",
-                                                             "ticker":  "LCG",
-                                                             "link":  "https://cafef.vn/thanh-vien-hdqt-lizen-dang-ky-ban-8-trieu-co-phieu-188261213105901112.chn",
-                                                             "source":  "CafeF",
-                                                             "summary":  "Ông Nguyễn Văn Nghĩa - Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu LCG.",
-                                                             "score":  6
-                                                         }
-                                                     ]
-                                       }
-                                   ]
-                  }
-              ]
+  "items": [
+    {
+      "date": "2026-12-19",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
+      "draft": true,
+      "updated": "2026-12-18T00:22:49Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Lạm phát lõi Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
+              "title": "Lạm phát lõi Nhật Bản tăng tốc trong tháng 11, củng cố khả năng BOJ tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/lam-phat-loi-nhat-ban-tang-toc-trong-thang-11-cung-co-kha-nang-boj-tang-lai-suat-2788905",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": []
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 18/12",
+      "draft": false,
+      "updated": "2026-12-18T00:02:57Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Các quan chức ECB cân nhắc tăng lãi suất thêm vào năm 2027 khi lạm phát dai dẳng",
+              "title": "Các quan chức ECB cân nhắc tăng lãi suất thêm vào năm 2027 khi lạm phát dai dẳng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/cac-quan-chuc-ecb-can-nhac-tang-lai-suat-them-vao-nam-2027-khi-lam-phat-dai-dang-2788675",
+              "source": "Investing",
+              "summary": "",
+              "score": 10
+            },
+            {
+              "text": "Lợi suất Mỹ lên cao nhất 1 tuần khi Fed và ECB thổi bùng lo ngại lạm phát",
+              "title": "Lợi suất Mỹ lên cao nhất 1 tuần khi Fed và ECB thổi bùng lo ngại lạm phát",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/loi-suat-trai-phieu-eurozone-on-dinh-truoc-them-ecb-va-boe-tang-lai-suat-2788183",
+              "source": "Investing",
+              "summary": "",
+              "score": 10
+            },
+            {
+              "text": "Goolsbee của Fed cảnh báo nhu cầu AI đang thúc đẩy rủi ro lạm phát",
+              "title": "Goolsbee của Fed cảnh báo nhu cầu AI đang thúc đẩy rủi ro lạm phát",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/goolsbee-cua-fed-canh-bao-nhu-cau-ai-dang-thuc-day-rui-ro-lam-phat-2788657",
+              "source": "Investing",
+              "summary": "",
+              "score": 8
+            },
+            {
+              "text": "Chủ tịch Fed Cleveland cảnh báo nguy cơ hình thành tâm lý lạm phát",
+              "title": "Chủ tịch Fed Cleveland cảnh báo nguy cơ hình thành tâm lý lạm phát",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/chu-tich-fed-cleveland-canh-bao-nguy-co-hinh-thanh-tam-ly-lam-phat-2788486",
+              "source": "Investing",
+              "summary": "",
+              "score": 8
+            },
+            {
+              "text": "ECB tăng lãi suất giữa cú sốc giá năng lượng \"dai dẳng\"",
+              "title": "ECB tăng lãi suất giữa cú sốc giá năng lượng \"dai dẳng\"",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/ecb-tang-lai-suat-giua-cu-soc-gia-nang-luong-dai-dang-2788459",
+              "source": "Investing",
+              "summary": "",
+              "score": 8
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": [
+            {
+              "text": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+              "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
+              "source": "CafeF",
+              "summary": "Chiều mua, FPT dẫn đầu chiều mua ròng với giá trị khoảng 103 tỷ đồng, vượt xa các mã còn lại.",
+              "score": 10
+            },
+            {
+              "text": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+              "title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+              "ticker": "",
+              "link": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+              "source": "VnExpress",
+              "summary": "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, với khối lượng đăng ký mua hợp lệ cao gấp 3,39 lần lượng chào bán.",
+              "score": 7
+            },
+            {
+              "text": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+              "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+              "ticker": "",
+              "link": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+              "source": "CafeF",
+              "summary": "VN-Index giảm gần 9 điểm trong phiên giao dịch hôm nay (17/12), lùi xuống dưới mốc 1.650 điểm. Áp lực bán tập trung ở nhóm cổ phiếu ngân hàng vốn hóa lớn.",
+              "score": 7
+            },
+            {
+              "text": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
+              "title": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
+              "ticker": "",
+              "link": "https://cafef.vn/lo-dien-dia-phuong-duy-nhat-ghi-nhan-luong-von-fdi-cao-ky-luc-hon-20-ty-usd-trong-11-thang-2026-bo-xa-toan-bo-33-tinh-thanh-con-lai-188261217092840398.chn",
+              "source": "CafeF",
+              "summary": "Theo số liệu của Cục Đầu tư nước ngoài (Bộ Tài chính), tính trong 11 tháng năm 2026, tổng vốn đầu tư đăng ký mới, điều chỉnh và góp vốn mua cổ phần, mua phần vốn góp (GVMCP) của nhà ĐTNN đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ. Vốn t…",
+              "score": 7
+            },
+            {
+              "text": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
+              "title": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
+              "ticker": "",
+              "link": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
+              "source": "VnExpress",
+              "summary": "Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao.",
+              "score": 7
+            },
+            {
+              "text": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+              "title": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+              "ticker": "KIM",
+              "link": "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn",
+              "source": "CafeF",
+              "summary": "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
+              "score": 6.5
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": [
+            {
+              "text": "GEX: Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+              "title": "Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT",
+              "ticker": "GEX",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
+              "source": "Vietstock",
+              "summary": "Khoản mua ròng hơn 305 tỷ đồng GEX không đủ cân bằng lượng bán ra của khối tự doanh, trong phiên khối ngoại cũng rút ròng gần 760 tỷ đồng.",
+              "score": 8.5
+            },
+            {
+              "text": "FPT: \"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+              "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+              "source": "CafeF",
+              "summary": "Từng là một trong những khoản đầu tư lớn nhất trong danh mục của PYN Elite Fund, cổ phiếu FPT đã được quỹ ngoại bán toàn bộ để chuyển vốn sang những cơ hội đầu tư khác.",
+              "score": 7
+            },
+            {
+              "text": "HDS: HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
+              "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
+              "ticker": "HDS",
+              "link": "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
+              "source": "CafeF",
+              "summary": "Lượng đăng ký mua cổ phiếu HD Securities (HDS) cao gấp 3,39 lần lượng chào bán, mức cao nhất trên thị trường IPO Việt Nam trong ít nhất 5 năm qua. Hơn 20.000 nhà đầu tư, trong đó có các quỹ nước ngoài như Samsung, các quỹ do Dragon Capit…",
+              "score": 6.5
+            },
+            {
+              "text": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+              "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+              "source": "CafeF",
+              "summary": "Công ty chứng khoán đã nâng 38% dự báo giá trị backlog mảng cơ khí và xây dựng giai đoạn 2026-2030 lên 9,7 tỷ USD.",
+              "score": 6
+            },
+            {
+              "text": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
+              "title": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số",
+              "ticker": "",
+              "link": "https://cafef.vn/tong-giam-doc-samsung-viet-nam-he-lo-ket-qua-kinh-doanh-sau-11-thang-doanh-thu-va-kim-ngach-xuat-khau-deu-tang-2-con-so-188261217195354393.chn",
+              "source": "CafeF",
+              "summary": "Thông tin được ông Na Ki Hong, Tổng Giám đốc Samsung Việt Nam tiết lộ trong cuộc gặp với lãnh đạo Chính phủ Việt Nam.",
+              "score": 6
+            },
+            {
+              "text": "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
+              "title": "CEO Đoàn Văn Hiểu Em: Mong lần tới anh Tài trở lại Indonesia, chúng ta sẽ cùng chúc mừng IPO và niêm yết EraBlue",
+              "ticker": "",
+              "link": "https://cafef.vn/ceo-doan-van-hieu-em-mong-lan-toi-anh-tai-tro-lai-indonesia-chung-ta-se-cung-chuc-mung-ipo-va-niem-yet-erablue-188261217080934619.chn",
+              "source": "CafeF",
+              "summary": "Rút khỏi Campuchia với khoản lỗ lũy kế khoảng 700 tỷ đồng, Điện Máy Xanh đang có kết quả khác hẳn ở Indonesia. Chuỗi EraBlue vừa đón nhà đầu tư mới, nhắm tới hình thành hơn 1.000 cửa hàng, doanh thu 1 tỷ USD và tính chuyện IPO trước năm…",
+              "score": 6
+            },
+            {
+              "text": "SHS: Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
+              "title": "Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
+              "source": "CafeF",
+              "summary": "Trên nền tảng các hoạt động kinh doanh hiện hữu, SHS định hướng phát triển theo mô hình Full-Service Wealth Management – cung cấp các giải pháp tài chính toàn diện từ môi giới khách hàng cá nhân & tổ chức; quản lý tài sản; ngân hàng đầu…",
+              "score": 5.5
+            },
+            {
+              "text": "DMX: Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
+              "title": "Cổ đông DMX đón tin vui từ thương vụ Erablue thu hút nhà đầu tư quốc tế CDH",
+              "ticker": "DMX",
+              "link": "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm",
+              "source": "Vietstock",
+              "summary": "Chỉ sau bốn năm phát triển tại Indonesia, EraBlue đã thu hút sự tham gia của CDH Investments, một trong những quỹ đầu tư hàng đầu châu Á. Thương vụ không chỉ mở ra một chặng đường tăng trưởng mới cho chuỗi bán lẻ điện máy này, mà còn man…",
+              "score": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 17/12",
+      "draft": false,
+      "updated": "2026-12-17T00:23:52Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
+              "title": "Khối ngoại quay đầu bán ròng FPT sau 10 phiên mua liên tiếp",
+              "ticker": "FPT",
+              "link": "https://vn.investing.com/news/stock-market-news/khoi-ngoai-quay-dau-ban-rong-fpt-sau-10-phien-mua-lien-tiep-2787042",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
+              "text": "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
+              "title": "Các ngân hàng trung ương sắp trở thành người bán vàng ròng? UBS trả lời",
+              "ticker": "UBS",
+              "link": "https://vn.investing.com/news/commodities-news/cac-ngan-hang-trung-uong-sap-tro-thanh-nguoi-ban-vang-rong-ubs-tra-loi-2787437",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
+              "title": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại giảm mạnh",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-trong-nuoc-di-ngang-ty-gia-tai-ngan-hang-thuong-mai-giam-manh-2787012",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
+              "title": "Vàng giảm khi đồng USD tăng mạnh do kỳ vọng Fed tiếp tục tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giam-khi-dong-usd-manh-len-do-ky-vong-fed-tang-lai-suat-2787016",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
+              "title": "Định giá VN-Index thấp hơn trung bình 5 năm, cơ hội hồi phục đã đến?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/dinh-gia-vnindex-thap-hon-trung-binh-5-nam-co-hoi-hoi-phuc-da-den-2787109",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": [
+            {
+              "text": "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
+              "title": "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/khi-nao-thi-truong-chung-khoan-buoc-vao-song-tang-moi-188261216221339046.chn",
+              "source": "CafeF",
+              "summary": "Giám đốc Trung tâm Phân tích SHS cho rằng từ quý 3/2027, các động lực hỗ trợ thị trường chứng khoán sẽ bắt đầu hội tụ, từ triển vọng lãi suất hạ nhiệt, bất định thuế quan được tháo gỡ đến sự cải thiện của dòng vốn ngoại.",
+              "score": 7.0
+            },
+            {
+              "text": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
+              "title": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
+              "source": "Vietstock",
+              "summary": "VN-Index giảm 1.58 điểm về mức 1,657.6 điểm trong phiên 16/12, trong khi thanh khoản tại sàn HOSE chỉ ở mức 12.3 ngàn tỷ đồng, giảm đến 24.5% so với phiên trước đó. Giữa bối cảnh dòng tiền tương đối mỏng, khối tự doanh có ngày bán ròng t…",
+              "score": 7.0
+            },
+            {
+              "text": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+              "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+              "ticker": "",
+              "link": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch của khối ngoại tiếp tục là điểm trừ khi bán ròng 569 tỷ đồng toàn thị trường.",
+              "score": 7.0
+            },
+            {
+              "text": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+              "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+              "ticker": "",
+              "link": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+              "source": "CafeF",
+              "summary": "Bất chấp làn sóng bán ròng mạnh mẽ của nhà đầu tư nước ngoài tại nhóm cổ phiếu ngân hàng trong năm 2026, hai cổ phiếu vẫn âm thầm hút dòng vốn ngoại với tổng giá trị mua ròng gần 2.900 tỷ đồng.",
+              "score": 7.0
+            },
+            {
+              "text": "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
+              "title": "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-thanh-pho-dat-muc-tieu-hut-5-ty-usd-von-fdi-tien-toi-tro-thanh-trung-tam-tai-chinh-quoc-te-va-logistics-cua-dong-nam-a-188261216143239881.chn",
+              "source": "CafeF",
+              "summary": "Thành phố này cũng đặt mục tiêu trở thành trung tâm đổi mới sáng tạo, công nghệ cao, tài chính quốc tế và logistics của khu vực Đông Nam Á.",
+              "score": 7.0
+            },
+            {
+              "text": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
+              "title": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
+              "ticker": "PYN",
+              "link": "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
+              "source": "CafeF",
+              "summary": "Theo lãnh đạo PYN Fund Management, tiềm năng tăng giá của cổ phiếu đang dần tích tụ và chỉ cần một hoặc hai năm thuận lợi cũng có thể đưa tỷ suất sinh lời bình quân hàng năm của quỹ trở lại mức hấp dẫn.",
+              "score": 5.5
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": [
+            {
+              "text": "DIC: DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
+              "title": "DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
+              "ticker": "DIC",
+              "link": "https://cafef.vn/dic-corp-con-gan-939-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2025-188261216132645329.chn",
+              "source": "CafeF",
+              "summary": "DIC Corp mới giải ngân gần 860,8 tỷ đồng trong tổng số gần 1.800 tỷ đồng thu ròng từ đợt chào bán 150 triệu cổ phiếu cho cổ đông hiện hữu năm 2025, còn lại hơn 938,8 tỷ đồng chưa được sử dụng.",
+              "score": 6.5
+            },
+            {
+              "text": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
+              "title": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu này đã tăng hơn 60% trong vòng 7 tháng, đưa vốn hóa ngân hàng tiến sát mốc 50.000 tỷ đồng.",
+              "score": 6.0
+            },
+            {
+              "text": "DCL: Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+              "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+              "ticker": "DCL",
+              "link": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+              "source": "CafeF",
+              "summary": "Từ mức 44.000 đồng/cổ phiếu trước khi bước vào chuỗi giảm sàn, DCL của Dược phẩm Cửu Long đã mất hơn 76% thị giá chỉ sau khoảng một tháng. Doanh nghiệp vừa có lần thứ ba giải trình về diễn biến bất thường này.",
+              "score": 6.0
+            },
+            {
+              "text": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+              "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+              "source": "CafeF",
+              "summary": "Trong phiên VN-Index giảm nhẹ, khối ngoại và tự doanh công ty chứng khoán đồng loạt bán ròng trên HoSE.",
+              "score": 6.0
+            },
+            {
+              "text": "Chứng khoán HD tiếp tục chào bán cổ phiếu chưa được phân phối hết trong đợt IPO",
+              "title": "Chứng khoán HD tiếp tục chào bán cổ phiếu chưa được phân phối hết trong đợt IPO",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-hd-tiep-tuc-chao-ban-co-phieu-chua-duoc-phan-phoi-het-trong-dot-ipo-188261216133044339.chn",
+              "source": "CafeF",
+              "summary": "Chứng khoán HD tiếp tục phân phối 77.106 cổ phiếu còn lại trong đợt IPO cho 2 cá nhân.",
+              "score": 6.0
+            },
+            {
+              "text": "KDC: Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
+              "title": "Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
+              "ticker": "KDC",
+              "link": "https://cafef.vn/mot-thanh-vien-hdqt-kido-dang-ky-mua-1-trieu-co-phieu-kdc-188261216065629791.chn",
+              "source": "CafeF",
+              "summary": "Ông Vương Ngọc Xiềm - Thành viên HĐQT kiêm Phó Tổng giám đốc Kido đăng ký mua 1 triệu cổ phiếu KDC.",
+              "score": 6.0
+            },
+            {
+              "text": "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?",
+              "title": "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?",
+              "ticker": "",
+              "link": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+              "source": "CafeF",
+              "summary": "Bộ Tài chính đang dự thảo quy định tổng giá trị đầu tư vào trái phiếu doanh nghiệp (TPDN) của một tổ chức phát hành không được vượt quá 15% vốn chủ sở hữu của công ty chứng khoán.",
+              "score": 5.5
+            },
+            {
+              "text": "DWT: Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
+              "title": "Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
+              "ticker": "DWT",
+              "link": "https://cafef.vn/mot-dia-phuong-chinh-thuc-chap-thuan-dau-tu-ben-cang-12800-ty-dong-co-the-don-tau-trong-tai-100000-dwt-du-kien-khoi-cong-vao-nam-2028-188261216145432064.chn",
+              "source": "CafeF",
+              "summary": "Theo Quyết định đã được phê duyệt, công suất thiết kế của bến cảng đạt khoảng 17-19 triệu tấn hàng hóa/năm.",
+              "score": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 16/12",
+      "draft": false,
+      "updated": "2026-12-16T00:03:58Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
+              "title": "Giá vàng tăng hơn 1% khi đồng USD suy yếu sau báo cáo PPI Mỹ trái chiều",
+              "ticker": "PPI",
+              "link": "https://vn.investing.com/news/commodities-news/vang-tang-khi-gia-dau-giam-xoa-diu-lo-ngai-lam-phat-2786161",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
+              "title": "Đồng đô la dừng đà tăng sau báo cáo lạm phát sản xuất Mỹ trái chiều",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-suy-yeu-khi-nhan-dan-te-giam-usd-len-cao-nhat-21-thang-2786159",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
+              "title": "Chứng khoán châu Á giảm khi cổ phiếu chip lao dốc, lo ngại AI lấn át kết quả Oracle",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-giam-khi-co-phieu-chip-lao-doc-lo-ngai-ai-lan-at-ket-qua-oracle-2786078",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ",
+              "title": "Mỹ ký thỏa thuận thương mại 500 tỷ USD với Ấn Độ",
+              "ticker": "",
+              "link": "https://vnexpress.net/my-ky-thoa-thuan-thuong-mai-500-ty-usd-voi-an-do-5156171.html",
+              "source": "VnExpress",
+              "summary": "Sau gần hai năm đàm phán, Mỹ và Ấn Độ ký thỏa thuận thương mại, trong đó New Delhi dự kiến mua 500 tỷ USD từ Washington.",
+              "score": 7
+            },
+            {
+              "text": "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
+              "title": "Triển vọng kim loại quý 2027 của UBS: Mục tiêu giá vàng và bạc",
+              "ticker": "UBS",
+              "link": "https://vn.investing.com/news/commodities-news/trien-vong-kim-loai-quy-2027-cua-ubs-muc-tieu-gia-vang-va-bac-2786497",
+              "source": "Investing",
+              "summary": "",
+              "score": 5
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": [
+            {
+              "text": "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
+              "title": "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
+              "ticker": "MBS",
+              "link": "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn",
+              "source": "CafeF",
+              "summary": "VN-Index chỉ giảm khoảng 7% kể từ đầu năm 2026, song nhiều nhóm cổ phiếu đã mất từ 20% đến hơn 40% giá trị. Đáng chú ý, tính toán của Công ty CP Chứng khoán MB (MBS) cho thấy, nếu loại trừ ảnh hưởng của nhóm cổ phiếu Vingroup, mức giảm c…",
+              "score": 8
+            },
+            {
+              "text": "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
+              "title": "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
+              "ticker": "",
+              "link": "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
+              "source": "CafeF",
+              "summary": "Nhiều cổ phiếu vốn hóa vừa và nhỏ tăng hết biên độ trong phiên giao dịch ngày 15/12, nhưng không đủ sức giúp VN-Index giữ sắc xanh. Thanh khoản cải thiện, khối ngoại đảo chiều mua ròng sau nhiều phiên bán mạnh.",
+              "score": 7
+            },
+            {
+              "text": "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
+              "title": "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
+              "ticker": "",
+              "link": "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
+              "source": "CafeF",
+              "summary": "Gần 288 triệu cổ phiếu ngân hàng được giao dịch thỏa thuận trong phiên 15/12, tương ứng giá trị hơn 6.500 tỷ đồng.",
+              "score": 7
+            },
+            {
+              "text": "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
+              "title": "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
+              "ticker": "",
+              "link": "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
+              "source": "CafeF",
+              "summary": "Động thái bán ròng mạnh tay của SPDR Gold Trust diễn ra trong bối cảnh giá vàng thế giới lao dốc, xuyên thủng mốc 3.700 USD/ounce trước sức ép từ đồng USD và kỳ vọng Fed tiếp tục tăng lãi suất.",
+              "score": 6.5
+            },
+            {
+              "text": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+              "title": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+              "ticker": "",
+              "link": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
+              "source": "VnExpress",
+              "summary": "Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế, trong bối cảnh nhu cầu vốn đầu tư giai đoạn 2026-2030 dự kiến khoảng 1.480 tỷ USD.",
+              "score": 6.5
+            },
+            {
+              "text": "Nhóm chứng khoán có tuần hút tiền, ngân hàng lại bị rút tiền mạnh",
+              "title": "Nhóm chứng khoán có tuần hút tiền, ngân hàng lại bị rút tiền mạnh",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/nhom-chung-khoan-co-tuan-hut-tien-ngan-hang-lai-bi-rut-tien-manh-830-1523643.htm",
+              "source": "Vietstock",
+              "summary": "Thanh khoản cải thiện đáng kể trong tuần giao dịch 07 - 11/12. Dòng tiền tập trung ở nhóm chứng khoán và rút mạnh khỏi nhóm ngân hàng. Song song đó, nhóm xây dựng cũng hút tiền. Trong khi nhiều mã thuộc nhóm bất động sản lại giảm mạnh th…",
+              "score": 6.5
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": [
+            {
+              "text": "FPT: Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT",
+              "title": "Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT",
+              "ticker": "FPT",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm",
+              "source": "Vietstock",
+              "summary": "Khối ngoại mua ròng nhẹ trong khi tự doanh công ty chứng khoán có phiên bán ròng.",
+              "score": 9
+            },
+            {
+              "text": "LPB: Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
+              "title": "Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
+              "ticker": "LPB",
+              "link": "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
+              "source": "Vietstock",
+              "summary": "Phiên 15/12, thị trường ghi nhận dòng tiền thỏa thuận sôi động tại nhóm cổ phiếu ngân hàng với gần 274 triệu cp, đạt tổng giá trị hơn 6,351 tỷ đồng. Trong đó, riêng các mã LPB, STB và MSB đóng góp hơn 4,785 tỷ đồng, chiếm trên 75% tổng g…",
+              "score": 9
+            },
+            {
+              "text": "SHS: Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
+              "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
+              "ticker": "SHS",
+              "link": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
+              "source": "CafeF",
+              "summary": "Theo SHS Research, định giá nhóm công ty chứng khoán đang có sự phân hóa theo hiệu quả sinh lời. Đáng chú ý, một số doanh nghiệp có ROE vượt bình quân ngành nhưng P/B vẫn ở mức tương đối thấp, cho thấy dư địa tái định giá khi thanh khoản…",
+              "score": 8
+            },
+            {
+              "text": "DMX: 13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
+              "title": "13 cổ đông nắm gần 26,5 triệu cổ phiếu không tán thành, kế hoạch sửa phương án trái phiếu của Điện Máy Xanh (DMX) có gì đặc biệt?",
+              "ticker": "DMX",
+              "link": "https://cafef.vn/13-co-dong-nam-gan-265-trieu-co-phieu-khong-tan-thanh-ke-hoach-sua-phuong-an-trai-phieu-cua-dien-may-xanh-dmx-co-gi-dac-biet-188261215203655932.chn",
+              "source": "CafeF",
+              "summary": "Có 13 cổ đông sở hữu gần 26,5 triệu cổ phiếu DMX bỏ phiếu không tán thành phương án sửa đổi, bổ sung kế hoạch phát hành trái phiếu kèm chứng quyền riêng lẻ của Điện Máy Xanh. Đáng chú ý, phương án mới bổ sung tài sản bảo đảm và có thể mở…",
+              "score": 8
+            },
+            {
+              "text": "DHC: Dohaco (DHC) chuẩn bị phát hành cổ phiếu thưởng, nâng vốn điều lệ lên 1.169 tỷ đồng",
+              "title": "Dohaco (DHC) chuẩn bị phát hành cổ phiếu thưởng, nâng vốn điều lệ lên 1.169 tỷ đồng",
+              "ticker": "DHC",
+              "link": "https://cafef.vn/dohaco-dhc-chuan-bi-phat-hanh-co-phieu-thuong-nang-von-dieu-le-len-1169-ty-dong-188261215203508071.chn",
+              "source": "CafeF",
+              "summary": "Dohaco dự kiến phát hành gần 10,6 triệu cổ phiếu thưởng cho cổ đông với tỷ lệ 10%, đồng thời nâng vốn điều lệ lên gần 1.169 tỷ đồng.",
+              "score": 8
+            },
+            {
+              "text": "DIC: DIC Group (DIG) chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng",
+              "title": "DIC Group (DIG) chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng",
+              "ticker": "DIC",
+              "link": "https://cafef.vn/dic-group-dig-chua-giai-ngan-gan-939-ty-dong-tu-dot-phat-hanh-co-phieu-1800-ty-dong-188261215203239129.chn",
+              "source": "CafeF",
+              "summary": "DIC Group (DIG) đã giải ngân hơn 860,7 tỷ đồng từ đợt phát hành 150 triệu cổ phiếu cho cổ đông hiện hữu, song vẫn còn gần 939 tỷ đồng chưa được sử dụng, chủ yếu dành cho hai dự án bất động sản.",
+              "score": 8
+            },
+            {
+              "text": "GMD: Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+              "title": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
+              "ticker": "GMD",
+              "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch của khối tự doanh công ty chứng khoán gây chú ý khi GMD bị bán ròng gần 166 tỷ đồng, chủ yếu qua kênh thỏa thuận.",
+              "score": 7
+            },
+            {
+              "text": "VAC: Vốn hóa DatViet VAC Group Holdings 'bốc hơi' hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn",
+              "title": "Vốn hóa DatViet VAC Group Holdings 'bốc hơi' hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn",
+              "ticker": "VAC",
+              "link": "https://cafef.vn/von-hoa-datviet-vac-group-holdings-boc-hoi-hon-3000-ty-dong-sau-hon-1-thang-len-san-188261215143008799.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu DVV sụt giảm gần 1 nửa khiến vốn hóa DatViet VAC Group Holdings \"bốc hơi\" hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn.",
+              "score": 6.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 15/12",
+      "draft": false,
+      "updated": "2026-12-15T04:29:23Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Đồng đô la Canada giảm sau khi CPI tháng 11 ghi nhận mức giảm hàng tháng lớn nhất kể từ tháng 12/2022",
+              "title": "Đồng đô la Canada giảm sau khi CPI tháng 11 ghi nhận mức giảm hàng tháng lớn nhất kể từ tháng 12/2022",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/dong-do-la-canada-giam-sau-khi-cpi-thang-11-ghi-nhan-muc-giam-hang-thang-lon-nhat-ke-tu-thang-122022-2785953",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "WSJ: Rủi ro suy thoái Mỹ gia tăng khi Fed chưa thể dừng tăng lãi suất",
+              "title": "WSJ: Rủi ro suy thoái Mỹ gia tăng khi Fed chưa thể dừng tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/wsj-rui-ro-suy-thoai-my-gia-tang-khi-fed-chua-the-dung-tang-lai-suat-2785570",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Ông Trump và ông Tập sẽ gặp nhau tại Florida vào thứ Ba trong bối cảnh căng thẳng thương mại Mỹ-Trung vẫn tiếp diễn",
+              "title": "Ông Trump và ông Tập sẽ gặp nhau tại Florida vào thứ Ba trong bối cảnh căng thẳng thương mại Mỹ-Trung vẫn tiếp diễn",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/ong-trump-va-ong-tap-se-gap-nhau-tai-florida-vao-thu-ba-trong-boi-canh-cang-thang-thuong-mai-van-leo-thang-2785479",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Vàng giảm khi đồng USD mạnh hơn và Fed duy trì lập trường diều hâu",
+              "title": "Vàng giảm khi đồng USD mạnh hơn và Fed duy trì lập trường diều hâu",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/vang-giam-khi-dong-usd-manh-hon-va-fed-giu-lap-truong-dieu-hau-2785428",
+              "source": "Investing",
+              "summary": "",
+              "score": 7
+            },
+            {
+              "text": "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng",
+              "title": "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng",
+              "ticker": "",
+              "link": "https://vnexpress.net/viet-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156158.html",
+              "source": "VnExpress",
+              "summary": "Sau hơn 20 tháng đàm phán, Việt Nam và Mỹ thống nhất nội dung Hiệp định thương mại đối ứng, chuẩn bị ký kết và thực thi thỏa thuận này.",
+              "score": 6.5
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": [
+            {
+              "text": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+              "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+              "ticker": "SGI",
+              "link": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+              "source": "CafeF",
+              "summary": "SGI Capital dẫn lại bài học từ thị trường Thái Lan và Trung Quốc, nơi định giá cổ phiếu ngân hàng đã giảm rất sâu về một nền thấp mới sau chu kỳ bùng nổ tín dụng và bất động sản.",
+              "score": 10
+            },
+            {
+              "text": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+              "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+              "ticker": "VIC",
+              "link": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+              "source": "CafeF",
+              "summary": "Nhiều cổ phiếu vốn hóa lớn như VIC, VCB, HPG, FPT, VNM, MSN, MWG có tên trong danh sách dự kiến được xếp vào Bảng Chính (Prime Board). Trong khi đó, một số cái tên như GVR, HVN, DGC, BCM và GEE nằm trong Bảng Tiêu chuẩn (Standard Board).",
+              "score": 10
+            },
+            {
+              "text": "PNJ tăng trần, VN-Index hụt hơi cuối phiên",
+              "title": "PNJ tăng trần, VN-Index hụt hơi cuối phiên",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/pnj-tang-tran-vn-index-hut-hoi-cuoi-phien-188261214170201944.chn",
+              "source": "CafeF",
+              "summary": "Thị trường chứng khoán ngày 14/12 có thời điểm tăng hơn 18 điểm nhưng không giữ được đà đi lên trước áp lực bán tại nhóm cổ phiếu vốn hóa lớn. Trong khi PNJ tiếp tục tăng trần phiên thứ hai liên tiếp, cổ phiếu HDB bị nhà đầu tư nước ngoà…",
+              "score": 9.5
+            },
+            {
+              "text": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+              "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+              "ticker": "KLB",
+              "link": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+              "source": "CafeF",
+              "summary": "Thị trường chứng khoán phân hóa mạnh trong phiên giao dịch ngày 14/12, khi VN-Index chỉ tăng nhẹ 1,92 điểm. Đáng chú ý, cổ phiếu KLB của KienlongBank và PNJ của Vàng bạc Đá quý Phú Nhuận đồng loạt tăng trần, rơi vào trạng thái “trắng bên…",
+              "score": 7.5
+            },
+            {
+              "text": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+              "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+              "source": "CafeF",
+              "summary": "Làn sóng IPO và niêm yết mới với quy mô huy động khoảng 61.000 tỷ đồng, cùng dòng vốn ngoại ước tính 2,2 tỷ USD từ nâng hạng FTSE được kỳ vọng mở ra dư địa tăng trưởng cho nhiều mảng kinh doanh của các công ty chứng khoán.",
+              "score": 7
+            },
+            {
+              "text": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+              "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+              "ticker": "",
+              "link": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+              "source": "CafeF",
+              "summary": "Trong khi định giá thị trường đã chiết khấu đáng kể, Dragon Capital nhận thấy những chuyển động đáng chú ý trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa.",
+              "score": 7
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": [
+            {
+              "text": "GEE: Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
+              "title": "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
+              "ticker": "GEE",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm",
+              "source": "Vietstock",
+              "summary": "GEE và HDB trở thành hai thái cực trong phiên đầu tuần. Tự doanh mua ròng mạnh nhất từ đầu tháng 12, còn khối ngoại nối dài chuỗi bán ròng sang phiên thứ 3.",
+              "score": 9
+            },
+            {
+              "text": "F88: F88 tiến thêm một bước lên HoSE, đăng ký niêm yết hơn 231 triệu cổ phiếu",
+              "title": "F88 tiến thêm một bước lên HoSE, đăng ký niêm yết hơn 231 triệu cổ phiếu",
+              "ticker": "F88",
+              "link": "https://cafef.vn/f88-tien-them-mot-buoc-len-hose-dang-ky-niem-yet-hon-231-trieu-co-phieu-188261214161804803.chn",
+              "source": "CafeF",
+              "summary": "Sở Giao dịch Chứng khoán TP.HCM (HoSE) vừa tiếp nhận hồ sơ đăng ký niêm yết hơn 231,26 triệu cổ phiếu của CTCP Đầu tư F88, sau khi doanh nghiệp hoàn tất đợt IPO và huy động gần 782 tỷ đồng trong tháng 8/2026.",
+              "score": 8
+            },
+            {
+              "text": "VNG: Vừa rộ tin IPO, Chủ tịch VNG Lê Hồng Minh xuất hiện tại Mỹ, ký thỏa thuận với sàn chứng khoán lớn nhất thế giới",
+              "title": "Vừa rộ tin IPO, Chủ tịch VNG Lê Hồng Minh xuất hiện tại Mỹ, ký thỏa thuận với sàn chứng khoán lớn nhất thế giới",
+              "ticker": "VNG",
+              "link": "https://cafef.vn/vua-ro-tin-ipo-chu-tich-vng-le-hong-minh-xuat-hien-tai-my-ky-thoa-thuan-voi-san-chung-khoan-lon-nhat-the-gioi-188261215064746988.chn",
+              "source": "CafeF",
+              "summary": "Cái bắt tay diễn ra chỉ 10 ngày sau khi truyền thông quốc tế tiết lộ công ty mẹ của Zalo đang làm việc với ba ông lớn Phố Wall để huy động gần 8.000 tỷ đồng.",
+              "score": 7
+            },
+            {
+              "text": "DCL: Dược Cửu Long giảm sàn 19 phiên liên tiếp",
+              "title": "Dược Cửu Long giảm sàn 19 phiên liên tiếp",
+              "ticker": "DCL",
+              "link": "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm",
+              "source": "Vietstock",
+              "summary": "Phiên sáng 14/12, cổ phiếu của CTCP Dược phẩm Cửu Long (Dược Cửu Long, HOSE: DCL) đang được giao dịch ở mức giá sàn. Đây là phiên thứ 19 liên tiếp mã dược phẩm này giảm sàn, và Doanh nghiệp đã 3 lần đưa giải trình với cùng nội dung.",
+              "score": 6.5
+            },
+            {
+              "text": "Liên doanh dầu khí Việt - Nga sắp cán mốc hơn 3 tỷ USD doanh thu, muốn lấn sân điện gió ngoài khơi",
+              "title": "Liên doanh dầu khí Việt - Nga sắp cán mốc hơn 3 tỷ USD doanh thu, muốn lấn sân điện gió ngoài khơi",
+              "ticker": "",
+              "link": "https://cafef.vn/lien-doanh-dau-khi-viet-nga-sap-can-moc-hon-3-ty-usd-doanh-thu-muon-lan-san-dien-gio-ngoai-khoi-188261214095446371.chn",
+              "source": "CafeF",
+              "summary": "Vietsovpetro hoàn thành kế hoạch khai thác dầu và condensate tại Lô 09-1 trước 19 ngày, đồng thời đặt mục tiêu khai thác hơn 3 triệu tấn trong năm 2027.",
+              "score": 6
+            },
+            {
+              "text": "SPA: Sun PhuQuoc Airways ký thỏa thuận mua 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, sắp bay thẳng tới Mỹ",
+              "title": "Sun PhuQuoc Airways ký thỏa thuận mua 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, sắp bay thẳng tới Mỹ",
+              "ticker": "SPA",
+              "link": "https://cafef.vn/sun-phuquoc-airways-ky-thoa-thuan-mua-20-may-bay-boeing-777x-tri-gia-195-ty-usd-sap-bay-thang-toi-my-188261214075641645.chn",
+              "source": "CafeF",
+              "summary": "SPA trở thành hãng hàng không đầu tiên tại Việt Nam và thứ hai tại Đông Nam Á khai thác Boeing 777X.",
+              "score": 6
+            },
+            {
+              "text": "Đã nắm 15% thị phần xuất khẩu nước dừa toàn cầu, công ty Việt Nam đầu tư nhà máy 1.700 tỷ đồng, muốn vươn lên số 1 thế giới",
+              "title": "Đã nắm 15% thị phần xuất khẩu nước dừa toàn cầu, công ty Việt Nam đầu tư nhà máy 1.700 tỷ đồng, muốn vươn lên số 1 thế giới",
+              "ticker": "",
+              "link": "https://cafef.vn/da-nam-15-thi-phan-xuat-khau-nuoc-dua-toan-cau-cong-ty-viet-nam-dau-tu-nha-may-1700-ty-dong-muon-vuon-len-so-1-the-gioi-1882612141529482.chn",
+              "source": "CafeF",
+              "summary": "Nhà máy mới có tới 85% máy móc được thiết kế tự động hóa, dự kiến đi vào hoạt động năm 2027. Công ty này cũng đặt mục tiêu đạt định giá trên 1 tỷ USD vào năm 2030.",
+              "score": 5.5
+            },
+            {
+              "text": "FPT: Gỡ nút thắt giá điện cho Data center, nhóm cổ phiếu công nghệ có lấy lại xu hướng tăng?",
+              "title": "Gỡ nút thắt giá điện cho Data center, nhóm cổ phiếu công nghệ có lấy lại xu hướng tăng?",
+              "ticker": "FPT",
+              "link": "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
+              "source": "Vietstock",
+              "summary": "Khi các doanh nghiệp như Viettel, FPT, CMC phải vận hành hệ thống 24/7, sự thiếu nhất quán trong cơ chế tính giá điện không chỉ bào mòn biên lợi nhuận mà còn đặt dấu hỏi về sức hấp dẫn của Việt Nam trong cuộc đua thu hút dòng vốn hạ tầng…",
+              "score": 5.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 14/12",
+      "draft": false,
+      "updated": "2026-12-14T14:15:41Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Goldman Sachs giải thích cách định vị tỷ giá hối đoái khi tăng trưởng bất ổn",
+              "title": "Goldman Sachs giải thích cách định vị tỷ giá hối đoái khi tăng trưởng bất ổn",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/goldman-sachs-giai-thich-cach-dinh-vi-ty-gia-hoi-doai-khi-tang-truong-bat-on-2785307",
+              "source": "Investing",
+              "summary": "",
+              "score": 5
+            },
+            {
+              "text": "Chiến lược tỷ giá hối đoái của Citi sau FOMC: 2 đồng tiền nên bán so với USD",
+              "title": "Chiến lược tỷ giá hối đoái của Citi sau FOMC: 2 đồng tiền nên bán so với USD",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/chien-luoc-ty-gia-hoi-doai-cua-citi-sau-fomc-2-dong-tien-nen-ban-so-voi-usd-2785304",
+              "source": "Investing",
+              "summary": "",
+              "score": 5
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": [
+            {
+              "text": "Dòng tiền hờ hững, chứng khoán cán đích năm 2026 ra sao?",
+              "title": "Dòng tiền hờ hững, chứng khoán cán đích năm 2026 ra sao?",
+              "ticker": "",
+              "link": "https://cafef.vn/dong-tien-ho-hung-chung-khoan-can-dich-nam-2026-ra-sao-188261213214303589.chn",
+              "source": "CafeF",
+              "summary": "VN-Index được dự báo nhiều khả năng tiếp tục tích lũy trong vùng 1.630-1.690 điểm khi bước vào những tuần giao dịch cuối cùng của năm 2026. Thanh khoản suy yếu, khối ngoại duy trì bán ròng và dòng tiền phân hóa khiến thị trường khó bứt p…",
+              "score": 7
+            },
+            {
+              "text": "SGI Capital: Nhu cầu tiền mặt khiến nhà đầu tư chấp nhận bán chứng khoán để trang trải",
+              "title": "SGI Capital: Nhu cầu tiền mặt khiến nhà đầu tư chấp nhận bán chứng khoán để trang trải",
+              "ticker": "SGI",
+              "link": "https://cafef.vn/sgi-capital-khong-ban-duoc-bat-dong-san-mot-bo-phan-nha-dau-tu-phai-ban-chung-khoan-de-trang-trai-188261213223227343.chn",
+              "source": "CafeF",
+              "summary": "Theo các chuyên gia, sự suy giảm của thị trường bất động sản đang tạo ra những tác động chéo lên thị trường chứng khoán.",
+              "score": 6.5
+            },
+            {
+              "text": "Chứng khoán UP lên kế hoạch chào bán lại 67,6 triệu cổ phiếu riêng lẻ",
+              "title": "Chứng khoán UP lên kế hoạch chào bán lại 67,6 triệu cổ phiếu riêng lẻ",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-up-len-ke-hoach-chao-ban-lai-676-trieu-co-phieu-rieng-le-188261213085634495.chn",
+              "source": "CafeF",
+              "summary": "CTCP Chứng khoán UP vừa thông qua nghị quyết HĐQT về việc tiếp tục triển khai thủ tục để phát hành lại 67,6 triệu cổ phiếu riêng lẻ đã chào bán bất thành trước đó.",
+              "score": 6.5
+            },
+            {
+              "text": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
+              "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
+              "ticker": "",
+              "link": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
+              "source": "CafeF",
+              "summary": "Lãi suất kỳ vọng xác lập đỉnh trong nửa đầu năm và hạ nhiệt từ Quý 3/2027, tạo động lực tái định giá thị trường. P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
+              "score": 6
+            },
+            {
+              "text": "Góc nhìn chuyên gia: Áp lực từ Fed dần phản ánh vào giá, 3 nhóm cổ phiếu có cơ hội đón đầu nhịp hồi cuối năm",
+              "title": "Góc nhìn chuyên gia: Áp lực từ Fed dần phản ánh vào giá, 3 nhóm cổ phiếu có cơ hội đón đầu nhịp hồi cuối năm",
+              "ticker": "",
+              "link": "https://cafef.vn/goc-nhin-chuyen-gia-ap-luc-tu-fed-dan-phan-anh-vao-gia-3-nhom-co-phieu-co-co-hoi-don-dau-nhip-hoi-cuoi-nam-188261213155831453.chn",
+              "source": "CafeF",
+              "summary": "Các chuyên gia đã đưa ra những góc nhìn về xu hướng VN-Index, điều kiện để kích hoạt dòng tiền cũng như chiến lược đầu tư trong giai đoạn chuyển giao sang năm mới.",
+              "score": 6
+            },
+            {
+              "text": "Chủ tịch bị bán giải chấp cổ phiếu",
+              "title": "Chủ tịch bị bán giải chấp cổ phiếu",
+              "ticker": "RYG",
+              "link": "https://cafef.vn/chu-tich-bi-ban-giai-chap-co-phieu-188261213124133781.chn",
+              "source": "CafeF",
+              "summary": "Ông Đinh Việt Anh - Chủ tịch Hội đồng quản trị (mã chứng khoán: RYG) kiêm thành viên Ủy ban Kiểm toán Công ty CP Royal Invest - vừa bị công ty chứng khoán bán giải chấp 119.600 cổ phiếu RYG để giảm sở hữu về 22,29% vốn điều lệ.",
+              "score": 5.5
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": [
+            {
+              "text": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
+              "title": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
+              "ticker": "",
+              "link": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
+              "source": "VnExpress",
+              "summary": "Tính đến ngày 30/9, dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng, tương đương 4,3 tỷ USD, trong đó Vinhomes chiếm 84% mức tăng này.",
+              "score": 6
+            },
+            {
+              "text": "LCG: Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu",
+              "title": "Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu",
+              "ticker": "LCG",
+              "link": "https://cafef.vn/thanh-vien-hdqt-lizen-dang-ky-ban-8-trieu-co-phieu-188261213105901112.chn",
+              "source": "CafeF",
+              "summary": "Ông Nguyễn Văn Nghĩa - Thành viên HĐQT Lizen đăng ký bán 8 triệu cổ phiếu LCG.",
+              "score": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
