@@ -4,7 +4,7 @@
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
       "draft": true,
-      "updated": "2026-12-18T08:35:41Z",
+      "updated": "2026-12-18T09:31:48Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Phiên 18/12: Khối ngoại đảo chiều mua ròng phiên cơ cấu ETF, \"gom\" loạt cổ phiếu bluechips",
+              "title": "Phiên 18/12: Khối ngoại đảo chiều mua ròng phiên cơ cấu ETF, \"gom\" loạt cổ phiếu bluechips",
+              "ticker": "VIC",
+              "link": "https://cafef.vn/phien-18-12-khoi-ngoai-dao-chieu-mua-rong-phien-co-cau-etf-gom-loat-co-phieu-bluechips-188261218153339022.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch của khối ngoại mua ròng 143 tỷ đồng, đặc biệt tại nhóm cổ phiếu ngân hàng, trong khi VIC chịu áp lực bán ròng mạnh nhất thị trường.",
+              "score": 9.0
+            },
             {
               "text": "Doanh nghiệp báo lỗ với cơ quan thuế, nhưng lại báo lãi với ngân hàng",
               "title": "Doanh nghiệp báo lỗ với cơ quan thuế, nhưng lại báo lãi với ngân hàng",
