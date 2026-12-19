@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T13:56:32Z",
+      "updated": "2026-12-19T14:18:19Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -125,6 +125,15 @@
               "score": 6.0
             },
             {
+              "text": "DCL: DCL dứt chuỗi giảm sàn",
+              "title": "DCL dứt chuỗi giảm sàn",
+              "ticker": "DCL",
+              "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
+              "source": "Vietstock",
+              "summary": "Chuỗi khóa sàn liên tục 21 phiên của cổ phiếu DCL (CTCP Dược phẩm Cửu Long) bất ngờ chấm dứt tại phiên thứ 22, với hơn 18.4 triệu cp được giao dịch trong phiên 18/12.",
+              "score": 5.5
+            },
+            {
               "text": "DVN: Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
               "title": "Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
               "ticker": "DVN",
@@ -150,15 +159,6 @@
               "source": "CafeF",
               "summary": "Sở hữu tổng tài sản hơn 20.900 tỷ đồng, Đại Quang Minh – doanh nghiệp bất động sản trong hệ sinh thái THACO đang tạo doanh thu từ nhiều nguồn, từ chuyển nhượng biệt thự, căn hộ đến khai thác trung tâm thương mại, văn phòng và dịch vụ xây…",
               "score": 5.0
-            },
-            {
-              "text": "SAM: SAM Holdings đón cổ đông lớn mới",
-              "title": "SAM Holdings đón cổ đông lớn mới",
-              "ticker": "SAM",
-              "link": "https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn",
-              "source": "CafeF",
-              "summary": "Sau khi mua thêm 9,7 triệu cổ phiếu SAM trong phiên 16/12/2026, bà Phùng Thị Kim Thu trở thành cổ đông lớn tại SAM Holdings.",
-              "score": 4.5
             }
           ]
         }
