@@ -4,19 +4,48 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T03:03:32Z",
+      "updated": "2026-12-19T04:02:22Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Chính quyền Trump thúc đẩy gói bán vũ khí gần 7 tỷ USD cho Israel",
+              "title": "Chính quyền Trump thúc đẩy gói bán vũ khí gần 7 tỷ USD cho Israel",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/chinh-quyen-trump-thuc-day-goi-ban-vu-khi-gan-7-ty-usd-cho-israel-2789664",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
-          "items": []
+          "items": [
+            {
+              "text": "Vốn hóa Anthropic lần đầu vượt 2.000 tỷ USD",
+              "title": "Vốn hóa Anthropic lần đầu vượt 2.000 tỷ USD",
+              "ticker": "",
+              "link": "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html",
+              "source": "VnExpress",
+              "summary": "Sau 1 tháng niêm yết, cổ phiếu công ty mẹ Claude tăng gần gấp đôi, kéo vốn hóa hãng này lên trên 2.000 tỷ USD.",
+              "score": 7.0
+            },
+            {
+              "text": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+              "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+              "ticker": "",
+              "link": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+              "source": "VnExpress",
+              "summary": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
@@ -31,6 +60,15 @@
               "source": "CafeF",
               "summary": "Chứng khoán LPS đã giải ngân gần 4.242,4 tỷ đồng trong tổng số hơn 4.256 tỷ đồng thu được từ đợt chào bán cổ phiếu lần đầu ra công chúng.",
               "score": 8.0
+            },
+            {
+              "text": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
+              "title": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
+              "ticker": "",
+              "link": "https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn",
+              "source": "CafeF",
+              "summary": "Ngày 31/12/2026, Becamex Group chốt danh sách cổ đông phát hành gần 145 triệu cổ phiếu trả cổ tức.",
+              "score": 6.0
             },
             {
               "text": "DVN: Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
@@ -49,6 +87,15 @@
               "source": "CafeF",
               "summary": "Sở hữu tổng tài sản hơn 20.900 tỷ đồng, Đại Quang Minh – doanh nghiệp bất động sản trong hệ sinh thái THACO đang tạo doanh thu từ nhiều nguồn, từ chuyển nhượng biệt thự, căn hộ đến khai thác trung tâm thương mại, văn phòng và dịch vụ xây…",
               "score": 5.0
+            },
+            {
+              "text": "SAM: SAM Holdings đón cổ đông lớn mới",
+              "title": "SAM Holdings đón cổ đông lớn mới",
+              "ticker": "SAM",
+              "link": "https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn",
+              "source": "CafeF",
+              "summary": "Sau khi mua thêm 9,7 triệu cổ phiếu SAM trong phiên 16/12/2026, bà Phùng Thị Kim Thu trở thành cổ đông lớn tại SAM Holdings.",
+              "score": 4.5
             },
             {
               "text": "BSR: Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
