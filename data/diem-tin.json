@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T11:16:28Z",
+      "updated": "2026-12-19T11:53:52Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -80,6 +80,15 @@
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
             {
+              "text": "NTC: Nam Tân Uyên (NTC) có hơn 5.200 tỷ đồng doanh thu chờ ghi nhận, lợi nhuận năm 2027 dự báo tăng 23%",
+              "title": "Nam Tân Uyên (NTC) có hơn 5.200 tỷ đồng doanh thu chờ ghi nhận, lợi nhuận năm 2027 dự báo tăng 23%",
+              "ticker": "NTC",
+              "link": "https://cafef.vn/nam-tan-uyen-ntc-co-hon-5200-ty-dong-doanh-thu-cho-ghi-nhan-loi-nhuan-nam-2027-du-bao-tang-23-188261219104744082.chn",
+              "source": "CafeF",
+              "summary": "CTCP Khu công nghiệp Nam Tân Uyên (NTC) sở hữu nền tảng tài chính không nợ vay, gần 1.460 tỷ đồng tiền và tiền gửi cùng hơn 5.263 tỷ đồng doanh thu chưa thực hiện. Đáng chú ý, dự án Nam Tân Uyên 3 vẫn còn gần 150 ha đất thương phẩm có th…",
+              "score": 8.0
+            },
+            {
               "text": "LPS: Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
               "title": "Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
               "ticker": "LPS",
@@ -116,6 +125,15 @@
               "score": 5.5
             },
             {
+              "text": "PNJ: Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
+              "title": "Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-hom-nay-19-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-mat-moc-dinh-tuan-188261219105420495.chn",
+              "source": "CafeF",
+              "summary": "Giá vàng miếng và vàng nhẫn trong nước ghi nhận mức giảm từ 500.000 đồng đến 1 triệu đồng mỗi lượng so với hôm qua.",
+              "score": 5.0
+            },
+            {
               "text": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
               "title": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
               "ticker": "",
@@ -132,15 +150,6 @@
               "source": "CafeF",
               "summary": "Sau khi mua thêm 9,7 triệu cổ phiếu SAM trong phiên 16/12/2026, bà Phùng Thị Kim Thu trở thành cổ đông lớn tại SAM Holdings.",
               "score": 4.5
-            },
-            {
-              "text": "BSR: Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
-              "title": "Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
-              "ticker": "BSR",
-              "link": "https://cafef.vn/chu-tich-loc-hoa-dau-viet-nam-noi-ve-nut-that-quy-hoach-188261219081043068.chn",
-              "source": "CafeF",
-              "summary": "Chủ tịch HĐQT Tổng công ty Lọc hóa dầu Việt Nam (BSR) kiến nghị xem xét cơ chế cho phép doanh nghiệp giữ lại lợi nhuận để tái đầu tư, đồng thời tháo gỡ những vướng mắc về chính sách thuế, tạo thêm dư địa phát triển.",
-              "score": 4.0
             }
           ]
         }
