@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-19T04:02:21Z",
-  "count": 872,
+  "updated": "2026-12-19T04:59:47Z",
+  "count": 877,
   "items": [
+    {
+      "title": "Công an TPHCM đề nghị Tổng giám đốc Công ty nghệ sĩ Quyền Linh sớm trình diện",
+      "link": "https://cafef.vn/cong-an-tphcm-de-nghi-tong-giam-doc-cong-ty-nghe-si-quyen-linh-som-trinh-dien-188261219103603828.chn",
+      "summary": "Công an TPHCM đề nghị bà Nguyễn Thị Vân Anh - Tổng giám đốc, người đại diện pháp luật Công ty TNHH Nghệ sĩ Quyền Linh sớm ra trình diện phục vụ công tác điều tra.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797651287875-1797651289298506139837.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-19T04:32:00Z",
+      "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
+      "link": "https://cafef.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-188261219105012005.chn",
+      "summary": "Với nền tảng thể chế đang được hoàn thiện, quy hoạch từng bước đồng bộ và nguồn lực đầu tư hạ tầng được tăng cường, năm 2027 được kỳ vọng sẽ mở ra giai đoạn phát triển mới, trong đó vận tải hàng hải và đường thủy trở thành một động lực q…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797652163782-17976521645271472482351.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-19T04:30:00Z",
+      "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "JBSV bị phạt vì vi phạm quy định margin, vừa tạm ngưng giao dịch trực tuyến",
+      "link": "http://vietstock.vn/2026/12/jbsv-bi-phat-vi-vi-pham-quy-dinh-margin-vua-tam-ngung-giao-dich-truc-tuyen-830-1525575.htm",
+      "summary": "Ủy ban Chứng khoán Nhà nước (UBCKNN) vừa phạt Công ty TNHH Chứng khoán JB Việt Nam (JBSV) 65 triệu đồng do nhiều lần cho khách hàng giao dịch ký quỹ (margin) đối với chứng khoán không đủ điều kiện. Ngoài ra, Công ty cũng vừa phải tạm ngừ…",
+      "image": "https://image.vietstock.vn/2026/12/19/jbsv-hinhnen-19-12-2026-1_914998.png",
+      "source": "Vietstock",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-19T04:23:04Z",
+      "score": 4.5,
+      "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Tổng khối lượng hàng hóa thông qua cảng biển năm 2026 ước đạt hơn 1.2 tỷ tấn, tăng 14% so với năm 2025",
+      "link": "https://vn.investing.com/news/economy-news/tong-khoi-luong-hang-hoa-thong-qua-cang-bien-nam-2026-uoc-dat-hon-12-ty-tan-tang-14-so-voi-nam-2025-2789671",
+      "summary": "",
+      "image": "https://content-media.investing.com/vn/content/pic204d3531c36c3887c344c719c6509fee.jpeg",
+      "source": "Investing",
+      "category": "the-gioi",
+      "tickers": [],
+      "date": "2026-12-19T04:01:12Z",
+      "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Vì sao lùi khai thác sân bay Long Thành đến tháng 10/2027?",
+      "link": "https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn",
+      "summary": "Bộ Xây dựng đánh giá việc lùi thời điểm khai thác sân bay Long Thành đến tháng 10/2027 giúp hoàn thiện đồng bộ hạ tầng, kéo dài thời gian vận hành thử, bảo đảm an toàn và chất lượng dịch vụ trước khi đón khách.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797650837856-17976508381311536016076.webp",
+      "source": "CafeF",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-19T03:59:00Z",
+      "score": 1.0,
+      "important": false,
+      "dup": true,
+      "alsoIn": []
+    },
     {
       "title": "Cục Hải quan lý giải đề xuất giảm mạnh ngưỡng miễn thuế hàng nhập khẩu giá trị nhỏ từ 1.000.000 đồng xuống 100.000 đồng",
       "link": "https://cafef.vn/cuc-hai-quan-ly-giai-de-xuat-giam-manh-nguong-mien-thue-hang-nhap-khau-gia-tri-nho-tu-1000000-dong-xuong-100000-dong-188261219104232077.chn",
@@ -20,7 +90,7 @@
       "title": "Chính quyền Trump thúc đẩy gói bán vũ khí gần 7 tỷ USD cho Israel",
       "link": "https://vn.investing.com/news/economy-news/chinh-quyen-trump-thuc-day-goi-ban-vu-khi-gan-7-ty-usd-cho-israel-2789664",
       "summary": "",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3N0PQ_1200_L.jpg",
+      "image": "https://content-media.investing.com/news/IsraeliAirForce_800x533_L_1671012624.jpg",
       "source": "Investing",
       "category": "the-gioi",
       "tickers": [],
@@ -201,6 +271,20 @@
       "alsoIn": []
     },
     {
+      "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+      "link": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+      "summary": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/nha-ma-y-die-n-gio-ba-c-lie-u-5593-2478-1797559714.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=QyXULYBxiorzhgLFgXV-Kg",
+      "source": "VnExpress",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-19T03:00:00Z",
+      "score": 5.0,
+      "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
       "title": "FPT Telecom được vinh danh tại hai giải thưởng Marketing năm 2026",
       "link": "https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html",
       "summary": "FPT Telecom được trao giải tại Vietnam Marketing Awards 2026 và Vạn Xuân Awards 2026, ghi nhận dấu ấn trong các hoạt động tiếp thị, xây dựng thương hiệu và quảng cáo sáng tạo.",
@@ -213,20 +297,6 @@
       "date": "2026-12-19T03:00:00Z",
       "score": 3.0,
       "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
-      "link": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
-      "summary": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/nha-ma-y-die-n-gio-ba-c-lie-u-5593-2478-1797559714.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=QyXULYBxiorzhgLFgXV-Kg",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-19T03:00:00Z",
-      "score": 5.0,
-      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -575,20 +645,6 @@
       "alsoIn": []
     },
     {
-      "title": "Chủ tịch FiinGroup: Việt Nam đứng trước cơ hội \"nâng hạng kép\"",
-      "link": "https://cafef.vn/chu-tich-fiingroup-viet-nam-dung-truoc-co-hoi-nang-hang-kep-188261218223014228.chn",
-      "summary": "Theo ông Nguyễn Quang Thuân, Chủ tịch FiinGroup và FiinRatings, nâng hạng tín nhiệm quốc gia mang ý nghĩa chiến lược đối với Việt Nam, mở ra cơ hội tiếp cận các nguồn vốn quốc tế với chi phí thấp hơn, từ Chính phủ, chính quyền địa phương…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797607784864-1797607785240654562868.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-18T17:03:00Z",
-      "score": 2.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Pomina (POM) nhận thông báo thụ lý đơn yêu cầu phá sản từ chủ nợ",
       "link": "https://cafef.vn/pomina-pom-nhan-thong-bao-thu-ly-don-yeu-cau-pha-san-tu-chu-no-188261218225225096.chn",
       "summary": "Công ty CP Thép Pomina (HoSE: POM) vừa công bố thông tin về việc Tòa án nhân dân Khu vực 1, TP.HCM thụ lý đơn yêu cầu áp dụng thủ tục phá sản do Công ty CP Thép Nam Sơn nộp.",
@@ -614,6 +670,20 @@
       "tickers": [],
       "date": "2026-12-18T17:03:00Z",
       "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Chủ tịch FiinGroup: Việt Nam đứng trước cơ hội \"nâng hạng kép\"",
+      "link": "https://cafef.vn/chu-tich-fiingroup-viet-nam-dung-truoc-co-hoi-nang-hang-kep-188261218223014228.chn",
+      "summary": "Theo ông Nguyễn Quang Thuân, Chủ tịch FiinGroup và FiinRatings, nâng hạng tín nhiệm quốc gia mang ý nghĩa chiến lược đối với Việt Nam, mở ra cơ hội tiếp cận các nguồn vốn quốc tế với chi phí thấp hơn, từ Chính phủ, chính quyền địa phương…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797607784864-1797607785240654562868.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-18T17:03:00Z",
+      "score": 2.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -647,20 +717,6 @@
       "alsoIn": []
     },
     {
-      "title": "Chuyện đổi tên của các hãng hàng không Việt Nam: Vietjet từng suýt mang tên khác, một hãng trở lại tên khai sinh sau 12 năm",
-      "link": "https://cafef.vn/chuyen-doi-ten-cua-cac-hang-hang-khong-viet-nam-vietjet-tung-suyt-mang-ten-khac-mot-hang-tro-lai-ten-khai-sinh-sau-12-nam-188261218154040233.chn",
-      "summary": "Có hãng đổi tên vì sự xuất hiện của cổ đông ngoại, có hãng lấy lại thương hiệu từng từ bỏ hơn một thập kỷ trước, cũng có cái tên chưa kịp xuất hiện trên bầu trời đã đi vào quá khứ.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/chuyen-doi-ten-cac-hang-bay-viet-nam-1797583095442456937340-0-57-941-1563-crop-1797583100355288889824.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-18T17:01:00Z",
-      "score": 0.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Nhà máy đóng tàu lớn nhất Việt Nam rộng 100 ha: Nắm đơn hàng 51 tàu chở dầu với tổng trọng tải 3,7 triệu tấn, thu hơn 14.000 tỷ đồng chỉ trong 9 tháng",
       "link": "https://cafef.vn/nha-may-dong-tau-lon-nhat-viet-nam-rong-100-ha-nam-don-hang-51-tau-cho-dau-voi-tong-trong-tai-37-trieu-tan-thu-hon-14000-ty-dong-chi-trong-9-thang-188261218224630605.chn",
       "summary": "Từng chỉ làm công việc sửa chữa tàu biển, nhà máy này nay trở thành cứ điểm sản xuất quan trọng của một tập đoàn Hàn Quốc.",
@@ -670,6 +726,20 @@
       "tickers": [],
       "date": "2026-12-18T17:01:00Z",
       "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Chuyện đổi tên của các hãng hàng không Việt Nam: Vietjet từng suýt mang tên khác, một hãng trở lại tên khai sinh sau 12 năm",
+      "link": "https://cafef.vn/chuyen-doi-ten-cua-cac-hang-hang-khong-viet-nam-vietjet-tung-suyt-mang-ten-khac-mot-hang-tro-lai-ten-khai-sinh-sau-12-nam-188261218154040233.chn",
+      "summary": "Có hãng đổi tên vì sự xuất hiện của cổ đông ngoại, có hãng lấy lại thương hiệu từng từ bỏ hơn một thập kỷ trước, cũng có cái tên chưa kịp xuất hiện trên bầu trời đã đi vào quá khứ.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/chuyen-doi-ten-cac-hang-bay-viet-nam-1797583095442456937340-0-57-941-1563-crop-1797583100355288889824.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-18T17:01:00Z",
+      "score": 0.5,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -947,8 +1017,8 @@
       ],
       "date": "2026-12-18T11:47:03Z",
       "score": 6.5,
-      "important": true,
-      "dup": false,
+      "important": false,
+      "dup": true,
       "alsoIn": []
     },
     {
@@ -963,8 +1033,8 @@
       ],
       "date": "2026-12-18T11:47:03Z",
       "score": 6.5,
-      "important": false,
-      "dup": true,
+      "important": true,
+      "dup": false,
       "alsoIn": []
     },
     {
@@ -1710,20 +1780,6 @@
       "alsoIn": []
     },
     {
-      "title": "Giá vàng 9999 Bảo Tín Mạnh Hải hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
-      "link": "https://cafef.vn/gia-vang-9999-bao-tin-manh-hai-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131757596.chn",
-      "summary": "Lúc 9h ngày 18/12/2026, Bảo Tín Mạnh Hải niêm yết vàng miếng SJC ở mức 13,2 - 13,6 triệu đồng/chỉ (mua vào - bán ra), tăng 50.000 đồng/chỉ so với chiều qua.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797574666309-17975746666121037877658.jpg",
-      "source": "CafeF",
-      "category": "thi-truong",
-      "tickers": [],
-      "date": "2026-12-18T06:17:00Z",
-      "score": 3.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Giá vàng 9999 PNJ hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
       "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131721803.chn",
       "summary": "Lúc 9h30 ngày 18/12/2026, giá vàng 9999 PNJ loại nhẫn trơn ở mức 12,65 - 13,1 triệu đồng/chỉ (mua vào - bán ra), tăng 100.000 - 150.000 đồng/chỉ so với sáng qua.",
@@ -1737,6 +1793,20 @@
       "score": 4.0,
       "important": false,
       "dup": true,
+      "alsoIn": []
+    },
+    {
+      "title": "Giá vàng 9999 Bảo Tín Mạnh Hải hôm nay 18/12/2026 bao nhiêu 1 chỉ?",
+      "link": "https://cafef.vn/gia-vang-9999-bao-tin-manh-hai-hom-nay-18-12-2026-bao-nhieu-1-chi-188261218131757596.chn",
+      "summary": "Lúc 9h ngày 18/12/2026, Bảo Tín Mạnh Hải niêm yết vàng miếng SJC ở mức 13,2 - 13,6 triệu đồng/chỉ (mua vào - bán ra), tăng 50.000 đồng/chỉ so với chiều qua.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797574666309-17975746666121037877658.jpg",
+      "source": "CafeF",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-18T06:17:00Z",
+      "score": 3.5,
+      "important": false,
+      "dup": false,
       "alsoIn": []
     },
     {
@@ -1979,22 +2049,6 @@
       "alsoIn": []
     },
     {
-      "title": "Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
-      "link": "https://cafef.vn/vietcap-cong-ty-dau-khi-cua-vingroup-la-nha-dau-tu-tiem-nang-trong-vu-dau-gia-co-phan-mua-bsr-uoc-tinh-2400-ty-dong-188261218104653805.chn",
-      "summary": "Vin Oil & Gas, doanh nghiệp mới được Vingroup thành lập, là một trong bốn nhà đầu tư tiềm năng được Chứng khoán Vietcap đề cập trong thương vụ thoái vốn tại BSR.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797565588183-17975655885601668447073.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [
-        "BSR"
-      ],
-      "date": "2026-12-18T04:44:00Z",
-      "score": 8.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Ông Trịnh Văn Quyết muốn đưa FLC đến Điện Biên, nhắm loạt dự án nghỉ dưỡng, sân golf và điện mặt trời",
       "link": "https://cafef.vn/ong-trinh-van-quyet-muon-dua-flc-den-dien-bien-nham-loat-du-an-nghi-duong-san-golf-va-dien-mat-troi-188261218094430008.chn",
       "summary": "Lãnh đạo FLC mong muốn tỉnh Điện Biên giới thiệu quỹ đất và các khu vực có tiềm năng để tập đoàn khảo sát, nghiên cứu phương án đầu tư trong thời gian tới.",
@@ -2007,6 +2061,22 @@
       "date": "2026-12-18T04:44:00Z",
       "score": 2.0,
       "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Vietcap: Công ty dầu khí của Vingroup là nhà đầu tư tiềm năng trong vụ đấu giá cổ phần mua BSR, ước tính 2.400 tỷ đồng",
+      "link": "https://cafef.vn/vietcap-cong-ty-dau-khi-cua-vingroup-la-nha-dau-tu-tiem-nang-trong-vu-dau-gia-co-phan-mua-bsr-uoc-tinh-2400-ty-dong-188261218104653805.chn",
+      "summary": "Vin Oil & Gas, doanh nghiệp mới được Vingroup thành lập, là một trong bốn nhà đầu tư tiềm năng được Chứng khoán Vietcap đề cập trong thương vụ thoái vốn tại BSR.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797565588183-17975655885601668447073.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [
+        "BSR"
+      ],
+      "date": "2026-12-18T04:44:00Z",
+      "score": 8.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -2285,20 +2355,6 @@
       "alsoIn": []
     },
     {
-      "title": "Long Châu nhận giải ESG toàn diện tại Vietnam ESG Awards",
-      "link": "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
-      "summary": "Hệ thống Nhà thuốc và Tiêm chủng Long Châu là đại diện duy nhất của ngành bán lẻ dược phẩm nhận giải \"ESG Toàn diện\" tại Vietnam ESG Awards 2026.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/1-nhan-giai-png-1797564165-6841-1797564519.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U3bWlgQZSMUGjR94e2oMOg",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-18T03:30:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Đề xuất siêu công trình ngầm giải bài toán ngập ở TPHCM",
       "link": "https://cafef.vn/truy-to-2-cuu-chu-tich-4-cuu-pho-chu-tich-ubnd-tinh-cung-cuu-giam-doc-so-va-chu-tich-tong-giam-doc-doanh-nghiep-188261218100440423.chn",
       "summary": "Tại hội thảo về giải pháp kiểm soát mưa, triều, lũ sáng 17/12, đại diện Trungnam Group đề xuất TPHCM nghiên cứu triển khai giai đoạn 2 chương trình chống ngập, kết hợp xây dựng các tuyến hầm giao thông kiêm thoát nước và công trình trữ n…",
@@ -2313,15 +2369,15 @@
       "alsoIn": []
     },
     {
-      "title": "Vietravel Airlines đổi tên",
-      "link": "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
-      "summary": "Vietravel Airlines do ông Đỗ Vinh Quang, con trai bầu Hiển, làm Chủ tịch HĐQT vừa đổi tên thành Viet Phoenix Air, sau hai năm về tay hệ sinh thái T&T.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/hi-nh-1797562697-6345-1797562853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=79KQMMwkxbnxfgGFrQrpgQ",
+      "title": "Long Châu nhận giải ESG toàn diện tại Vietnam ESG Awards",
+      "link": "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
+      "summary": "Hệ thống Nhà thuốc và Tiêm chủng Long Châu là đại diện duy nhất của ngành bán lẻ dược phẩm nhận giải \"ESG Toàn diện\" tại Vietnam ESG Awards 2026.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/1-nhan-giai-png-1797564165-6841-1797564519.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U3bWlgQZSMUGjR94e2oMOg",
       "source": "VnExpress",
-      "category": "doanh-nghiep",
+      "category": "vi-mo",
       "tickers": [],
-      "date": "2026-12-18T03:29:39Z",
-      "score": 0.5,
+      "date": "2026-12-18T03:30:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -2338,6 +2394,20 @@
       "score": 0.5,
       "important": false,
       "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Vietravel Airlines đổi tên",
+      "link": "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
+      "summary": "Vietravel Airlines do ông Đỗ Vinh Quang, con trai bầu Hiển, làm Chủ tịch HĐQT vừa đổi tên thành Viet Phoenix Air, sau hai năm về tay hệ sinh thái T&T.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/hi-nh-1797562697-6345-1797562853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=79KQMMwkxbnxfgGFrQrpgQ",
+      "source": "VnExpress",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-18T03:29:39Z",
+      "score": 0.5,
+      "important": false,
+      "dup": true,
       "alsoIn": []
     },
     {
@@ -2369,20 +2439,6 @@
       "alsoIn": []
     },
     {
-      "title": "Vietravel Airlines chính thức đổi tên thành Hàng không Phượng Hoàng Việt",
-      "link": "https://cafef.vn/vietravel-airlines-chinh-thuc-doi-ten-thanh-hang-khong-phuong-hoang-viet-188261218100337222.chn",
-      "summary": "Hãng hàng không do ông Đỗ Vinh Quang làm Chủ tịch HĐQT vừa tăng vốn điều lệ thêm 2.000 tỷ đồng trước khi đổi tên.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797562937572-17975629380511115219882.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-18T03:03:00Z",
-      "score": 1.5,
-      "important": false,
-      "dup": true,
-      "alsoIn": []
-    },
-    {
       "title": "Bầu Hiển cho ra đời hãng Hàng không Phượng Hoàng Việt",
       "link": "https://cafef.vn/bau-hien-cho-ra-doi-hang-hang-khong-phuong-hoang-viet-188261218100337222.chn",
       "summary": "Hãng hàng không do ông Đỗ Vinh Quang làm Chủ tịch HĐQT vừa tăng vốn điều lệ thêm 2.000 tỷ đồng trước khi đổi tên.",
@@ -2393,8 +2449,24 @@
       "date": "2026-12-18T03:03:00Z",
       "score": 1.5,
       "important": false,
-      "dup": false,
+      "dup": true,
       "alsoIn": []
+    },
+    {
+      "title": "Vietravel Airlines chính thức đổi tên thành Hàng không Phượng Hoàng Việt",
+      "link": "https://cafef.vn/vietravel-airlines-chinh-thuc-doi-ten-thanh-hang-khong-phuong-hoang-viet-188261218100337222.chn",
+      "summary": "Hãng hàng không do ông Đỗ Vinh Quang làm Chủ tịch HĐQT vừa tăng vốn điều lệ thêm 2.000 tỷ đồng trước khi đổi tên.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797562937572-17975629380511115219882.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-18T03:03:00Z",
+      "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": [
+        "VnExpress"
+      ]
     },
     {
       "title": "Quy định mới về chế độ tiền thưởng trong quân đội",
@@ -2795,15 +2867,29 @@
       "alsoIn": []
     },
     {
-      "title": "bePartner thay áo mới sau 8 năm, minh bạch với \"biết trước, thấy rõ và tự quyết\"",
-      "link": "https://cafef.vn/bepartner-thay-ao-moi-sau-8-nam-minh-bach-voi-biet-truoc-thay-ro-va-tu-quyet-188261217233006709.chn",
-      "summary": "Bắt đầu từ những thay đổi áp dụng ngay trong tháng 12, siêu ứng dụng BE bước sang cột mốc 8 năm với bộ nhận diện mới, giao diện ứng dụng cập nhật và cam kết \"minh bạch\" đi liền với định hướng vận hành dài hạn.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/photo1797494013762-179749401396230732116-179752501082768360481.png",
+      "title": "SONY đạt cú đúp giải thưởng “Sản phẩm hiệu suất năng lượng cao nhất năm 2026”",
+      "link": "https://cafef.vn/sony-dat-cu-dup-giai-thuong-san-pham-hieu-suat-nang-luong-cao-nhat-nam-2026-188261217233044674.chn",
+      "summary": "Sony Electronics Việt Nam tiếp tục ghi dấu ấn tại Giải thưởng \"Sản phẩm Hiệu suất Năng lượng cao nhất năm 2026\" với hai mẫu TV BRAVIA 7 II 98 inch và BRAVIA 7 II 75 inch cùng được vinh danh.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/photo1797410915179-1797410915352527083985-17975250950731388534952.jpg",
       "source": "CafeF",
       "category": "vi-mo",
       "tickers": [],
       "date": "2026-12-18T01:00:00Z",
       "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 18/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1812-830-1524843.htm",
+      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
+      "image": "https://image.vietstock.vn/2026/12/17/20261217_topcp_ava_1545714.jpg",
+      "source": "Vietstock",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-18T01:00:00Z",
+      "score": 3.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -2839,20 +2925,6 @@
       "alsoIn": []
     },
     {
-      "title": "Top cổ phiếu đáng chú ý đầu phiên 18/12",
-      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1812-830-1524843.htm",
-      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
-      "image": "https://image.vietstock.vn/2026/12/17/20261217_topcp_ava_1545714.jpg",
-      "source": "Vietstock",
-      "category": "thi-truong",
-      "tickers": [],
-      "date": "2026-12-18T01:00:00Z",
-      "score": 3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật.",
       "link": "https://cafef.vn/hon-5-nam-dong-hanh-cung-agris-quy-singapore-ghi-nhan-hieu-qua-dau-tu-noi-bat-188261217191109292.chn",
       "summary": "Một khoản đầu tư trị giá khoảng 684 tỷ đồng vào cổ phiếu SBT trong tháng 7/2024 hiện có giá trị thị trường ước tính hơn 1.316 tỷ đồng, tương ứng mức tăng hơn 92% sau hơn 2 năm.",
@@ -2869,10 +2941,10 @@
       "alsoIn": []
     },
     {
-      "title": "SONY đạt cú đúp giải thưởng “Sản phẩm hiệu suất năng lượng cao nhất năm 2026”",
-      "link": "https://cafef.vn/sony-dat-cu-dup-giai-thuong-san-pham-hieu-suat-nang-luong-cao-nhat-nam-2026-188261217233044674.chn",
-      "summary": "Sony Electronics Việt Nam tiếp tục ghi dấu ấn tại Giải thưởng \"Sản phẩm Hiệu suất Năng lượng cao nhất năm 2026\" với hai mẫu TV BRAVIA 7 II 98 inch và BRAVIA 7 II 75 inch cùng được vinh danh.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/photo1797410915179-1797410915352527083985-17975250950731388534952.jpg",
+      "title": "bePartner thay áo mới sau 8 năm, minh bạch với \"biết trước, thấy rõ và tự quyết\"",
+      "link": "https://cafef.vn/bepartner-thay-ao-moi-sau-8-nam-minh-bach-voi-biet-truoc-thay-ro-va-tu-quyet-188261217233006709.chn",
+      "summary": "Bắt đầu từ những thay đổi áp dụng ngay trong tháng 12, siêu ứng dụng BE bước sang cột mốc 8 năm với bộ nhận diện mới, giao diện ứng dụng cập nhật và cam kết \"minh bạch\" đi liền với định hướng vận hành dài hạn.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/photo1797494013762-179749401396230732116-179752501082768360481.png",
       "source": "CafeF",
       "category": "vi-mo",
       "tickers": [],
@@ -3011,11 +3083,11 @@
       "alsoIn": []
     },
     {
-      "title": "18/12: Đọc gì trước giờ giao dịch chứng khoán?",
-      "link": "http://vietstock.vn/2026/12/1812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525092.htm",
-      "summary": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
-      "image": "https://image.vietstock.vn/2026/12/17/doc-gi_2143326.png",
-      "source": "Vietstock",
+      "title": "Mắc kẹt vì trung bình giá cổ phiếu",
+      "link": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
+      "summary": "Cổ phiếu càng giảm, nhiều nhà đầu tư càng muốn mua thêm để sớm \"về bờ\", nhưng kết quả thực tế không phải lúc nào cũng như dự tính.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/chungkhoan-jpg-1797520814-4110-1797520879.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IeVX58eL5ziT8o66tGLgcQ",
+      "source": "VnExpress",
       "category": "thi-truong",
       "tickers": [],
       "date": "2026-12-17T23:00:00Z",
@@ -3025,11 +3097,11 @@
       "alsoIn": []
     },
     {
-      "title": "Mắc kẹt vì trung bình giá cổ phiếu",
-      "link": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
-      "summary": "Cổ phiếu càng giảm, nhiều nhà đầu tư càng muốn mua thêm để sớm \"về bờ\", nhưng kết quả thực tế không phải lúc nào cũng như dự tính.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/chungkhoan-jpg-1797520814-4110-1797520879.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IeVX58eL5ziT8o66tGLgcQ",
-      "source": "VnExpress",
+      "title": "18/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/1812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525092.htm",
+      "summary": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
+      "image": "https://image.vietstock.vn/2026/12/17/doc-gi_2143326.png",
+      "source": "Vietstock",
       "category": "thi-truong",
       "tickers": [],
       "date": "2026-12-17T23:00:00Z",
@@ -3098,6 +3170,20 @@
       "alsoIn": []
     },
     {
+      "title": "3 đại gia Việt chọn bắt tay các đế chế ô tô Trung Quốc: Cuộc đua tỷ USD đang hình thành ngay trên sân nhà",
+      "link": "https://cafef.vn/3-dai-gia-viet-chon-bat-tay-cac-de-che-o-to-trung-quoc-cuoc-dua-ty-usd-dang-hinh-thanh-ngay-tren-san-nha-vinfast-thaco-188261217233954008.chn",
+      "summary": "Các tập đoàn ô tô Trung Quốc đang chuyển từ nhập khẩu nguyên chiếc sang hợp tác với doanh nghiệp Việt Nam để phát triển hệ thống phân phối, dịch vụ hậu mãi và đầu tư nhà máy sản xuất ngay trong nước.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797525555599-17975255648591174616395.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-17T17:03:00Z",
+      "score": 4.0,
+      "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
       "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
       "link": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
       "summary": "Cảng biển, chuyển phát và hàng không được SHS Research kỳ vọng tiếp tục tăng trưởng trong năm 2027, song triển vọng lợi nhuận giữa các doanh nghiệp có sự phân hóa.",
@@ -3107,20 +3193,6 @@
       "tickers": [
         "SHS"
       ],
-      "date": "2026-12-17T17:03:00Z",
-      "score": 4.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "3 đại gia Việt chọn bắt tay các đế chế ô tô Trung Quốc: Cuộc đua tỷ USD đang hình thành ngay trên sân nhà",
-      "link": "https://cafef.vn/3-dai-gia-viet-chon-bat-tay-cac-de-che-o-to-trung-quoc-cuoc-dua-ty-usd-dang-hinh-thanh-ngay-tren-san-nha-vinfast-thaco-188261217233954008.chn",
-      "summary": "Các tập đoàn ô tô Trung Quốc đang chuyển từ nhập khẩu nguyên chiếc sang hợp tác với doanh nghiệp Việt Nam để phát triển hệ thống phân phối, dịch vụ hậu mãi và đầu tư nhà máy sản xuất ngay trong nước.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797525555599-17975255648591174616395.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
       "date": "2026-12-17T17:03:00Z",
       "score": 4.0,
       "important": true,
@@ -3252,6 +3324,20 @@
       "date": "2026-12-17T15:35:55Z",
       "score": 8.0,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Khuyến mãi Năm Mới: Bạn nhận được gì với 112K/tháng từ InvestingPro?",
+      "link": "https://vn.investing.com/news/stock-market-news/khuyen-mai-nam-moi-truy-cap-investingpro-voi-gia-duoi-850-usdthang-2788738",
+      "summary": "",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEL740O2_L.jpg",
+      "source": "Investing",
+      "category": "the-gioi",
+      "tickers": [],
+      "date": "2026-12-17T15:31:30Z",
+      "score": -3.0,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -3925,20 +4011,6 @@
       "alsoIn": []
     },
     {
-      "title": "Phó Thủ tướng: Nghiên cứu tạm dừng hoãn xuất cảnh do nợ thuế đến hết 6/2028",
-      "link": "https://cafef.vn/pho-thu-tuong-nghien-cuu-tam-dung-hoan-xuat-canh-do-no-thue-den-het-6-2028-188261217142930779.chn",
-      "summary": "Phó Thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính nghiên cứu tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797492545694-1797492546336400725124.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-17T07:55:00Z",
-      "score": 3.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Nhiều người dân, kiều bào gặp khó về tạm hoãn xuất cảnh, Phó Thủ tướng ra chỉ đạo mới",
       "link": "https://cafef.vn/nhieu-nguoi-dan-kieu-bao-gap-kho-ve-tam-hoan-xuat-canh-pho-thu-tuong-ra-chi-dao-moi-188261217145615516.chn",
       "summary": "Phó Thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính phối hợp với Bộ Tư pháp nghiên cứu phương án tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết số 63 của Quốc hội, thời hạn đề xuất đến hết tháng 6/2028,…",
@@ -3949,6 +4021,20 @@
       "date": "2026-12-17T07:55:00Z",
       "score": 4.5,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Phó Thủ tướng: Nghiên cứu tạm dừng hoãn xuất cảnh do nợ thuế đến hết 6/2028",
+      "link": "https://cafef.vn/pho-thu-tuong-nghien-cuu-tam-dung-hoan-xuat-canh-do-no-thue-den-het-6-2028-188261217142930779.chn",
+      "summary": "Phó Thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính nghiên cứu tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797492545694-1797492546336400725124.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-17T07:55:00Z",
+      "score": 3.5,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -4337,20 +4423,6 @@
       "alsoIn": []
     },
     {
-      "title": "VIFC-HCMC: Thu hút vốn là bước đầu, chuyển hóa ngoại lực thành nội lực mới là mục tiêu",
-      "link": "http://vietstock.vn/2026/12/vifc-hcmc-thu-hut-von-la-buoc-dau-chuyen-hoa-ngoai-luc-thanh-noi-luc-moi-la-muc-tieu-761-1522078.htm",
-      "summary": "Một trung tâm tài chính quốc tế thành công về mặt thương mại chưa chắc đã tạo ra đầy đủ những giá trị mà Việt Nam kỳ vọng về tự chủ quốc gia. Để VIFC-HCMC trở thành công cụ chiến lược của nền kinh tế, vấn đề không chỉ là huy động được ba…",
-      "image": "https://image.vietstock.vn/2026/12/09/trung-tam-tai-chinh-2_840486.png",
-      "source": "Vietstock",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-17T04:02:00Z",
-      "score": 0.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Siêu máy bay 251 tấn của tỷ phú Nguyễn Thị Phương Thảo vừa có chuyến bay 133 phút trên bầu trời Pháp, thêm một bước trước ngày về Việt Nam",
       "link": "https://cafef.vn/sieu-may-bay-251-tan-cua-ty-phu-nguyen-thi-phuong-thao-vua-co-chuyen-bay-133-phut-tren-bau-troi-phap-them-mot-buoc-truoc-ngay-ve-viet-nam-188261217101012844.chn",
       "summary": "Sở hữu cặp động cơ Rolls-Royce với đường kính quạt gần 3 m, dòng máy bay này có thể chở tới 465 hành khách và bay thẳng hơn 13.000 km.",
@@ -4360,6 +4432,20 @@
       "tickers": [],
       "date": "2026-12-17T04:02:00Z",
       "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "VIFC-HCMC: Thu hút vốn là bước đầu, chuyển hóa ngoại lực thành nội lực mới là mục tiêu",
+      "link": "http://vietstock.vn/2026/12/vifc-hcmc-thu-hut-von-la-buoc-dau-chuyen-hoa-ngoai-luc-thanh-noi-luc-moi-la-muc-tieu-761-1522078.htm",
+      "summary": "Một trung tâm tài chính quốc tế thành công về mặt thương mại chưa chắc đã tạo ra đầy đủ những giá trị mà Việt Nam kỳ vọng về tự chủ quốc gia. Để VIFC-HCMC trở thành công cụ chiến lược của nền kinh tế, vấn đề không chỉ là huy động được ba…",
+      "image": "https://image.vietstock.vn/2026/12/09/trung-tam-tai-chinh-2_840486.png",
+      "source": "Vietstock",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-17T04:02:00Z",
+      "score": 0.5,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -4407,20 +4493,6 @@
       "alsoIn": []
     },
     {
-      "title": "VinFast của tỷ phú Phạm Nhật Vượng vừa có động thái đặc biệt với 41 đối tác từ 15 quốc gia, trải dài từ châu Phi đến Bắc Âu",
-      "link": "https://cafef.vn/vinfast-cua-ty-phu-pham-nhat-vuong-vua-co-dong-thai-dac-biet-voi-41-doi-tac-tu-15-quoc-gia-trai-dai-tu-chau-phi-den-bac-au-188261217105429089.chn",
-      "summary": "Chỉ trong 7 tháng, hãng xe điện Việt Nam đã tổ chức hai cuộc hội ngộ quy mô lớn với các đối tác quốc tế, với tổng cộng 70 biên bản ghi nhớ được ký kết.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797479651286-1797479652437487138929.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-17T03:58:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Giữa cơn sốt giá RAM toàn cầu, lãnh đạo Kingston chỉ ra một thị trường đầy tiềm năng tại Việt Nam, dự báo tăng trưởng 21% mỗi năm",
       "link": "https://cafef.vn/giua-con-sot-gia-ram-toan-cau-lanh-dao-kingston-chi-ra-mot-thi-truong-day-tiem-nang-tai-viet-nam-du-bao-tang-truong-21-moi-nam-188261217102000587.chn",
       "summary": "Làn sóng đầu tư vào các nhà máy công nghệ cao tại Việt Nam đang mở ra cơ hội cho một thị trường được dự báo có quy mô gần 16.000 tỷ đồng vào năm 2034.",
@@ -4433,6 +4505,20 @@
       "date": "2026-12-17T03:58:00Z",
       "score": 4.5,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "VinFast của tỷ phú Phạm Nhật Vượng vừa có động thái đặc biệt với 41 đối tác từ 15 quốc gia, trải dài từ châu Phi đến Bắc Âu",
+      "link": "https://cafef.vn/vinfast-cua-ty-phu-pham-nhat-vuong-vua-co-dong-thai-dac-biet-voi-41-doi-tac-tu-15-quoc-gia-trai-dai-tu-chau-phi-den-bac-au-188261217105429089.chn",
+      "summary": "Chỉ trong 7 tháng, hãng xe điện Việt Nam đã tổ chức hai cuộc hội ngộ quy mô lớn với các đối tác quốc tế, với tổng cộng 70 biên bản ghi nhớ được ký kết.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797479651286-1797479652437487138929.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-17T03:58:00Z",
+      "score": 0.0,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -4509,20 +4595,6 @@
       "alsoIn": []
     },
     {
-      "title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm",
-      "link": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
-      "summary": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/oosph1xy1co-1797475274-7050-1797475763.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EyCjTNf_GjrfVJZvYMYmUQ",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-17T03:00:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Vì sao VEC được lựa chọn cho các concert quy mô lớn?",
       "link": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
       "summary": "Trung tâm Triển lãm Việt Nam (VEC) là địa điểm tổ chức 5 concert âm nhạc với 6 đêm diễn thuộc nhiều thể loại trong hơn một tháng nhờ không gian ngoài trời, trong nhà rộng, hạ tầng đồng bộ.",
@@ -4534,6 +4606,20 @@
       ],
       "date": "2026-12-17T03:00:00Z",
       "score": 2.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm",
+      "link": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+      "summary": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/oosph1xy1co-1797475274-7050-1797475763.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EyCjTNf_GjrfVJZvYMYmUQ",
+      "source": "VnExpress",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-17T03:00:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -4966,20 +5052,6 @@
       "alsoIn": []
     },
     {
-      "title": "Quan hệ kinh tế Mỹ - Trung sẽ ra sao năm 2027?",
-      "link": "https://vnexpress.net/quan-he-kinh-te-my-trung-se-ra-sao-nam-2027-5156797.html",
-      "summary": "Hai nền kinh tế lớn nhất thế giới giữ được mối quan hệ ổn định năm nay, nhưng có thể khó duy trì được lâu khi bước sang năm mới.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/screenshot-1797430485-8349-1797430527.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dva482GtdmkWxOsPMuwHYg",
-      "source": "VnExpress",
-      "category": "the-gioi",
-      "tickers": [],
-      "date": "2026-12-16T23:00:00Z",
-      "score": 3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "17/12: Đọc gì trước giờ giao dịch chứng khoán?",
       "link": "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm",
       "summary": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
@@ -4991,6 +5063,20 @@
       "score": 3.0,
       "important": false,
       "dup": true,
+      "alsoIn": []
+    },
+    {
+      "title": "Quan hệ kinh tế Mỹ - Trung sẽ ra sao năm 2027?",
+      "link": "https://vnexpress.net/quan-he-kinh-te-my-trung-se-ra-sao-nam-2027-5156797.html",
+      "summary": "Hai nền kinh tế lớn nhất thế giới giữ được mối quan hệ ổn định năm nay, nhưng có thể khó duy trì được lâu khi bước sang năm mới.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/screenshot-1797430485-8349-1797430527.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dva482GtdmkWxOsPMuwHYg",
+      "source": "VnExpress",
+      "category": "the-gioi",
+      "tickers": [],
+      "date": "2026-12-16T23:00:00Z",
+      "score": 3.0,
+      "important": false,
+      "dup": false,
       "alsoIn": []
     },
     {
@@ -5066,6 +5152,20 @@
       "alsoIn": []
     },
     {
+      "title": "Tất cả người lao động sẽ nghỉ hưu trong năm sau cần lưu ý loạt quy định mới về BHXH, lương hưu áp dụng từ 1/3/2027",
+      "link": "https://cafef.vn/tat-ca-nguoi-lao-dong-se-nghi-huu-trong-nam-sau-can-luu-y-loat-quy-dinh-moi-ve-bhxh-luong-huu-ap-dung-tu-1-3-2027-188261216230616425.chn",
+      "summary": "Luật sửa đổi, bổ sung một số điều của Luật BHXH, số 53/2026/QH16, có hiệu lực từ ngày 01/3/2027 đã điều chỉnh, bổ sung một số quy định liên quan đến cơ chế đóng tiếp bảo hiểm xã hội (BHXH) bắt buộc, thời điểm đăng ký đóng BHXH tự nguyện…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797437027730-1797437028518250698504.jpeg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-16T17:04:00Z",
+      "score": -3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
       "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
       "link": "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
       "summary": "HSBC Private Bank kỳ vọng Fed sẽ có ít đợt tăng lãi suất hơn so với dự báo hiện nay của thị trường, qua đó mở ra dư địa tăng giá cho vàng và trái phiếu trong nửa đầu năm 2027.",
@@ -5076,20 +5176,6 @@
       "date": "2026-12-16T17:04:00Z",
       "score": 4.5,
       "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Quýt Trung Quốc đổ về Việt Nam, rẻ chưa từng có",
-      "link": "https://vnexpress.net/quyt-trung-quoc-do-ve-viet-nam-re-chua-tung-co-5156428.html",
-      "summary": "Quýt Trung Quốc bán tại Việt Nam chỉ 25.000-30.000 đồng một kg, thấp hơn năm ngoái và rẻ nhất trong các dòng quýt trên thị trường.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/quyt-1797327913-6408-1797328020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mAHOhlgMK9hg80QXTqPfbw",
-      "source": "VnExpress",
-      "category": "the-gioi",
-      "tickers": [],
-      "date": "2026-12-16T17:04:00Z",
-      "score": 0.0,
-      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -5108,29 +5194,15 @@
       "alsoIn": []
     },
     {
-      "title": "Tất cả người lao động sẽ nghỉ hưu trong năm sau cần lưu ý loạt quy định mới về BHXH, lương hưu áp dụng từ 1/3/2027",
-      "link": "https://cafef.vn/tat-ca-nguoi-lao-dong-se-nghi-huu-trong-nam-sau-can-luu-y-loat-quy-dinh-moi-ve-bhxh-luong-huu-ap-dung-tu-1-3-2027-188261216230616425.chn",
-      "summary": "Luật sửa đổi, bổ sung một số điều của Luật BHXH, số 53/2026/QH16, có hiệu lực từ ngày 01/3/2027 đã điều chỉnh, bổ sung một số quy định liên quan đến cơ chế đóng tiếp bảo hiểm xã hội (BHXH) bắt buộc, thời điểm đăng ký đóng BHXH tự nguyện…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797437027730-1797437028518250698504.jpeg",
-      "source": "CafeF",
-      "category": "vi-mo",
+      "title": "Quýt Trung Quốc đổ về Việt Nam, rẻ chưa từng có",
+      "link": "https://vnexpress.net/quyt-trung-quoc-do-ve-viet-nam-re-chua-tung-co-5156428.html",
+      "summary": "Quýt Trung Quốc bán tại Việt Nam chỉ 25.000-30.000 đồng một kg, thấp hơn năm ngoái và rẻ nhất trong các dòng quýt trên thị trường.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/quyt-1797327913-6408-1797328020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mAHOhlgMK9hg80QXTqPfbw",
+      "source": "VnExpress",
+      "category": "the-gioi",
       "tickers": [],
       "date": "2026-12-16T17:04:00Z",
-      "score": -3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Một doanh nghiệp sắp trả cổ tức tiền mặt 241% ngay tháng này",
-      "link": "https://cafef.vn/mot-doanh-nghiep-sap-tra-co-tuc-tien-mat-241-ngay-thang-nay-188261216162120476.chn",
-      "summary": "Ngoài khoản cổ tức tiền mặt hơn 362 tỷ đồng được thanh toán vào ngày cuối cùng của năm 2026, doanh nghiệp còn phát hành cổ phiếu thưởng với tỷ lệ 183%.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797412859618-17974128599831834795543.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-16T17:03:00Z",
-      "score": 3.5,
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -5152,6 +5224,34 @@
       "alsoIn": []
     },
     {
+      "title": "Một doanh nghiệp sắp trả cổ tức tiền mặt 241% ngay tháng này",
+      "link": "https://cafef.vn/mot-doanh-nghiep-sap-tra-co-tuc-tien-mat-241-ngay-thang-nay-188261216162120476.chn",
+      "summary": "Ngoài khoản cổ tức tiền mặt hơn 362 tỷ đồng được thanh toán vào ngày cuối cùng của năm 2026, doanh nghiệp còn phát hành cổ phiếu thưởng với tỷ lệ 183%.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797412859618-17974128599831834795543.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-16T17:03:00Z",
+      "score": 3.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Tiếc cho đại gia Hàn Quốc",
+      "link": "https://cafef.vn/tiec-cho-dai-gia-han-quoc-188261216230301504.chn",
+      "summary": "Giờ đây nếu vẫn còn đồng hành cùng tỷ phú Phạm Nhật Vượng, đại gia Hàn Quốc đã sở hữu khối tài sản trị giá gần 113.000 tỷ đồng.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797436947256-17974369474701848282915.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-16T17:02:00Z",
+      "score": 0.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
       "title": "Doanh nghiệp Việt sở hữu cảng đón tàu 200.000 tấn, đưa \"siêu tàu\" chở quặng từ Úc, châu Mỹ về: Vừa đặt đóng tàu hàng dài 199 m, thuộc dòng lớn nhất Việt Nam",
       "link": "https://cafef.vn/doanh-nghiep-viet-so-huu-cang-don-tau-200000-tan-dua-sieu-tau-cho-quang-tu-uc-chau-my-ve-vua-dat-dong-tau-hang-dai-199-m-thuoc-dong-lon-nhat-viet-nam-188261216225118815.chn",
       "summary": "Hòa Phát vừa đặt Công ty Đóng tàu Nam Triệu đóng mới tàu hàng 65.000 DWT dài 199 m, dự kiến bàn giao năm 2028. Con tàu sẽ bổ sung vào đội tàu đang chở quặng, than về cảng nước sâu Dung Quất, nơi tiếp nhận được tàu 200.000 tấn.",
@@ -5168,16 +5268,16 @@
       "alsoIn": []
     },
     {
-      "title": "Trao quyết định đầu tư hai siêu đô thị hơn 476.000 tỷ đồng: Hé lộ những doanh nghiệp đứng sau",
-      "link": "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-xuat-hien-tai-le-trao-quyet-dinh-dau-tu-hai-sieu-do-thi-hon-476000-ty-dong-he-lo-nhung-doanh-nghiep-dung-sau-188261216225015445.chn",
-      "summary": "Hai dự án đô thị có tổng vốn đầu tư 18,3 tỷ USD vừa được Đồng Nai chấp thuận đầu tư. Trong cơ cấu góp vốn của một trong hai nhà đầu tư xuất hiện nhiều doanh nghiệp từng có quan hệ đầu tư, hợp tác kinh doanh với các pháp nhân trong hệ sin…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797436205791-17974362064191928777513.jpg",
+      "title": "Bộ trưởng Indonesia muốn xây dựng thương hiệu ô tô quốc gia, lấy Việt Nam làm hình mẫu: Học hỏi kinh nghiệm từ Hyundai, VinFast",
+      "link": "https://cafef.vn/bo-truong-indonesia-muon-xay-dung-thuong-hieu-o-to-quoc-gia-lay-viet-nam-lam-hinh-mau-hoc-hoi-kinh-nghiem-tu-hyundai-vinfast-188261216210836888.chn",
+      "summary": "Indonesia đặt mục tiêu sản xuất hàng loạt ô tô điện mang thương hiệu nội địa từ năm 2028, đồng thời muốn học hỏi kinh nghiệm phát triển ngành công nghiệp ô tô của Việt Nam.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797430052350-1797430052815634954834.jpg",
       "source": "CafeF",
-      "category": "vi-mo",
+      "category": "doanh-nghiep",
       "tickers": [],
       "date": "2026-12-16T17:02:00Z",
-      "score": 4.0,
-      "important": true,
+      "score": 0.0,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -5198,30 +5298,16 @@
       "alsoIn": []
     },
     {
-      "title": "Bộ trưởng Indonesia muốn xây dựng thương hiệu ô tô quốc gia, lấy Việt Nam làm hình mẫu: Học hỏi kinh nghiệm từ Hyundai, VinFast",
-      "link": "https://cafef.vn/bo-truong-indonesia-muon-xay-dung-thuong-hieu-o-to-quoc-gia-lay-viet-nam-lam-hinh-mau-hoc-hoi-kinh-nghiem-tu-hyundai-vinfast-188261216210836888.chn",
-      "summary": "Indonesia đặt mục tiêu sản xuất hàng loạt ô tô điện mang thương hiệu nội địa từ năm 2028, đồng thời muốn học hỏi kinh nghiệm phát triển ngành công nghiệp ô tô của Việt Nam.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797430052350-1797430052815634954834.jpg",
+      "title": "Trao quyết định đầu tư hai siêu đô thị hơn 476.000 tỷ đồng: Hé lộ những doanh nghiệp đứng sau",
+      "link": "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-xuat-hien-tai-le-trao-quyet-dinh-dau-tu-hai-sieu-do-thi-hon-476000-ty-dong-he-lo-nhung-doanh-nghiep-dung-sau-188261216225015445.chn",
+      "summary": "Hai dự án đô thị có tổng vốn đầu tư 18,3 tỷ USD vừa được Đồng Nai chấp thuận đầu tư. Trong cơ cấu góp vốn của một trong hai nhà đầu tư xuất hiện nhiều doanh nghiệp từng có quan hệ đầu tư, hợp tác kinh doanh với các pháp nhân trong hệ sin…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797436205791-17974362064191928777513.jpg",
       "source": "CafeF",
-      "category": "doanh-nghiep",
+      "category": "vi-mo",
       "tickers": [],
       "date": "2026-12-16T17:02:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Tiếc cho đại gia Hàn Quốc",
-      "link": "https://cafef.vn/tiec-cho-dai-gia-han-quoc-188261216230301504.chn",
-      "summary": "Giờ đây nếu vẫn còn đồng hành cùng tỷ phú Phạm Nhật Vượng, đại gia Hàn Quốc đã sở hữu khối tài sản trị giá gần 113.000 tỷ đồng.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797436947256-17974369474701848282915.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-16T17:02:00Z",
-      "score": 0.5,
-      "important": false,
+      "score": 4.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -5481,20 +5567,6 @@
       "alsoIn": []
     },
     {
-      "title": "HDBank mở rộng dịch vụ ngân hàng qua mạng lưới đại lý thanh toán",
-      "link": "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
-      "summary": "HDBank hợp tác VNPT, Di Động Việt triển khai gần 200 đại lý thanh toán trên cả nước, giúp khách hàng tiếp cận các dịch vụ tài chính thiết yếu.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/hinh-khach-hang-nhan-qua-tang-5734-3647-1797411314.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5Q6lx94IkesoY9ULnAkiQA",
-      "source": "VnExpress",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-16T10:00:00Z",
-      "score": 2.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Bầu Đức: Tiền tôi không thiếu, xài thoải mái ba đời cũng không hết, tôi làm việc chỉ vì đam mê",
       "link": "https://cafef.vn/bau-duc-tien-toi-khong-thieu-xai-thoai-mai-ba-doi-cung-khong-het-toi-lam-viec-chi-vi-dam-me-188261216165323386.chn",
       "summary": "“Tôi làm việc quần quật không phải vì tiền. Tiền tôi không thiếu, xài thoải mái ba đời cũng không hết. Tôi cũng không có nhu cầu hưởng thụ. Tôi làm việc chỉ vì đam mê...\", ông Đoàn Nguyên Đức cho hay.",
@@ -5504,6 +5576,20 @@
       "tickers": [],
       "date": "2026-12-16T10:00:00Z",
       "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "HDBank mở rộng dịch vụ ngân hàng qua mạng lưới đại lý thanh toán",
+      "link": "https://vnexpress.net/hdbank-mo-rong-dich-vu-ngan-hang-qua-mang-luoi-dai-ly-thanh-toan-5156860.html",
+      "summary": "HDBank hợp tác VNPT, Di Động Việt triển khai gần 200 đại lý thanh toán trên cả nước, giúp khách hàng tiếp cận các dịch vụ tài chính thiết yếu.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/hinh-khach-hang-nhan-qua-tang-5734-3647-1797411314.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5Q6lx94IkesoY9ULnAkiQA",
+      "source": "VnExpress",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-16T10:00:00Z",
+      "score": 2.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -5609,22 +5695,6 @@
       "alsoIn": []
     },
     {
-      "title": "Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
-      "link": "https://cafef.vn/mot-dia-phuong-chinh-thuc-chap-thuan-dau-tu-ben-cang-12800-ty-dong-co-the-don-tau-trong-tai-100000-dwt-du-kien-khoi-cong-vao-nam-2028-188261216145432064.chn",
-      "summary": "Theo Quyết định đã được phê duyệt, công suất thiết kế của bến cảng đạt khoảng 17-19 triệu tấn hàng hóa/năm.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797407562668-17974075630881699075842.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [
-        "DWT"
-      ],
-      "date": "2026-12-16T09:00:00Z",
-      "score": 4.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
       "link": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
       "summary": "Lúc 12h ngày 16/12/2026, DOJI niêm yết vàng miếng SJC ở mức 13,15 - 13,55 triệu đồng/chỉ (mua vào - bán ra), tăng 50.000 đồng/chỉ so với sáng qua.",
@@ -5649,6 +5719,22 @@
       "date": "2026-12-16T09:00:00Z",
       "score": 0.0,
       "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Một địa phương chính thức chấp thuận đầu tư bến cảng 12.800 tỷ đồng, có thể đón tàu trọng tải 100.000 DWT, dự kiến khởi công vào năm 2028",
+      "link": "https://cafef.vn/mot-dia-phuong-chinh-thuc-chap-thuan-dau-tu-ben-cang-12800-ty-dong-co-the-don-tau-trong-tai-100000-dwt-du-kien-khoi-cong-vao-nam-2028-188261216145432064.chn",
+      "summary": "Theo Quyết định đã được phê duyệt, công suất thiết kế của bến cảng đạt khoảng 17-19 triệu tấn hàng hóa/năm.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797407562668-17974075630881699075842.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [
+        "DWT"
+      ],
+      "date": "2026-12-16T09:00:00Z",
+      "score": 4.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -5765,16 +5851,16 @@
       "alsoIn": []
     },
     {
-      "title": "Carlsberg Việt Nam được vinh danh Top 100 Doanh nghiệp bền vững Việt Nam của VCCI",
-      "link": "https://cafef.vn/carlsberg-viet-nam-duoc-vinh-danh-top-100-doanh-nghiep-ben-vung-viet-nam-cua-vcci-18826121614464589.chn",
-      "summary": "Từ những đóng góp cho kinh tế địa phương, nỗ lực chuyển đổi xanh trong sản xuất đến các sáng kiến nâng cao chất lượng sống của người dân, hành trình tăng trưởng có trách nhiệm của Carlsberg Việt Nam tiếp tục được cộng đồng doanh nghiệp t…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/photo1797391314911-1797391315748641326532-1797407208078135713174.jpg",
+      "title": "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
+      "link": "https://cafef.vn/mot-thanh-pho-dat-muc-tieu-hut-5-ty-usd-von-fdi-tien-toi-tro-thanh-trung-tam-tai-chinh-quoc-te-va-logistics-cua-dong-nam-a-188261216143239881.chn",
+      "summary": "Thành phố này cũng đặt mục tiêu trở thành trung tâm đổi mới sáng tạo, công nghệ cao, tài chính quốc tế và logistics của khu vực Đông Nam Á.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797406259245-17974062595282099853017.jpg",
       "source": "CafeF",
       "category": "vi-mo",
       "tickers": [],
       "date": "2026-12-16T08:30:00Z",
-      "score": 0.5,
-      "important": false,
+      "score": 7.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -5796,20 +5882,6 @@
       "alsoIn": []
     },
     {
-      "title": "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
-      "link": "https://cafef.vn/mot-thanh-pho-dat-muc-tieu-hut-5-ty-usd-von-fdi-tien-toi-tro-thanh-trung-tam-tai-chinh-quoc-te-va-logistics-cua-dong-nam-a-188261216143239881.chn",
-      "summary": "Thành phố này cũng đặt mục tiêu trở thành trung tâm đổi mới sáng tạo, công nghệ cao, tài chính quốc tế và logistics của khu vực Đông Nam Á.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797406259245-17974062595282099853017.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-16T08:30:00Z",
-      "score": 7.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
       "link": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
       "summary": "Bất chấp làn sóng bán ròng mạnh mẽ của nhà đầu tư nước ngoài tại nhóm cổ phiếu ngân hàng trong năm 2026, hai cổ phiếu vẫn âm thầm hút dòng vốn ngoại với tổng giá trị mua ròng gần 2.900 tỷ đồng.",
@@ -5820,6 +5892,20 @@
       "date": "2026-12-16T08:30:00Z",
       "score": 7.0,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Carlsberg Việt Nam được vinh danh Top 100 Doanh nghiệp bền vững Việt Nam của VCCI",
+      "link": "https://cafef.vn/carlsberg-viet-nam-duoc-vinh-danh-top-100-doanh-nghiep-ben-vung-viet-nam-cua-vcci-18826121614464589.chn",
+      "summary": "Từ những đóng góp cho kinh tế địa phương, nỗ lực chuyển đổi xanh trong sản xuất đến các sáng kiến nâng cao chất lượng sống của người dân, hành trình tăng trưởng có trách nhiệm của Carlsberg Việt Nam tiếp tục được cộng đồng doanh nghiệp t…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/photo1797391314911-1797391315748641326532-1797407208078135713174.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-16T08:30:00Z",
+      "score": 0.5,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -5932,20 +6018,6 @@
       "alsoIn": []
     },
     {
-      "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
-      "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
-      "summary": "Dù còn nửa tháng nữa mới kết thúc năm 2026, lượng khách qua sân bay này đã vượt 28% sản lượng cả năm trước, số lượt cất, hạ cánh cũng tăng tới 45%.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797403543648-1797403544511361255266.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-16T07:38:00Z",
-      "score": 2.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Quảng Ngãi yêu cầu giải ngân 100% vốn đầu tư công năm 2026",
       "link": "https://cafef.vn/quang-ngai-yeu-cau-giai-ngan-100-von-dau-tu-cong-nam-2026-188261216133843378.chn",
       "summary": "Ngày 16/12, UBND tỉnh Quảng Ngãi yêu cầu các chủ đầu tư đẩy nhanh tiến độ thi công, nghiệm thu, thanh toán, phấn đấu giải ngân 100% kế hoạch vốn đầu tư công năm 2026 trước ngày 31/1/2027; đồng thời làm rõ trách nhiệm đối với các trường h…",
@@ -5969,6 +6041,20 @@
       "tickers": [],
       "date": "2026-12-16T07:38:00Z",
       "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
+      "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
+      "summary": "Dù còn nửa tháng nữa mới kết thúc năm 2026, lượng khách qua sân bay này đã vượt 28% sản lượng cả năm trước, số lượt cất, hạ cánh cũng tăng tới 45%.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797403543648-1797403544511361255266.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-16T07:38:00Z",
+      "score": 2.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -6830,34 +6916,6 @@
       "alsoIn": []
     },
     {
-      "title": "Top cổ phiếu đáng chú ý đầu phiên 16/12",
-      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1612-830-1524094.htm",
-      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
-      "image": "https://image.vietstock.vn/2026/12/15/top-cp-19-8-2026_174723.jpg",
-      "source": "Vietstock",
-      "category": "thi-truong",
-      "tickers": [],
-      "date": "2026-12-16T01:00:00Z",
-      "score": 3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Sea Real Estate Awards 2026 vinh danh thành tựu khu vực",
-      "link": "https://cafef.vn/sea-real-estate-awards-2026-vinh-danh-thanh-tuu-khu-vuc-188261215192807236.chn",
-      "summary": "Ngày 11/12/2026, tại Four Seasons Bangkok (Thái Lan), đêm Chung kết Southeast Asia Real Estate Awards 2026 by Dot Property & Lamudi vinh danh các nhà phát triển xuất sắc, dự án tiên phong và đơn vị dịch vụ bất động sản hàng đầu khu vực.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/photo1797320033446-1797320033616595152176-179733768941488049839.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-16T01:00:00Z",
-      "score": 0.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Vietcap cung cấp giải pháp Vietcap MCP, TWAP, VWAP cho nhà đầu tư",
       "link": "https://cafef.vn/vietcap-cung-cap-giai-phap-vietcap-mcp-twap-vwap-cho-nha-dau-tu-188261215210338416.chn",
       "summary": "Công ty Cổ phần Chứng khoán Vietcap đưa ứng dụng Vietcap connect hay còn còn được gọi Vietcap MCP, kết nối ứng dụng AI khách hàng đang dùng như Claude, Chat GPT với các dữ liệu Vietcap. Giúp cho khách hàng có được thông tin một cách rõ n…",
@@ -6867,22 +6925,6 @@
       "tickers": [
         "MCP",
         "GPT"
-      ],
-      "date": "2026-12-16T01:00:00Z",
-      "score": 3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Masan High-Tech Materials phát huy lợi thế trong chu kỳ vonfram mới",
-      "link": "https://cafef.vn/masan-high-tech-materials-phat-huy-loi-the-trong-chu-ky-vonfram-moi-188261215223324971.chn",
-      "summary": "Trong bối cảnh giá vonfram duy trì ở mức cao, Masan High-Tech Materials (MSR) đang tập trung gia tăng sản lượng, chủ động nguồn nguyên liệu và tối ưu chi phí nhằm nâng cao khả năng tạo lợi nhuận và dòng tiền.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/photo1797324798194-17973247986872146706842-17973488081971098078065.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [
-        "MSR"
       ],
       "date": "2026-12-16T01:00:00Z",
       "score": 3.0,
@@ -6902,6 +6944,50 @@
       ],
       "date": "2026-12-16T01:00:00Z",
       "score": 3.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Sea Real Estate Awards 2026 vinh danh thành tựu khu vực",
+      "link": "https://cafef.vn/sea-real-estate-awards-2026-vinh-danh-thanh-tuu-khu-vuc-188261215192807236.chn",
+      "summary": "Ngày 11/12/2026, tại Four Seasons Bangkok (Thái Lan), đêm Chung kết Southeast Asia Real Estate Awards 2026 by Dot Property & Lamudi vinh danh các nhà phát triển xuất sắc, dự án tiên phong và đơn vị dịch vụ bất động sản hàng đầu khu vực.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/photo1797320033446-1797320033616595152176-179733768941488049839.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-16T01:00:00Z",
+      "score": 0.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 16/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1612-830-1524094.htm",
+      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
+      "image": "https://image.vietstock.vn/2026/12/15/top-cp-19-8-2026_174723.jpg",
+      "source": "Vietstock",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-16T01:00:00Z",
+      "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Masan High-Tech Materials phát huy lợi thế trong chu kỳ vonfram mới",
+      "link": "https://cafef.vn/masan-high-tech-materials-phat-huy-loi-the-trong-chu-ky-vonfram-moi-188261215223324971.chn",
+      "summary": "Trong bối cảnh giá vonfram duy trì ở mức cao, Masan High-Tech Materials (MSR) đang tập trung gia tăng sản lượng, chủ động nguồn nguyên liệu và tối ưu chi phí nhằm nâng cao khả năng tạo lợi nhuận và dòng tiền.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/photo1797324798194-17973247986872146706842-17973488081971098078065.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [
+        "MSR"
+      ],
+      "date": "2026-12-16T01:00:00Z",
+      "score": 3.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -7007,20 +7093,6 @@
       "alsoIn": []
     },
     {
-      "title": "Nhiều chặng bay Tết hai chiều hết vé sớm",
-      "link": "https://vnexpress.net/nhieu-chang-bay-tet-hai-chieu-het-ve-som-5156250.html",
-      "summary": "Nhiều chuyến bay từ TP HCM đi các tỉnh miền Trung, miền Bắc và chiều ngược lại đã hết vé ở những ngày cao điểm trước, sau Tết, dù còn gần hai tháng nữa mới đến kỳ nghỉ.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/wm1-wm1-1797378620-1577-1797378624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S7KX5bwU2gkZMvJZg5Np3A",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-15T23:03:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
       "link": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
       "summary": "Từ xây dựng sân bay, thi công đường sắt đi ngầm, lắp đặt hệ thống cơ điện đến thu xếp nguồn vốn, hàng loạt doanh nghiệp niêm yết đang hiện diện tại những công trình lớn chưa từng có ở Phú Quốc.",
@@ -7030,6 +7102,20 @@
       "tickers": [],
       "date": "2026-12-15T23:03:00Z",
       "score": 3.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Nhiều chặng bay Tết hai chiều hết vé sớm",
+      "link": "https://vnexpress.net/nhieu-chang-bay-tet-hai-chieu-het-ve-som-5156250.html",
+      "summary": "Nhiều chuyến bay từ TP HCM đi các tỉnh miền Trung, miền Bắc và chiều ngược lại đã hết vé ở những ngày cao điểm trước, sau Tết, dù còn gần hai tháng nữa mới đến kỳ nghỉ.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/16/wm1-wm1-1797378620-1577-1797378624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S7KX5bwU2gkZMvJZg5Np3A",
+      "source": "VnExpress",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-15T23:03:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -7137,40 +7223,10 @@
       "alsoIn": []
     },
     {
-      "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-      "link": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-      "summary": "So với mức đóng cửa 44.000 đồng/cổ phiếu ở phiên 17/11, DCL đã mất 74% thị giá chỉ sau khoảng 1 tháng.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797347253656-17973472539342029826307.png",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [
-        "DCL"
-      ],
-      "date": "2026-12-15T17:02:00Z",
-      "score": 7.0,
-      "important": false,
-      "dup": true,
-      "alsoIn": []
-    },
-    {
       "title": "Một công ty bắt tay với cả Vietnam Airlines, Vietjet và Sun PhuQuoc Airways: Biến động cơ máy bay thành máy phát điện, nhận đơn hàng gần 1,5 tỷ USD",
       "link": "https://cafef.vn/mot-cong-ty-bat-tay-voi-ca-vietnam-airlines-vietjet-va-sun-phuquoc-airways-bien-dong-co-may-bay-thanh-may-phat-dien-nhan-don-hang-gan-15-ty-usd-188261215225835478.chn",
       "summary": "Sở hữu danh mục hơn 1.000 động cơ, doanh nghiệp Mỹ không chỉ kiếm tiền từ việc cho thuê, sửa chữa và trao đổi động cơ máy bay mà còn tìm ra cách đưa những thiết bị này vào một thị trường mới. Chưa đầy một năm, liên doanh của doanh nghiệp…",
       "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797350263801-1797350264867435580225.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-15T17:02:00Z",
-      "score": 4.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Tỷ phú Trần Bá Dương tính chi 4,8 tỷ USD chế tạo cỗ máy khổng lồ, đóng tàu biển, xây cảng: 6 năm đầu tư gần bằng 23 năm qua ở Chu Lai",
-      "link": "https://cafef.vn/ty-phu-tran-ba-duong-tinh-chi-48-ty-usd-che-tao-co-may-khong-lo-dong-tau-bien-xay-cang-6-nam-dau-tu-gan-bang-23-nam-qua-o-chu-lai-188261215225721842.chn",
-      "summary": "Kể từ khi đặt chân đến Chu Lai năm 2003, THACO đã đầu tư hơn 5 tỷ USD, đưa vào sử dụng 450 ha đất, hơn 1 triệu m² nhà xưởng và tạo việc làm cho hơn 16.300 lao động. Như vậy, riêng tổ hợp công nghiệp nặng mới có diện tích gần gấp 1,8 lần…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797350204584-17973502048001090515401.png",
       "source": "CafeF",
       "category": "doanh-nghiep",
       "tickers": [],
@@ -7195,18 +7251,46 @@
       "alsoIn": []
     },
     {
-      "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-      "link": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-      "summary": "Theo SHS Research, định giá nhóm công ty chứng khoán đang có sự phân hóa theo hiệu quả sinh lời. Đáng chú ý, một số doanh nghiệp có ROE vượt bình quân ngành nhưng P/B vẫn ở mức tương đối thấp, cho thấy dư địa tái định giá khi thanh khoản…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797347155105-17973471554961812344020.jpeg",
+      "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
+      "link": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
+      "summary": "So với mức đóng cửa 44.000 đồng/cổ phiếu ở phiên 17/11, DCL đã mất 74% thị giá chỉ sau khoảng 1 tháng.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797347253656-17973472539342029826307.png",
       "source": "CafeF",
       "category": "doanh-nghiep",
       "tickers": [
-        "SHS"
+        "DCL"
       ],
-      "date": "2026-12-15T17:01:00Z",
-      "score": 8.0,
+      "date": "2026-12-15T17:02:00Z",
+      "score": 7.0,
+      "important": false,
+      "dup": true,
+      "alsoIn": []
+    },
+    {
+      "title": "Tỷ phú Trần Bá Dương tính chi 4,8 tỷ USD chế tạo cỗ máy khổng lồ, đóng tàu biển, xây cảng: 6 năm đầu tư gần bằng 23 năm qua ở Chu Lai",
+      "link": "https://cafef.vn/ty-phu-tran-ba-duong-tinh-chi-48-ty-usd-che-tao-co-may-khong-lo-dong-tau-bien-xay-cang-6-nam-dau-tu-gan-bang-23-nam-qua-o-chu-lai-188261215225721842.chn",
+      "summary": "Kể từ khi đặt chân đến Chu Lai năm 2003, THACO đã đầu tư hơn 5 tỷ USD, đưa vào sử dụng 450 ha đất, hơn 1 triệu m² nhà xưởng và tạo việc làm cho hơn 16.300 lao động. Như vậy, riêng tổ hợp công nghiệp nặng mới có diện tích gần gấp 1,8 lần…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797350204584-17973502048001090515401.png",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-15T17:02:00Z",
+      "score": 4.0,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Việt Nam chuẩn bị 'hô biến' đầu máy xe lửa chạy không cần một giọt dầu nào: EU dự kiến tài trợ 90% kinh phí",
+      "link": "https://cafef.vn/viet-nam-chuan-bi-ho-bien-dau-may-xe-lua-chay-khong-can-mot-giot-dau-nao-eu-du-kien-tai-tro-90-kinh-phi-188261215225511193.chn",
+      "summary": "Thay vì mua đầu máy mới với giá 7 triệu USD mỗi chiếc, ngành đường sắt Việt Nam có thêm một lựa chọn từ doanh nghiệp công nghệ Latvia. Khoảng 20–40 đầu máy hiện hữu có thể được xem xét cải hoán nếu dự án thử nghiệm thành công.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797350055528-1797350055770740704485.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-15T17:01:00Z",
+      "score": 0.5,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -7225,16 +7309,18 @@
       "alsoIn": []
     },
     {
-      "title": "Việt Nam chuẩn bị 'hô biến' đầu máy xe lửa chạy không cần một giọt dầu nào: EU dự kiến tài trợ 90% kinh phí",
-      "link": "https://cafef.vn/viet-nam-chuan-bi-ho-bien-dau-may-xe-lua-chay-khong-can-mot-giot-dau-nao-eu-du-kien-tai-tro-90-kinh-phi-188261215225511193.chn",
-      "summary": "Thay vì mua đầu máy mới với giá 7 triệu USD mỗi chiếc, ngành đường sắt Việt Nam có thêm một lựa chọn từ doanh nghiệp công nghệ Latvia. Khoảng 20–40 đầu máy hiện hữu có thể được xem xét cải hoán nếu dự án thử nghiệm thành công.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797350055528-1797350055770740704485.jpg",
+      "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
+      "link": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
+      "summary": "Theo SHS Research, định giá nhóm công ty chứng khoán đang có sự phân hóa theo hiệu quả sinh lời. Đáng chú ý, một số doanh nghiệp có ROE vượt bình quân ngành nhưng P/B vẫn ở mức tương đối thấp, cho thấy dư địa tái định giá khi thanh khoản…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797347155105-17973471554961812344020.jpeg",
       "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
+      "category": "doanh-nghiep",
+      "tickers": [
+        "SHS"
+      ],
       "date": "2026-12-15T17:01:00Z",
-      "score": 0.5,
-      "important": false,
+      "score": 8.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -7630,20 +7716,6 @@
       "alsoIn": []
     },
     {
-      "title": "Cục CSGT: Bán xe chưa sang tên, chủ xe vẫn phải phối hợp xử lý phạt nguội",
-      "link": "https://cafef.vn/cuc-csgt-ban-xe-chua-sang-ten-chu-xe-van-phai-phoi-hop-xu-ly-phat-nguoi-188261215154846684.chn",
-      "summary": "Theo Cục CSGT, cơ quan chức năng sẽ phối hợp với chủ xe để xác định, làm rõ ai là người điều khiển phương tiện tại thời điểm xảy ra vi phạm giao thông.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324499930-17973245004841095380057.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-15T10:30:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Prudential: Niềm tin định hình chu kỳ tăng trưởng ngành bảo hiểm",
       "link": "https://vnexpress.net/prudential-niem-tin-dinh-hinh-chu-ky-tang-truong-nganh-bao-hiem-5156479.html",
       "summary": "Doanh nghiệp bảo hiểm cần nâng cao chất lượng tư vấn, tôn trọng quyền lựa chọn và mở rộng các giải pháp bảo vệ phù hợp với nhu cầu khách hàng, theo Prudential.",
@@ -7653,6 +7725,20 @@
       "tickers": [],
       "date": "2026-12-15T10:30:00Z",
       "score": 2.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Cục CSGT: Bán xe chưa sang tên, chủ xe vẫn phải phối hợp xử lý phạt nguội",
+      "link": "https://cafef.vn/cuc-csgt-ban-xe-chua-sang-ten-chu-xe-van-phai-phoi-hop-xu-ly-phat-nguoi-188261215154846684.chn",
+      "summary": "Theo Cục CSGT, cơ quan chức năng sẽ phối hợp với chủ xe để xác định, làm rõ ai là người điều khiển phương tiện tại thời điểm xảy ra vi phạm giao thông.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324499930-17973245004841095380057.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-15T10:30:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -7786,6 +7872,20 @@
       "alsoIn": []
     },
     {
+      "title": "Du lịch tiếp tục là điểm sáng trong nền kinh tế Đà Nẵng, giữ vững mức tăng trưởng 2 con số",
+      "link": "https://cafef.vn/du-lich-tiep-tuc-la-diem-sang-trong-nen-kinh-te-da-nang-giu-vung-muc-tang-truong-2-con-so-188261215154131664.chn",
+      "summary": "Ngày 15/12, Sở Văn hóa, Thể thao và Du lịch TP Đà Nẵng cho biết năm 2026, lĩnh vực du lịch tiếp tục trở thành điểm sáng trong nền kinh tế TP Đà Nẵng và giữ vững mức tăng trưởng 2 con số.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324080975-17973240812711341731528.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-15T09:37:00Z",
+      "score": 0.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
       "title": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
       "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
       "summary": "Giao dịch của khối tự doanh công ty chứng khoán gây chú ý khi GMD bị bán ròng gần 166 tỷ đồng, chủ yếu qua kênh thỏa thuận.",
@@ -7798,20 +7898,6 @@
       "date": "2026-12-15T09:37:00Z",
       "score": 7.0,
       "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Du lịch tiếp tục là điểm sáng trong nền kinh tế Đà Nẵng, giữ vững mức tăng trưởng 2 con số",
-      "link": "https://cafef.vn/du-lich-tiep-tuc-la-diem-sang-trong-nen-kinh-te-da-nang-giu-vung-muc-tang-truong-2-con-so-188261215154131664.chn",
-      "summary": "Ngày 15/12, Sở Văn hóa, Thể thao và Du lịch TP Đà Nẵng cho biết năm 2026, lĩnh vực du lịch tiếp tục trở thành điểm sáng trong nền kinh tế TP Đà Nẵng và giữ vững mức tăng trưởng 2 con số.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324080975-17973240812711341731528.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-15T09:37:00Z",
-      "score": 0.0,
-      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -7918,20 +8004,6 @@
       "alsoIn": []
     },
     {
-      "title": "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
-      "link": "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
-      "summary": "Gần 288 triệu cổ phiếu ngân hàng được giao dịch thỏa thuận trong phiên 15/12, tương ứng giá trị hơn 6.500 tỷ đồng.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324267060-17973242674381967377975.png",
-      "source": "CafeF",
-      "category": "thi-truong",
-      "tickers": [],
-      "date": "2026-12-15T08:45:00Z",
-      "score": 7.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "\"Đại gia” Việt có gần 8.600 cửa hàng, mỗi ngày thu về gần 600 tỷ đồng",
       "link": "https://cafef.vn/dai-gia-viet-co-gan-8600-cua-hang-moi-ngay-thu-ve-gan-600-ty-dong-188261215152217127.chn",
       "summary": "Ước tính riêng trong tháng 11, MWG ghi nhận doanh thu 17.805 tỷ đồng, tương đương gần 594 tỷ đồng mỗi ngày.",
@@ -7943,6 +8015,20 @@
       ],
       "date": "2026-12-15T08:45:00Z",
       "score": 4.5,
+      "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
+      "link": "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
+      "summary": "Gần 288 triệu cổ phiếu ngân hàng được giao dịch thỏa thuận trong phiên 15/12, tương ứng giá trị hơn 6.500 tỷ đồng.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324267060-17973242674381967377975.png",
+      "source": "CafeF",
+      "category": "thi-truong",
+      "tickers": [],
+      "date": "2026-12-15T08:45:00Z",
+      "score": 7.0,
       "important": true,
       "dup": false,
       "alsoIn": []
@@ -8124,20 +8210,6 @@
       "alsoIn": []
     },
     {
-      "title": "Báo chí quốc tế đánh giá tích cực triển vọng hợp tác thương mại Việt Nam-Hoa Kỳ",
-      "link": "http://vietstock.vn/2026/12/bao-chi-quoc-te-danh-gia-tich-cuc-trien-vong-hop-tac-thuong-mai-viet-nam-hoa-ky-761-1523946.htm",
-      "summary": "Truyền thông quốc tế đánh giá việc Việt Nam và Hoa Kỳ hoàn tất đàm phán ART là bước tiến quan trọng, mở rộng triển vọng thương mại, đầu tư và hợp tác song phương.",
-      "image": "https://image.vietstock.vn/2026/12/15/bao-chi-quoc-te-noi-ve-thoa-thuan-thuong-mai-viet-my_1348765.jpeg",
-      "source": "Vietstock",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-15T07:31:00Z",
-      "score": 3.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Vốn hóa DatViet VAC Group Holdings 'bốc hơi' hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn",
       "link": "https://cafef.vn/von-hoa-datviet-vac-group-holdings-boc-hoi-hon-3000-ty-dong-sau-hon-1-thang-len-san-188261215143008799.chn",
       "summary": "Cổ phiếu DVV sụt giảm gần 1 nửa khiến vốn hóa DatViet VAC Group Holdings \"bốc hơi\" hơn 3.000 tỷ đồng sau hơn 1 tháng lên sàn.",
@@ -8151,6 +8223,20 @@
       "date": "2026-12-15T07:31:00Z",
       "score": 6.5,
       "important": true,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Báo chí quốc tế đánh giá tích cực triển vọng hợp tác thương mại Việt Nam-Hoa Kỳ",
+      "link": "http://vietstock.vn/2026/12/bao-chi-quoc-te-danh-gia-tich-cuc-trien-vong-hop-tac-thuong-mai-viet-nam-hoa-ky-761-1523946.htm",
+      "summary": "Truyền thông quốc tế đánh giá việc Việt Nam và Hoa Kỳ hoàn tất đàm phán ART là bước tiến quan trọng, mở rộng triển vọng thương mại, đầu tư và hợp tác song phương.",
+      "image": "https://image.vietstock.vn/2026/12/15/bao-chi-quoc-te-noi-ve-thoa-thuan-thuong-mai-viet-my_1348765.jpeg",
+      "source": "Vietstock",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-15T07:31:00Z",
+      "score": 3.0,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -8613,20 +8699,6 @@
       "alsoIn": []
     },
     {
-      "title": "PGBank có thêm Phó Tổng Giám đốc thứ hai chỉ sau 10 ngày, là cựu CEO LPBank",
-      "link": "https://cafef.vn/pgbank-co-them-pho-tong-giam-doc-thu-hai-chi-sau-10-ngay-la-cuu-ceo-lpbank-188261215110048009.chn",
-      "summary": "PGBank liên tiếp bổ sung hai nhân sự cấp Phó Tổng Giám đốc, người mới nhất từng có gần 11 năm điều hành LPBank.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797307236594-17973072369042033766455.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-15T04:01:00Z",
-      "score": 0.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Lần đầu tiên di chúc của Warren Buffett được hé lộ, hàng triệu USD được chia cho cả một MC truyền hình",
       "link": "https://cafef.vn/lan-dau-tien-di-chuc-cua-warren-buffett-duoc-he-lo-hang-trieu-usd-duoc-chia-cho-ca-mot-mc-truyen-hinh-188261215110121455.chn",
       "summary": "Bên cạnh vợ và các con, danh sách người thụ hưởng trong di chúc của huyền thoại đầu tư Warren Buffett còn có những cộng sự lâu năm, bạn bè thân thiết và một gương mặt quen thuộc của CNBC.",
@@ -8636,6 +8708,20 @@
       "tickers": [],
       "date": "2026-12-15T04:01:00Z",
       "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "PGBank có thêm Phó Tổng Giám đốc thứ hai chỉ sau 10 ngày, là cựu CEO LPBank",
+      "link": "https://cafef.vn/pgbank-co-them-pho-tong-giam-doc-thu-hai-chi-sau-10-ngay-la-cuu-ceo-lpbank-188261215110048009.chn",
+      "summary": "PGBank liên tiếp bổ sung hai nhân sự cấp Phó Tổng Giám đốc, người mới nhất từng có gần 11 năm điều hành LPBank.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797307236594-17973072369042033766455.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-15T04:01:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -9042,17 +9128,17 @@
       "alsoIn": []
     },
     {
-      "title": "Top cổ phiếu đáng chú ý đầu phiên 15/12",
-      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1512-830-1523727.htm",
-      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
-      "image": "https://image.vietstock.vn/2026/12/14/top-cp-14-12-2026-1_170885.png",
-      "source": "Vietstock",
-      "category": "thi-truong",
+      "title": "Điều kiện, trình tự tính, nộp tiền sử dụng đất",
+      "link": "https://cafef.vn/dieu-kien-trinh-tu-tinh-nop-tien-su-dung-dat-18826121414420489.chn",
+      "summary": "Gia đình ông Phạm Văn Trịnh (Quảng Ninh) có thửa đất có giấy phép xây nhà ở 160 m², nguồn gốc sử dụng từ năm 1983. Tại bản đồ địa chính năm 1998, thửa đất có diện tích hơn 900 m² có nhà ở.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797234066176-17972340667611606581484.jpg",
+      "source": "CafeF",
+      "category": "vi-mo",
       "tickers": [],
       "date": "2026-12-15T01:00:00Z",
-      "score": 3.0,
+      "score": -3.0,
       "important": false,
-      "dup": true,
+      "dup": false,
       "alsoIn": []
     },
     {
@@ -9072,17 +9158,17 @@
       "alsoIn": []
     },
     {
-      "title": "Điều kiện, trình tự tính, nộp tiền sử dụng đất",
-      "link": "https://cafef.vn/dieu-kien-trinh-tu-tinh-nop-tien-su-dung-dat-18826121414420489.chn",
-      "summary": "Gia đình ông Phạm Văn Trịnh (Quảng Ninh) có thửa đất có giấy phép xây nhà ở 160 m², nguồn gốc sử dụng từ năm 1983. Tại bản đồ địa chính năm 1998, thửa đất có diện tích hơn 900 m² có nhà ở.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797234066176-17972340667611606581484.jpg",
-      "source": "CafeF",
-      "category": "vi-mo",
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 15/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1512-830-1523727.htm",
+      "summary": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
+      "image": "https://image.vietstock.vn/2026/12/14/top-cp-14-12-2026-1_170885.png",
+      "source": "Vietstock",
+      "category": "thi-truong",
       "tickers": [],
       "date": "2026-12-15T01:00:00Z",
-      "score": -3.0,
+      "score": 3.0,
       "important": false,
-      "dup": false,
+      "dup": true,
       "alsoIn": []
     },
     {
@@ -9114,8 +9200,8 @@
       "alsoIn": []
     },
     {
-      "title": "Khi nào chứng khoán ngừng giảm âm ỉ?",
-      "link": "https://vnexpress.net/khi-nao-chung-khoan-ngung-giam-am-i-5156149.html",
+      "title": "Nhà đầu tư mòn mỏi chờ chứng khoán cắt chuỗi giảm âm ỉ",
+      "link": "https://vnexpress.net/nha-dau-tu-mon-moi-cho-chung-khoan-cat-chuoi-giam-am-i-5156149.html",
       "summary": "Mỗi lần VN-Index tăng điểm, Minh Trí mở bảng điện với hy vọng chuỗi giảm âm ỉ đã chấm dứt, nhưng theo chuyên gia, bức tranh thị trường chỉ có thể sáng hơn từ đầu năm sau.",
       "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/wm1-wm1-quyn8853-1797263860-1373-1797263895.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wPeZWhgKZY0aR1uY754FoQ",
       "source": "VnExpress",
@@ -9128,8 +9214,8 @@
       "alsoIn": []
     },
     {
-      "title": "Nhà đầu tư mòn mỏi chờ chứng khoán cắt chuỗi giảm âm ỉ",
-      "link": "https://vnexpress.net/nha-dau-tu-mon-moi-cho-chung-khoan-cat-chuoi-giam-am-i-5156149.html",
+      "title": "Khi nào chứng khoán ngừng giảm âm ỉ?",
+      "link": "https://vnexpress.net/khi-nao-chung-khoan-ngung-giam-am-i-5156149.html",
       "summary": "Mỗi lần VN-Index tăng điểm, Minh Trí mở bảng điện với hy vọng chuỗi giảm âm ỉ đã chấm dứt, nhưng theo chuyên gia, bức tranh thị trường chỉ có thể sáng hơn từ đầu năm sau.",
       "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/wm1-wm1-quyn8853-1797263860-1373-1797263895.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wPeZWhgKZY0aR1uY754FoQ",
       "source": "VnExpress",
@@ -10004,20 +10090,6 @@
       "alsoIn": []
     },
     {
-      "title": "Một cổ phiếu ngân hàng bị khối ngoại \"xả\" gần 700 tỷ đồng phiên 14/12",
-      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-bi-khoi-ngoai-xa-gan-700-ty-dong-phien-14-12-188261214151740951.chn",
-      "summary": "Giao dịch của khối ngoại là điểm trừ khi bán ròng gần 560 tỷ đồng toàn thị trường.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797236244540-1797236245031362289775.jpg",
-      "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [],
-      "date": "2026-12-14T08:45:00Z",
-      "score": 6.0,
-      "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Vinhomes bất ngờ tăng giá mạnh",
       "link": "https://cafef.vn/vinhomes-bat-ngo-tang-gia-manh-188261214152217174.chn",
       "summary": "Cổ phiếu Vinhomes đã tăng hơn 11% từ mức giá thấp nhất trong vòng 8 tháng.",
@@ -10028,6 +10100,20 @@
       "date": "2026-12-14T08:45:00Z",
       "score": 0.5,
       "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Một cổ phiếu ngân hàng bị khối ngoại \"xả\" gần 700 tỷ đồng phiên 14/12",
+      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-bi-khoi-ngoai-xa-gan-700-ty-dong-phien-14-12-188261214151740951.chn",
+      "summary": "Giao dịch của khối ngoại là điểm trừ khi bán ròng gần 560 tỷ đồng toàn thị trường.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797236244540-1797236245031362289775.jpg",
+      "source": "CafeF",
+      "category": "doanh-nghiep",
+      "tickers": [],
+      "date": "2026-12-14T08:45:00Z",
+      "score": 6.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -11117,17 +11203,15 @@
       "alsoIn": []
     },
     {
-      "title": "MaiMoney hợp tác VinaCapital và UOB Asset Management, nâng danh mục lên 11 chứng chỉ quỹ mở",
-      "link": "https://cafef.vn/maimoney-hop-tac-vinacapital-va-uob-asset-management-nang-danh-muc-len-11-chung-chi-quy-mo-188261212074056589.chn",
-      "summary": "Việc bổ sung 9 quỹ mở từ hai công ty quản lý quỹ uy tín trong nước và khu vực đánh dấu bước tiến chiến lược của MaiMoney trong việc giải quyết bài toán phân mảnh trải nghiệm và hiện thực hóa mô hình nền tảng đầu tư đa tài sản ở Việt Nam.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797036260873-17970362612321003744993.jpg",
+      "title": "CEO Eventista: “Người hâm mộ trở thành đòn bẩy mới của ngành giải trí”",
+      "link": "https://cafef.vn/ceo-eventista-nguoi-ham-mo-tro-thanh-don-bay-moi-cua-nganh-giai-tri-188261214074030824.chn",
+      "summary": "Các mô hình sự kiện ngày càng đa dạng, ngành giải trí không chỉ dựa vào tài trợ thương mại mà còn có thêm động lực tăng trưởng từ người hâm mộ, khi họ được trao đúng giá trị.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/photo1797066394488-1797066394804197207301-17972088338292131609480.jpg",
       "source": "CafeF",
-      "category": "doanh-nghiep",
-      "tickers": [
-        "UOB"
-      ],
+      "category": "vi-mo",
+      "tickers": [],
       "date": "2026-12-14T01:00:00Z",
-      "score": 2.0,
+      "score": 1.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -11147,29 +11231,17 @@
       "alsoIn": []
     },
     {
-      "title": "CEO Eventista: “Người hâm mộ trở thành đòn bẩy mới của ngành giải trí”",
-      "link": "https://cafef.vn/ceo-eventista-nguoi-ham-mo-tro-thanh-don-bay-moi-cua-nganh-giai-tri-188261214074030824.chn",
-      "summary": "Các mô hình sự kiện ngày càng đa dạng, ngành giải trí không chỉ dựa vào tài trợ thương mại mà còn có thêm động lực tăng trưởng từ người hâm mộ, khi họ được trao đúng giá trị.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/photo1797066394488-1797066394804197207301-17972088338292131609480.jpg",
+      "title": "MaiMoney hợp tác VinaCapital và UOB Asset Management, nâng danh mục lên 11 chứng chỉ quỹ mở",
+      "link": "https://cafef.vn/maimoney-hop-tac-vinacapital-va-uob-asset-management-nang-danh-muc-len-11-chung-chi-quy-mo-188261212074056589.chn",
+      "summary": "Việc bổ sung 9 quỹ mở từ hai công ty quản lý quỹ uy tín trong nước và khu vực đánh dấu bước tiến chiến lược của MaiMoney trong việc giải quyết bài toán phân mảnh trải nghiệm và hiện thực hóa mô hình nền tảng đầu tư đa tài sản ở Việt Nam.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797036260873-17970362612321003744993.jpg",
       "source": "CafeF",
-      "category": "vi-mo",
-      "tickers": [],
+      "category": "doanh-nghiep",
+      "tickers": [
+        "UOB"
+      ],
       "date": "2026-12-14T01:00:00Z",
-      "score": 1.0,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Bước tiến mới trong nội địa hóa ngành đường sắt",
-      "link": "https://cafef.vn/buoc-tien-moi-trong-noi-dia-hoa-nganh-duong-sat-188261212152151406.chn",
-      "summary": "Dấu mốc sản xuất và lắp ráp hoàn chỉnh gối chỏm cầu với công nghệ Đức ngay tại nhà máy ở Việt Nam khẳng định bước tiến cũng như tầm nhìn dài hạn của Công ty Vĩnh Hưng trong mục tiêu nâng cao năng lực sản xuất và đồng hành cùng sự phát tr…",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797063780818-17970637811131666251160.jpg",
-      "source": "CafeF",
-      "category": "the-gioi",
-      "tickers": [],
-      "date": "2026-12-14T01:00:00Z",
-      "score": 0.0,
+      "score": 2.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -11184,6 +11256,20 @@
       "tickers": [],
       "date": "2026-12-14T01:00:00Z",
       "score": 3.0,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "Bước tiến mới trong nội địa hóa ngành đường sắt",
+      "link": "https://cafef.vn/buoc-tien-moi-trong-noi-dia-hoa-nganh-duong-sat-188261212152151406.chn",
+      "summary": "Dấu mốc sản xuất và lắp ráp hoàn chỉnh gối chỏm cầu với công nghệ Đức ngay tại nhà máy ở Việt Nam khẳng định bước tiến cũng như tầm nhìn dài hạn của Công ty Vĩnh Hưng trong mục tiêu nâng cao năng lực sản xuất và đồng hành cùng sự phát tr…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797063780818-17970637811131666251160.jpg",
+      "source": "CafeF",
+      "category": "the-gioi",
+      "tickers": [],
+      "date": "2026-12-14T01:00:00Z",
+      "score": 0.0,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -11407,16 +11493,16 @@
       "alsoIn": []
     },
     {
-      "title": "VN-Index đang dưới 1.700 điểm nhưng một con số đã lên tới gần 3.700 điểm, cao kỷ lục",
-      "link": "https://cafef.vn/vn-index-dang-duoi-1700-diem-nhung-mot-con-so-da-len-toi-gan-3700-diem-cao-ky-luc-188261213153001525.chn",
-      "summary": "Chưa hết thời gian giao dịch năm 2026, tổng mức biến động điểm số của VN-Index trong năm 2026 đã vượt cả năm 2022 - thời điểm chứng khoán Việt Nam mất gần 33% giá trị.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/coverinteractive36783x2-1797150530490425158307-9-0-1027-1629-crop-17971505393311658441240.png",
+      "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
+      "link": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
+      "summary": "Lãi suất kỳ vọng xác lập đỉnh trong nửa đầu năm và hạ nhiệt từ Quý 3/2027, tạo động lực tái định giá thị trường. P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175969123-17971759701831223839422.png",
       "source": "CafeF",
       "category": "thi-truong",
       "tickers": [],
       "date": "2026-12-13T17:02:00Z",
-      "score": 3.5,
-      "important": false,
+      "score": 6.0,
+      "important": true,
       "dup": false,
       "alsoIn": []
     },
@@ -11437,16 +11523,16 @@
       "alsoIn": []
     },
     {
-      "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-      "link": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
-      "summary": "Lãi suất kỳ vọng xác lập đỉnh trong nửa đầu năm và hạ nhiệt từ Quý 3/2027, tạo động lực tái định giá thị trường. P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175969123-17971759701831223839422.png",
+      "title": "VN-Index đang dưới 1.700 điểm nhưng một con số đã lên tới gần 3.700 điểm, cao kỷ lục",
+      "link": "https://cafef.vn/vn-index-dang-duoi-1700-diem-nhung-mot-con-so-da-len-toi-gan-3700-diem-cao-ky-luc-188261213153001525.chn",
+      "summary": "Chưa hết thời gian giao dịch năm 2026, tổng mức biến động điểm số của VN-Index trong năm 2026 đã vượt cả năm 2022 - thời điểm chứng khoán Việt Nam mất gần 33% giá trị.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/coverinteractive36783x2-1797150530490425158307-9-0-1027-1629-crop-17971505393311658441240.png",
       "source": "CafeF",
       "category": "thi-truong",
       "tickers": [],
       "date": "2026-12-13T17:02:00Z",
-      "score": 6.0,
-      "important": true,
+      "score": 3.5,
+      "important": false,
       "dup": false,
       "alsoIn": []
     },
@@ -12311,20 +12397,6 @@
       "alsoIn": []
     },
     {
-      "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
-      "link": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
-      "summary": "Trái phiếu Chính phủ năm ngoái tập trung vào kỳ hạn 10 năm khiến số nợ đến hạn trả vào năm 2035 tăng đột biến, lên gần 462.000 tỷ đồng, theo Kiểm toán Nhà nước.",
-      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-huy7274-1797075195-4489-1797076212.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H9L0HTzFpaTXvimDxtWTww",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-12T17:01:00Z",
-      "score": 3.5,
-      "important": false,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
       "title": "Việt Nam chỉ còn cách đúng một bậc để chạm cột mốc quan trọng trên thị trường tài chính quốc tế",
       "link": "https://cafef.vn/viet-nam-chi-con-cach-dung-mot-bac-de-cham-cot-moc-quan-trong-tren-thi-truong-tai-chinh-quoc-te-188261212230504895.chn",
       "summary": "Tại cả ba tổ chức xếp hạng tín nhiệm lớn trên thế giới (Big 3) gồm Moody’s, S&P và Fitch, Việt Nam hiện chỉ còn cách ngưỡng xếp hạng đầu tư đúng một bậc.",
@@ -12334,6 +12406,20 @@
       "tickers": [],
       "date": "2026-12-12T17:01:00Z",
       "score": 1.5,
+      "important": false,
+      "dup": false,
+      "alsoIn": []
+    },
+    {
+      "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
+      "link": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
+      "summary": "Trái phiếu Chính phủ năm ngoái tập trung vào kỳ hạn 10 năm khiến số nợ đến hạn trả vào năm 2035 tăng đột biến, lên gần 462.000 tỷ đồng, theo Kiểm toán Nhà nước.",
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-huy7274-1797075195-4489-1797076212.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H9L0HTzFpaTXvimDxtWTww",
+      "source": "VnExpress",
+      "category": "vi-mo",
+      "tickers": [],
+      "date": "2026-12-12T17:01:00Z",
+      "score": 3.5,
       "important": false,
       "dup": false,
       "alsoIn": []
@@ -12618,20 +12704,6 @@
       "date": "2026-12-12T05:31:00Z",
       "score": 4.0,
       "important": true,
-      "dup": false,
-      "alsoIn": []
-    },
-    {
-      "title": "Sun PhuQuoc Airways dự kiến khai thác 62 đường bay quốc tế năm 2027",
-      "link": "https://vnexpress.net/sun-phuquoc-airways-du-kien-khai-thac-62-duong-bay-quoc-te-nam-2027-5154765.html",
-      "summary": "Hãng đặt mục tiêu nâng đội bay từ 33 lên 58 tàu, khai thác 62 đường bay quốc tế và 22 đường bay nội địa, khai thác nguồn lực từ APEC.",
-      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/12/sun-phuquoc-airways-1797047567-3210-1797047684.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ckQ9ULAYpu4ckjMu-p_zsw",
-      "source": "VnExpress",
-      "category": "vi-mo",
-      "tickers": [],
-      "date": "2026-12-12T04:15:00Z",
-      "score": 0.0,
-      "important": false,
       "dup": false,
       "alsoIn": []
     }
