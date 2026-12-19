@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T15:54:46Z",
+      "updated": "2026-12-19T23:14:18Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -53,6 +53,15 @@
               "source": "VnExpress",
               "summary": "Sau 1 tháng niêm yết, cổ phiếu công ty mẹ Claude tăng gần gấp đôi, kéo vốn hóa hãng này lên trên 2.000 tỷ USD.",
               "score": 7.0
+            },
+            {
+              "text": "Mắc kẹt giữa điểm nóng Trung Đông, tàu dầu 47.000 tấn của Việt Nam vẫn đạt doanh thu gấp 7 lần kế hoạch",
+              "title": "Mắc kẹt giữa điểm nóng Trung Đông, tàu dầu 47.000 tấn của Việt Nam vẫn đạt doanh thu gấp 7 lần kế hoạch",
+              "ticker": "OFS",
+              "link": "https://cafef.vn/mac-ket-giua-diem-nong-trung-dong-tau-dau-47000-tan-cua-viet-nam-van-dat-doanh-thu-gap-7-lan-ke-hoach-188261219230556499.chn",
+              "source": "CafeF",
+              "summary": "Thông tin được lãnh đạo PVTrans OFS tiết lộ tại hội nghị tổng kết năm 2026 của Tổng công ty Vận tải Dầu khí (PVTrans).",
+              "score": 5.5
             },
             {
               "text": "Nghịch lý 81 tỷ USD phải thu của Nvidia: Khi Big Tech phải mua chip AI 'trả góp' 1 năm vì...thiếu điện",
@@ -152,21 +161,21 @@
               "score": 5.5
             },
             {
+              "text": "GEE: Hai cổ phiếu họ GELEX xuất hiện loạt giao dịch nghìn tỷ, một kịch bản từng xảy ra 3 tháng trước lặp lại: Chuyện gì đã xảy ra?",
+              "title": "Hai cổ phiếu họ GELEX xuất hiện loạt giao dịch nghìn tỷ, một kịch bản từng xảy ra 3 tháng trước lặp lại: Chuyện gì đã xảy ra?",
+              "ticker": "GEE",
+              "link": "https://cafef.vn/hai-co-phieu-ho-gelex-xuat-hien-loat-giao-dich-nghin-ty-mot-kich-ban-tung-xay-ra-3-thang-truoc-lap-lai-chuyen-gi-da-xay-ra-188261219231127911.chn",
+              "source": "CafeF",
+              "summary": "Khối tự doanh đã bán 13,37 triệu cổ phiếu GEE và 6 ngày sau mua đúng số lượng này với số tiền ít hơn 104 tỷ đồng.",
+              "score": 5.0
+            },
+            {
               "text": "PNJ: Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
               "title": "Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
               "ticker": "PNJ",
               "link": "https://cafef.vn/gia-vang-hom-nay-19-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-mat-moc-dinh-tuan-188261219105420495.chn",
               "source": "CafeF",
               "summary": "Giá vàng miếng và vàng nhẫn trong nước ghi nhận mức giảm từ 500.000 đồng đến 1 triệu đồng mỗi lượng so với hôm qua.",
-              "score": 5.0
-            },
-            {
-              "text": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
-              "title": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
-              "ticker": "",
-              "link": "https://cafef.vn/doanh-nghiep-bat-dong-san-cua-thaco-co-hon-20900-ty-dong-tai-san-nguon-thu-den-tu-dau-188261219081945399.chn",
-              "source": "CafeF",
-              "summary": "Sở hữu tổng tài sản hơn 20.900 tỷ đồng, Đại Quang Minh – doanh nghiệp bất động sản trong hệ sinh thái THACO đang tạo doanh thu từ nhiều nguồn, từ chuyển nhượng biệt thự, căn hộ đến khai thác trung tâm thương mại, văn phòng và dịch vụ xây…",
               "score": 5.0
             }
           ]
