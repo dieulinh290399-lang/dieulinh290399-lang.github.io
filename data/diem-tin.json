@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T00:35:37Z",
+      "updated": "2026-12-19T01:28:15Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -22,7 +22,26 @@
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "DVN: Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
+              "title": "Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
+              "ticker": "DVN",
+              "link": "https://cafef.vn/lai-lon-vinapharm-dvn-chot-co-tuc-10-he-lo-thu-lao-cua-tong-giam-doc-188261219081820394.chn",
+              "source": "CafeF",
+              "summary": "Tổng Công ty Dược Việt Nam - CTCP (Vinapharm, UPCoM: DVN) dự kiến chi 237 tỷ đồng tạm ứng cổ tức đợt 1/2026 bằng tiền mặt. Trong khi doanh nghiệp ghi nhận lợi nhuận 9 tháng tăng 34% so với cùng kỳ, báo cáo tài chính cũng hé lộ mức thù la…",
+              "score": 5.5
+            },
+            {
+              "text": "BSR: Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
+              "title": "Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
+              "ticker": "BSR",
+              "link": "https://cafef.vn/chu-tich-loc-hoa-dau-viet-nam-noi-ve-nut-that-quy-hoach-188261219081043068.chn",
+              "source": "CafeF",
+              "summary": "Chủ tịch HĐQT Tổng công ty Lọc hóa dầu Việt Nam (BSR) kiến nghị xem xét cơ chế cho phép doanh nghiệp giữ lại lợi nhuận để tái đầu tư, đồng thời tháo gỡ những vướng mắc về chính sách thuế, tạo thêm dư địa phát triển.",
+              "score": 4.0
+            }
+          ]
         }
       ]
     },
