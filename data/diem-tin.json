@@ -1,10 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-20",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
+      "draft": true,
+      "updated": "2026-12-19T00:22:26Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": []
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Vĩ mô / Thị trường",
+          "items": []
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Cổ phiếu / Doanh nghiệp",
+          "items": []
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 19/12",
-      "draft": true,
-      "updated": "2026-12-18T23:52:14Z",
+      "draft": false,
+      "updated": "2026-12-19T00:22:26Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -109,10 +135,10 @@
               "score": 7.0
             },
             {
-              "text": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận tái đầu tư",
-              "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận tái đầu tư",
+              "text": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
+              "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
               "ticker": "BSR",
-              "link": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-tai-dau-tu-5157716.html",
+              "link": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html",
               "source": "VnExpress",
               "summary": "BSR, chủ nhà máy lọc dầu Dung Quất, kiến nghị được giữ lại lợi nhuận, vay tín dụng dài hạn đặc thù để có nguồn lực đầu tư các dự án lọc hóa dầu, năng lượng quy mô lớn.",
               "score": 6.5
