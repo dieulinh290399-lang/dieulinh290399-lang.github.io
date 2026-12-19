@@ -4,13 +4,22 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T13:13:27Z",
+      "updated": "2026-12-19T13:56:32Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+              "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/tuan-141812-co-phieu-tru-tac-dong-trai-chieu-len-vnindex-hnxindex-nguoc-dong-nho-ba-cai-ten-2789765",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Tiềm năng doanh thu và lợi nhuận của Tesla từ FSD tại EU",
               "title": "Tiềm năng doanh thu và lợi nhuận của Tesla từ FSD tại EU",
