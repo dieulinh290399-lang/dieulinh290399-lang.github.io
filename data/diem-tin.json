@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T02:09:19Z",
+      "updated": "2026-12-19T03:03:32Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -23,6 +23,15 @@
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
+            {
+              "text": "LPS: Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
+              "title": "Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
+              "ticker": "LPS",
+              "link": "https://cafef.vn/chung-khoan-lps-da-giai-ngan-hon-gan-4200-ty-dong-von-huy-dong-tu-dot-ipo-188261219090452823.chn",
+              "source": "CafeF",
+              "summary": "Chứng khoán LPS đã giải ngân gần 4.242,4 tỷ đồng trong tổng số hơn 4.256 tỷ đồng thu được từ đợt chào bán cổ phiếu lần đầu ra công chúng.",
+              "score": 8.0
+            },
             {
               "text": "DVN: Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
               "title": "Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
