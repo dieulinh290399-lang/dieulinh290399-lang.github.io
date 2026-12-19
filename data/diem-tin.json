@@ -4,13 +4,22 @@
       "date": "2026-12-20",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 20/12",
       "draft": true,
-      "updated": "2026-12-19T07:36:33Z",
+      "updated": "2026-12-19T08:25:33Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tiềm năng doanh thu và lợi nhuận của Tesla từ FSD tại EU",
+              "title": "Tiềm năng doanh thu và lợi nhuận của Tesla từ FSD tại EU",
+              "ticker": "FSD",
+              "link": "https://vn.investing.com/news/stock-market-news/tiem-nang-doanh-thu-va-loi-nhuan-cua-tesla-tu-fsd-tai-eu-2789713",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Chính quyền Trump thúc đẩy gói bán vũ khí gần 7 tỷ USD cho Israel",
               "title": "Chính quyền Trump thúc đẩy gói bán vũ khí gần 7 tỷ USD cho Israel",
