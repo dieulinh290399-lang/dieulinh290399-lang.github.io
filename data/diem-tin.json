@@ -4,13 +4,22 @@
       "date": "2026-12-21",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 21/12",
       "draft": true,
-      "updated": "2026-12-20T12:20:59Z",
+      "updated": "2026-12-20T13:17:39Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Dự báo thế giới 2027: Đức phát hành lượng trái phiếu chính phủ kỷ lục",
+              "title": "Dự báo thế giới 2027: Đức phát hành lượng trái phiếu chính phủ kỷ lục",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/du-bao-the-gioi-2027-duc-phat-hanh-luong-trai-phieu-chinh-phu-ky-luc-772-1525630.htm",
+              "source": "Vietstock",
+              "summary": "Đối với các loại trái phiếu có kỳ hạn dài, Đức dự kiến huy động 86 tỷ euro thông qua trái phiếu kỳ hạn 10 năm và 27 tỷ euro thông qua các loại trái phiếu có kỳ hạn 15 và 20 năm.",
+              "score": 5.0
+            },
             {
               "text": "Bitcoin giữ trên $46k khi dòng tiền rút khỏi ETF và dự báo giảm năm 2027 gây sức ép",
               "title": "Bitcoin giữ trên $46k khi dòng tiền rút khỏi ETF và dự báo giảm năm 2027 gây sức ép",
