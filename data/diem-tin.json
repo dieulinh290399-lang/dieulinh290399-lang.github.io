@@ -4,7 +4,7 @@
       "date": "2026-12-21",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 21/12",
       "draft": true,
-      "updated": "2026-12-20T15:58:15Z",
+      "updated": "2026-12-20T23:25:47Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -36,6 +36,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Bí ẩn cú góp vốn 1,7 tỷ USD tại TP.HCM: Một cái tên lạ vốn 50 tỷ đồng lọt vào top thương vụ FDI lớn nhất Việt Nam năm 2026",
+              "title": "Bí ẩn cú góp vốn 1,7 tỷ USD tại TP.HCM: Một cái tên lạ vốn 50 tỷ đồng lọt vào top thương vụ FDI lớn nhất Việt Nam năm 2026",
+              "ticker": "",
+              "link": "https://cafef.vn/bi-an-cu-gop-von-17-ty-usd-tai-tphcm-mot-cai-ten-la-von-50-ty-dong-lot-vao-top-thuong-vu-fdi-lon-nhat-viet-nam-nam-2026-188261220230948633.chn",
+              "source": "CafeF",
+              "summary": "Khoản đăng ký đầu tư vào doanh nghiệp này có giá trị tương đương gần 97% tổng vốn đầu tư đăng ký từ Indonesia vào Việt Nam trong 11 tháng đầu năm 2026. Trước đó, vào cuối năm 2025, doanh nghiệp đã ghi nhận sự tham gia của một cổ đông nướ…",
+              "score": 7.0
+            },
             {
               "text": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
               "title": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
@@ -80,15 +89,6 @@
               "source": "CafeF",
               "summary": "Khi đi vào hoạt động, nhà máy dự kiến bổ sung hơn 82 triệu kWh điện sạch mỗi năm cho điện lưới quốc gia, góp phần thúc đẩy chuyển dịch năng lượng xanh, phát triển kinh tế - xã hội và nâng cao đời sống người dân địa phương.",
               "score": 5.0
-            },
-            {
-              "text": "AgriS dự kiến mua lại trước hạn lô trái phiếu 500 tỷ đồng",
-              "title": "AgriS dự kiến mua lại trước hạn lô trái phiếu 500 tỷ đồng",
-              "ticker": "",
-              "link": "https://cafef.vn/agris-du-kien-mua-lai-truoc-han-lo-trai-phieu-500-ty-dong-188261220094457007.chn",
-              "source": "CafeF",
-              "summary": "AgriS dự kiến mua lại trước hạn toàn bộ 500 tỷ đồng trái phiếu mã SBT12401 vào ngày 30/12/2026 tới đây.",
-              "score": 5.0
             }
           ]
         },
@@ -97,6 +97,33 @@
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
+            {
+              "text": "GAS: Hai đại gia dầu khí vốn hóa gần 11 tỷ USD còn 3 - 8 tháng để khắc phục điều kiện công ty đại chúng",
+              "title": "Hai đại gia dầu khí vốn hóa gần 11 tỷ USD còn 3 - 8 tháng để khắc phục điều kiện công ty đại chúng",
+              "ticker": "GAS",
+              "link": "https://cafef.vn/hai-dai-gia-dau-khi-von-hoa-gan-11-ty-usd-con-3-8-thang-de-khac-phuc-dieu-kien-cong-ty-dai-chung-188261220231048491.chn",
+              "source": "CafeF",
+              "summary": "Petrovietnam có thể phải bán bớt cổ phần tại hai doanh nghiệp chủ lực là Lọc hóa dầu Bình Sơn và PV GAS trong năm 2027 để đáp ứng yêu cầu về cơ cấu cổ đông của công ty đại chúng.",
+              "score": 8.0
+            },
+            {
+              "text": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
+              "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
+              "ticker": "",
+              "link": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
+              "source": "CafeF",
+              "summary": "Trong khi các quỹ đầu tư chủ động tiếp tục bán ra, những quỹ đầu tư theo chỉ số gắn với việc nâng hạng đã phân bổ khoảng 210 triệu USD vào thị trường chứng khoán Việt Nam.",
+              "score": 6.0
+            },
+            {
+              "text": "Tập đoàn nhà nước lớn nhất Việt Nam đầu tư 29,2 tỷ USD vào 99 dự án, 'dọn đường' nhắm vào top doanh thu lớn nhất thế giới",
+              "title": "Tập đoàn nhà nước lớn nhất Việt Nam đầu tư 29,2 tỷ USD vào 99 dự án, 'dọn đường' nhắm vào top doanh thu lớn nhất thế giới",
+              "ticker": "",
+              "link": "https://cafef.vn/tap-doan-nha-nuoc-lon-nhat-viet-nam-dau-tu-292-ty-usd-vao-99-du-an-don-duong-nham-vao-top-doanh-thu-lon-nhat-the-gioi-188261220231138529.chn",
+              "source": "CafeF",
+              "summary": "Nhu cầu đầu tư của Petrovietnam trong giai đoạn 2026-2030 dự kiến gấp 4,8 lần giai đoạn 5 năm trước, tập trung vào bốn lĩnh vực kinh doanh chính.",
+              "score": 6.0
+            },
             {
               "text": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
               "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
@@ -114,6 +141,15 @@
               "source": "CafeF",
               "summary": "Hiện tại Chứng khoán Bảo Minh đang có 4 cổ đông lớn.",
               "score": 6.0
+            },
+            {
+              "text": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+              "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+              "ticker": "",
+              "link": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
+              "source": "CafeF",
+              "summary": "Bộ Tài chính đề xuất bổ sung giới hạn đầu tư trái phiếu của một tổ chức phát hành ở mức 15% vốn chủ sở hữu của công ty chứng khoán.",
+              "score": 5.0
             },
             {
               "text": "Chỉ 16 ngày, một nhà thầu đã đúc xong phiến dầm 750 tấn trên tuyến đường sắt 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng",

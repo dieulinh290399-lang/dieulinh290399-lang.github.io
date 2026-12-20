@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T23:17:35Z",
+  "updated": "2026-12-20T23:29:06Z",
   "note": "Số liệu kinh tế vĩ mô Việt Nam.",
   "source": "Dữ Liệu Kinh Tế",
   "sourceUrl": "https://dulieukinhte.com",
@@ -218,10 +218,6 @@
       "source": "Dữ Liệu Kinh Tế",
       "sourceUrl": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "history": [
-        {
-          "t": "19/11",
-          "v": 4.68
-        },
         {
           "t": "20/11",
           "v": 5.26
@@ -1653,6 +1649,14 @@
       "source": "Dữ Liệu Kinh Tế",
       "sourceUrl": "https://dulieukinhte.com/du-lieu/tong-quan-thi-truong-bat-dong-san-ca-nuoc-368",
       "history": [
+        {
+          "t": "Q4/25",
+          "v": 2.0
+        },
+        {
+          "t": "Q1/26",
+          "v": 12.0
+        },
         {
           "t": "Q2/26",
           "v": 123.0
