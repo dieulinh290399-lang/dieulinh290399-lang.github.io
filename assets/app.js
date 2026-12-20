@@ -40,8 +40,123 @@
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
+  // ---------- Đăng nhập Google qua Supabase, duyệt thành viên ----------
+  const SB_URL = 'https://mevspwhlqaammatdcicx.supabase.co';
+  const SB_KEY = 'sb_publishable_-VYfbapUo4rEhz9IHvJFOQ_k2oAgyMY';   // khoá công khai, không phải bí mật
+  const SESSION_KEY = 'dl-sb-session';
+  // Số liệu bị khoá: lấy từ Supabase, chỉ thành viên đã duyệt đọc được
+  const isProtectedData = (name) => name === 'vi-mo' || name.startsWith('vi-mo/') || name === 'gia-cp';
+  // Trang chỉ dành cho thành viên đã duyệt
+  const LOCKED_ROUTES = { 'vi-mo': 'Vĩ mô', 'hang-hoa': 'Hàng hóa', 'danh-muc': 'Danh mục' };
+  const auth = { session: null, member: null, ready: null };
+  const jwtPayload = (t) => { try { return JSON.parse(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))); } catch (e) { return {}; } };
+  function readSession() { try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } catch (e) { return null; } }
+  function saveSession(s) { auth.session = s; if (s) localStorage.setItem(SESSION_KEY, JSON.stringify(s)); else localStorage.removeItem(SESSION_KEY); }
+  function sessionFrom(o) {
+    const p = jwtPayload(o.access_token);
+    return { access_token: o.access_token, refresh_token: o.refresh_token, expires_at: Number(o.expires_at) || (p.exp || 0),
+      user: { id: p.sub, email: p.email || (p.user_metadata || {}).email || '', name: (p.user_metadata || {}).full_name || '', avatar: (p.user_metadata || {}).avatar_url || '' } };
+  }
+  async function sbRefresh() {
+    const s = auth.session; if (!s) return null;
+    if (s.expires_at * 1000 > Date.now() + 60000) return s;
+    try {
+      const r = await fetch(SB_URL + '/auth/v1/token?grant_type=refresh_token', { method: 'POST', headers: { apikey: SB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ refresh_token: s.refresh_token }) });
+      if (!r.ok) throw new Error('refresh');
+      saveSession(sessionFrom(await r.json()));
+    } catch (e) { saveSession(null); }
+    return auth.session;
+  }
+  async function sbFetch(path, opts) {
+    await sbRefresh();
+    const h = Object.assign({ apikey: SB_KEY }, (opts && opts.headers) || {});
+    if (auth.session) h.Authorization = 'Bearer ' + auth.session.access_token;
+    return fetch(SB_URL + path, Object.assign({}, opts, { headers: h }));
+  }
+  function signIn() {
+    lsSet('dl-return', location.hash || '#/');
+    location.href = SB_URL + '/auth/v1/authorize?provider=google&redirect_to=' + encodeURIComponent(location.origin + location.pathname);
+  }
+  async function signOut() {
+    try { await sbFetch('/auth/v1/logout', { method: 'POST' }); } catch (e) { /* bỏ qua */ }
+    saveSession(null); auth.member = null; Object.keys(cache).forEach((k) => { if (isProtectedData(k)) delete cache[k]; });
+    applyAuthUI(); router();
+  }
+  async function loadMember() {
+    auth.member = null;
+    if (!auth.session) return null;
+    try {
+      const r = await sbFetch('/rest/v1/members?select=*&user_id=eq.' + encodeURIComponent(auth.session.user.id));
+      if (r.ok) { const rows = await r.json(); auth.member = rows[0] || null; }
+    } catch (e) { /* mạng lỗi */ }
+    return auth.member;
+  }
+  const isApproved = () => !!(auth.member && auth.member.status === 'approved');
+  const isAdmin = () => !!(auth.member && auth.member.role === 'admin' && auth.member.status === 'approved');
+  // Nhận phiên đăng nhập Google trả về (#access_token=...) rồi quay lại trang đang xem
+  async function initAuth() {
+    const h = location.hash;
+    if (/access_token=/.test(h)) {
+      const q = new URLSearchParams(h.replace(/^#/, ''));
+      const exp = Math.floor(Date.now() / 1000) + Number(q.get('expires_in') || 3600);
+      saveSession(sessionFrom({ access_token: q.get('access_token'), refresh_token: q.get('refresh_token'), expires_at: exp }));
+      history.replaceState(null, '', location.pathname + (lsGet('dl-return') || '#/'));
+    } else if (/error_description=/.test(h)) {
+      const q = new URLSearchParams(h.replace(/^#/, ''));
+      history.replaceState(null, '', location.pathname + (lsGet('dl-return') || '#/'));
+      setTimeout(() => toast('Đăng nhập chưa thành công: ' + (q.get('error_description') || '')), 300);
+    } else auth.session = readSession();
+    await loadMember();
+    applyAuthUI();
+  }
+  // Nút đăng nhập ở thanh trên + ẩn/hiện công cụ của quản trị
+  function applyAuthUI() {
+    document.body.classList.toggle('is-admin', isAdmin());
+    document.body.classList.toggle('is-member', isApproved());
+    let box = document.getElementById('authBox');
+    if (!box) {
+      box = document.createElement('div'); box.id = 'authBox'; box.className = 'auth-box';
+      document.querySelector('.topbar-inner').appendChild(box);
+    }
+    if (!auth.session) { box.innerHTML = '<button class="btn btn-primary auth-btn" id="authIn">Đăng nhập</button>'; document.getElementById('authIn').onclick = signIn; return; }
+    const u = auth.session.user, st = auth.member ? auth.member.status : 'pending';
+    const badge = isAdmin() ? 'Quản trị' : st === 'approved' ? 'Thành viên' : st === 'rejected' ? 'Chưa được duyệt' : 'Chờ duyệt';
+    box.innerHTML = `<button class="auth-me" id="authMe" aria-haspopup="true">${u.avatar ? `<img src="${esc(u.avatar)}" alt="" referrerpolicy="no-referrer">` : '<span class="auth-ava">' + esc((u.name || u.email || '?').slice(0, 1).toUpperCase()) + '</span>'}<span class="auth-st ${esc(st)}">${badge}</span></button>
+      <div class="auth-menu" id="authMenu" hidden><div class="auth-mail">${esc(u.email)}</div>${isAdmin() ? '<a href="#/thanh-vien">Duyệt thành viên</a>' : ''}<button id="authOut">Đăng xuất</button></div>`;
+    document.getElementById('authMe').onclick = (e) => { e.stopPropagation(); const m = document.getElementById('authMenu'); m.hidden = !m.hidden; };
+    document.getElementById('authOut').onclick = signOut;
+    document.addEventListener('click', () => { const m = document.getElementById('authMenu'); if (m) m.hidden = true; });
+  }
+  // Màn hình khoá cho trang dành riêng thành viên
+  function renderLocked(title) {
+    setTitle(title);
+    const st = auth.session ? (auth.member ? auth.member.status : 'pending') : 'guest';
+    const msg = {
+      guest: ['Trang dành cho thành viên', 'Đăng nhập bằng tài khoản Google để gửi yêu cầu xem. Sau khi được duyệt, bạn xem được các mục Vĩ mô, Hàng hóa, Danh mục.'],
+      pending: ['Đang chờ duyệt', 'Tài khoản ' + esc(auth.session ? auth.session.user.email : '') + ' đã gửi yêu cầu. Khi được chấp nhận, bạn tải lại trang là xem được.'],
+      rejected: ['Chưa được cấp quyền', 'Tài khoản ' + esc(auth.session ? auth.session.user.email : '') + ' chưa được duyệt xem mục này. Liên hệ Diệu Linh (ID MBS: B225) nếu cần hỗ trợ.']
+    }[st];
+    app.innerHTML = `<section class="card locked">
+      <div class="locked-icon" aria-hidden="true">🔒</div>
+      <h1>${msg[0]}</h1><p>${msg[1]}</p>
+      ${st === 'guest' ? '<button class="btn btn-primary" id="lkIn"><span class="g-logo">G</span> Đăng nhập với Google</button>' : st === 'pending' ? '<button class="btn btn-outline" id="lkReload">Kiểm tra lại</button>' : ''}
+      <p class="muted" style="font-size:12.5px;margin-top:14px">Mục ${esc(title)} chỉ hiển thị cho thành viên đã được duyệt.</p>
+    </section>`;
+    const b = document.getElementById('lkIn'); if (b) b.onclick = signIn;
+    const rl = document.getElementById('lkReload'); if (rl) rl.onclick = async () => { await loadMember(); applyAuthUI(); router(); };
+  }
+
   async function load(name, fresh) {
     if (!fresh && cache[name]) return cache[name];
+    if (isProtectedData(name)) {
+      if (!isApproved()) throw new Error('Mục này dành cho thành viên đã được duyệt');
+      const r = await sbFetch('/rest/v1/data_files?select=content&name=eq.' + encodeURIComponent(name));
+      if (!r.ok) throw new Error('Không tải được ' + name);
+      const rows = await r.json();
+      if (!rows.length) throw new Error('Chưa có dữ liệu ' + name);
+      cache[name] = rows[0].content;
+      return cache[name];
+    }
     const url = 'data/' + name + '.json' + (fresh ? '?t=' + Date.now() : '');
     const res = await fetch(url, { cache: fresh ? 'no-store' : 'default' });
     if (!res.ok) throw new Error('Không tải được ' + name);
@@ -107,6 +222,7 @@
     'hang-hoa': (args) => renderCommodities(args),
     'danh-muc': renderPortfolio,
     'bao-cao': renderReports,
+    'thanh-vien': renderMembers,
     'bai-viet': renderPosts
   };
 
@@ -121,6 +237,9 @@
     const fn = routes[key];
     try {
       if (!fn) { app.innerHTML = '<div class="empty">Không tìm thấy trang. <a href="#/">Về trang chủ</a></div>'; return; }
+      if (auth.ready) await auth.ready;
+      if (LOCKED_ROUTES[key] && !isApproved()) { renderLocked(LOCKED_ROUTES[key]); return; }
+      if ((key === 'thanh-vien' || key === 'anh-tin') && !isAdmin()) { renderLocked(key === 'anh-tin' ? 'Chỉnh ảnh điểm tin' : 'Duyệt thành viên'); return; }
       await fn(parts.slice(1));
     } catch (e) {
       console.error(e);
@@ -133,7 +252,7 @@
   async function renderHome() {
     setTitle('');
     const [news, bul, macro, com, posts] = await Promise.all([
-      loadNews(), load('diem-tin'), load('vi-mo'), load('hang-hoa'), load('bai-viet')
+      loadNews(), load('diem-tin'), load('vi-mo').catch(() => ({ items: [] })), load('hang-hoa'), load('bai-viet')
     ]);
     const imp = news.items.filter(isImportant);
     // Mỗi nguồn tối đa `per` tin để các báo không lấn át nhau
@@ -174,7 +293,7 @@
               ${s.items.slice(0, 3).map((it) => `<a href="${esc(it.link)}" target="_blank" rel="noopener"><div class="t" style="font-weight:500">${bulletItemHTML(it)}</div></a>`).join('') || '<p class="muted">Chưa có tin.</p>'}
             </div>`).join('')}
         </div>
-        <a class="card" href="#/diem-tin/${b.date}" style="overflow:hidden;display:block;padding:10px;align-self:start"><canvas id="homeDigest" width="1920" height="1080" style="width:100%;height:auto;display:block;border-radius:8px"></canvas></a>
+        <a class="card admin-only" href="#/diem-tin/${b.date}" style="overflow:hidden;display:block;padding:10px;align-self:start"><canvas id="homeDigest" width="1920" height="1080" style="width:100%;height:auto;display:block;border-radius:8px"></canvas></a>
       </div>` : ''}
 
       <h2 class="section">Số liệu đáng chú ý <a href="#/vi-mo">Vĩ mô →</a></h2>
@@ -225,7 +344,7 @@
           <div class="dc-nav">
             <button class="btn btn-outline pf-sm" id="dcPrev" ${idx === 0 ? 'disabled' : ''}>‹ Tuần trước</button>
             <button class="btn btn-outline pf-sm" id="dcNext" ${idx === weeks.length - 1 ? 'disabled' : ''}>Tuần sau ›</button>
-            <button class="btn btn-primary pf-sm" id="dcCopy">Sao chép bảng</button>
+            <button class="btn btn-primary pf-sm admin-only" id="dcCopy">Sao chép bảng</button>
           </div>
         </div>
         <div class="table-wrap"><table class="dc-table">
@@ -271,7 +390,7 @@
             <h3>Mã được nhắc nhiều (24 giờ)</h3>
             <div class="tickers" id="hot"></div>
           </div>
-          <div class="card side-box">
+          <div class="card side-box admin-only">
             <h3>Sao chép nhanh</h3>
             <p class="muted" style="margin:0 0 10px;font-size:14px">Lọc tin theo mục, rồi bấm để sao chép danh sách tiêu đề đang hiển thị (dán thẳng vào Zalo).</p>
             <button class="btn btn-outline" id="copyList">Sao chép tiêu đề</button>
@@ -619,7 +738,7 @@
         ${auto ? `<div class="update-info"><span class="live-dot"></span>Chỉ số cập nhật ${fmtTime(cs.updated)} · ${fmtDateShort(dayKey(cs.updated))}</div>` : ''}
       </div>
       ${mismatch ? `<div class="notice" style="background:#fdecec;border-color:#f1b5b5;color:#8a1f1f"><b>Chưa khớp phiên:</b> chỉ số là phiên ${fmtDateShort(idxDate)}, còn số liệu dòng tiền đang là phiên ${fmtDateShort(m.date)}. ${isSsi ? 'Số liệu SSI sẽ tự cập nhật sau 15h05.' : 'Hãy nhập số của phiên ' + fmtDateShort(idxDate) + ' vào bảng trước khi tải ảnh.'}</div>` : ''}
-      <section class="card img-card">
+      <section class="card img-card admin-only">
         <div>
           <h2>Ảnh Tổng hợp thị trường phiên ${ddmm(m.date)}</h2>
           <p>Tự vẽ từ chỉ số Vietstock và số liệu ${isSsi ? 'SSI FastConnect' : 'bảng Google Sheets'}. Tải ảnh là đăng Zalo được ngay.</p>
@@ -630,7 +749,7 @@
         </div>
         <canvas id="mCanvas" width="1200" height="1700" aria-label="Ảnh tổng hợp thị trường"></canvas>
       </section>
-      <section class="card zalo-card">
+      <section class="card zalo-card admin-only">
         <h2>Bản tin thị trường gửi Zalo</h2>
         <p class="muted">Tự soạn từ số liệu phiên ${ddmm(m.date)}${p0.auto ? ', tự doanh theo <a href="' + esc(p0.auto.link) + '" target="_blank" rel="noopener">' + esc(p0.auto.source) + '</a>' : ''}. Bạn sửa thẳng trong ô rồi bấm sao chép.</p>
         <textarea id="zOut" class="zalo-out" rows="22" spellcheck="false"></textarea>
@@ -666,7 +785,7 @@
 
       <h2 class="section">Dòng tiền ${srcBadge(manualTxt, isSsi)}</h2>
       <div class="grid grid-2">${flowCardHTML('Khối ngoại', m.foreign)}<div id="propCard"></div></div>
-      <details class="card td-paste" ${lsGet('td-paste-' + m.date) ? 'open' : ''}>
+      <details class="card td-paste admin-only" ${lsGet('td-paste-' + m.date) ? 'open' : ''}>
         <summary>Dán số tự doanh theo mã (từ SSStock) cho phiên ${ddmm(m.date)}</summary>
         <p class="muted">Gõ hoặc dán theo mẫu: <code>GEX 305, NT2 5.03, HDB 3.91 / MWG -202, FRT -188, TCB -91.2</code> (bên trái dấu / là mua ròng, bên phải là bán ròng, đơn vị tỷ đồng). Có thể thêm <code>Tổng -293</code>. Số dán vào sẽ thay số tự lấy trong bảng Tự doanh, ảnh tổng hợp và đoạn gửi Zalo; chỉ lưu trên trình duyệt này.</p>
         <div class="td-row"><input id="tdPaste" class="search" autocomplete="off" placeholder="GEX 305, NT2 5.03, HDB 3.91 / MWG -202, FRT -188, TCB -91.2">
@@ -905,7 +1024,7 @@
           ${data.items.map((x) => `<a href="#/diem-tin/${x.date}" class="${x.date === b.date ? 'active' : ''}">${fmtDateShort(x.date)}${x.draft ? ' <span class="badge-src">nháp</span>' : ''}</a>`).join('')}
         </nav>
         <div>
-          <section class="card img-card">
+          <section class="card img-card admin-only">
             <div>
               <h2>Ảnh điểm tin ${win.label}</h2>
               <p>${win.range}: 3 tin thế giới, 3 tin trong nước, 3 tin doanh nghiệp. Ảnh 16:9, tải về là đăng được ngay.</p>
@@ -923,7 +1042,7 @@
                 <p class="muted" style="margin:0">${b.draft
                   ? `Bản nháp, còn cập nhật đến 7h ${win.label} · lần cập nhật gần nhất ${fmtTime(b.updated)} ${ddmm(dayKey(b.updated))}`
                   : `Đã chốt lúc 7h ${win.label}`}</p></div>
-              <div class="bulletin-actions"><button class="btn btn-primary" id="copyZalo">Sao chép để gửi Zalo</button></div>
+              <div class="bulletin-actions admin-only"><button class="btn btn-primary" id="copyZalo">Sao chép để gửi Zalo</button></div>
             </div>
             ${b.sections.map((s) => `
               <section class="b-section">
@@ -1163,6 +1282,40 @@
   }
 
 
+  // ---------- Duyệt thành viên (chỉ quản trị) ----------
+  async function renderMembers() {
+    setTitle('Duyệt thành viên');
+    const r = await sbFetch('/rest/v1/members?select=*&order=created_at.desc');
+    if (!r.ok) throw new Error('Không tải được danh sách thành viên');
+    const rows = await r.json();
+    const lab = { pending: 'Chờ duyệt', approved: 'Đã duyệt', rejected: 'Từ chối' };
+    let filter = rows.some((m) => m.status === 'pending') ? 'pending' : 'all';
+    app.innerHTML = `
+      <div class="page-head"><div><h1>Duyệt thành viên</h1><p>Người đăng nhập bằng Google sẽ ở trạng thái chờ duyệt. Chấp nhận để họ xem được Vĩ mô, Hàng hóa, Danh mục.</p></div></div>
+      <div class="chips" id="mbF">
+        ${['pending', 'approved', 'rejected', 'all'].map((k) => `<button class="chip" data-f="${k}">${k === 'all' ? 'Tất cả' : lab[k]} (${k === 'all' ? rows.length : rows.filter((m) => m.status === k).length})</button>`).join('')}
+      </div>
+      <div class="card"><div class="table-wrap"><table class="pf-table mb-table" id="mbT"></table></div></div>`;
+    const draw = () => {
+      app.querySelectorAll('#mbF .chip').forEach((b) => b.classList.toggle('active', b.dataset.f === filter));
+      const list = rows.filter((m) => filter === 'all' || m.status === filter);
+      document.getElementById('mbT').innerHTML = `<thead><tr><th>Người đăng ký</th><th>Ngày đăng ký</th><th>Trạng thái</th><th></th></tr></thead><tbody>${list.length ? list.map((m) => `
+        <tr data-u="${esc(m.user_id)}"><td><div class="mb-user">${m.avatar ? `<img src="${esc(m.avatar)}" alt="" referrerpolicy="no-referrer">` : '<span class="auth-ava">' + esc((m.full_name || m.email || '?').slice(0, 1).toUpperCase()) + '</span>'}<div><b>${esc(m.full_name || '')}</b><small>${esc(m.email)}</small></div></div></td>
+          <td>${fmtDateShort(dayKey(m.created_at))}</td>
+          <td><span class="mb-st ${esc(m.status)}">${m.role === 'admin' ? 'Quản trị' : lab[m.status]}</span></td>
+          <td class="pf-act">${m.role === 'admin' ? '' : `${m.status !== 'approved' ? '<button class="btn btn-primary pf-sm" data-s="approved">Chấp nhận</button>' : ''}${m.status !== 'rejected' ? ` <button class="btn btn-outline pf-sm" data-s="rejected">${m.status === 'approved' ? 'Thu hồi' : 'Từ chối'}</button>` : ''}`}</td></tr>`).join('') : '<tr><td colspan="4" class="pf-empty">Không có ai trong mục này.</td></tr>'}</tbody>`;
+      app.querySelectorAll('#mbT button[data-s]').forEach((b) => b.addEventListener('click', async () => {
+        const uid = b.closest('tr').dataset.u, s = b.dataset.s;
+        const res = await sbFetch('/rest/v1/rpc/set_member_status', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ p_user: uid, p_status: s }) });
+        if (!res.ok) { toast('Không cập nhật được, thử lại'); return; }
+        const m = rows.find((x) => x.user_id === uid); if (m) m.status = s;
+        toast(s === 'approved' ? 'Đã chấp nhận ' + (m ? m.email : '') : 'Đã cập nhật'); draw();
+      }));
+    };
+    app.querySelectorAll('#mbF .chip').forEach((b) => b.addEventListener('click', () => { filter = b.dataset.f; draw(); }));
+    draw();
+  }
+
   // ---------- Báo cáo: danh sách báo cáo nghiên cứu VIS Rating về trái phiếu, ngân hàng (data/bao-cao.json) ----------
   async function renderReports() {
     setTitle('Báo cáo');
@@ -1212,8 +1365,29 @@
   // ---------- Danh mục đầu tư: lưu trên trình duyệt (localStorage), giá từ data/gia-cp.json ----------
   const PF_KEY = 'dl-portfolio-v1';
   const PF_COLORS = ['#1f9d55', '#2c4a8a', '#f5b800', '#d0472f', '#7c4dff', '#00a3bf', '#e67e22', '#8e44ad', '#16a085', '#c0392b'];
-  const pfLoad = () => { const d = lsGet(PF_KEY) || {}; return { positions: d.positions || [], watch: d.watch || [], history: d.history || [] }; };
-  const pfSave = (d) => lsSet(PF_KEY, d);
+  const pfNorm = (d) => ({ positions: (d && d.positions) || [], watch: (d && d.watch) || [], history: (d && d.history) || [] });
+  const pfLocalKey = () => PF_KEY + (auth.session ? '-' + auth.session.user.id : '');
+  const pfLoad = () => pfNorm(lsGet(pfLocalKey()) || lsGet(PF_KEY));
+  // Lưu trên máy ngay, rồi đồng bộ lên tài khoản (Supabase) để đổi máy vẫn còn
+  let pfTimer = null;
+  const pfSave = (d) => {
+    lsSet(pfLocalKey(), d);
+    clearTimeout(pfTimer);
+    pfTimer = setTimeout(() => {
+      if (!auth.session) return;
+      sbFetch('/rest/v1/portfolios?on_conflict=user_id', { method: 'POST', headers: { 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify({ user_id: auth.session.user.id, data: d, updated_at: new Date().toISOString() }) })
+        .then((r) => { if (!r.ok) toast('Chưa lưu được danh mục lên tài khoản, sẽ thử lại khi bạn sửa tiếp'); }).catch(() => {});
+    }, 600);
+  };
+  async function pfLoadRemote() {
+    if (!auth.session) return null;
+    try {
+      const r = await sbFetch('/rest/v1/portfolios?select=data&user_id=eq.' + encodeURIComponent(auth.session.user.id));
+      if (!r.ok) return null;
+      const rows = await r.json();
+      return rows.length ? pfNorm(rows[0].data) : null;
+    } catch (e) { return null; }
+  }
   const fmtP = (v) => (v == null || !isFinite(v) ? '–' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 2 }));
   const fmtV = (v) => (v == null || !isFinite(v) ? '–' : Math.round(v).toLocaleString('vi-VN'));
   const pfId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -1235,6 +1409,8 @@
     const P = px.p || {}, NM = px.n || {};
     const syms = Object.keys(NM).length ? Object.keys(NM) : Object.keys(P);
     let db = pfLoad();
+    const remote = await pfLoadRemote();
+    if (remote) { db = remote; lsSet(pfLocalKey(), db); } else if (db.positions.length || db.watch.length) pfSave(db);
     let sort = { k: 'value', dir: -1 };
     const price = (s) => (P[s] ? P[s][0] : null);
     const pct = (s) => (P[s] ? P[s][1] : null);
@@ -1266,7 +1442,7 @@
           <div class="table-wrap"><table class="pf-table pf-wtable" id="pfWTable"></table></div>
         </aside>
       </div>
-      <p class="src-note">Danh mục được lưu trên trình duyệt của máy này (không gửi đi đâu). Giá: SSI FastConnect, cập nhật khoảng 30 phút một lần trong phiên${px.updated ? ' · lần gần nhất ' + fmtTime(px.updated) + ' ' + fmtDateShort(dayKey(px.updated)) : ''}.
+      <p class="src-note">Danh mục được lưu theo tài khoản của bạn (chỉ bạn xem được), đổi máy vẫn còn. Giá: SSI FastConnect, cập nhật khoảng 30 phút một lần trong phiên${px.updated ? ' · lần gần nhất ' + fmtTime(px.updated) + ' ' + fmtDateShort(dayKey(px.updated)) : ''}.
         <button class="linkish" id="pfExport">Tải bản sao danh mục</button> · <label class="linkish">Khôi phục từ bản sao<input type="file" id="pfImport" accept=".json" hidden></label></p>
       <div class="pf-modal" id="pfModal" hidden></div>
     `;
@@ -1824,5 +2000,6 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   app.addEventListener('click', onTickerClick);
   window.addEventListener('hashchange', router);
+  auth.ready = initAuth();
   router();
 })();

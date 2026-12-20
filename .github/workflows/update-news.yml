@@ -21,8 +21,13 @@ jobs:
       # Khoá SSI đặt trong GitHub: Settings -> Secrets and variables -> Actions
       SSI_API_KEY: ${{ secrets.SSI_API_KEY }}
       SSI_API_SECRET: ${{ secrets.SSI_API_SECRET }}
+      SUPABASE_UPLOAD_TOKEN: ${{ secrets.SUPABASE_UPLOAD_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Tải số liệu khoá (vĩ mô, giá cổ phiếu) từ Supabase
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/supabase_sync.ps1 -Mode pull
       - name: Lấy tin từ RSS
         shell: pwsh
         run: ./scripts/fetch_news.ps1
@@ -68,10 +73,14 @@ jobs:
         shell: pwsh
         continue-on-error: true
         run: ./scripts/fetch_macro.ps1
+      - name: Đẩy số liệu khoá lên Supabase (chỉ thành viên đã duyệt xem được)
+        shell: pwsh
+        continue-on-error: true
+        run: ./scripts/supabase_sync.ps1 -Mode push
       - name: Lưu thay đổi
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add data/news.json data/diem-tin.json data/chi-so.json data/thi-truong.json data/gia-cp.json data/tu-doanh.json data/hang-hoa.json data/bao-cao.json data/co-tuc.json data/vi-mo.json data/vi-mo
+          git add data/news.json data/diem-tin.json data/chi-so.json data/thi-truong.json data/tu-doanh.json data/hang-hoa.json data/bao-cao.json data/co-tuc.json
           git diff --cached --quiet || git commit -m "Cập nhật tin tức $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push

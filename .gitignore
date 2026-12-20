@@ -5,3 +5,9 @@ secrets/
 
 # Cài đặt xem thử trên máy, không cần đưa lên
 .claude/
+
+# Số liệu khoá: lưu trên Supabase, không đưa lên kho công khai
+data/vi-mo.json
+data/vi-mo/
+data/gia-cp.json
+data/.sync-state.json
