@@ -621,3 +621,9 @@ tr.hit-tp td { background: #f3fbf6; } tr.hit-sl td { background: #fff5f3; }
 .dc-table tr.k-stock td:last-child, .dc-table tr.k-rights td:last-child { color: #7a4a00; }
 .div-cal .table-wrap { max-height: 430px; overflow: auto; border-radius: 8px; }
 .div-cal .dc-table thead th { position: sticky; top: 0; z-index: 1; }
+/* Watermark logo trên bảng lịch cổ tức */
+.div-cal { position: relative; }
+.div-cal::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 70px; bottom: 30px; pointer-events: none; z-index: 2;
+  background: url("logo.webp") center / auto 55% no-repeat; opacity: .1; mix-blend-mode: multiply;
+}
