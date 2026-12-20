@@ -1,0 +1,262 @@
+{
+    "updated":  "2026-12-20T12:16:02Z",
+    "source":  "Vietstock",
+    "weeks":  {
+                  "2026-12-14":  {
+                                     "from":  "2026-12-14",
+                                     "to":  "2026-12-18",
+                                     "title":  "Tuần 14-18/12: Hai doanh nghiệp sắp chia cổ tức ngàn tỷ",
+                                     "link":  "http://vietstock.vn/2026/12/tuan-14-1812-hai-doanh-nghiep-sap-chia-co-tuc-ngan-ty-738-1523380.htm",
+                                     "rows":  [
+                                                  {
+                                                      "sym":  "MPC",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2026-12-25",
+                                                      "text":  "Trả cổ tức năm 2025 bằng tiền, 500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "CX8",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2027-01-22",
+                                                      "text":  "Trả cổ tức năm 2025 bằng tiền, 100 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HNX"
+                                                  },
+                                                  {
+                                                      "sym":  "NLG",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2026-12-30",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 250 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "NAU",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2026-12-28",
+                                                      "text":  "Trả cổ tức năm 2025 bằng tiền, 478 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "VNR",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2027-01-15",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HNX"
+                                                  },
+                                                  {
+                                                      "sym":  "MSR",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2026-12-25",
+                                                      "text":  "Trả cổ tức đợt 2/2026 bằng tiền, 2,750 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "VNM",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2027-03-25",
+                                                      "text":  "Trả cổ tức đợt 2/2026 bằng tiền, 1,500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "SJG",
+                                                      "ex":  "2026-12-17",
+                                                      "pay":  "2027-04-09",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "DVC",
+                                                      "ex":  "2026-12-16",
+                                                      "pay":  "2027-01-11",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "X26",
+                                                      "ex":  "2026-12-14",
+                                                      "pay":  "2026-12-22",
+                                                      "text":  "Trả cổ tức năm 2025 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "ACE",
+                                                      "ex":  "2026-12-14",
+                                                      "pay":  "2027-01-15",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "DNT",
+                                                      "ex":  "2026-12-14",
+                                                      "pay":  "2026-12-31",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 600 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  }
+                                              ]
+                                 },
+                  "2026-12-21":  {
+                                     "from":  "2026-12-21",
+                                     "to":  "2026-12-25",
+                                     "title":  "Cổ tức tuần 21-25/12: Loạt doanh nghiệp chốt quà Giáng sinh ‘khủng’, cao nhất tới 241%",
+                                     "link":  "http://vietstock.vn/2026/12/co-tuc-tuan-21-2512-loat-doanh-nghiep-chot-qua-giang-sinh-8216khung8217-cao-nhat-toi-241-738-1525598.htm",
+                                     "rows":  [
+                                                  {
+                                                      "sym":  "CMD",
+                                                      "ex":  "2026-12-25",
+                                                      "pay":  "2027-01-22",
+                                                      "text":  "Trả cổ tức đợt 2/2026 bằng tiền, 1,600 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "VGT",
+                                                      "ex":  "2026-12-25",
+                                                      "pay":  "2027-01-27",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "ADP",
+                                                      "ex":  "2026-12-25",
+                                                      "pay":  "2027-01-14",
+                                                      "text":  "Trả cổ tức đợt 3/2026 bằng tiền, 800 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "DHC",
+                                                      "ex":  "2026-12-24",
+                                                      "pay":  "2027-01-22",
+                                                      "text":  "Trả cổ tức đợt 3/2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "DHG",
+                                                      "ex":  "2026-12-24",
+                                                      "pay":  "2027-04-14",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 6,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "A32",
+                                                      "ex":  "2026-12-24",
+                                                      "pay":  "2027-01-15",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "TDB",
+                                                      "ex":  "2026-12-24",
+                                                      "pay":  "2027-01-15",
+                                                      "text":  "Trả cổ tức đợt 2/2026 bằng tiền, 1,500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "CCI",
+                                                      "ex":  "2026-12-23",
+                                                      "pay":  "2027-01-25",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 600 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "CMG",
+                                                      "ex":  "2026-12-23",
+                                                      "pay":  "",
+                                                      "text":  "Trả cổ tức bằng cổ phiếu, tỷ lệ 100:10",
+                                                      "kind":  "stock",
+                                                      "exch":  ""
+                                                  },
+                                                  {
+                                                      "sym":  "DM7",
+                                                      "ex":  "2026-12-23",
+                                                      "pay":  "2027-01-11",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 1,500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "TMB",
+                                                      "ex":  "2026-12-22",
+                                                      "pay":  "2026-12-31",
+                                                      "text":  "Trả cổ tức bằng tiền, 24,142 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HNX"
+                                                  },
+                                                  {
+                                                      "sym":  "BMI",
+                                                      "ex":  "2026-12-22",
+                                                      "pay":  "2027-03-25",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "EME",
+                                                      "ex":  "2026-12-22",
+                                                      "pay":  "2026-12-30",
+                                                      "text":  "Trả cổ tức năm 2025 bằng tiền, 700 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "IRC",
+                                                      "ex":  "2026-12-21",
+                                                      "pay":  "2026-12-28",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 350 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "HPP",
+                                                      "ex":  "2026-12-21",
+                                                      "pay":  "2027-01-25",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "UPCoM"
+                                                  },
+                                                  {
+                                                      "sym":  "THG",
+                                                      "ex":  "2026-12-21",
+                                                      "pay":  "2027-01-14",
+                                                      "text":  "Trả cổ tức đợt 1/2026 bằng tiền, 700 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HOSE"
+                                                  },
+                                                  {
+                                                      "sym":  "IDV",
+                                                      "ex":  "2026-12-21",
+                                                      "pay":  "2027-01-08",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 1,000 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HNX"
+                                                  },
+                                                  {
+                                                      "sym":  "DHP",
+                                                      "ex":  "2026-12-21",
+                                                      "pay":  "2027-01-22",
+                                                      "text":  "Trả cổ tức năm 2026 bằng tiền, 500 đồng/CP",
+                                                      "kind":  "cash",
+                                                      "exch":  "HNX"
+                                                  }
+                                              ]
+                                 }
+              }
+}

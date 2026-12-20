@@ -202,6 +202,47 @@
   }
 
   // ---------- tin tức ----------
+  // ---------- Lịch chia cổ tức, phát hành thêm theo tuần (data/co-tuc.json, nguồn Vietstock) ----------
+  async function drawDividendCalendar() {
+    const box = document.getElementById('divCal');
+    if (!box) return;
+    let data;
+    try { data = await load('co-tuc', true); } catch (e) { box.remove(); return; }
+    const weeks = Object.values(data.weeks || {}).sort((a, b) => a.from.localeCompare(b.from));
+    if (!weeks.length) { box.remove(); return; }
+    const today = dayKey(new Date().toISOString());
+    // Mặc định: tuần đang diễn ra; nếu cuối tuần thì tuần sắp tới; không có thì tuần gần nhất
+    let idx = weeks.findIndex((w) => today >= w.from && today <= w.to);
+    if (idx < 0) idx = weeks.findIndex((w) => w.from > today);
+    if (idx < 0) idx = weeks.length - 1;
+    const dmy = (d) => (d ? `${Number(d.slice(8, 10))}/${Number(d.slice(5, 7))}/${d.slice(0, 4)}` : '');
+    const draw = () => {
+      const w = weeks[idx];
+      box.innerHTML = `
+        <div class="dc-head">
+          <div><h2>Lịch chia cổ tức, phát hành thêm</h2>
+            <div class="muted dc-sub">Tuần ${dmy(w.from)} – ${dmy(w.to)} (thứ 2 – thứ 6) · ${w.rows.length} sự kiện</div></div>
+          <div class="dc-nav">
+            <button class="btn btn-outline pf-sm" id="dcPrev" ${idx === 0 ? 'disabled' : ''}>‹ Tuần trước</button>
+            <button class="btn btn-outline pf-sm" id="dcNext" ${idx === weeks.length - 1 ? 'disabled' : ''}>Tuần sau ›</button>
+            <button class="btn btn-primary pf-sm" id="dcCopy">Sao chép bảng</button>
+          </div>
+        </div>
+        <div class="table-wrap"><table class="dc-table">
+          <thead><tr><th>Mã CK</th><th>Ngày GDKHQ</th><th>Ngày thực hiện</th><th>Nội dung sự kiện</th></tr></thead>
+          <tbody>${w.rows.map((r) => `<tr class="k-${r.kind}"><td class="dc-sym">${esc(r.sym)}</td><td>${dmy(r.ex)}</td><td>${dmy(r.pay)}</td><td>${esc(r.text)}</td></tr>`).join('')}</tbody>
+        </table></div>
+        <div class="src-note">Nguồn: Vietstock (bài <a href="${esc(w.link)}" target="_blank" rel="noopener">${esc(w.title)}</a>). Ngày GDKHQ: ngày giao dịch không hưởng quyền.</div>`;
+      document.getElementById('dcPrev').addEventListener('click', () => { if (idx > 0) { idx--; draw(); } });
+      document.getElementById('dcNext').addEventListener('click', () => { if (idx < weeks.length - 1) { idx++; draw(); } });
+      document.getElementById('dcCopy').addEventListener('click', async () => {
+        const txt = `LỊCH CHIA CỔ TỨC, PHÁT HÀNH THÊM TUẦN ${dmy(w.from)} - ${dmy(w.to)}\n` + w.rows.map((r) => `* ${r.sym} (GDKHQ ${dmy(r.ex)}${r.pay ? ', thực hiện ' + dmy(r.pay) : ''}): ${r.text}`).join('\n');
+        toast(await copyText(txt) ? 'Đã sao chép lịch tuần này' : 'Trình duyệt chặn sao chép');
+      });
+    };
+    draw();
+  }
+
   async function renderNews() {
     setTitle('Tin tức thị trường');
     await loadNews(true);
@@ -213,6 +254,7 @@
         </div>
         <div class="update-info"><span class="live-dot"></span><span id="upd"></span></div>
       </div>
+      <section class="card div-cal" id="divCal"></section>
       <div class="news-layout">
         <div>
           <div class="toolbar">
@@ -243,6 +285,7 @@
     document.getElementById('src').addEventListener('change', (e) => { newsState.source = e.target.value; newsState.limit = 60; drawNews(); });
     document.getElementById('copyList').addEventListener('click', copyNewsList);
     drawNews();
+    drawDividendCalendar();
 
     refreshTimer = setInterval(async () => {
       try { await loadNews(true); drawNews(); } catch (e) { /* thử lại lần sau */ }

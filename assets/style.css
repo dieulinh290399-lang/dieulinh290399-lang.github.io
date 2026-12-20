@@ -605,3 +605,19 @@ tr.hit-tp td { background: #f3fbf6; } tr.hit-sl td { background: #fff5f3; }
 .td-row { display: flex; gap: 8px; flex-wrap: wrap; }
 .td-row .search { flex: 1 1 360px; }
 .td-preview { font-size: 13px; margin-top: 8px; }
+/* Lịch chia cổ tức, phát hành thêm (mục Tin tức) */
+.div-cal { padding: 16px 18px; margin-bottom: 18px; }
+.dc-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.dc-head h2 { margin: 0; font-size: 18px; color: #16233f; }
+.dc-sub { font-size: 13px; margin-top: 2px; }
+.dc-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.dc-nav button:disabled { opacity: .45; cursor: default; }
+.dc-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.dc-table th { background: #24508f; color: #fff; font-weight: 700; padding: 9px 10px; text-align: center; white-space: nowrap; }
+.dc-table td { border: 1px solid #d5dbe5; padding: 7px 10px; text-align: center; white-space: nowrap; }
+.dc-table td:last-child { text-align: left; white-space: normal; }
+.dc-table tbody tr:nth-child(even) td { background: #f5f8fc; }
+.dc-sym { color: #2563c9; font-weight: 700; }
+.dc-table tr.k-stock td:last-child, .dc-table tr.k-rights td:last-child { color: #7a4a00; }
+.div-cal .table-wrap { max-height: 430px; overflow: auto; border-radius: 8px; }
+.div-cal .dc-table thead th { position: sticky; top: 0; z-index: 1; }
