@@ -627,3 +627,4 @@ tr.hit-tp td { background: #f3fbf6; } tr.hit-sl td { background: #fff5f3; }
   content: ""; position: absolute; left: 0; right: 0; top: 70px; bottom: 30px; pointer-events: none; z-index: 2;
   background: url("logo.webp") center / auto 55% no-repeat; opacity: .1; mix-blend-mode: multiply;
 }
+.div-cal::after { background-size: auto 26%; opacity: .09; }
