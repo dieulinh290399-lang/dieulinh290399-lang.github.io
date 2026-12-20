@@ -4,7 +4,7 @@
       "date": "2026-12-21",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 21/12",
       "draft": true,
-      "updated": "2026-12-20T03:06:40Z",
+      "updated": "2026-12-20T04:02:35Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -25,6 +25,15 @@
               "source": "VnExpress",
               "summary": "Thủy tinh và các sản phẩm từ thủy tinh xuất khẩu gần 1,5 tỷ USD trong 11 tháng, vượt kim ngạch cả năm ngoái và cao nhất từ trước đến nay.",
               "score": 7.0
+            },
+            {
+              "text": "Chính thức khởi công nhà máy điện gió hơn 1.300 tỷ đồng, công suất 26 MW, dự kiến vận hành thương mại vào tháng 8/2027",
+              "title": "Chính thức khởi công nhà máy điện gió hơn 1.300 tỷ đồng, công suất 26 MW, dự kiến vận hành thương mại vào tháng 8/2027",
+              "ticker": "",
+              "link": "https://cafef.vn/chinh-thuc-khoi-cong-nha-may-dien-gio-hon-1300-ty-dong-cong-suat-26-mw-du-kien-van-hanh-thuong-mai-vao-thang-8-2027-188261220095714664.chn",
+              "source": "CafeF",
+              "summary": "Khi đi vào hoạt động, nhà máy dự kiến bổ sung hơn 82 triệu kWh điện sạch mỗi năm cho điện lưới quốc gia, góp phần thúc đẩy chuyển dịch năng lượng xanh, phát triển kinh tế - xã hội và nâng cao đời sống người dân địa phương.",
+              "score": 5.0
             },
             {
               "text": "AgriS dự kiến mua lại trước hạn lô trái phiếu 500 tỷ đồng",
@@ -59,6 +68,15 @@
               "source": "CafeF",
               "summary": "Hiện tại Chứng khoán Bảo Minh đang có 4 cổ đông lớn.",
               "score": 6.0
+            },
+            {
+              "text": "PVOIL lập kỷ lục doanh thu 300.000 tỷ đồng, tăng gấp đôi, trở thành “quán quân” của Petrovietnam",
+              "title": "PVOIL lập kỷ lục doanh thu 300.000 tỷ đồng, tăng gấp đôi, trở thành “quán quân” của Petrovietnam",
+              "ticker": "",
+              "link": "https://cafef.vn/pvoil-lap-ky-luc-doanh-thu-300000-ty-dong-tang-gap-doi-tro-thanh-quan-quan-cua-petrovietnam-188261220094326171.chn",
+              "source": "CafeF",
+              "summary": "Doanh thu hợp nhất năm 2026 của PVOIL tăng gần gấp đôi so với năm trước, trong khi mạng lưới kinh doanh xăng dầu được mở rộng lên 1.124 cửa hàng trên toàn hệ thống.",
+              "score": 4.0
             }
           ]
         }
