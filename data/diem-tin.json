@@ -4,13 +4,23 @@
       "date": "2026-12-21",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 21/12",
       "draft": true,
-      "updated": "2026-12-20T05:58:05Z",
+      "updated": "2026-12-20T06:33:37Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Bitcoin giữ trên $46k khi dòng tiền rút khỏi ETF và dự báo giảm năm 2027 gây sức ép",
+              "title": "Bitcoin giữ trên $46k khi dòng tiền rút khỏi ETF và dự báo giảm năm 2027 gây sức ép",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/cryptocurrency-news/bitcoin-duy-tri-tren-46000-khi-dong-von-etf-chay-ra-va-du-bao-giam-cho-nam-2027-gay-suc-ep-2789848",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
