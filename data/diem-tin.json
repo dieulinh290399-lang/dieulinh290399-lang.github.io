@@ -4,7 +4,7 @@
       "date": "2026-12-21",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 21/12",
       "draft": true,
-      "updated": "2026-12-20T01:23:13Z",
+      "updated": "2026-12-20T01:59:03Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -16,13 +16,33 @@
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
-          "items": []
+          "items": [
+            {
+              "text": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
+              "title": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
+              "ticker": "",
+              "link": "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html",
+              "source": "VnExpress",
+              "summary": "Thủy tinh và các sản phẩm từ thủy tinh xuất khẩu gần 1,5 tỷ USD trong 11 tháng, vượt kim ngạch cả năm ngoái và cao nhất từ trước đến nay.",
+              "score": 7.0
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "Bà Đoàn Thị Đẹp chi hơn 96 tỷ mua 9 triệu cổ phiếu trở thành cổ đông lớn của Chứng khoán Bảo Minh",
+              "title": "Bà Đoàn Thị Đẹp chi hơn 96 tỷ mua 9 triệu cổ phiếu trở thành cổ đông lớn của Chứng khoán Bảo Minh",
+              "ticker": "",
+              "link": "https://cafef.vn/ba-doan-thi-dep-chi-hon-96-ty-mua-9-trieu-co-phieu-tro-thanh-co-dong-lon-cua-chung-khoan-bao-minh-188261220084302408.chn",
+              "source": "CafeF",
+              "summary": "Hiện tại Chứng khoán Bảo Minh đang có 4 cổ đông lớn.",
+              "score": 6.0
+            }
+          ]
         }
       ]
     },
