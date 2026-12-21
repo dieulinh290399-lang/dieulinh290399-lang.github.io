@@ -4,13 +4,23 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T00:13:23Z",
+      "updated": "2026-12-21T00:44:17Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
+              "title": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/hop-dong-tuong-lai-pho-wall-on-dinh-khi-nha-dau-tu-can-nhac-lo-ngai-ai-va-trien-vong-fed-2789971",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
