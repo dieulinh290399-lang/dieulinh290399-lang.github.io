@@ -4,13 +4,49 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T02:24:05Z",
+      "updated": "2026-12-21T03:14:28Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
+              "title": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-dau-brent-tien-sat-moc-91-usd-moi-thung-sau-cac-hoat-dong-quan-su-cua-iran-2790005",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "SHB chốt quyền trả cổ tức tiền mặt tỷ lệ 6%",
+              "title": "SHB chốt quyền trả cổ tức tiền mặt tỷ lệ 6%",
+              "ticker": "SHB",
+              "link": "https://vn.investing.com/news/economy-news/shb-chot-quyen-tra-co-tuc-tien-mat-ty-le-6-2790012",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "VietinBank dành hơn 14 ngàn tỷ trả cổ tức cổ phiếu cho 2 năm 2024-2025",
+              "title": "VietinBank dành hơn 14 ngàn tỷ trả cổ tức cổ phiếu cho 2 năm 2024-2025",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/vietinbank-danh-hon-14-ngan-ty-tra-co-tuc-co-phieu-cho-2-nam-20242025-2790009",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD và \"bài toán\" gia tăng giá trị nội địa",
+              "title": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD và \"bài toán\" gia tăng giá trị nội địa",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-va-bai-toan-gia-tang-gia-tri-noi-dia-2790002",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
             {
               "text": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
               "title": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
@@ -27,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
+              "title": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/von-ngoai-chua-dao-chieu-thanh-khoan-thu-hep-can-them-luc-do-tu-nha-dau-tu-to-chuc-trong-nuoc-830-1524469.htm",
+              "source": "Vietstock",
+              "summary": "Thị trường chứng khoán Việt Nam đã được nâng hạng, song khối ngoại vẫn bán ròng và dòng tiền giao dịch suy giảm. Nâng hạng mở thêm cơ hội, nhưng khả năng giữ vốn và chống chịu biến động phụ thuộc đáng kể vào nội lực, trong đó có nhà đầu…",
+              "score": 5.5
+            },
             {
               "text": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
               "title": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
