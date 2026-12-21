@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T08:45:32Z",
+      "updated": "2026-12-21T09:43:58Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Romania đặt ngân sách đầu tư 26 tỷ USD cho năm 2027",
+              "title": "Romania đặt ngân sách đầu tư 26 tỷ USD cho năm 2027",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/romania-dat-ngan-sach-dau-tu-26-ty-usd-cho-nam-2027-93CH-2790166",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Thủy tinh trở thành ngành hàng xuất khẩu tỷ USD của Việt Nam",
@@ -39,22 +48,13 @@
               "score": 7.0
             },
             {
-              "text": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
-              "title": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
+              "text": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
+              "title": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
               "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-dau-brent-tien-sat-moc-91-usd-moi-thung-sau-cac-hoat-dong-quan-su-cua-iran-2790005",
+              "link": "https://vn.investing.com/news/stock-market-news/bon-ngan-hang-trung-uong-tang-lai-suat-mot-giu-nguyen-cac-chien-luoc-ai-van-vuot-troi-thi-truong-2790023",
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Xuất khẩu nông sản cao kỷ lục, vì sao lợi nhuận của người dân bị bào mòn?",
-              "title": "Xuất khẩu nông sản cao kỷ lục, vì sao lợi nhuận của người dân bị bào mòn?",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/xuat-khau-nong-san-cao-ky-luc-vi-sao-loi-nhuan-cua-nguoi-dan-bi-bao-mon-2790111",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
+              "title": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-thu-gan-48000-ty-dong-mot-nam-tra-luong-nguoi-lao-dong-33-trieu-dong-thang-vinataba-duoc-yeu-cau-dam-bao-tang-truong-loi-nhuan-hai-con-so-18826122115065046.chn",
+              "source": "CafeF",
+              "summary": "Vinataba ước tính lợi nhuận trước thuế năm 2026 đạt 3.338 tỷ đồng, vượt gần 50% kế hoạch, đồng thời lọt nhóm 5 doanh nghiệp nhà nước có mức đóng góp ngân sách lớn nhất cả nước.",
+              "score": 7.0
+            },
             {
               "text": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
               "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
@@ -82,6 +91,15 @@
               "score": 7.0
             },
             {
+              "text": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
+              "title": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
+              "ticker": "",
+              "link": "https://cafef.vn/vinataba-nop-ngan-sach-hon-24000-ty-dong-giu-vi-the-dan-dau-toan-nganh-188261221161621335.chn",
+              "source": "CafeF",
+              "summary": "Năm 2026, Vinataba ước đạt doanh thu gần 48.000 tỷ đồng, nộp ngân sách 24.370 tỷ đồng, tăng 12% so với năm trước và nằm trong nhóm 5 doanh nghiệp nhà nước có đóng góp ngân sách lớn nhất cả nước.",
+              "score": 5.5
+            },
+            {
               "text": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
               "title": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
               "ticker": "",
@@ -98,24 +116,6 @@
               "source": "Vietstock",
               "summary": "Hai thập kỷ đồng hành cùng sự phát triển của thị trường chứng khoán Việt Nam, CTCP Chứng khoán Rồng Việt (HOSE: VDS) đã từng bước xây dựng nền tảng, mở rộng quy mô và hệ sinh thái tài chính – đầu tư, hướng đến mục tiêu trở thành định chế…",
               "score": 5.5
-            },
-            {
-              "text": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
-              "title": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
-              "ticker": "",
-              "link": "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
-              "source": "CafeF",
-              "summary": "Định giá chứng khoán Việt Nam đã lùi về vùng đáy 10 năm nhưng dòng tiền vẫn thận trọng, trong khi vàng và Bitcoin tiềm ẩn rủi ro sau chu kỳ tăng nóng. Vậy nhà đầu tư nên giữ tiền mặt, bắt đáy cổ phiếu hay chờ đợi bất động sản?",
-              "score": 5.0
-            },
-            {
-              "text": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
-              "title": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
-              "ticker": "",
-              "link": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
-              "source": "CafeF",
-              "summary": "Liên danh nhà thầu sẽ thi công hạ tầng kết nối 12 nhà ga trên tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng, với thời gian thực hiện ngắn hơn 30 ngày so với kế hoạch lựa chọn nhà thầu.",
-              "score": 5.0
             }
           ]
         },
@@ -134,6 +134,15 @@
               "score": 6.5
             },
             {
+              "text": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+              "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch khối ngoại lại là điểm trừ khi bán ròng 761 tỷ đồng trên toàn thị trường.",
+              "score": 6.0
+            },
+            {
               "text": "DXP: Cảng Đoạn Xá được chấp thuận niêm yết gần 9 triệu cp thưởng, mở đường phương án huy động 200 tỷ",
               "title": "Cảng Đoạn Xá được chấp thuận niêm yết gần 9 triệu cp thưởng, mở đường phương án huy động 200 tỷ",
               "ticker": "DXP",
@@ -143,8 +152,8 @@
               "score": 6.0
             },
             {
-              "text": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
-              "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "text": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "title": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
               "ticker": "",
               "link": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
               "source": "CafeF",
@@ -152,13 +161,22 @@
               "score": 6.0
             },
             {
-              "text": "PNJ: Giá vàng hôm nay 21/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Duy trì đà đi ngang",
-              "title": "Giá vàng hôm nay 21/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Duy trì đà đi ngang",
+              "text": "PNJ: Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+              "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
               "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
+              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
               "source": "CafeF",
-              "summary": "Giá vàng trong nước ghi nhận lần thứ 6 trong 1 tuần duy trì vùng giá 131,5-135,5 triệu đồng/lượng mua bán.",
-              "score": 5.0
+              "summary": "Đến 6h30 ngày 21/12/2026, PNJ niêm yết giá vàng nhẫn trơn 999.9 ở mức 12,55 - 13 triệu đồng/chỉ (mua vào - bán ra).",
+              "score": 5.5
+            },
+            {
+              "text": "FLC: Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+              "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+              "ticker": "FLC",
+              "link": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+              "source": "CafeF",
+              "summary": "Thuế tỉnh Quảng Trị vừa công khai danh sách 134 người nộp thuế còn nợ ngân sách Nhà nước với tổng số tiền hơn 2.065 tỷ đồng. Trong đó, Tập đoàn FLC đứng đầu với khoản nợ gần 693,1 tỷ đồng, tiếp đến là Sơn Hải Riverside với hơn 368,5 tỷ đ…",
+              "score": 4.5
             },
             {
               "text": "KIS: KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
@@ -170,21 +188,12 @@
               "score": 4.5
             },
             {
-              "text": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
-              "title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
-              "ticker": "",
-              "link": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
+              "text": "VPS: Chứng khoán VPS muốn đầu tư ra nước ngoài",
+              "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+              "ticker": "VPS",
+              "link": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
               "source": "CafeF",
-              "summary": "Doanh nghiệp đặt tham vọng đưa ra thị trường 50.000 căn hộ mang thương hiệu Viettel Home đến năm 2030, tương đương 5% quy mô đề án phát triển 1 triệu căn nhà ở xã hội của Chính phủ.",
-              "score": 4.0
-            },
-            {
-              "text": "Gemadept còn hơn 976 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2024",
-              "title": "Gemadept còn hơn 976 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2024",
-              "ticker": "",
-              "link": "https://cafef.vn/gemadept-con-hon-976-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2024-188261221085933184.chn",
-              "source": "CafeF",
-              "summary": "Gemadept đã sử dụng gần 2.037,9 tỷ đồng trong tổng số hơn 3.014,1 tỷ đồng huy động từ đợt chào bán cổ phiếu năm 2024, phần còn lại hơn 976,2 tỷ đồng chưa giải ngân.",
+              "summary": "Chứng khoán VPS thông qua chủ trương đầu tư ra nước ngoài bằng hình thức mua cổ phần của một tổ chức kinh tế để tham gia quản lý.",
               "score": 4.0
             }
           ]
