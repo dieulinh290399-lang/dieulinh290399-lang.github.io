@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T15:33:25Z",
+      "updated": "2026-12-21T23:02:23Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -21,28 +21,10 @@
               "score": 10.0
             },
             {
-              "text": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
-              "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
+              "text": "Đồng đô la Canada khởi đầu tuần tích cực khi đồng USD suy yếu",
+              "title": "Đồng đô la Canada khởi đầu tuần tích cực khi đồng USD suy yếu",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/tuan-141812-nhnn-tiep-tuc-rut-rong-gan-15200-ty-lai-suat-lien-ngan-hang-qua-dem-giam-ve-2-2790021",
-              "source": "Investing",
-              "summary": "",
-              "score": 10.0
-            },
-            {
-              "text": "Vàng giảm trước dữ liệu lạm phát Mỹ; Fed diều hâu được chú ý",
-              "title": "Vàng giảm trước dữ liệu lạm phát Mỹ; Fed diều hâu được chú ý",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/vang-tang-nhe-khi-nha-dau-tu-cho-du-lieu-lam-phat-my-2789975",
-              "source": "Investing",
-              "summary": "",
-              "score": 10.0
-            },
-            {
-              "text": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
-              "title": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
-              "ticker": "BAB",
-              "link": "https://vn.investing.com/news/economy-news/giua-lan-song-ban-ra-cua-lanh-dao-va-nguoi-nha-co-phieu-bab-van-tang-tran-2790183",
+              "link": "https://vn.investing.com/news/forex-news/dong-do-la-canada-khoi-dau-tuan-tich-cuc-khi-dong-usd-suy-yeu-2790614",
               "source": "Investing",
               "summary": "",
               "score": 7.0
@@ -55,31 +37,49 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
+              "title": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/bon-ngan-hang-trung-uong-tang-lai-suat-mot-giu-nguyen-cac-chien-luoc-ai-van-vuot-troi-thi-truong-2790023",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
+              "title": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-dau-brent-tien-sat-moc-91-usd-moi-thung-sau-cac-hoat-dong-quan-su-cua-iran-2790005",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             }
           ]
         },
         {
           "key": "trong-nuoc",
           "icon": "🇻🇳",
-          "title": "Vĩ mô / Thị trường",
+          "title": "Trong nước",
           "items": [
             {
-              "text": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
-              "title": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+              "text": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
+              "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
               "ticker": "",
-              "link": "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
-              "source": "Vietstock",
-              "summary": "Thanh khoản thị trường tiếp tục diễn biến khá trầm lắng. Nhóm bất động sản, chứng khoán rơi vào tình trạng phân hóa dòng tiền trong tuần qua.",
-              "score": 7.0
+              "link": "https://vn.investing.com/news/economy-news/tuan-141812-nhnn-tiep-tuc-rut-rong-gan-15200-ty-lai-suat-lien-ngan-hang-qua-dem-giam-ve-2-2790021",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
             },
             {
-              "text": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
-              "title": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
-              "ticker": "",
-              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2112-khoi-ngoai-tu-doanh-cung-ban-rong-830-1526085.htm",
-              "source": "Vietstock",
-              "summary": "Thị trường giảm mạnh trong phiên 21/12 khi VN-Index mất 24.67 điểm, về mức 1,618.66 điểm. Trong khi đó, thanh khoản giao dịch HOSE đạt 14.7 ngàn tỷ đồng, tăng gần 9% so với phiên cuối tuần trước. Giữa bối cảnh đó, khối ngoại tiếp tục bán…",
-              "score": 7.0
+              "text": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+              "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+              "ticker": "MBS",
+              "link": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
+              "source": "CafeF",
+              "summary": "Trong chiến lược tuần 21–25/12, MBS gợi ý nhà đầu tư có thể theo chân khối ngoại ở những cổ phiếu được mua ròng từ 100 tỷ đồng trở lên.",
+              "score": 9.5
             },
             {
               "text": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
@@ -88,25 +88,7 @@
               "link": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
               "source": "CafeF",
               "summary": "Một cổ phiếu ngành nước bất ngờ trở thành tâm điểm mua ròng của khối tự doanh trong phiên đầu tuần.",
-              "score": 7.0
-            },
-            {
-              "text": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
-              "title": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
-              "ticker": "",
-              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-vn-index-tiep-tuc-lao-doc-khoi-ngoai-quay-lai-ban-rong-nhom-large-cap-1636-1525728.htm",
-              "source": "Vietstock",
-              "summary": "Kết thúc phiên giao dịch, VN-Index giảm 24.67 điểm (-1.5%), xuống mức 1,618.66 điểm; HNX-Index giảm 1.07 điểm (-0.45%), xuống mức 238.68 điểm. Độ rộng toàn thị trường với sắc đỏ áp đảo khi bên bán có 504 mã giảm và bên mua có 180 mã tăng…",
-              "score": 7.0
-            },
-            {
-              "text": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
-              "title": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
-              "ticker": "",
-              "link": "https://cafef.vn/doanh-thu-gan-48000-ty-dong-mot-nam-tra-luong-nguoi-lao-dong-33-trieu-dong-thang-vinataba-duoc-yeu-cau-dam-bao-tang-truong-loi-nhuan-hai-con-so-18826122115065046.chn",
-              "source": "CafeF",
-              "summary": "Vinataba ước tính lợi nhuận trước thuế năm 2026 đạt 3.338 tỷ đồng, vượt gần 50% kế hoạch, đồng thời lọt nhóm 5 doanh nghiệp nhà nước có mức đóng góp ngân sách lớn nhất cả nước.",
-              "score": 7.0
+              "score": 8.0
             },
             {
               "text": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
@@ -115,6 +97,24 @@
               "link": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
               "source": "CafeF",
               "summary": "Tính cả phiên hôm nay 21/12 thì gần 300 cổ phiếu trên sàn HNX chỉ còn 3 ngày giao dịch tại đây trước khi chuyển sang sàn HoSE.",
+              "score": 8.0
+            },
+            {
+              "text": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+              "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+              "source": "CafeF",
+              "summary": "Đến 6h30 ngày 21/12/2026, PNJ niêm yết giá vàng nhẫn trơn 999.9 ở mức 12,55 - 13 triệu đồng/chỉ (mua vào - bán ra).",
+              "score": 7.5
+            },
+            {
+              "text": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+              "title": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
+              "source": "Vietstock",
+              "summary": "Thanh khoản thị trường tiếp tục diễn biến khá trầm lắng. Nhóm bất động sản, chứng khoán rơi vào tình trạng phân hóa dòng tiền trong tuần qua.",
               "score": 7.0
             }
           ]
@@ -122,7 +122,7 @@
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
-          "title": "Cổ phiếu / Doanh nghiệp",
+          "title": "Doanh nghiệp",
           "items": [
             {
               "text": "AAS: Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
@@ -131,7 +131,7 @@
               "link": "https://cafef.vn/tap-doan-khach-san-dong-a-khong-con-la-co-dong-chung-khoan-smartinvest-188261221103224349.chn",
               "source": "CafeF",
               "summary": "Tập đoàn Khách sạn Đông Á báo cáo đã bán ra toàn bộ 900.000 cổ phiếu AAS, qua đó không còn là cổ đông Chứng khoán SmartInvest.",
-              "score": 6.5
+              "score": 7.5
             },
             {
               "text": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
@@ -140,6 +140,42 @@
               "link": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
               "source": "CafeF",
               "summary": "Giao dịch khối ngoại lại là điểm trừ khi bán ròng 761 tỷ đồng trên toàn thị trường.",
+              "score": 7.0
+            },
+            {
+              "text": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "title": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
+              "source": "CafeF",
+              "summary": "Tính bình quân, số tiền ngân hàng phải hoàn trả cho mỗi nhân viên lên tới hơn 1,8 tỷ đồng.",
+              "score": 7.0
+            },
+            {
+              "text": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+              "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
+              "source": "CafeF",
+              "summary": "Đà tăng bốc của cổ phiếu đẩy vốn hóa đạt khoảng 18.350 tỷ đồng, tăng thêm gần 10.700 tỷ đồng trong chưa đầy một tháng.",
+              "score": 6.0
+            },
+            {
+              "text": "BAB: Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
+              "title": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
+              "ticker": "BAB",
+              "link": "https://vn.investing.com/news/economy-news/giua-lan-song-ban-ra-cua-lanh-dao-va-nguoi-nha-co-phieu-bab-van-tang-tran-2790183",
+              "source": "Investing",
+              "summary": "",
+              "score": 6.0
+            },
+            {
+              "text": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
+              "title": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-thu-gan-48000-ty-dong-mot-nam-tra-luong-nguoi-lao-dong-33-trieu-dong-thang-vinataba-duoc-yeu-cau-dam-bao-tang-truong-loi-nhuan-hai-con-so-18826122115065046.chn",
+              "source": "CafeF",
+              "summary": "Vinataba ước tính lợi nhuận trước thuế năm 2026 đạt 3.338 tỷ đồng, vượt gần 50% kế hoạch, đồng thời lọt nhóm 5 doanh nghiệp nhà nước có mức đóng góp ngân sách lớn nhất cả nước.",
               "score": 6.0
             },
             {
@@ -152,49 +188,13 @@
               "score": 6.0
             },
             {
-              "text": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
-              "title": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
-              "ticker": "",
-              "link": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
-              "source": "CafeF",
-              "summary": "Tính bình quân, số tiền ngân hàng phải hoàn trả cho mỗi nhân viên lên tới hơn 1,8 tỷ đồng.",
-              "score": 6.0
-            },
-            {
-              "text": "PNJ: Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
-              "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
-              "source": "CafeF",
-              "summary": "Đến 6h30 ngày 21/12/2026, PNJ niêm yết giá vàng nhẫn trơn 999.9 ở mức 12,55 - 13 triệu đồng/chỉ (mua vào - bán ra).",
-              "score": 5.5
-            },
-            {
-              "text": "TPO: Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
-              "title": "Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
-              "ticker": "TPO",
-              "link": "https://cafef.vn/toa-an-my-tuyen-hien-nguyen-thua-kien-vingroup-phai-boi-thuong-10000-usd-188261221171423347.chn",
-              "source": "CafeF",
-              "summary": "TPO - Tòa án bang California, hạt Los Angeles (Mỹ) vừa tuyên Vingroup và VinFast thắng tuyệt đối trong vụ kiện chủ tài khoản Facebook Hiền Nguyễn phỉ báng và cạnh tranh không lành mạnh, buộc bị đơn phải bồi thường 10.000 USD. Ngoài ra, F…",
-              "score": 5.0
-            },
-            {
               "text": "FLC: Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
               "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
               "ticker": "FLC",
               "link": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
               "source": "CafeF",
               "summary": "Thuế tỉnh Quảng Trị vừa công khai danh sách 134 người nộp thuế còn nợ ngân sách Nhà nước với tổng số tiền hơn 2.065 tỷ đồng. Trong đó, Tập đoàn FLC đứng đầu với khoản nợ gần 693,1 tỷ đồng, tiếp đến là Sơn Hải Riverside với hơn 368,5 tỷ đ…",
-              "score": 4.5
-            },
-            {
-              "text": "KIS: KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
-              "title": "KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
-              "ticker": "KIS",
-              "link": "https://cafef.vn/kis-to-chuc-cuoc-thi-dau-tu-chung-khoan-voi-giai-thuong-gan-350-trieu-dong-188261219190045557.chn",
-              "source": "CafeF",
-              "summary": "Từ ngày 14/12/2026 đến 29/01/2027, Chứng khoán KIS tổ chức cuộc thi Bản Lĩnh Chứng Trường – Mùa All Star 2026 với tổng giá trị giải thưởng gần 350 triệu đồng. Nhà đầu tư tranh tài dựa trên tỷ lệ tăng trưởng danh mục, với cơ hội nhận xe m…",
-              "score": 4.5
+              "score": 5.5
             }
           ]
         }
