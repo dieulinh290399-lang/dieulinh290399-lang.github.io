@@ -47,9 +47,9 @@ function Get-Tickers([string]$text) {
 
 # ---------- tin doanh nghiệp: nhắc tới một doanh nghiệp / mã cổ phiếu cụ thể ----------
 # Mục Vĩ mô và Thị trường chỉ giữ tin chung; tin có doanh nghiệp hay mã cụ thể chuyển sang Doanh nghiệp.
-$companyNames = 'vingroup|vinhomes|vincom|vinfast|vinpearl|vinschool|vinmec|vietjet|vietnam airlines|bamboo airways|vietcombank|vietinbank|bidv|agribank|techcombank|vpbank|mb bank|mbbank|sacombank|hdbank|tpbank|lpbank|seabank|eximbank|nam a bank|abbank|bac a bank|pvcombank|kienlongbank|hòa phát|hoà phát|masan|wincommerce|fpt|viettel|vnpt|mobifone|pnj|thế giới di động|điện máy xanh|bách hóa xanh|bách hoá xanh|novaland|thaco|sun group|petrolimex|petrovietnam|pv gas|pv power|pvi|vinamilk|sabeco|habeco|đất xanh|khang điền|nam long|becamex|kinh bắc|gelex|hagl|hoàng anh gia lai|vndirect|vietcap|dohaco|aeon|samsung|toyota|honda|hyundai|grab|shopee|lazada|tiki|unilever|nestle|heineken|vinatex|vinacomin|geleximco|t&t group|hưng thịnh|phát đạt|ecopark|masterise|capitaland|lotte|gamuda|vietravel|tôn hoa sen|hoa sen group|nhựa bình minh|gemadept|vinaconex|coteccons|xây dựng hòa bình|fecon|đèo cả|imexpharm|traphaco|bảo việt|prudential|manulife|dai-ichi|vietsovpetro|lọc hóa dầu bình sơn|formosa|vsip|amata|idico|sonadezi|thaiholdings|vĩnh hoàn|nam việt|minh phú|dabaco|kido|nutifood|th true milk|highlands|phúc long|co\.opmart|saigon co\.op|momo|vnpay|zalopay|mixue|vinasun|vinspeed|boeing|airbus|central retail|go! việt nam|vng|xanh sm|gsm|vietlott|mường thanh|tasco|vietnam post|viettel post|ghn|ahamove|be group|cen land|danh khôi|văn phú|sudico|licogi|cienco|vnsteel|thép nam kim|tôn đông á|pomina|vicem|vissai|vinacapital|dragon capital|ssi am|mirae asset|kb securities'
+$companyNames = 'vinataba|vinachem|pvoil|rồng việt|bình sơn|vingroup|vinhomes|vincom|vinfast|vinpearl|vinschool|vinmec|vietjet|vietnam airlines|bamboo airways|vietcombank|vietinbank|bidv|agribank|techcombank|vpbank|mb bank|mbbank|sacombank|hdbank|tpbank|lpbank|seabank|eximbank|nam a bank|abbank|bac a bank|pvcombank|kienlongbank|hòa phát|hoà phát|masan|wincommerce|fpt|viettel|vnpt|mobifone|pnj|thế giới di động|điện máy xanh|bách hóa xanh|bách hoá xanh|novaland|thaco|sun group|petrolimex|petrovietnam|pv gas|pv power|pvi|vinamilk|sabeco|habeco|đất xanh|khang điền|nam long|becamex|kinh bắc|gelex|hagl|hoàng anh gia lai|vndirect|vietcap|dohaco|aeon|samsung|toyota|honda|hyundai|grab|shopee|lazada|tiki|unilever|nestle|heineken|vinatex|vinacomin|geleximco|t&t group|hưng thịnh|phát đạt|ecopark|masterise|capitaland|lotte|gamuda|vietravel|tôn hoa sen|hoa sen group|nhựa bình minh|gemadept|vinaconex|coteccons|xây dựng hòa bình|fecon|đèo cả|imexpharm|traphaco|bảo việt|prudential|manulife|dai-ichi|vietsovpetro|lọc hóa dầu bình sơn|formosa|vsip|amata|idico|sonadezi|thaiholdings|vĩnh hoàn|nam việt|minh phú|dabaco|kido|nutifood|th true milk|highlands|phúc long|co\.opmart|saigon co\.op|momo|vnpay|zalopay|mixue|vinasun|vinspeed|boeing|airbus|central retail|go! việt nam|vng|xanh sm|gsm|vietlott|mường thanh|tasco|vietnam post|viettel post|ghn|ahamove|be group|cen land|danh khôi|văn phú|sudico|licogi|cienco|vnsteel|thép nam kim|tôn đông á|pomina|vicem|vissai|vinacapital|dragon capital|ssi am|mirae asset|kb securities'
 $companyRx = [regex]::new('(?<![\p{L}\d])(' + $companyNames + ')(?![\p{L}\d])', 'IgnoreCase')
-$companyGeneric = [regex]::new('(?<![\p{L}])(công ty|tập đoàn|ctcp|cổ đông|đhđcđ|hđqt|cổ tức|cổ phiếu thưởng|phát hành cổ phiếu|chào bán|niêm yết|hủy niêm yết|huỷ niêm yết|thoái vốn|thâu tóm|tổng giám đốc|lãi ròng|lợi nhuận sau thuế|kế hoạch kinh doanh|đại gia|giải chấp|kỳ lân|cá mập" [a-zđ])', 'IgnoreCase')
+$companyGeneric = [regex]::new('(?<![\p{L}])(ceo|"vua [\p{L}]+"|một doanh nghiệp|doanh nghiệp việt lắp|công ty|tập đoàn|ctcp|cổ đông|đhđcđ|hđqt|cổ tức|cổ phiếu thưởng|phát hành cổ phiếu|chào bán|niêm yết (bổ sung|thêm|gần|hơn|\d)|hủy niêm yết|huỷ niêm yết|thoái vốn|thâu tóm|tổng giám đốc|lãi ròng|lợi nhuận sau thuế|kế hoạch kinh doanh|đại gia|giải chấp|kỳ lân|cá mập" [a-zđ])', 'IgnoreCase')
 function Test-Company([string]$title) {
   if ((Get-Tickers $title).Count) { return $true }
   if ($companyRx.IsMatch($title)) { return $true }
@@ -61,16 +61,37 @@ function Test-Company([string]$title) {
   if ([regex]::IsMatch($title, '([Tt]ỷ phú|[Ll]ãnh đạo|[Cc]hủ tịch|[Cc]ổ đông lớn|[Nn]gười nhà) \p{Lu}|(?i:một cổ phiếu|một mã|(giảm sàn|tăng trần|kịch trần|nằm sàn) \d+ phiên|đăng ký (mua|bán|giao dịch))', [System.Text.RegularExpressions.RegexOptions]::None)) { return $true }
   return $companyGeneric.IsMatch($title)
 }
+# ---------- 3 mục: Thế giới / Trong nước / Doanh nghiệp ----------
+# Dấu hiệu tin trong nước (xét trên tiêu đề, chữ thường)
+$vnRx = [regex]::new('(?<![\p{L}])(việt nam|việt|vn-index|vnindex|vn30|hose|hnx|upcom|nhnn|ngân hàng nhà nước|chính phủ|thủ tướng|phó thủ tướng|chủ tịch nước|tổng bí thư|quốc hội|bộ tài chính|bộ công thương|bộ xây dựng|bộ kế hoạch|bộ nông nghiệp|bộ giao thông|bộ y tế|ủy ban chứng khoán|ubck|tp\.? ?hcm|tp hồ chí minh|hà nội|đà nẵng|hải phòng|cần thơ|bình dương|đồng nai|bắc ninh|quảng ninh|khánh hòa|tỉnh|kiều bào|tỷ đồng|nghìn tỷ|ngàn tỷ|triệu đồng|đồng/|vnđ|vnd|khối ngoại|tự doanh|ctck|nội địa|trong nước|sjc|lãi suất huy động|tín dụng|nợ xấu|vamc|ngân sách nhà nước|nsnn|kcn|khu công nghiệp)(?![\p{L}])')
+# Dấu hiệu yếu: thường là tin trong nước nếu tiêu đề không nhắc nước ngoài
+$vnWeakRx = [regex]::new('(?<![\p{L}])(xuất khẩu|nhập khẩu|nhập siêu|xuất siêu|nông sản|người dân|hộ kinh doanh|nghị định|thông tư|bộ trưởng|cao tốc|sân bay|đường sắt|metro|chung cư|căn hộ|đất nền|bất động sản|giá vàng|liên ngân hàng|tỷ giá trung tâm|ngân sách|thuế|kho bạc|địa phương|cổ phiếu|chứng khoán|vốn hóa|thanh khoản|nhà đầu tư)(?![\p{L}])')
+# Dấu hiệu tin thế giới
+$worldRx = [regex]::new('(?<![\p{L}])(fed|ecb|boj|boe|pboc|ngân hàng trung ương|cục dự trữ liên bang|(?<!thẩm )mỹ(?! phẩm| thuật| tho| đình| phước| hưng| lợi| xuyên| an)|hoa kỳ|thuế quan|trung quốc|nhật bản|người nhật|yên nhật|hàn quốc|đài loan|ấn độ|châu âu|eurozone|eu|liên minh châu âu|nước anh|bảng anh|anh quốc|italy|nga|ukraine|trung đông|israel|iran|ả rập|saudi|brazil|mexico|canada|australia|singapore|thái lan|indonesia|malaysia|philippines|châu á|châu phi|mỹ latinh|thụy sĩ|thổ nhĩ kỳ|argentina|romania|ba lan|bồ đào nha|tây ban nha|hy lạp|moldova|phố wall|dow jones|nasdaq|s&p|nikkei|hang seng|kospi|opec|trump|biden|tập cận bình|putin|toàn cầu|thế giới|quốc tế|đô la|đồng usd|euro|nhân dân tệ|bitcoin|tiền số|tiền điện tử|ethereum|crypto|wb|imf|world bank|banxico|thượng viện|hạ viện|nhà trắng)(?![\p{L}])')
+# Công ty nước ngoài: tin về họ thuộc Thế giới (trừ khi nói về Việt Nam)
+$foreignCoRx = [regex]::new('(?<![\p{L}\d])(nvidia|anthropic|openai|apple|microsoft|google|alphabet|tesla|amazon|meta|oracle|intel|amd|tsmc|softbank|berkshire|jpmorgan|goldman sachs|morgan stanley|blackrock|netflix|alibaba|tencent|byd|xiaomi|huawei|sony|nike|walmart|coca-cola|pfizer|broadcom|micron|qualcomm|arm|spacex|xai|deepseek|blackberry)(?![\p{L}\d])', 'IgnoreCase')
+$priceRx = [regex]::new('(?<![\p{L}])(giá vàng|vàng miếng|vàng nhẫn|tỷ giá|giá usd|giá đô|giá bạc|giá xăng|giá dầu)(?![\p{L}])')
+$vnPriceRx = [regex]::new('(?<![\p{L}])(sjc|pnj|doji|bảo tín|phú quý|mi hồng|miếng|nhẫn|trong nước|tỷ giá trung tâm|vietcombank|ngân hàng thương mại|xăng ron|xăng e5|xăng e10|điều hành|petrolimex)(?![\p{L}])')
 function Get-FinalCategory([string]$title, [string]$summary, [string]$cat) {
-  if ($cat -eq 'the-gioi') { return $cat }
-  $isCo = Test-Company $title
-  if ($isCo) { return 'doanh-nghiep' }
-  if ($cat -eq 'doanh-nghiep') {
-    $c = Get-Category "$title $summary" 'auto'
-    if ($c -eq 'doanh-nghiep') { $c = 'vi-mo' }
-    return $c
-  }
-  return $cat
+  $tl = $title.ToLowerInvariant()
+  $isVN = $vnRx.IsMatch($tl)
+  $isWorld = $worldRx.IsMatch($tl)
+  # 1) Giá vàng, tỷ giá, giá xăng dầu: trong nước nếu nói về giá ở Việt Nam, không thì thế giới
+  if ($priceRx.IsMatch($tl)) { if ($vnPriceRx.IsMatch($tl) -or $isVN) { return 'trong-nuoc' } else { return 'the-gioi' } }
+  # 2) Công ty nước ngoài, không dính Việt Nam
+  if ($foreignCoRx.IsMatch($title) -and -not $isVN) { return 'the-gioi' }
+  # 3) Doanh nghiệp / mã cổ phiếu Việt Nam cụ thể
+  #    Tên doanh nghiệp Việt / mã cổ phiếu: luôn là Doanh nghiệp (kể cả "Tòa án Mỹ ... Vingroup")
+  if ((Get-Tickers $title).Count -or $companyRx.IsMatch($title)) { return 'doanh-nghiep' }
+  if ((Test-Company $title) -and ($isVN -or -not $isWorld)) { return 'doanh-nghiep' }
+  # 4-6) Dấu hiệu Việt Nam rõ -> trong nước; nhắc nước ngoài -> thế giới; dấu hiệu yếu -> trong nước
+  if ($isVN) { return 'trong-nuoc' }
+  if ($isWorld) { return 'the-gioi' }
+  if ($vnWeakRx.IsMatch($tl)) { return 'trong-nuoc' }
+  # 6) Còn lại theo nguồn: Investing (mục thế giới) -> Thế giới; báo trong nước -> Trong nước
+  if ($cat -eq 'the-gioi') { return 'the-gioi' }
+  if ($cat -eq 'auto') { $c = Get-Category "$title $summary" 'auto'; if ($c -eq 'the-gioi') { return 'the-gioi' } }
+  return 'trong-nuoc'
 }
 
 function Get-PlainText([string]$html) {
@@ -145,6 +166,7 @@ foreach ($f in $feeds) {
         image    = $img
         source   = $f.source
         category = $cat
+        feed     = $f.category
         tickers  = Get-Tickers "$title $summary"
         date     = Get-IsoDate (Get-NodeText $it.pubDate)
       }
@@ -209,7 +231,7 @@ function Get-Hits([string]$text, $words) { $n = 0; foreach ($w in $words) { if (
 $rows = foreach ($i in $list) {
   [ordered]@{
     title = [string]$i.title; link = [string]$i.link; summary = [string]$i.summary; image = [string]$i.image
-    source = [string]$i.source; category = (Get-FinalCategory ([string]$i.title) ([string]$i.summary) ([string]$i.category)); tickers = @($i.tickers | Where-Object { $_ }); date = [string]$i.date
+    source = [string]$i.source; feed = $(if ($i.feed) { [string]$i.feed } else { [string]$i.category }); category = (Get-FinalCategory ([string]$i.title) ([string]$i.summary) $(if ($i.feed) { [string]$i.feed } else { [string]$i.category })); tickers = @($i.tickers | Where-Object { $_ }); date = [string]$i.date
     score = 0; important = $false; dup = $false; alsoIn = @()
     _t = [DateTimeOffset]::Parse([string]$i.date).ToUnixTimeSeconds(); _bg = Get-Bigrams ([string]$i.title)
   }
@@ -242,8 +264,8 @@ foreach ($r in $rows) {
   $s = [Math]::Min($th * 1.5 + (Get-Hits $all $strong) * 0.5, 6)
   if ($r.tickers.Count) { $s += 2 }
   if (@($r.tickers | Where-Object { [int]$freq[$_] -ge 3 }).Count) { $s += 1 }
-  if ($r.category -eq 'thi-truong') { $s += 1 }
-  if (($r.category -eq 'the-gioi' -or $r.category -eq 'vi-mo') -and $th -gt 0) { $s += 1 }
+  if ($r.feed -eq 'thi-truong') { $s += 1 }
+  if (($r.category -eq 'the-gioi' -or $r.category -eq 'trong-nuoc') -and $th -gt 0) { $s += 1 }
   # Quyết định / tín hiệu lãi suất của ngân hàng trung ương (Fed, ECB, BoJ, BoE, PBoC, NHNN...) luôn là tin quan trọng
   if ($tl -match '(?<![\p{L}])(fed|ecb|boj|boe|pboc|ngân hàng nhà nước|nhnn|ngân hàng trung ương châu âu|ngân hàng trung ương nhật bản|ngân hàng trung ương anh|ngân hàng trung ương trung quốc|cục dự trữ liên bang)(?![\p{L}])' -and $tl -match 'lãi suất|tăng lãi|hạ lãi|cắt giảm lãi|giữ nguyên|chính sách tiền tệ|nới lỏng|thắt chặt|lạm phát') { $s += 3 }
   $s += [Math]::Min($r.alsoIn.Count * 1.5, 3)

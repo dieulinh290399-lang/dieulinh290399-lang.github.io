@@ -12,8 +12,8 @@ $keepEntries = 120
 
 $groups = @(
   @{ key = 'the-gioi';     icon = '🌍';   title = 'Thế giới';                cats = @('the-gioi');               max = 5 },
-  @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Vĩ mô / Thị trường';      cats = @('vi-mo', 'thi-truong');    max = 6 },
-  @{ key = 'doanh-nghiep'; icon = '⭐';   title = 'Cổ phiếu / Doanh nghiệp'; cats = @('doanh-nghiep');           max = 8 }
+  @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Trong nước';              cats = @('trong-nuoc', 'vi-mo', 'thi-truong'); max = 6 },
+  @{ key = 'doanh-nghiep'; icon = '⭐';   title = 'Doanh nghiệp';            cats = @('doanh-nghiep');           max = 8 }
 )
 
 function Read-Json($path) { [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8) | ConvertFrom-Json }

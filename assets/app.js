@@ -10,8 +10,7 @@
   const TZ = 'Asia/Ho_Chi_Minh';
   const CATS = {
     'the-gioi': 'Thế giới',
-    'vi-mo': 'Vĩ mô',
-    'thi-truong': 'Thị trường',
+    'trong-nuoc': 'Trong nước',
     'doanh-nghiep': 'Doanh nghiệp'
   };
   const NEWS_REFRESH_MS = 5 * 60 * 1000;
@@ -194,7 +193,7 @@
   // Điểm quan trọng (score, important, alsoIn, dup) đã được tính sẵn trong scripts/fetch_news.ps1
   function prepNews(data) {
     if (data._prep) return data;
-    data.items.forEach((n) => { n._t = new Date(n.date).getTime(); n.alsoIn = n.alsoIn || []; n.tickers = n.tickers || []; });
+    data.items.forEach((n) => { n._t = new Date(n.date).getTime(); n.alsoIn = n.alsoIn || []; n.tickers = n.tickers || []; if (n.category === 'vi-mo' || n.category === 'thi-truong') { n.feed = n.feed || n.category; n.category = 'trong-nuoc'; } });
     data._prep = true;
     return data;
   }
@@ -301,7 +300,7 @@
       <div class="strip">${keyStats.map((i) => tileHTML(i, false)).join('')}</div>
 
       <h2 class="section">Tin tức theo mục <a href="#/tin-tuc">Tất cả tin →</a></h2>
-      <div class="grid grid-4">
+      <div class="grid grid-3">
         ${Object.keys(CATS).map((c) => `
           <div class="card col-card">
             <h3 class="cat-${c}">${CATS[c]}</h3>
@@ -730,7 +729,7 @@
     const idxDate = hist.length ? hist[hist.length - 1].date : (auto ? dayKey(cs.updated) : m.date);
     const mismatch = auto && idxDate !== m.date;
     const since = Date.now() - 30 * 3600e3;
-    const session = news.items.filter((n) => isImportant(n) && n.category === 'thi-truong' && n._t > since).slice(0, 8);
+    const session = news.items.filter((n) => isImportant(n) && n.feed === 'thi-truong' && n._t > since).slice(0, 8);
 
     app.innerHTML = `
       <div class="page-head">
@@ -847,7 +846,7 @@
   // ---------- ảnh điểm tin 16:9 ----------
   const DIGEST_GROUPS = [
     { key: 'the-gioi', title: 'Thế giới', cats: ['the-gioi'] },
-    { key: 'trong-nuoc', title: 'Trong nước', cats: ['vi-mo', 'thi-truong'] },
+    { key: 'trong-nuoc', title: 'Trong nước', cats: ['trong-nuoc'] },
     { key: 'doanh-nghiep', title: 'Doanh nghiệp', cats: ['doanh-nghiep'] }
   ];
 
