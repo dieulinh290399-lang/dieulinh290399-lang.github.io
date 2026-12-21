@@ -4,13 +4,22 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T03:14:28Z",
+      "updated": "2026-12-21T04:20:34Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
+              "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tuan-141812-nhnn-tiep-tuc-rut-rong-gan-15200-ty-lai-suat-lien-ngan-hang-qua-dem-giam-ve-2-2790021",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
               "title": "Giá dầu Brent tiến sát mốc 91 USD mỗi thùng sau các hoạt động quân sự của Iran",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
-              "title": "Hợp đồng tương lai Phố Wall ổn định khi nhà đầu tư cân nhắc lo ngại AI và triển vọng Fed",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/hop-dong-tuong-lai-pho-wall-on-dinh-khi-nha-dau-tu-can-nhac-lo-ngai-ai-va-trien-vong-fed-2789971",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -80,6 +80,33 @@
               "source": "Vietstock",
               "summary": "Hai thập kỷ đồng hành cùng sự phát triển của thị trường chứng khoán Việt Nam, CTCP Chứng khoán Rồng Việt (HOSE: VDS) đã từng bước xây dựng nền tảng, mở rộng quy mô và hệ sinh thái tài chính – đầu tư, hướng đến mục tiêu trở thành định chế…",
               "score": 5.5
+            },
+            {
+              "text": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
+              "title": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
+              "ticker": "",
+              "link": "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
+              "source": "CafeF",
+              "summary": "Định giá chứng khoán Việt Nam đã lùi về vùng đáy 10 năm nhưng dòng tiền vẫn thận trọng, trong khi vàng và Bitcoin tiềm ẩn rủi ro sau chu kỳ tăng nóng. Vậy nhà đầu tư nên giữ tiền mặt, bắt đáy cổ phiếu hay chờ đợi bất động sản?",
+              "score": 5.0
+            },
+            {
+              "text": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
+              "title": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
+              "ticker": "",
+              "link": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
+              "source": "CafeF",
+              "summary": "Liên danh nhà thầu sẽ thi công hạ tầng kết nối 12 nhà ga trên tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng, với thời gian thực hiện ngắn hơn 30 ngày so với kế hoạch lựa chọn nhà thầu.",
+              "score": 5.0
+            },
+            {
+              "text": "Tuần 21-25/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "title": "Tuần 21-25/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "ticker": "ACB",
+              "link": "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
+              "source": "Vietstock",
+              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACB, CTD, FPT, GAS, HAH, PLX, STB, SHB, VNM, VJC.",
+              "score": 5.0
             }
           ]
         },
@@ -89,6 +116,24 @@
           "title": "Cổ phiếu / Doanh nghiệp",
           "items": [
             {
+              "text": "AAS: Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
+              "title": "Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
+              "ticker": "AAS",
+              "link": "https://cafef.vn/tap-doan-khach-san-dong-a-khong-con-la-co-dong-chung-khoan-smartinvest-188261221103224349.chn",
+              "source": "CafeF",
+              "summary": "Tập đoàn Khách sạn Đông Á báo cáo đã bán ra toàn bộ 900.000 cổ phiếu AAS, qua đó không còn là cổ đông Chứng khoán SmartInvest.",
+              "score": 6.5
+            },
+            {
+              "text": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
+              "source": "CafeF",
+              "summary": "Tính bình quân, số tiền ngân hàng phải hoàn trả cho mỗi nhân viên lên tới hơn 1,8 tỷ đồng.",
+              "score": 6.0
+            },
+            {
               "text": "KIS: KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
               "title": "KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
               "ticker": "KIS",
@@ -96,6 +141,15 @@
               "source": "CafeF",
               "summary": "Từ ngày 14/12/2026 đến 29/01/2027, Chứng khoán KIS tổ chức cuộc thi Bản Lĩnh Chứng Trường – Mùa All Star 2026 với tổng giá trị giải thưởng gần 350 triệu đồng. Nhà đầu tư tranh tài dựa trên tỷ lệ tăng trưởng danh mục, với cơ hội nhận xe m…",
               "score": 4.5
+            },
+            {
+              "text": "PNJ: Giá vàng hôm nay 21/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Duy trì đà đi ngang",
+              "title": "Giá vàng hôm nay 21/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Duy trì đà đi ngang",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
+              "source": "CafeF",
+              "summary": "Giá vàng trong nước ghi nhận lần thứ 6 trong 1 tuần duy trì vùng giá 131,5-135,5 triệu đồng/lượng mua bán.",
+              "score": 4.0
             },
             {
               "text": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
