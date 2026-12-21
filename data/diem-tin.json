@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T01:02:43Z",
+      "updated": "2026-12-21T02:24:05Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -26,13 +26,51 @@
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
-          "items": []
+          "items": [
+            {
+              "text": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
+              "title": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
+              "ticker": "VDS",
+              "link": "http://vietstock.vn/2026/12/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-830-1525645.htm",
+              "source": "Vietstock",
+              "summary": "Hai thập kỷ đồng hành cùng sự phát triển của thị trường chứng khoán Việt Nam, CTCP Chứng khoán Rồng Việt (HOSE: VDS) đã từng bước xây dựng nền tảng, mở rộng quy mô và hệ sinh thái tài chính – đầu tư, hướng đến mục tiêu trở thành định chế…",
+              "score": 5.5
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Cổ phiếu / Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "KIS: KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
+              "title": "KIS tổ chức cuộc thi đầu tư chứng khoán với giải thưởng gần 350 triệu đồng",
+              "ticker": "KIS",
+              "link": "https://cafef.vn/kis-to-chuc-cuoc-thi-dau-tu-chung-khoan-voi-giai-thuong-gan-350-trieu-dong-188261219190045557.chn",
+              "source": "CafeF",
+              "summary": "Từ ngày 14/12/2026 đến 29/01/2027, Chứng khoán KIS tổ chức cuộc thi Bản Lĩnh Chứng Trường – Mùa All Star 2026 với tổng giá trị giải thưởng gần 350 triệu đồng. Nhà đầu tư tranh tài dựa trên tỷ lệ tăng trưởng danh mục, với cơ hội nhận xe m…",
+              "score": 4.5
+            },
+            {
+              "text": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
+              "title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
+              "source": "CafeF",
+              "summary": "Doanh nghiệp đặt tham vọng đưa ra thị trường 50.000 căn hộ mang thương hiệu Viettel Home đến năm 2030, tương đương 5% quy mô đề án phát triển 1 triệu căn nhà ở xã hội của Chính phủ.",
+              "score": 4.0
+            },
+            {
+              "text": "Gemadept còn hơn 976 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2024",
+              "title": "Gemadept còn hơn 976 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2024",
+              "ticker": "",
+              "link": "https://cafef.vn/gemadept-con-hon-976-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2024-188261221085933184.chn",
+              "source": "CafeF",
+              "summary": "Gemadept đã sử dụng gần 2.037,9 tỷ đồng trong tổng số hơn 3.014,1 tỷ đồng huy động từ đợt chào bán cổ phiếu năm 2024, phần còn lại hơn 976,2 tỷ đồng chưa giải ngân.",
+              "score": 4.0
+            }
+          ]
         }
       ]
     },
