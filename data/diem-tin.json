@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T06:21:02Z",
+      "updated": "2026-12-21T07:50:54Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Thủy tinh trở thành ngành hàng xuất khẩu tỷ USD của Việt Nam",
+              "title": "Thủy tinh trở thành ngành hàng xuất khẩu tỷ USD của Việt Nam",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/thuy-tinh-tro-thanh-nganh-hang-xuat-khau-ty-usd-cua-viet-nam-2790064",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Chính sách ngân hàng 2026: Nới hạn mức tín dụng và tăng lực cho VAMC xử lý nợ xấu (Kỳ 2)",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Bitcoin giảm xuống dưới $46.000 khi dòng tiền rút khỏi ETF và lo ngại bảo mật gia tăng",
-              "title": "Bitcoin giảm xuống dưới $46.000 khi dòng tiền rút khỏi ETF và lo ngại bảo mật gia tăng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/cryptocurrency-news/bitcoin-giam-xuong-duoi-46000-khi-dong-tien-rut-khoi-etf-va-lo-ngai-bao-mat-gia-tang-2790027",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+              "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+              "ticker": "",
+              "link": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+              "source": "CafeF",
+              "summary": "Tính cả phiên hôm nay 21/12 thì gần 300 cổ phiếu trên sàn HNX chỉ còn 3 ngày giao dịch tại đây trước khi chuyển sang sàn HoSE.",
+              "score": 7.0
+            },
             {
               "text": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
               "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
@@ -106,15 +115,6 @@
               "link": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
               "source": "CafeF",
               "summary": "Liên danh nhà thầu sẽ thi công hạ tầng kết nối 12 nhà ga trên tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng, với thời gian thực hiện ngắn hơn 30 ngày so với kế hoạch lựa chọn nhà thầu.",
-              "score": 5.0
-            },
-            {
-              "text": "Tuần 21-25/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "title": "Tuần 21-25/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "ticker": "ACB",
-              "link": "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
-              "source": "Vietstock",
-              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACB, CTD, FPT, GAS, HAH, PLX, STB, SHB, VNM, VJC.",
               "score": 5.0
             }
           ]
