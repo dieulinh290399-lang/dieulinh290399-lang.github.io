@@ -4,13 +4,22 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T11:34:43Z",
+      "updated": "2026-12-21T12:37:08Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "title": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/loi-suat-trai-phieu-eurozone-tang-do-ky-vong-ecb-tiep-tuc-nang-lai-suat-2790255",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
               "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2%",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Chính sách ngân hàng 2026: Nới hạn mức tín dụng và tăng lực cho VAMC xử lý nợ xấu (Kỳ 2)",
-              "title": "Chính sách ngân hàng 2026: Nới hạn mức tín dụng và tăng lực cho VAMC xử lý nợ xấu (Kỳ 2)",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/chinh-sach-ngan-hang-2026-noi-han-muc-tin-dung-va-tang-luc-cho-vamc-xu-ly-no-xau-ky-2-2790032",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
+              "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
+              "source": "CafeF",
+              "summary": "Một cổ phiếu ngành nước bất ngờ trở thành tâm điểm mua ròng của khối tự doanh trong phiên đầu tuần.",
+              "score": 7.0
+            },
             {
               "text": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
               "title": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
@@ -100,21 +109,12 @@
               "score": 7.0
             },
             {
-              "text": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
-              "title": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
+              "text": "Nhà đầu tư bán tháo trên diện rộng, VN-Index mất gần 25 điểm phiên đầu tuần",
+              "title": "Nhà đầu tư bán tháo trên diện rộng, VN-Index mất gần 25 điểm phiên đầu tuần",
               "ticker": "",
-              "link": "https://cafef.vn/vinataba-nop-ngan-sach-hon-24000-ty-dong-giu-vi-the-dan-dau-toan-nganh-188261221161621335.chn",
+              "link": "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
               "source": "CafeF",
-              "summary": "Năm 2026, Vinataba ước đạt doanh thu gần 48.000 tỷ đồng, nộp ngân sách 24.370 tỷ đồng, tăng 12% so với năm trước và nằm trong nhóm 5 doanh nghiệp nhà nước có đóng góp ngân sách lớn nhất cả nước.",
-              "score": 5.5
-            },
-            {
-              "text": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
-              "title": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
-              "ticker": "",
-              "link": "http://vietstock.vn/2026/12/von-ngoai-chua-dao-chieu-thanh-khoan-thu-hep-can-them-luc-do-tu-nha-dau-tu-to-chuc-trong-nuoc-830-1524469.htm",
-              "source": "Vietstock",
-              "summary": "Thị trường chứng khoán Việt Nam đã được nâng hạng, song khối ngoại vẫn bán ròng và dòng tiền giao dịch suy giảm. Nâng hạng mở thêm cơ hội, nhưng khả năng giữ vốn và chống chịu biến động phụ thuộc đáng kể vào nội lực, trong đó có nhà đầu…",
+              "summary": "Áp lực bán gia tăng trên diện rộng, tập trung ở nhóm ngân hàng, bất động sản và chứng khoán, khiến VN-Index giảm gần 25 điểm trong phiên giao dịch đầu tuần 21/12. Thanh khoản tiếp tục duy trì ở mức thấp, trong khi khối ngoại quay lại bán…",
               "score": 5.5
             }
           ]

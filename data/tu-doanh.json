@@ -1,6 +1,6 @@
 {
   "source": "CafeF",
-  "updated": "2026-12-18T12:40:45Z",
+  "updated": "2026-12-21T12:37:21Z",
   "sessions": {
     "2026-12-14": {
       "date": "2026-12-14",
@@ -394,6 +394,97 @@
       ],
       "title": "Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH",
       "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm"
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "net": null,
+      "source": "CafeF",
+      "topBuy": [
+        {
+          "code": "BWE",
+          "v": 300.26
+        },
+        {
+          "code": "MCH",
+          "v": 189.01
+        },
+        {
+          "code": "VIB",
+          "v": 40.3
+        },
+        {
+          "code": "TPB",
+          "v": 34.73
+        },
+        {
+          "code": "VIC",
+          "v": 10.58
+        },
+        {
+          "code": "MBB",
+          "v": 9.46
+        },
+        {
+          "code": "VJC",
+          "v": 6.12
+        },
+        {
+          "code": "FRT",
+          "v": 5.5
+        },
+        {
+          "code": "STB",
+          "v": 5.16
+        },
+        {
+          "code": "FPT",
+          "v": 4.17
+        }
+      ],
+      "topSell": [
+        {
+          "code": "GMD",
+          "v": -191.26
+        },
+        {
+          "code": "EIB",
+          "v": -146.06
+        },
+        {
+          "code": "VPX",
+          "v": -97.49
+        },
+        {
+          "code": "MWG",
+          "v": -57.72
+        },
+        {
+          "code": "HPG",
+          "v": -29.13
+        },
+        {
+          "code": "VPB",
+          "v": -23.07
+        },
+        {
+          "code": "TCB",
+          "v": -20.84
+        },
+        {
+          "code": "ACB",
+          "v": -14.39
+        },
+        {
+          "code": "E1VFVN30",
+          "v": -5.47
+        },
+        {
+          "code": "FUEVFVND",
+          "v": -3.09
+        }
+      ],
+      "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
+      "link": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn"
     }
   }
 }
