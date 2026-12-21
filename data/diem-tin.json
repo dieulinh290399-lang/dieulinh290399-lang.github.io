@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T13:48:21Z",
+      "updated": "2026-12-21T14:38:01Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,6 +64,15 @@
           "title": "Vĩ mô / Thị trường",
           "items": [
             {
+              "text": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+              "title": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
+              "source": "Vietstock",
+              "summary": "Thanh khoản thị trường tiếp tục diễn biến khá trầm lắng. Nhóm bất động sản, chứng khoán rơi vào tình trạng phân hóa dòng tiền trong tuần qua.",
+              "score": 7.0
+            },
+            {
               "text": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
               "title": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
               "ticker": "",
@@ -106,15 +115,6 @@
               "link": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
               "source": "CafeF",
               "summary": "Tính cả phiên hôm nay 21/12 thì gần 300 cổ phiếu trên sàn HNX chỉ còn 3 ngày giao dịch tại đây trước khi chuyển sang sàn HoSE.",
-              "score": 7.0
-            },
-            {
-              "text": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
-              "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
-              "ticker": "",
-              "link": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
-              "source": "VnExpress",
-              "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE không khiến VN-Index được cộng thêm điểm, do chỉ số sẽ điều chỉnh hệ số chia để bảo đảm tính liên tục.",
               "score": 7.0
             }
           ]
