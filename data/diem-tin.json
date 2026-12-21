@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T05:24:11Z",
+      "updated": "2026-12-21T06:21:02Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+              "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+              "ticker": "",
+              "link": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+              "source": "VnExpress",
+              "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE không khiến VN-Index được cộng thêm điểm, do chỉ số sẽ điều chỉnh hệ số chia để bảo đảm tính liên tục.",
+              "score": 7.0
+            },
             {
               "text": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
               "title": "Vốn ngoại chưa đảo chiều, thanh khoản thu hẹp: Cần thêm lực đỡ từ nhà đầu tư tổ chức trong nước",
