@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T23:22:29Z",
+      "updated": "2026-12-21T23:55:53Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -125,6 +125,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "FPT: Khối ngoại mua ròng FPT tuần thứ tư liên tiếp, Mirae Asset dự báo lợi nhuận 2027 tăng 14.4%",
+              "title": "Khối ngoại mua ròng FPT tuần thứ tư liên tiếp, Mirae Asset dự báo lợi nhuận 2027 tăng 14.4%",
+              "ticker": "FPT",
+              "link": "https://vn.investing.com/news/economy-news/khoi-ngoai-mua-rong-fpt-tuan-thu-tu-lien-tiep-mirae-asset-du-bao-loi-nhuan-2027-tang-144-2790705",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "AAS: Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
               "title": "Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
               "ticker": "AAS",
@@ -186,15 +195,6 @@
               "source": "Vietstock",
               "summary": "Sở Giao dịch Chứng khoán Hà Nội (HNX) vừa chấp thuận cho CTCP Cảng Đoạn Xá (HNX: DXP) niêm yết bổ sung gần 8.99 triệu cp phát hành từ nguồn vốn chủ sở hữu (cổ phiếu thưởng), hiệu lực từ ngày 23/12.",
               "score": 6.0
-            },
-            {
-              "text": "FLC: Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
-              "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
-              "ticker": "FLC",
-              "link": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
-              "source": "CafeF",
-              "summary": "Thuế tỉnh Quảng Trị vừa công khai danh sách 134 người nộp thuế còn nợ ngân sách Nhà nước với tổng số tiền hơn 2.065 tỷ đồng. Trong đó, Tập đoàn FLC đứng đầu với khoản nợ gần 693,1 tỷ đồng, tiếp đến là Sơn Hải Riverside với hơn 368,5 tỷ đ…",
-              "score": 5.5
             }
           ]
         }
