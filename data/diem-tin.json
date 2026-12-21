@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T12:37:08Z",
+      "updated": "2026-12-21T13:48:21Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,6 +30,15 @@
               "score": 10.0
             },
             {
+              "text": "Vàng giảm trước dữ liệu lạm phát Mỹ; Fed diều hâu được chú ý",
+              "title": "Vàng giảm trước dữ liệu lạm phát Mỹ; Fed diều hâu được chú ý",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/vang-tang-nhe-khi-nha-dau-tu-cho-du-lieu-lam-phat-my-2789975",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
+            {
               "text": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
               "title": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
               "ticker": "BAB",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Thủy tinh trở thành ngành hàng xuất khẩu tỷ USD của Việt Nam",
-              "title": "Thủy tinh trở thành ngành hàng xuất khẩu tỷ USD của Việt Nam",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/thuy-tinh-tro-thanh-nganh-hang-xuat-khau-ty-usd-cua-viet-nam-2790064",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
+              "title": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2112-khoi-ngoai-tu-doanh-cung-ban-rong-830-1526085.htm",
+              "source": "Vietstock",
+              "summary": "Thị trường giảm mạnh trong phiên 21/12 khi VN-Index mất 24.67 điểm, về mức 1,618.66 điểm. Trong khi đó, thanh khoản giao dịch HOSE đạt 14.7 ngàn tỷ đồng, tăng gần 9% so với phiên cuối tuần trước. Giữa bối cảnh đó, khối ngoại tiếp tục bán…",
+              "score": 7.0
+            },
             {
               "text": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
               "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
@@ -107,15 +116,6 @@
               "source": "VnExpress",
               "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE không khiến VN-Index được cộng thêm điểm, do chỉ số sẽ điều chỉnh hệ số chia để bảo đảm tính liên tục.",
               "score": 7.0
-            },
-            {
-              "text": "Nhà đầu tư bán tháo trên diện rộng, VN-Index mất gần 25 điểm phiên đầu tuần",
-              "title": "Nhà đầu tư bán tháo trên diện rộng, VN-Index mất gần 25 điểm phiên đầu tuần",
-              "ticker": "",
-              "link": "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
-              "source": "CafeF",
-              "summary": "Áp lực bán gia tăng trên diện rộng, tập trung ở nhóm ngân hàng, bất động sản và chứng khoán, khiến VN-Index giảm gần 25 điểm trong phiên giao dịch đầu tuần 21/12. Thanh khoản tiếp tục duy trì ở mức thấp, trong khi khối ngoại quay lại bán…",
-              "score": 5.5
             }
           ]
         },
