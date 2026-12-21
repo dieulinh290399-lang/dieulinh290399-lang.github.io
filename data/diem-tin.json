@@ -4,7 +4,7 @@
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
       "draft": true,
-      "updated": "2026-12-21T09:43:58Z",
+      "updated": "2026-12-21T10:40:01Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
+              "title": "Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần",
+              "ticker": "BAB",
+              "link": "https://vn.investing.com/news/economy-news/giua-lan-song-ban-ra-cua-lanh-dao-va-nguoi-nha-co-phieu-bab-van-tang-tran-2790183",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Romania đặt ngân sách đầu tư 26 tỷ USD cho năm 2027",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
-              "title": "Bốn ngân hàng trung ương tăng lãi suất, một giữ nguyên: Các chiến lược AI vẫn vượt trội thị trường",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/bon-ngan-hang-trung-uong-tang-lai-suat-mot-giu-nguyen-cac-chien-luoc-ai-van-vuot-troi-thi-truong-2790023",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
             }
           ]
         },
@@ -63,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Vĩ mô / Thị trường",
           "items": [
+            {
+              "text": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
+              "title": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-vn-index-tiep-tuc-lao-doc-khoi-ngoai-quay-lai-ban-rong-nhom-large-cap-1636-1525728.htm",
+              "source": "Vietstock",
+              "summary": "Kết thúc phiên giao dịch, VN-Index giảm 24.67 điểm (-1.5%), xuống mức 1,618.66 điểm; HNX-Index giảm 1.07 điểm (-0.45%), xuống mức 238.68 điểm. Độ rộng toàn thị trường với sắc đỏ áp đảo khi bên bán có 504 mã giảm và bên mua có 180 mã tăng…",
+              "score": 7.0
+            },
             {
               "text": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
               "title": "Doanh thu gần 48.000 tỷ đồng một năm, trả lương người lao động 33 triệu đồng/tháng, Vinataba được yêu cầu đảm bảo tăng trưởng lợi nhuận hai con số",
@@ -106,15 +115,6 @@
               "link": "http://vietstock.vn/2026/12/von-ngoai-chua-dao-chieu-thanh-khoan-thu-hep-can-them-luc-do-tu-nha-dau-tu-to-chuc-trong-nuoc-830-1524469.htm",
               "source": "Vietstock",
               "summary": "Thị trường chứng khoán Việt Nam đã được nâng hạng, song khối ngoại vẫn bán ròng và dòng tiền giao dịch suy giảm. Nâng hạng mở thêm cơ hội, nhưng khả năng giữ vốn và chống chịu biến động phụ thuộc đáng kể vào nội lực, trong đó có nhà đầu…",
-              "score": 5.5
-            },
-            {
-              "text": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
-              "title": "Chứng Khoán Rồng Việt: 20 năm tiếp nối giá trị, kiến tạo tương lai",
-              "ticker": "VDS",
-              "link": "http://vietstock.vn/2026/12/chung-khoan-rong-viet-20-nam-tiep-noi-gia-tri-kien-tao-tuong-lai-830-1525645.htm",
-              "source": "Vietstock",
-              "summary": "Hai thập kỷ đồng hành cùng sự phát triển của thị trường chứng khoán Việt Nam, CTCP Chứng khoán Rồng Việt (HOSE: VDS) đã từng bước xây dựng nền tảng, mở rộng quy mô và hệ sinh thái tài chính – đầu tư, hướng đến mục tiêu trở thành định chế…",
               "score": 5.5
             }
           ]
@@ -188,12 +188,12 @@
               "score": 4.5
             },
             {
-              "text": "VPS: Chứng khoán VPS muốn đầu tư ra nước ngoài",
-              "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
-              "ticker": "VPS",
-              "link": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+              "text": "TPO: Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
+              "title": "Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
+              "ticker": "TPO",
+              "link": "https://cafef.vn/toa-an-my-tuyen-hien-nguyen-thua-kien-vingroup-phai-boi-thuong-10000-usd-188261221171423347.chn",
               "source": "CafeF",
-              "summary": "Chứng khoán VPS thông qua chủ trương đầu tư ra nước ngoài bằng hình thức mua cổ phần của một tổ chức kinh tế để tham gia quản lý.",
+              "summary": "TPO - Tòa án bang California, hạt Los Angeles (Mỹ) vừa tuyên Vingroup và VinFast thắng tuyệt đối trong vụ kiện chủ tài khoản Facebook Hiền Nguyễn phỉ báng và cạnh tranh không lành mạnh, buộc bị đơn phải bồi thường 10.000 USD. Ngoài ra, F…",
               "score": 4.0
             }
           ]
