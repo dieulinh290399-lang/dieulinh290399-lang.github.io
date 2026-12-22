@@ -4,7 +4,7 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T12:06:30Z",
+      "updated": "2026-12-22T13:29:09Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,15 +30,6 @@
               "score": 7.0
             },
             {
-              "text": "Tỷ giá hối đoái châu Á ổn định khi đồng đô la chờ dữ liệu lạm phát Mỹ, won thu hẹp đà tăng",
-              "title": "Tỷ giá hối đoái châu Á ổn định khi đồng đô la chờ dữ liệu lạm phát Mỹ, won thu hẹp đà tăng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/cac-dong-tien-chau-a-bien-dong-trai-chieu-dong-won-dao-chieu-giam-2790822",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
               "text": "Giá dầu Brent dao động trên mốc 90 USD",
               "title": "Giá dầu Brent dao động trên mốc 90 USD",
               "ticker": "",
@@ -52,6 +43,15 @@
               "title": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/vi-sao-ngan-hang-rot-rao-phat-hanh-trai-phieu-2790742",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
+              "title": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-duy-tri-da-giam-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-fed-tang-lai-suat-2790732",
               "source": "Investing",
               "summary": "",
               "score": 7.0
@@ -82,15 +82,6 @@
               "score": 8.0
             },
             {
-              "text": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
-              "title": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
-              "ticker": "",
-              "link": "https://cafef.vn/quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
-              "source": "CafeF",
-              "summary": "VEIL vẫn duy trì VN-Index làm chỉ số tham chiếu để đánh giá hiệu quả hoạt động. Tuy nhiên, trong thời gian tới, danh mục đầu tư của quỹ sẽ ít bị giới hạn hơn bởi cơ cấu của chỉ số này.",
-              "score": 8.0
-            },
-            {
               "text": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "ticker": "",
@@ -116,6 +107,15 @@
               "source": "CafeF",
               "summary": "Sau khi thủng mốc 1.600 điểm, VN-Index đảo chiều hồi phục trong phiên chiều 22/12, đóng cửa tăng nhẹ. Nhóm cổ phiếu chứng khoán, công nghệ hút tiền, trong khi khối ngoại quay lại mua ròng hơn 385 tỷ đồng.",
               "score": 6.5
+            },
+            {
+              "text": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+              "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+              "ticker": "",
+              "link": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+              "source": "CafeF",
+              "summary": "Vừa có hai phiên tăng trần sau chuỗi 21 phiên giảm sàn liên tiếp, cổ phiếu này lại khiến nhà đầu tư trải qua một phiên giao dịch đầy bất ngờ.",
+              "score": 6.5
             }
           ]
         },
@@ -124,6 +124,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "FRT: Theo dấu dòng tiền cá mập 22/12: Tự doanh mạnh tay mua ròng HCM, FRT, MWG, TCB",
+              "title": "Theo dấu dòng tiền cá mập 22/12: Tự doanh mạnh tay mua ròng HCM, FRT, MWG, TCB",
+              "ticker": "FRT",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
+              "source": "Vietstock",
+              "summary": "Tự doanh và khối ngoại đồng thời mua ròng trong phiên 22/12. Trong khi lực mua ròng của khối ngoại khá khiêm tốn. Khối tự doanh lại mua ròng đột biến ở một số cổ phiếu lớn như HCM, FRT, MWG, TCB.",
+              "score": 8.0
+            },
             {
               "text": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
               "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
@@ -140,6 +149,15 @@
               "link": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
               "source": "CafeF",
               "summary": "Bà Nguyễn Thị Bích Ngọc, vợ ông Lê Quang Vinh - thành viên độc lập HĐQT Hải Phát đã mua thành công 2 triệu cổ phiếu HPX trong thời gian từ ngày 20/11 đến ngày 18/12/2026.",
+              "score": 7.0
+            },
+            {
+              "text": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
+              "title": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
+              "ticker": "",
+              "link": "https://cafef.vn/vingroup-chiem-1-4-vn-index-quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
+              "source": "CafeF",
+              "summary": "VEIL vẫn duy trì VN-Index làm chỉ số tham chiếu để đánh giá hiệu quả hoạt động. Tuy nhiên, trong thời gian tới, danh mục đầu tư của quỹ sẽ ít bị giới hạn hơn bởi cơ cấu của chỉ số này.",
               "score": 7.0
             },
             {
@@ -177,24 +195,6 @@
               "source": "CafeF",
               "summary": "Chỉ sau 5 phiên giao dịch, cổ phiếu này đã mất gần 41% thị giá. Ngay trước chuỗi giảm sàn, một cổ đông lớn đã thoái toàn bộ hơn 10% vốn tại doanh nghiệp.",
               "score": 5.5
-            },
-            {
-              "text": "SHB: Hơn 1.5 tỷ đồng quà công nghệ chờ chủ nhân trong chặng cuối “33 năm cùng tỏa sáng” của SHB",
-              "title": "Hơn 1.5 tỷ đồng quà công nghệ chờ chủ nhân trong chặng cuối “33 năm cùng tỏa sáng” của SHB",
-              "ticker": "SHB",
-              "link": "https://vn.investing.com/news/economy-news/hon-15-ty-dong-qua-cong-nghe-cho-chu-nhan-trong-chang-cuoi-33-nam-cung-toa-sang-cua-shb-2790945",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
-              "title": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
-              "ticker": "",
-              "link": "https://cafef.vn/tap-doan-det-may-lon-nhat-viet-nam-uoc-lai-ky-luc-1918-ty-dong-mot-don-vi-tung-nam-trong-dien-kho-khan-tang-loi-nhuan-gap-14-lan-chi-sau-mot-nam-188261222145233262.chn",
-              "source": "CafeF",
-              "summary": "Theo kết quả kinh doanh năm 2026 do Vinatex công bố, doanh thu hợp nhất của tập đoàn ước đạt 20.850 tỷ đồng, tăng 7% so với năm 2025. Lợi nhuận trước thuế hợp nhất ước đạt 1.918 tỷ đồng, tăng 30% và vượt 39% kế hoạch.",
-              "score": 5.0
             }
           ]
         }
