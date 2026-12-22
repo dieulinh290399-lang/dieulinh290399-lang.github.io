@@ -4,13 +4,22 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T11:28:19Z",
+      "updated": "2026-12-22T12:06:30Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "title": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/loi-suat-trai-phieu-eurozone-tang-do-ky-vong-ecb-tiep-tuc-nang-lai-suat-2791024",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
               "title": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
@@ -43,15 +52,6 @@
               "title": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/vi-sao-ngan-hang-rot-rao-phat-hanh-trai-phieu-2790742",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
-            },
-            {
-              "text": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
-              "title": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-duy-tri-da-giam-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-fed-tang-lai-suat-2790732",
               "source": "Investing",
               "summary": "",
               "score": 7.0
