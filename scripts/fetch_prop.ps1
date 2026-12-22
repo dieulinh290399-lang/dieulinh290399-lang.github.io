@@ -13,6 +13,8 @@ if (Test-Path $outFile) {
   foreach ($p in $old.sessions.PSObject.Properties) { $store.sessions[$p.Name] = $p.Value }
 }
 $seen = @($store.sessions.Values | ForEach-Object { $_.link })
+# Bài Vietstock đã đọc nhưng chưa có số tổng: cho đọc lại (bản đọc cũ chưa lấy số tiền)
+$seenVs = @($store.sessions.Values | Where-Object { $_.source -ne 'Vietstock' -or $null -ne $_.net } | ForEach-Object { $_.link })
 
 $news = [System.IO.File]::ReadAllText($newsFile, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
 $cut = [DateTime]::UtcNow.AddDays(-4)
@@ -76,9 +78,9 @@ foreach ($it in $cands) {
 # ---------- Dự phòng: bài "Theo dấu dòng tiền cá mập dd/mm" của Vietstock (khi CafeF không đăng bài phiên đó) ----------
 # Bài viết dạng văn xuôi: lấy các mã được nêu trong phần nói về tự doanh (trước đoạn khối ngoại),
 # xếp vào mua hay bán theo từ khoá gần nhất phía trước mã (mua ròng, gom, giải ngân / bán ròng, rút vốn, xả).
-$notCodes = @('CTCK', 'VND', 'USD', 'HOSE', 'HNX', 'ETF', 'TCTD', 'NĐT', 'GDP')
+$notCodes = @('CTCK', 'VND', 'USD', 'HOSE', 'HNX', 'ETF', 'TCTD', 'NĐT', 'GDP', 'FILI', 'QUAN', 'UPCOM', 'VNINDEX')
 $vsCands = @($news.items | Where-Object {
-  $_.link -match 'vietstock\.vn' -and $_.title -match '(?i)cá mập' -and $_.title -match '(?i)tự doanh' -and $seen -notcontains $_.link -and
+  $_.link -match 'vietstock\.vn' -and $_.title -match '(?i)cá mập' -and $_.title -match '(?i)tự doanh' -and $seenVs -notcontains $_.link -and
   (-not $_.date -or (Get-Utc $_.date) -gt $cut)
 } | Select-Object -First 4)
 foreach ($it in $vsCands) {
@@ -95,11 +97,31 @@ foreach ($it in $vsCands) {
     $body = [System.Net.WebUtility]::HtmlDecode(($html.Substring($i, [Math]::Min(40000, $html.Length - $i)) -replace '(?s)<script.*?</script>', ' ' -replace '<[^>]+>', ' ')) -replace '\s+', ' '
     $stop = [regex]::Match($body, '(?i)Về phía (nhà đầu tư nước ngoài|khối ngoại)|Top 10 mã tự doanh|MÃ CHỨNG KHOÁN LIÊN QUAN| - \d{1,2}:\d{2} \d{1,2}/\d{1,2}/\d{4}')
     if ($stop.Success) { $body = $body.Substring(0, $stop.Index) }
+    # Đoạn tổng: "Tự doanh mua ròng hơn 114 tỷ đồng ..." -> lấy số tổng, chỉ đọc mã trong đoạn tự doanh (tới chữ "Khối ngoại" kế tiếp)
+    $net = $null
+    $mt = [regex]::Match($body, '(?i)(khối )?tự doanh[^.]{0,40}?(mua|bán) ròng (hơn |gần |khoảng |tới |đến )?([\d.,]+) ?(nghìn tỷ|ngàn tỷ|tỷ)')
+    if ($mt.Success) {
+      $raw = $mt.Groups[4].Value
+      $num = if ($raw -match '^\d{1,3}(,\d{3})+$') { [double]($raw -replace ',', '') } else { [double]::Parse(($raw -replace ',', '.'), [Globalization.CultureInfo]::InvariantCulture) }
+      if ($mt.Groups[5].Value -ne 'tỷ') { $num *= 1000 }
+      $net = [Math]::Round($(if ($mt.Groups[2].Value -match '(?i)bán') { -$num } else { $num }), 2)
+      $seg = $body.Substring($mt.Index)
+      $ke = [regex]::Match($seg.Substring([Math]::Min(20, $seg.Length)), '(?i)khối ngoại')
+      if ($ke.Success) { $seg = $seg.Substring(0, $ke.Index + 20) }
+      $body = $seg
+    }
+    # Số tiền từng mã: "HCM (363 tỷ đồng)"
+    $vals = @{}
+    foreach ($mv in [regex]::Matches($body, '(?<![\p{L}\d])([A-Z][A-Z0-9]{2,7}) ?\((hơn |gần |khoảng )?([\d.,]+) ?(tỷ|nghìn tỷ)')) {
+      $vv = [double]::Parse(($mv.Groups[3].Value -replace ',', '.'), [Globalization.CultureInfo]::InvariantCulture)
+      if ($mv.Groups[4].Value -ne 'tỷ') { $vv *= 1000 }
+      $vals[$mv.Groups[1].Value] = $vv
+    }
     $buyRx = '(?i)(mua ròng|gom|giải ngân|dòng tiền mua|được mua|mua vào)'
     $sellRx = '(?i)(bán ròng|rút vốn|rút ròng|xả|bị bán|bán ra|bán mạnh)'
     $buy = New-Object System.Collections.Generic.List[string]; $sell = New-Object System.Collections.Generic.List[string]
     $ctx = ''
-    foreach ($sent in ($body -split '(?<=[\.!?])\s+')) {
+    foreach ($sent in ($body -split '(?<=(?<!\.)[\.!?])\s+')) {
       # Câu chỉ nói về khối ngoại (không nhắc tự doanh): bỏ qua, tránh lẫn mã của khối ngoại
       if ($sent -match '(?i)khối ngoại|nước ngoài' -and $sent -notmatch '(?i)tự doanh|CTCK') { continue }
       foreach ($mm in [regex]::Matches($sent, '(?<![\p{L}\d])([A-Z][A-Z0-9]{2,7})(?![\p{L}\d])')) {
@@ -122,9 +144,9 @@ foreach ($it in $vsCands) {
     }
     if (-not $buy.Count -and -not $sell.Count) { Write-Host "Bỏ qua (không tách được mã): $($it.title)"; continue }
     $store.sessions[$date] = [ordered]@{
-      date = $date; net = $null; source = 'Vietstock'
-      topBuy = @($buy | ForEach-Object { [ordered]@{ code = $_; v = $null } })
-      topSell = @($sell | ForEach-Object { [ordered]@{ code = $_; v = $null } })
+      date = $date; net = $net; source = 'Vietstock'
+      topBuy = @($buy | ForEach-Object { [ordered]@{ code = $_; v = $(if ($vals.ContainsKey($_)) { $vals[$_] } else { $null }) } })
+      topSell = @($sell | ForEach-Object { [ordered]@{ code = $_; v = $(if ($vals.ContainsKey($_)) { -$vals[$_] } else { $null }) } })
       title = $it.title; link = $it.link
     }
     $added++
