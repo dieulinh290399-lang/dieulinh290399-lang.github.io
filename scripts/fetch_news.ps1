@@ -66,6 +66,10 @@ function Test-Company([string]$title) {
 $vnRx = [regex]::new('(?<![\p{L}])(việt nam|việt|vn-index|vnindex|vn30|hose|hnx|upcom|nhnn|ngân hàng nhà nước|chính phủ|thủ tướng|phó thủ tướng|chủ tịch nước|tổng bí thư|quốc hội|bộ tài chính|bộ công thương|bộ xây dựng|bộ kế hoạch|bộ nông nghiệp|bộ giao thông|bộ y tế|ủy ban chứng khoán|ubck|tp\.? ?hcm|tp hồ chí minh|hà nội|đà nẵng|hải phòng|cần thơ|bình dương|đồng nai|bắc ninh|quảng ninh|khánh hòa|tỉnh|kiều bào|tỷ đồng|nghìn tỷ|ngàn tỷ|triệu đồng|đồng/|vnđ|vnd|khối ngoại|tự doanh|ctck|nội địa|trong nước|sjc|lãi suất huy động|tín dụng|nợ xấu|vamc|ngân sách nhà nước|nsnn|kcn|khu công nghiệp)(?![\p{L}])')
 # Dấu hiệu yếu: thường là tin trong nước nếu tiêu đề không nhắc nước ngoài
 $vnWeakRx = [regex]::new('(?<![\p{L}])(xuất khẩu|nhập khẩu|nhập siêu|xuất siêu|nông sản|người dân|hộ kinh doanh|nghị định|thông tư|bộ trưởng|cao tốc|sân bay|đường sắt|metro|chung cư|căn hộ|đất nền|bất động sản|giá vàng|liên ngân hàng|tỷ giá trung tâm|ngân sách|thuế|kho bạc|địa phương|cổ phiếu|chứng khoán|vốn hóa|thanh khoản|nhà đầu tư)(?![\p{L}])')
+$foreignPlaces = 'mỹ|hoa kỳ|trung quốc|nhật bản|nhật|hàn quốc|đài loan|ấn độ|châu âu|eu|anh|đức|pháp|nga|ukraine|italy|canada|úc|australia|brazil|indonesia|thái lan|singapore|malaysia|philippines|châu á|quảng đông|thượng hải|bắc kinh|hồng kông|thâm quyến|chiết giang|giang tô'
+$foreignInstRx = [regex]::new('(?<![\p{L}])(quốc hội|chính phủ|thủ tướng|phó thủ tướng|tổng thống|bộ trưởng|bộ tài chính|bộ thương mại|tòa án|thượng viện|hạ viện|ngân hàng trung ương|chứng khoán|cổ phiếu|thị trường chứng khoán|nhà đầu tư|người dân|xuất khẩu|nhập khẩu|thuế|ngân sách|lãi suất|giá vàng|bất động sản|tỉnh|thành phố|doanh nghiệp|ngân hàng|kinh tế|lạm phát|gdp|trái phiếu) (của )?(' + $foreignPlaces + ')(?![\p{L}])')
+$foreignStartRx = [regex]::new('^\W*(mỹ|hoa kỳ|trung quốc|nhật bản|hàn quốc|đài loan|ấn độ|châu âu|eurozone|liên minh châu âu|nga|ukraine|italy|canada|australia|brazil|indonesia|thái lan|singapore|malaysia|philippines|châu á|israel|iran|saudi|ả rập|thổ nhĩ kỳ|argentina|mexico|chính quyền trump|ông trump|tổng thống)(?![\p{L}])')
+$foreignGovRx = [regex]::new('(?<![\p{L}])(thượng viện|hạ viện|nhà trắng|lầu năm góc|quốc hội (mỹ|nhật|anh|đức|pháp|hàn)|bộ thương mại mỹ|bộ tài chính mỹ)(?![\p{L}])')
 # Dấu hiệu tin thế giới
 $worldRx = [regex]::new('(?<![\p{L}])(fed|ecb|boj|boe|pboc|ngân hàng trung ương|cục dự trữ liên bang|(?<!thẩm )mỹ(?! phẩm| thuật| tho| đình| phước| hưng| lợi| xuyên| an)|hoa kỳ|thuế quan|trung quốc|nhật bản|người nhật|yên nhật|hàn quốc|đài loan|ấn độ|châu âu|eurozone|eu|liên minh châu âu|nước anh|bảng anh|anh quốc|italy|nga|ukraine|trung đông|israel|iran|ả rập|saudi|brazil|mexico|canada|australia|singapore|thái lan|indonesia|malaysia|philippines|châu á|châu phi|mỹ latinh|thụy sĩ|thổ nhĩ kỳ|argentina|romania|ba lan|bồ đào nha|tây ban nha|hy lạp|moldova|phố wall|dow jones|nasdaq|s&p|nikkei|hang seng|kospi|opec|trump|biden|tập cận bình|putin|toàn cầu|thế giới|quốc tế|đô la|đồng usd|euro|nhân dân tệ|bitcoin|tiền số|tiền điện tử|ethereum|crypto|wb|imf|world bank|banxico|thượng viện|hạ viện|nhà trắng)(?![\p{L}])')
 # Công ty nước ngoài: tin về họ thuộc Thế giới (trừ khi nói về Việt Nam)
@@ -74,8 +78,12 @@ $priceRx = [regex]::new('(?<![\p{L}])(giá vàng|vàng miếng|vàng nhẫn|tỷ
 $vnPriceRx = [regex]::new('(?<![\p{L}])(sjc|pnj|doji|bảo tín|phú quý|mi hồng|miếng|nhẫn|trong nước|tỷ giá trung tâm|vietcombank|ngân hàng thương mại|xăng ron|xăng e5|xăng e10|điều hành|petrolimex)(?![\p{L}])')
 function Get-FinalCategory([string]$title, [string]$summary, [string]$cat) {
   $tl = $title.ToLowerInvariant()
-  $isVN = $vnRx.IsMatch($tl)
+  # "Quốc hội Mỹ", "Chính phủ Nhật Bản", "chứng khoán châu Á", "tỉnh Quảng Đông"...: cơ quan / thị trường nước ngoài, không phải dấu hiệu trong nước
+  $tlVN = $foreignInstRx.Replace($tl, ' ')
+  $isVN = $vnRx.IsMatch($tlVN)
   $isWorld = $worldRx.IsMatch($tl)
+  # Tiêu đề mở đầu bằng một nước khác ("Nhật Bản hướng tới...") hoặc nói về cơ quan Mỹ (Thượng viện, Nhà Trắng...) và không nhắc Việt Nam -> Thế giới
+  if (($foreignStartRx.IsMatch($tl) -or $foreignGovRx.IsMatch($tl)) -and $tl -notmatch '(?<![\p{L}])việt(?![\p{L}])|vn-index|việt nam') { return 'the-gioi' }
   # 1) Giá vàng, tỷ giá, giá xăng dầu: trong nước nếu nói về giá ở Việt Nam, không thì thế giới
   if ($priceRx.IsMatch($tl)) { if ($vnPriceRx.IsMatch($tl) -or $isVN) { return 'trong-nuoc' } else { return 'the-gioi' } }
   # 2) Công ty nước ngoài, không dính Việt Nam
