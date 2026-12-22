@@ -4,7 +4,7 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T06:36:43Z",
+      "updated": "2026-12-22T07:53:51Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
+              "title": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-so-voi-nam-truoc-2790897",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Giá dầu Brent dao động trên mốc 90 USD",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Cổ phiếu châu Á giảm khi nhóm chip bán dẫn lao dốc sau lệnh kiểm soát xuất khẩu của Mỹ",
-              "title": "Cổ phiếu châu Á giảm khi nhóm chip bán dẫn lao dốc sau lệnh kiểm soát xuất khẩu của Mỹ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/co-phieu-chau-a-giam-khi-nhom-chip-ban-dan-lao-doc-sau-lenh-kiem-soat-xuat-khau-cua-my-2790806",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -64,6 +64,15 @@
           "title": "Trong nước",
           "items": [
             {
+              "text": "Vì sao trái phiếu doanh nghiệp niêm yết cần chuyển sang thanh toán T+0?",
+              "title": "Vì sao trái phiếu doanh nghiệp niêm yết cần chuyển sang thanh toán T+0?",
+              "ticker": "",
+              "link": "https://cafef.vn/vi-sao-trai-phieu-doanh-nghiep-niem-yet-can-chuyen-sang-thanh-toan-t0-188261222133747855.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch trái phiếu doanh nghiệp niêm yết đang được nghiên cứu chuyển từ phương thức bù trừ đa phương T+1 sang thanh toán tổng tức thời T+0, với mục tiêu phấn đấu triển khai trong nửa đầu năm 2027. Đằng sau việc rút ngắn chu kỳ thanh to…",
+              "score": 8.0
+            },
+            {
               "text": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "ticker": "",
@@ -71,6 +80,24 @@
               "source": "CafeF",
               "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE đang khiến nhiều nhà đầu tư hồi hộp theo dõi diễn biến của chỉ số VN-Index.",
               "score": 8.0
+            },
+            {
+              "text": "Muốn giảm tải cho ngân hàng phải nâng chuẩn thị trường vốn",
+              "title": "Muốn giảm tải cho ngân hàng phải nâng chuẩn thị trường vốn",
+              "ticker": "",
+              "link": "https://cafef.vn/muon-giam-tai-cho-ngan-hang-phai-nang-chuan-thi-truong-von-188261222133923628.chn",
+              "source": "CafeF",
+              "summary": "Dù thị trường chứng khoán Việt Nam đã được FTSE Russell nâng hạng lên thị trường mới nổi thứ cấp, dòng vốn ngoại vẫn rút ròng khoảng 5,34 tỷ USD trong 11 tháng năm 2026. Nghịch lý này cho thấy \"tấm vé\" nâng hạng mới chỉ mở cánh cửa; để g…",
+              "score": 6.5
+            },
+            {
+              "text": "Chủ tịch một ông lớn bất động sản muốn xuống tiền gom cổ phiếu giữa lúc thị giá giảm gần 40%",
+              "title": "Chủ tịch một ông lớn bất động sản muốn xuống tiền gom cổ phiếu giữa lúc thị giá giảm gần 40%",
+              "ticker": "",
+              "link": "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-muon-xuong-tien-gom-co-phieu-giua-luc-thi-gia-giam-gan-40-188261222144025868.chn",
+              "source": "CafeF",
+              "summary": "Nếu giao dịch thành công, riêng ba cha con vị Chủ tịch này sẽ nắm giữ gần 55 triệu cổ phiếu, tương ứng hơn 11% vốn doanh nghiệp.",
+              "score": 6.0
             },
             {
               "text": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
@@ -89,15 +116,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Giá vàng bạc hôm nay 22/12: Phú Quý, SJC, Mi hồng, BTMC giảm mạnh, chạm đáy mới",
-              "title": "Giá vàng bạc hôm nay 22/12: Phú Quý, SJC, Mi hồng, BTMC giảm mạnh, chạm đáy mới",
-              "ticker": "",
-              "link": "https://cafef.vn/gia-vang-bac-hom-nay-22-12-phu-quy-sjc-mi-hong-btmc-giam-manh-cham-day-moi-18826122209213838.chn",
-              "source": "CafeF",
-              "summary": "Giá vàng trong nước giảm mạnh theo đà rơi của thế giới.",
-              "score": 4.0
             }
           ]
         },
@@ -106,6 +124,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "HPX: Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+              "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+              "ticker": "HPX",
+              "link": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+              "source": "CafeF",
+              "summary": "Bà Nguyễn Thị Bích Ngọc, vợ ông Lê Quang Vinh - thành viên độc lập HĐQT Hải Phát đã mua thành công 2 triệu cổ phiếu HPX trong thời gian từ ngày 20/11 đến ngày 18/12/2026.",
+              "score": 7.0
+            },
             {
               "text": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
               "title": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
@@ -123,6 +150,15 @@
               "source": "CafeF",
               "summary": "Chỉ sau 4 phiên giao dịch, cổ phiếu ngân hàng này tăng hơn 44%.",
               "score": 7.0
+            },
+            {
+              "text": "BAB: Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+              "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+              "ticker": "BAB",
+              "link": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu BAB của BacABank tăng trần 4 phiên liên tiếp, đưa thị giá lên 15.000 đồng/cổ phiếu. Đáng chú ý, đà tăng gần 50% diễn ra trong bối cảnh lãnh đạo ngân hàng và người thân liên tiếp bán ra lượng lớn cổ phiếu.",
+              "score": 6.0
             },
             {
               "text": "MSB: Hai lãnh đạo MSB cùng đăng ký bán cổ phiếu",
@@ -143,6 +179,15 @@
               "score": 5.5
             },
             {
+              "text": "III: GDP quý III của Anh tăng chậm hơn dự báo, mức sống đình trệ",
+              "title": "GDP quý III của Anh tăng chậm hơn dự báo, mức sống đình trệ",
+              "ticker": "III",
+              "link": "https://vn.investing.com/news/economy-news/gdp-quy-3-cua-anh-tang-truong-06-thap-hon-du-bao-2790871",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
               "text": "IPA: IPA đem 60 triệu cổ phiếu VND góp vốn vào một công ty con",
               "title": "IPA đem 60 triệu cổ phiếu VND góp vốn vào một công ty con",
               "ticker": "IPA",
@@ -150,33 +195,6 @@
               "source": "CafeF",
               "summary": "IPA đem 60 triệu cổ phiếu VND góp vốn vào CTCP IPA Living.",
               "score": 5.0
-            },
-            {
-              "text": "VNM: VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 1)",
-              "title": "VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 1)",
-              "ticker": "VNM",
-              "link": "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-1-582-1524319.htm",
-              "source": "Vietstock",
-              "summary": "Ngành sữa Việt Nam bước vào năm 2027 với triển vọng tăng trưởng nhờ quy mô thị trường tiếp tục mở rộng, nhu cầu dinh dưỡng ngày càng đa dạng và xu hướng chuyển dịch sang các sản phẩm dinh dưỡng chuyên biệt. Tuy nhiên, sự phụ thuộc vào ng…",
-              "score": 5.0
-            },
-            {
-              "text": "Vinhomes ‘hút’ thêm 9.000 tỷ đồng từ kênh trái phiếu",
-              "title": "Vinhomes ‘hút’ thêm 9.000 tỷ đồng từ kênh trái phiếu",
-              "ticker": "",
-              "link": "https://cafef.vn/vinhomes-hut-them-9000-ty-dong-tu-kenh-trai-phieu-18826122207581223.chn",
-              "source": "CafeF",
-              "summary": "Vinhomes vừa huy động thành công 9.000 tỷ đồng thông qua chào bán lô trái phiếu mã VHML12621, kỳ hạn 24 tháng, lãi suất kết hợp 11,5%/năm.",
-              "score": 4.5
-            },
-            {
-              "text": "Vinatex lập kỷ lục lợi nhuận, lần đầu tiến sát mốc 2.000 tỷ đồng",
-              "title": "Vinatex lập kỷ lục lợi nhuận, lần đầu tiến sát mốc 2.000 tỷ đồng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/vinatex-lap-ky-luc-loi-nhuan-lan-dau-tien-sat-moc-2000-ty-dong-2790823",
-              "source": "Investing",
-              "summary": "",
-              "score": 4.0
             }
           ]
         }
