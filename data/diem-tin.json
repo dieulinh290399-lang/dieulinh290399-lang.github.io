@@ -4,19 +4,38 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T00:37:34Z",
+      "updated": "2026-12-22T01:35:28Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Giá vàng duy trì đà giảm khi giá dầu tăng làm dấy lo ngại lạm phát và Fed tăng lãi suất",
+              "title": "Giá vàng duy trì đà giảm khi giá dầu tăng làm dấy lo ngại lạm phát và Fed tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-duy-tri-da-giam-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-fed-tang-lai-suat-2790732",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
+            {
+              "text": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
+              "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
+              "ticker": "",
+              "link": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
+              "source": "CafeF",
+              "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE đang khiến nhiều nhà đầu tư hồi hộp theo dõi diễn biến của chỉ số VN-Index.",
+              "score": 8.0
+            },
             {
               "text": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
               "title": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
@@ -32,7 +51,44 @@
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
+              "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
+              "ticker": "",
+              "link": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
+              "source": "CafeF",
+              "summary": "Chỉ sau 5 phiên giao dịch, cổ phiếu này đã mất gần 41% thị giá. Ngay trước chuỗi giảm sàn, một cổ đông lớn đã thoái toàn bộ hơn 10% vốn tại doanh nghiệp.",
+              "score": 5.5
+            },
+            {
+              "text": "Vinhomes ‘hút’ thêm 9.000 tỷ đồng từ kênh trái phiếu",
+              "title": "Vinhomes ‘hút’ thêm 9.000 tỷ đồng từ kênh trái phiếu",
+              "ticker": "",
+              "link": "https://cafef.vn/vinhomes-hut-them-9000-ty-dong-tu-kenh-trai-phieu-18826122207581223.chn",
+              "source": "CafeF",
+              "summary": "Vinhomes vừa huy động thành công 9.000 tỷ đồng thông qua chào bán lô trái phiếu mã VHML12621, kỳ hạn 24 tháng, lãi suất kết hợp 11,5%/năm.",
+              "score": 4.5
+            },
+            {
+              "text": "SMC: Chủ tịch SMC nhận chuyển nhượng hơn 22 triệu quyền mua cổ phiếu trong đợt chào bán",
+              "title": "Chủ tịch SMC nhận chuyển nhượng hơn 22 triệu quyền mua cổ phiếu trong đợt chào bán",
+              "ticker": "SMC",
+              "link": "https://cafef.vn/chu-tich-smc-nhan-chuyen-nhuong-hon-22-trieu-quyen-mua-co-phieu-trong-dot-chao-ban-188261222075913147.chn",
+              "source": "CafeF",
+              "summary": "Chủ tịch Nguyễn Hoàng Anh đã nhận chuyển nhượng 22,12 triệu quyền mua cổ phiếu, tương đương được mua thêm 11,06 triệu cổ phiếu trong đợt chào bán của SMC.",
+              "score": 4.0
+            },
+            {
+              "text": "MSB: MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
+              "title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
+              "ticker": "MSB",
+              "link": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
+              "source": "VnExpress",
+              "summary": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh.",
+              "score": 4.0
+            }
+          ]
         }
       ]
     },
