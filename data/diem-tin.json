@@ -1,10 +1,46 @@
 {
   "items": [
     {
+      "date": "2026-12-23",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
+      "draft": true,
+      "updated": "2026-12-22T00:27:09Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": []
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
+              "title": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
+              "ticker": "",
+              "link": "https://cafef.vn/thu-tuong-lay-doi-song-nguoi-dan-lam-thuoc-do-chat-luong-tang-truong-188261222071739415.chn",
+              "source": "CafeF",
+              "summary": "Xuất nhập khẩu vượt nghìn tỷ USD, công nghiệp và tiêu dùng cùng tăng hai con số. Thủ tướng Lê Minh Hưng yêu cầu ngành công thương tăng giá trị giữ lại trong nước, giúp doanh nghiệp Việt lớn mạnh, nâng thu nhập và cải thiện đời sống người…",
+              "score": 6.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": []
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 22/12",
-      "draft": true,
-      "updated": "2026-12-21T23:55:53Z",
+      "draft": false,
+      "updated": "2026-12-22T00:27:09Z",
       "sections": [
         {
           "key": "the-gioi",
