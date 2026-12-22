@@ -4,22 +4,13 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T10:33:53Z",
+      "updated": "2026-12-22T11:28:19Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
-            {
-              "text": "Giá vàng giảm khi đồng USD tăng và lo ngại Fed tiếp tục tăng lãi suất",
-              "title": "Giá vàng giảm khi đồng USD tăng và lo ngại Fed tiếp tục tăng lãi suất",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-duy-tri-da-giam-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-fed-tang-lai-suat-2790732",
-              "source": "Investing",
-              "summary": "",
-              "score": 10.0
-            },
             {
               "text": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
               "title": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm trước",
@@ -52,6 +43,15 @@
               "title": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/vi-sao-ngan-hang-rot-rao-phat-hanh-trai-phieu-2790742",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
+              "title": "Giá vàng giảm khi đồng USD ổn định trước dữ liệu lạm phát Mỹ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-duy-tri-da-giam-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-fed-tang-lai-suat-2790732",
               "source": "Investing",
               "summary": "",
               "score": 7.0
@@ -109,12 +109,12 @@
               "score": 7.0
             },
             {
-              "text": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
-              "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+              "text": "Chứng khoán thoát hiểm phút chót",
+              "title": "Chứng khoán thoát hiểm phút chót",
               "ticker": "",
-              "link": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+              "link": "https://cafef.vn/chung-khoan-thoat-hiem-phut-chot-188261222164459969.chn",
               "source": "CafeF",
-              "summary": "Vừa có hai phiên tăng trần sau chuỗi 21 phiên giảm sàn liên tiếp, cổ phiếu này lại khiến nhà đầu tư trải qua một phiên giao dịch đầy bất ngờ.",
+              "summary": "Sau khi thủng mốc 1.600 điểm, VN-Index đảo chiều hồi phục trong phiên chiều 22/12, đóng cửa tăng nhẹ. Nhóm cổ phiếu chứng khoán, công nghệ hút tiền, trong khi khối ngoại quay lại mua ròng hơn 385 tỷ đồng.",
               "score": 6.5
             }
           ]
