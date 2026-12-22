@@ -4,7 +4,7 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T14:20:09Z",
+      "updated": "2026-12-22T15:11:36Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -12,8 +12,8 @@
           "title": "Thế giới",
           "items": [
             {
-              "text": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
-              "title": "Lợi suất trái phiếu Eurozone tăng do kỳ vọng ECB tiếp tục nâng lãi suất",
+              "text": "Lợi suất trái phiếu eurozone tăng do kỳ vọng ECB nâng lãi suất",
+              "title": "Lợi suất trái phiếu eurozone tăng do kỳ vọng ECB nâng lãi suất",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/loi-suat-trai-phieu-eurozone-tang-do-ky-vong-ecb-tiep-tuc-nang-lai-suat-2791024",
               "source": "Investing",
@@ -82,6 +82,15 @@
               "score": 8.0
             },
             {
+              "text": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
+              "title": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
+              "ticker": "",
+              "link": "https://cafef.vn/quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
+              "source": "CafeF",
+              "summary": "VEIL vẫn duy trì VN-Index làm chỉ số tham chiếu để đánh giá hiệu quả hoạt động. Tuy nhiên, trong thời gian tới, danh mục đầu tư của quỹ sẽ ít bị giới hạn hơn bởi cơ cấu của chỉ số này.",
+              "score": 8.0
+            },
+            {
               "text": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
               "ticker": "",
@@ -107,15 +116,6 @@
               "source": "CafeF",
               "summary": "Sau khi thủng mốc 1.600 điểm, VN-Index đảo chiều hồi phục trong phiên chiều 22/12, đóng cửa tăng nhẹ. Nhóm cổ phiếu chứng khoán, công nghệ hút tiền, trong khi khối ngoại quay lại mua ròng hơn 385 tỷ đồng.",
               "score": 6.5
-            },
-            {
-              "text": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
-              "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
-              "ticker": "",
-              "link": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
-              "source": "CafeF",
-              "summary": "Vừa có hai phiên tăng trần sau chuỗi 21 phiên giảm sàn liên tiếp, cổ phiếu này lại khiến nhà đầu tư trải qua một phiên giao dịch đầy bất ngờ.",
-              "score": 6.5
             }
           ]
         },
@@ -134,6 +134,15 @@
               "score": 8.0
             },
             {
+              "text": "THD: Cổ phiếu Thaiholdings (THD) tăng dựng đứng gần 81% chỉ sau hơn một tuần",
+              "title": "Cổ phiếu Thaiholdings (THD) tăng dựng đứng gần 81% chỉ sau hơn một tuần",
+              "ticker": "THD",
+              "link": "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
+              "source": "CafeF",
+              "summary": "Sau chuỗi 4 phiên giảm sàn liên tiếp, cổ phiếu THD của Thaiholdings bất ngờ đảo chiều tăng mạnh, ghi nhận 6 phiên tăng trần trong 8 phiên giao dịch gần nhất. Đà tăng kéo vốn hóa doanh nghiệp tăng thêm hơn 12.600 tỷ đồng.",
+              "score": 7.0
+            },
+            {
               "text": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
               "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
               "ticker": "",
@@ -149,15 +158,6 @@
               "link": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
               "source": "CafeF",
               "summary": "Bà Nguyễn Thị Bích Ngọc, vợ ông Lê Quang Vinh - thành viên độc lập HĐQT Hải Phát đã mua thành công 2 triệu cổ phiếu HPX trong thời gian từ ngày 20/11 đến ngày 18/12/2026.",
-              "score": 7.0
-            },
-            {
-              "text": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
-              "title": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
-              "ticker": "",
-              "link": "https://cafef.vn/vingroup-chiem-1-4-vn-index-quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
-              "source": "CafeF",
-              "summary": "VEIL vẫn duy trì VN-Index làm chỉ số tham chiếu để đánh giá hiệu quả hoạt động. Tuy nhiên, trong thời gian tới, danh mục đầu tư của quỹ sẽ ít bị giới hạn hơn bởi cơ cấu của chỉ số này.",
               "score": 7.0
             },
             {
