@@ -4,7 +4,7 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T08:40:39Z",
+      "updated": "2026-12-22T09:37:15Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,6 +64,15 @@
           "title": "Trong nước",
           "items": [
             {
+              "text": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+              "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+              "ticker": "",
+              "link": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+              "source": "CafeF",
+              "summary": "Dòng tiền phân tán tại nhiều chi nhánh, đại lý và điểm bán, dữ liệu tài chính thiếu tính tức thời khiến doanh nghiệp gặp khó khăn trong điều phối nguồn vốn, thậm chí xảy ra tình trạng nơi thừa vốn, nơi vẫn phải đi vay. Theo ông Hoàng Tru…",
+              "score": 8.0
+            },
+            {
               "text": "Vì sao trái phiếu doanh nghiệp niêm yết cần chuyển sang thanh toán T+0?",
               "title": "Vì sao trái phiếu doanh nghiệp niêm yết cần chuyển sang thanh toán T+0?",
               "ticker": "",
@@ -91,6 +100,15 @@
               "score": 8.0
             },
             {
+              "text": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+              "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+              "ticker": "",
+              "link": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+              "source": "CafeF",
+              "summary": "Vừa có hai phiên tăng trần sau chuỗi 21 phiên giảm sàn liên tiếp, cổ phiếu này lại khiến nhà đầu tư trải qua một phiên giao dịch đầy bất ngờ.",
+              "score": 6.5
+            },
+            {
               "text": "Muốn giảm tải cho ngân hàng phải nâng chuẩn thị trường vốn",
               "title": "Muốn giảm tải cho ngân hàng phải nâng chuẩn thị trường vốn",
               "ticker": "",
@@ -98,24 +116,6 @@
               "source": "CafeF",
               "summary": "Dù thị trường chứng khoán Việt Nam đã được FTSE Russell nâng hạng lên thị trường mới nổi thứ cấp, dòng vốn ngoại vẫn rút ròng khoảng 5,34 tỷ USD trong 11 tháng năm 2026. Nghịch lý này cho thấy \"tấm vé\" nâng hạng mới chỉ mở cánh cửa; để g…",
               "score": 6.5
-            },
-            {
-              "text": "Chủ tịch một ông lớn bất động sản muốn xuống tiền gom cổ phiếu giữa lúc thị giá giảm gần 40%",
-              "title": "Chủ tịch một ông lớn bất động sản muốn xuống tiền gom cổ phiếu giữa lúc thị giá giảm gần 40%",
-              "ticker": "",
-              "link": "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-muon-xuong-tien-gom-co-phieu-giua-luc-thi-gia-giam-gan-40-188261222144025868.chn",
-              "source": "CafeF",
-              "summary": "Nếu giao dịch thành công, riêng ba cha con vị Chủ tịch này sẽ nắm giữ gần 55 triệu cổ phiếu, tương ứng hơn 11% vốn doanh nghiệp.",
-              "score": 6.0
-            },
-            {
-              "text": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
-              "title": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
-              "ticker": "",
-              "link": "https://cafef.vn/thu-tuong-lay-doi-song-nguoi-dan-lam-thuoc-do-chat-luong-tang-truong-188261222071739415.chn",
-              "source": "CafeF",
-              "summary": "Xuất nhập khẩu vượt nghìn tỷ USD, công nghiệp và tiêu dùng cùng tăng hai con số. Thủ tướng Lê Minh Hưng yêu cầu ngành công thương tăng giá trị giữ lại trong nước, giúp doanh nghiệp Việt lớn mạnh, nâng thu nhập và cải thiện đời sống người…",
-              "score": 6.0
             }
           ]
         },
@@ -124,6 +124,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+              "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+              "ticker": "",
+              "link": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch của khối ngoại mua ròng 385 tỷ đồng.",
+              "score": 7.0
+            },
             {
               "text": "HPX: Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
               "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
@@ -170,30 +179,21 @@
               "score": 5.5
             },
             {
-              "text": "III: GDP quý III của Anh tăng chậm hơn dự báo, mức sống đình trệ",
-              "title": "GDP quý III của Anh tăng chậm hơn dự báo, mức sống đình trệ",
-              "ticker": "III",
-              "link": "https://vn.investing.com/news/economy-news/gdp-quy-3-cua-anh-tang-truong-06-thap-hon-du-bao-2790871",
+              "text": "SHB: Hơn 1.5 tỷ đồng quà công nghệ chờ chủ nhân trong chặng cuối “33 năm cùng tỏa sáng” của SHB",
+              "title": "Hơn 1.5 tỷ đồng quà công nghệ chờ chủ nhân trong chặng cuối “33 năm cùng tỏa sáng” của SHB",
+              "ticker": "SHB",
+              "link": "https://vn.investing.com/news/economy-news/hon-15-ty-dong-qua-cong-nghe-cho-chu-nhan-trong-chang-cuoi-33-nam-cung-toa-sang-cua-shb-2790945",
               "source": "Investing",
               "summary": "",
               "score": 5.0
             },
             {
-              "text": "IPA: IPA đem 60 triệu cổ phiếu VND góp vốn vào một công ty con",
-              "title": "IPA đem 60 triệu cổ phiếu VND góp vốn vào một công ty con",
-              "ticker": "IPA",
-              "link": "https://cafef.vn/ipa-dem-60-trieu-co-phieu-vnd-gop-von-vao-mot-cong-ty-con-188261222112313853.chn",
+              "text": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
+              "title": "Tập đoàn dệt may lớn nhất Việt Nam ước lãi kỷ lục 1.918 tỷ đồng: Một đơn vị từng nằm trong diện khó khăn tăng lợi nhuận gấp 14 lần chỉ sau một năm",
+              "ticker": "",
+              "link": "https://cafef.vn/tap-doan-det-may-lon-nhat-viet-nam-uoc-lai-ky-luc-1918-ty-dong-mot-don-vi-tung-nam-trong-dien-kho-khan-tang-loi-nhuan-gap-14-lan-chi-sau-mot-nam-188261222145233262.chn",
               "source": "CafeF",
-              "summary": "IPA đem 60 triệu cổ phiếu VND góp vốn vào CTCP IPA Living.",
-              "score": 5.0
-            },
-            {
-              "text": "VNM: VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 1)",
-              "title": "VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 1)",
-              "ticker": "VNM",
-              "link": "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-1-582-1524319.htm",
-              "source": "Vietstock",
-              "summary": "Ngành sữa Việt Nam bước vào năm 2027 với triển vọng tăng trưởng nhờ quy mô thị trường tiếp tục mở rộng, nhu cầu dinh dưỡng ngày càng đa dạng và xu hướng chuyển dịch sang các sản phẩm dinh dưỡng chuyên biệt. Tuy nhiên, sự phụ thuộc vào ng…",
+              "summary": "Theo kết quả kinh doanh năm 2026 do Vinatex công bố, doanh thu hợp nhất của tập đoàn ước đạt 20.850 tỷ đồng, tăng 7% so với năm 2025. Lợi nhuận trước thuế hợp nhất ước đạt 1.918 tỷ đồng, tăng 30% và vượt 39% kế hoạch.",
               "score": 5.0
             }
           ]
