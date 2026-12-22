@@ -4,7 +4,7 @@
       "date": "2026-12-23",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 23/12",
       "draft": true,
-      "updated": "2026-12-22T01:35:28Z",
+      "updated": "2026-12-22T02:38:02Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,33 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Giá dầu Brent dao động trên mốc 90 USD",
+              "title": "Giá dầu Brent dao động trên mốc 90 USD",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-dau-brent-dao-dong-tren-moc-90-usd-2790749",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
+              "title": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/vi-sao-ngan-hang-rot-rao-phat-hanh-trai-phieu-2790742",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "EU dự kiến phát hành tới 110 tỷ euro trái phiếu trong nửa đầu năm 2027",
+              "title": "EU dự kiến phát hành tới 110 tỷ euro trái phiếu trong nửa đầu năm 2027",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/eu-du-kien-phat-hanh-toi-110-ty-euro-trai-phieu-trong-nua-dau-nam-2027-772-1526143.htm",
+              "source": "Vietstock",
+              "summary": "Tính chung cả năm 2027, EC dự kiến phát hành 200 tỷ euro trái phiếu, tăng 20 tỷ euro so với mục tiêu năm 2026; quy mô phát hành cả năm sẽ được xác định chính thức vào tháng 6/2027.",
+              "score": 5.0
             }
           ]
         },
