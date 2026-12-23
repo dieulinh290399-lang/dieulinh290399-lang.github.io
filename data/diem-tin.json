@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T02:37:11Z",
+      "updated": "2026-12-23T03:35:57Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -27,6 +27,15 @@
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
+            {
+              "text": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
+              "title": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
+              "source": "CafeF",
+              "summary": "Giá vàng hôm nay đi ngang so với hôm qua, dừng ở mốc thấp nhất trong 20 ngày qua.",
+              "score": 7.0
+            },
             {
               "text": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
               "title": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
@@ -68,6 +77,15 @@
               "link": "https://vn.investing.com/news/economy-news/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-tang-cuong-noi-luc-tai-chinh-2791606",
               "source": "Investing",
               "summary": "",
+              "score": 4.0
+            },
+            {
+              "text": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+              "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+              "ticker": "",
+              "link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+              "source": "VnExpress",
+              "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
               "score": 4.0
             }
           ]
