@@ -4,13 +4,22 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T06:37:25Z",
+      "updated": "2026-12-23T07:53:02Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Fed sẽ chọn chống lạm phát hay hỗ trợ tăng trưởng trong năm 2027?",
+              "title": "Fed sẽ chọn chống lạm phát hay hỗ trợ tăng trưởng trong năm 2027?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/fed-se-chon-chong-lam-phat-hay-ho-tro-tang-truong-trong-nam-2027-2791696",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
               "title": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
@@ -19,6 +28,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "WGC cảnh báo giá vàng có thể lùi về 3.500 USD/ounce nếu áp lực bán gia tăng",
+              "title": "WGC cảnh báo giá vàng có thể lùi về 3.500 USD/ounce nếu áp lực bán gia tăng",
+              "ticker": "WGC",
+              "link": "https://vn.investing.com/news/commodities-news/wgc-canh-bao-gia-vang-co-the-lui-ve-3500-usdounce-neu-ap-luc-ban-gia-tang-2791680",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Chứng khoán châu Á phân hóa khi nhà đầu tư chờ dữ liệu lạm phát PCE",
@@ -34,15 +52,6 @@
               "title": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
               "ticker": "",
               "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-on-dinh-khi-dong-usd-gan-muc-cao-21-thang-2791649",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
-              "title": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/hiep-dinh-art-co-hoi-thuong-mai-va-bai-toan-canh-tranh-2791644",
               "source": "Investing",
               "summary": "",
               "score": 5.0
@@ -73,6 +82,15 @@
               "score": 7.0
             },
             {
+              "text": "Từ nền kinh tế nghèo đến quy mô hàng trăm tỷ USD",
+              "title": "Từ nền kinh tế nghèo đến quy mô hàng trăm tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-nen-kinh-te-ngheo-den-quy-mo-hang-tram-ty-usd-188261223133405372.chn",
+              "source": "CafeF",
+              "summary": "Sau 40 năm thực hiện công cuộc Đổi mới, quy mô GDP Việt Nam năm 2026 dự kiến vượt 14 triệu tỷ đồng. Từ một quốc gia nghèo, Việt Nam đã vươn lên trở thành nền kinh tế lớn thứ 32 thế giới vào năm 2025.",
+              "score": 6.0
+            },
+            {
               "text": "Nhịp đập Thị trường 23/12: Áp lực từ nhóm Vingroup kéo VN-Index lùi gần 9 điểm, thanh khoản phiên sáng dè dặt",
               "title": "Nhịp đập Thị trường 23/12: Áp lực từ nhóm Vingroup kéo VN-Index lùi gần 9 điểm, thanh khoản phiên sáng dè dặt",
               "ticker": "",
@@ -82,6 +100,15 @@
               "score": 6.0
             },
             {
+              "text": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
+              "title": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tinh-den-2112-tang-truong-tin-dung-toan-he-thong-dat-155-2791676",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
               "text": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
               "title": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
               "ticker": "",
@@ -89,15 +116,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
-              "title": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
-              "ticker": "",
-              "link": "https://cafef.vn/gia-vang-bac-23-12-sjc-phu-quy-mi-hong-btmc-ra-sao-sau-phien-roi-manh-cua-the-gioi-188261223101147736.chn",
-              "source": "CafeF",
-              "summary": "Diễn biến giá vàng thế giới trong tháng cuối năm là điều chỉnh giảm và dò đáy.",
-              "score": 4.0
             }
           ]
         },
@@ -107,6 +125,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "DXG: Nhà sáng lập Đất Xanh Lương Trí Thìn muốn chi hơn 190 tỷ đồng mua thêm cổ phiếu DXG",
+              "title": "Nhà sáng lập Đất Xanh Lương Trí Thìn muốn chi hơn 190 tỷ đồng mua thêm cổ phiếu DXG",
+              "ticker": "DXG",
+              "link": "https://cafef.vn/nha-sang-lap-dat-xanh-luong-tri-thin-muon-chi-hon-190-ty-dong-mua-them-co-phieu-dxg-188261223134100754.chn",
+              "source": "CafeF",
+              "summary": "Nhà sáng lập Đất Xanh đăng ký mua thêm 20 triệu cổ phiếu DXG, qua đó nâng tỷ lệ sở hữu dự kiến lên 17,11%.",
+              "score": 7.0
+            },
+            {
               "text": "Cộng hưởng cổ tức cổ phiếu và phát hành riêng lẻ, vốn điều lệ Vietcombank hướng tới 107,670 tỷ đồng",
               "title": "Cộng hưởng cổ tức cổ phiếu và phát hành riêng lẻ, vốn điều lệ Vietcombank hướng tới 107,670 tỷ đồng",
               "ticker": "",
@@ -114,6 +141,15 @@
               "source": "Investing",
               "summary": "",
               "score": 6.0
+            },
+            {
+              "text": "MWG: Bán lẻ cuối năm tăng tốc: MWG, DGW sớm hoàn thành kế hoạch, FRT lãi tăng gấp đôi",
+              "title": "Bán lẻ cuối năm tăng tốc: MWG, DGW sớm hoàn thành kế hoạch, FRT lãi tăng gấp đôi",
+              "ticker": "MWG",
+              "link": "https://cafef.vn/ban-le-cuoi-nam-tang-toc-mwg-dgw-som-hoan-thanh-ke-hoach-frt-lai-tang-gap-doi-188261223144144621.chn",
+              "source": "CafeF",
+              "summary": "Sức mua cải thiện giúp nhiều doanh nghiệp bán lẻ ghi nhận kết quả kinh doanh tích cực. Trong đó, MWG và DGW đã hoàn thành kế hoạch doanh thu năm 2026 chỉ sau 11 tháng, còn FPT Retail ghi nhận lợi nhuận 9 tháng tăng hơn 111%. Tuy nhiên, b…",
+              "score": 5.5
             },
             {
               "text": "Chủ tịch một ông lớn bất động sản vừa gom lại 10 triệu cổ phiếu sau quãng liên tục bị bán giải chấp",
@@ -159,24 +195,6 @@
               "source": "CafeF",
               "summary": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức…",
               "score": 5.0
-            },
-            {
-              "text": "ACB: Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max, hơn nửa tỷ đồng tiền thưởng đã có chủ",
-              "title": "Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max, hơn nửa tỷ đồng tiền thưởng đã có chủ",
-              "ticker": "ACB",
-              "link": "https://vn.investing.com/news/economy-news/khach-hang-acb-lien-tiep-trung-iphone-18-pro-max-hon-nua-ty-dong-tien-thuong-da-co-chu-2791655",
-              "source": "Investing",
-              "summary": "",
-              "score": 4.0
-            },
-            {
-              "text": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
-              "title": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-tang-cuong-noi-luc-tai-chinh-2791606",
-              "source": "Investing",
-              "summary": "",
-              "score": 4.0
             }
           ]
         }
