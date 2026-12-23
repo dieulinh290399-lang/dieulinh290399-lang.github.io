@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T12:05:24Z",
+      "updated": "2026-12-23T13:29:14Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,6 +64,15 @@
           "title": "Trong nước",
           "items": [
             {
+              "text": "Theo dấu dòng tiền cá mập 23/12: Tự doanh mua ròng phiên thứ tư liên tiếp, dồn lực vào GMD",
+              "title": "Theo dấu dòng tiền cá mập 23/12: Tự doanh mua ròng phiên thứ tư liên tiếp, dồn lực vào GMD",
+              "ticker": "GMD",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
+              "source": "Vietstock",
+              "summary": "Giữa lúc thị trường liên tục chịu áp lực giảm và thanh khoản co hẹp về cuối năm, tự doanh công ty chứng khoán vẫn mua ròng phiên thứ tư liên tiếp. Khối ngoại quay lại bán ròng, song cường độ đã nhẹ hơn nhiều so với những đợt bán mạnh ở g…",
+              "score": 9.0
+            },
+            {
               "text": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
               "title": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
               "ticker": "",
@@ -107,15 +116,6 @@
               "source": "Vietstock",
               "summary": "Tính đến 10h30 phiên giao dịch ngày 23/12/2026, thị trường giao dịch trong trạng thái thận trọng khi lực bán dần chiếm ưu thế ở nhóm cổ phiếu vốn hóa lớn. Chỉ số VN-Index giảm 8.85 điểm so với tham chiếu xuống mốc 1,610.74 điểm, áp sát v…",
               "score": 6.0
-            },
-            {
-              "text": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
-              "title": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
-              "source": "CafeF",
-              "summary": "Giá vàng hôm nay đi ngang so với hôm qua, dừng ở mốc thấp nhất trong 20 ngày qua.",
-              "score": 6.0
             }
           ]
         },
@@ -157,7 +157,7 @@
               "ticker": "TSI",
               "link": "http://vietstock.vn/2026/12/mot-doanh-nghiep-phan-mem-sap-dua-gan-837-trieu-cp-len-upcom-830-1526735.htm",
               "source": "Vietstock",
-              "summary": "Ngày 21/12, Sở Giao dịch Chứng khoán Hà Nội (HNX) chấp thuận đăng ký giao dịch cổ phiếu TSI của CTCP Công nghệ phần mềm Tinh Vân (Tinhvan Software).",
+              "summary": "Ngày 21/12, Sở Giao dịch Chứng khoán Hà Nội (HNX) chấp thuận đăng ký giao dịch cổ phiếu TSI của CTCP Công nghệ phần mềm Tinh Vân (Tinhvan Software). Một ngày sau, TSI thông báo giá tham chiếu 12,200 đồng/cp cho ngày giao dịch đầu tiên 08…",
               "score": 5.5
             },
             {
