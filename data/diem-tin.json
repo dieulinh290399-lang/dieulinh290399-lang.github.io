@@ -4,25 +4,54 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T01:37:23Z",
+      "updated": "2026-12-23T02:37:11Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Hợp đồng tương lai Mỹ ổn định sau khi Phố Wall giảm vì hạn chế xuất khẩu chip AI",
+              "title": "Hợp đồng tương lai Mỹ ổn định sau khi Phố Wall giảm vì hạn chế xuất khẩu chip AI",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/hop-dong-tuong-lai-my-on-dinh-sau-khi-pho-wall-giam-vi-han-che-xuat-khau-chip-ai-2791545",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Trong nước",
-          "items": []
+          "items": [
+            {
+              "text": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
+              "title": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tang-truong-kinh-te-xa-hoi-tphcm-va-vai-tro-tin-dung-ngan-hang-nam-2026-2791621",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "ACV: Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
+              "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
+              "ticker": "ACV",
+              "link": "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn",
+              "source": "CafeF",
+              "summary": "Ngoài hàng nghìn tỷ đồng công nợ tại các ngân hàng và doanh nghiệp cung cấp dịch vụ hàng không, Bamboo Airways còn nợ tiền thuế, bảo hiểm xã hội, tiền lương và tiền hoàn vé của khách hàng. Hãng đang đề xuất dành 90% lợi nhuận hợp tác kin…",
+              "score": 5.0
+            },
             {
               "text": "KIS: Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
               "title": "Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
@@ -31,6 +60,15 @@
               "source": "CafeF",
               "summary": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức…",
               "score": 5.0
+            },
+            {
+              "text": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
+              "title": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-tang-cuong-noi-luc-tai-chinh-2791606",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.0
             }
           ]
         }
