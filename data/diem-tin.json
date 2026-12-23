@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T14:21:22Z",
+      "updated": "2026-12-23T15:14:14Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,6 +39,15 @@
               "score": 7.0
             },
             {
+              "text": "Đồng đô la Mỹ tăng giá sau dữ liệu lạm phát cao hơn dự báo",
+              "title": "Đồng đô la Mỹ tăng giá sau dữ liệu lạm phát cao hơn dự báo",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-on-dinh-khi-dong-usd-gan-muc-cao-21-thang-2791649",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
               "text": "Chứng khoán châu Á phân hóa khi nhà đầu tư chờ dữ liệu lạm phát PCE",
               "title": "Chứng khoán châu Á phân hóa khi nhà đầu tư chờ dữ liệu lạm phát PCE",
               "ticker": "",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
-              "title": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
-              "ticker": "",
-              "link": "https://cafef.vn/nvidia-bi-ha-muc-tin-nhiem-du-nam-trong-tay-gan-30-ty-usd-tien-mat-188261223153418244.chn",
-              "source": "CafeF",
-              "summary": "Xét riêng về năng lực tài chính, Nvidia hiện vẫn sở hữu một bảng cân đối thuộc nhóm mạnh nhất ngành công nghệ.",
-              "score": 6.0
             }
           ]
         },
