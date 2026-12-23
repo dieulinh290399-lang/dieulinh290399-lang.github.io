@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T10:35:22Z",
+      "updated": "2026-12-23T11:28:54Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -16,15 +16,6 @@
               "title": "Fed sẽ chọn chống lạm phát hay hỗ trợ tăng trưởng trong năm 2027?",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/fed-se-chon-chong-lam-phat-hay-ho-tro-tang-truong-trong-nam-2027-2791696",
-              "source": "Investing",
-              "summary": "",
-              "score": 10.0
-            },
-            {
-              "text": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
-              "title": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giu-gan-muc-thap-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-lai-suat-fed-2791626",
               "source": "Investing",
               "summary": "",
               "score": 10.0
@@ -55,6 +46,15 @@
               "source": "CafeF",
               "summary": "Xét riêng về năng lực tài chính, Nvidia hiện vẫn sở hữu một bảng cân đối thuộc nhóm mạnh nhất ngành công nghệ.",
               "score": 6.0
+            },
+            {
+              "text": "Các đồng tiền châu Á giảm khi đồng USD tăng trước dữ liệu lạm phát Mỹ",
+              "title": "Các đồng tiền châu Á giảm khi đồng USD tăng trước dữ liệu lạm phát Mỹ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-on-dinh-khi-dong-usd-gan-muc-cao-21-thang-2791649",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             }
           ]
         },
@@ -125,6 +125,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "GMD: Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
+              "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
+              "ticker": "GMD",
+              "link": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
+              "source": "CafeF",
+              "summary": "Bộ ba cổ phiếu GMD, TCB và MWG đồng loạt trở thành tâm điểm mua ròng của khối này.",
+              "score": 10.0
+            },
+            {
               "text": "DXG: Nhà sáng lập Đất Xanh Lương Trí Thìn muốn chi hơn 190 tỷ đồng mua thêm cổ phiếu DXG",
               "title": "Nhà sáng lập Đất Xanh Lương Trí Thìn muốn chi hơn 190 tỷ đồng mua thêm cổ phiếu DXG",
               "ticker": "DXG",
@@ -141,6 +150,15 @@
               "source": "Investing",
               "summary": "",
               "score": 6.0
+            },
+            {
+              "text": "TSI: Một doanh nghiệp phần mềm sắp đưa gần 8.37 triệu cp lên UPCoM",
+              "title": "Một doanh nghiệp phần mềm sắp đưa gần 8.37 triệu cp lên UPCoM",
+              "ticker": "TSI",
+              "link": "http://vietstock.vn/2026/12/mot-doanh-nghiep-phan-mem-sap-dua-gan-837-trieu-cp-len-upcom-830-1526735.htm",
+              "source": "Vietstock",
+              "summary": "Ngày 21/12, Sở Giao dịch Chứng khoán Hà Nội (HNX) chấp thuận đăng ký giao dịch cổ phiếu TSI của CTCP Công nghệ phần mềm Tinh Vân (Tinhvan Software).",
+              "score": 5.5
             },
             {
               "text": "MWG: Bán lẻ cuối năm tăng tốc: MWG, DGW sớm hoàn thành kế hoạch, FRT lãi tăng gấp đôi",
@@ -177,24 +195,6 @@
               "source": "VnExpress",
               "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
               "score": 5.5
-            },
-            {
-              "text": "SHB: UBND TP. Hà Nội trao tặng Bằng khen cho SHB và lãnh đạo Ngân hàng tại Lễ tôn vinh Doanh nhân, Doanh nghiệp Thăng Long 2026",
-              "title": "UBND TP. Hà Nội trao tặng Bằng khen cho SHB và lãnh đạo Ngân hàng tại Lễ tôn vinh Doanh nhân, Doanh nghiệp Thăng Long 2026",
-              "ticker": "SHB",
-              "link": "https://vn.investing.com/news/economy-news/ubnd-tp-ha-noi-trao-tang-bang-khen-cho-shb-va-lanh-dao-ngan-hang-tai-le-ton-vinh-doanh-nhan-doanh-nghiep-thang-long-2026-2791718",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "ACV: Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
-              "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
-              "ticker": "ACV",
-              "link": "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn",
-              "source": "CafeF",
-              "summary": "Ngoài hàng nghìn tỷ đồng công nợ tại các ngân hàng và doanh nghiệp cung cấp dịch vụ hàng không, Bamboo Airways còn nợ tiền thuế, bảo hiểm xã hội, tiền lương và tiền hoàn vé của khách hàng. Hãng đang đề xuất dành 90% lợi nhuận hợp tác kin…",
-              "score": 5.0
             }
           ]
         }
