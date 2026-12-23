@@ -4,13 +4,22 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T04:38:41Z",
+      "updated": "2026-12-23T05:36:24Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
+              "title": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-on-dinh-khi-dong-usd-gan-muc-cao-21-thang-2791649",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
             {
               "text": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
               "title": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
@@ -62,6 +71,15 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
+            },
+            {
+              "text": "Nhịp đập Thị trường 23/12: Áp lực từ nhóm Vingroup kéo VN-Index lùi gần 9 điểm, thanh khoản phiên sáng dè dặt",
+              "title": "Nhịp đập Thị trường 23/12: Áp lực từ nhóm Vingroup kéo VN-Index lùi gần 9 điểm, thanh khoản phiên sáng dè dặt",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-ap-luc-tu-nhom-vingroup-keo-vn-index-lui-gan-9-diem-thanh-khoan-phien-sang-de-dat-1636-1526558.htm",
+              "source": "Vietstock",
+              "summary": "Tính đến 10h30 phiên giao dịch ngày 23/12/2026, thị trường giao dịch trong trạng thái thận trọng khi lực bán dần chiếm ưu thế ở nhóm cổ phiếu vốn hóa lớn. Chỉ số VN-Index giảm 8.85 điểm so với tham chiếu xuống mốc 1,610.74 điểm, áp sát v…",
+              "score": 6.0
             },
             {
               "text": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
@@ -123,6 +141,15 @@
               "source": "CafeF",
               "summary": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức…",
               "score": 5.0
+            },
+            {
+              "text": "ACB: Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max, hơn nửa tỷ đồng tiền thưởng đã có chủ",
+              "title": "Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max, hơn nửa tỷ đồng tiền thưởng đã có chủ",
+              "ticker": "ACB",
+              "link": "https://vn.investing.com/news/economy-news/khach-hang-acb-lien-tiep-trung-iphone-18-pro-max-hon-nua-ty-dong-tien-thuong-da-co-chu-2791655",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.0
             },
             {
               "text": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
