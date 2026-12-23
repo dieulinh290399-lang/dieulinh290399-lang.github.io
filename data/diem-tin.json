@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T08:41:12Z",
+      "updated": "2026-12-23T09:37:28Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,6 +64,24 @@
           "title": "Trong nước",
           "items": [
             {
+              "text": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
+              "title": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn",
+              "source": "CafeF",
+              "summary": "Áp lực bán lan rộng trên thị trường chứng khoán trong phiên 23/12 khiến VN-Index mất 14 điểm, lùi về 1.605,59 điểm. Đáng chú ý, thanh khoản toàn thị trường chỉ đạt hơn 11.400 tỷ đồng, trong khi khối ngoại bất ngờ quay lại bán ròng gần 30…",
+              "score": 8.0
+            },
+            {
+              "text": "Phiên 23/12: Khối ngoại lại bán ròng, \"xả\" 200 tỷ đồng tại hai mã ngân hàng",
+              "title": "Phiên 23/12: Khối ngoại lại bán ròng, \"xả\" 200 tỷ đồng tại hai mã ngân hàng",
+              "ticker": "",
+              "link": "https://cafef.vn/phien-23-12-khoi-ngoai-lai-ban-rong-xa-200-ty-dong-tai-hai-ma-ngan-hang-188261223153648305.chn",
+              "source": "CafeF",
+              "summary": "Trong bối cảnh VN-Index tiếp tục sụt giảm, khối ngoại lại bán ròng tổng cộng 245 tỷ đồng trên cả 3 sàn.",
+              "score": 8.0
+            },
+            {
               "text": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
               "title": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
               "ticker": "",
@@ -98,24 +116,6 @@
               "source": "CafeF",
               "summary": "Giá vàng hôm nay đi ngang so với hôm qua, dừng ở mốc thấp nhất trong 20 ngày qua.",
               "score": 6.0
-            },
-            {
-              "text": "Giai đoạn 2 Khu công nghệ thông tin Đà Nẵng vào diện gỡ vướng theo nghị quyết của Quốc hội",
-              "title": "Giai đoạn 2 Khu công nghệ thông tin Đà Nẵng vào diện gỡ vướng theo nghị quyết của Quốc hội",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/giai-doan-2-khu-cong-nghe-thong-tin-da-nang-vao-dien-go-vuong-theo-nghi-quyet-cua-quoc-hoi-2791705",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
-              "title": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/tinh-den-2112-tang-truong-tin-dung-toan-he-thong-dat-155-2791676",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -179,21 +179,21 @@
               "score": 5.5
             },
             {
+              "text": "SHB: UBND TP. Hà Nội trao tặng Bằng khen cho SHB và lãnh đạo Ngân hàng tại Lễ tôn vinh Doanh nhân, Doanh nghiệp Thăng Long 2026",
+              "title": "UBND TP. Hà Nội trao tặng Bằng khen cho SHB và lãnh đạo Ngân hàng tại Lễ tôn vinh Doanh nhân, Doanh nghiệp Thăng Long 2026",
+              "ticker": "SHB",
+              "link": "https://vn.investing.com/news/economy-news/ubnd-tp-ha-noi-trao-tang-bang-khen-cho-shb-va-lanh-dao-ngan-hang-tai-le-ton-vinh-doanh-nhan-doanh-nghiep-thang-long-2026-2791718",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
               "text": "ACV: Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
               "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
               "ticker": "ACV",
               "link": "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn",
               "source": "CafeF",
               "summary": "Ngoài hàng nghìn tỷ đồng công nợ tại các ngân hàng và doanh nghiệp cung cấp dịch vụ hàng không, Bamboo Airways còn nợ tiền thuế, bảo hiểm xã hội, tiền lương và tiền hoàn vé của khách hàng. Hãng đang đề xuất dành 90% lợi nhuận hợp tác kin…",
-              "score": 5.0
-            },
-            {
-              "text": "KIS: Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
-              "title": "Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
-              "ticker": "KIS",
-              "link": "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
-              "source": "CafeF",
-              "summary": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức…",
               "score": 5.0
             }
           ]
