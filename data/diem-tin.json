@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T13:29:14Z",
+      "updated": "2026-12-23T14:21:22Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Chỉ số lạm phát mà Fed theo dõi sát tăng 3,4% so với cùng kỳ năm ngoái trong tháng 11",
+              "title": "Chỉ số lạm phát mà Fed theo dõi sát tăng 3,4% so với cùng kỳ năm ngoái trong tháng 11",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/chi-so-lam-phat-ma-fed-theo-doi-sat-sao-tang-34-so-voi-cung-ky-nam-ngoai-trong-thang-11-2791890",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
             },
             {
               "text": "WGC cảnh báo giá vàng có thể lùi về 3.500 USD/ounce nếu áp lực bán gia tăng",
@@ -46,15 +55,6 @@
               "source": "CafeF",
               "summary": "Xét riêng về năng lực tài chính, Nvidia hiện vẫn sở hữu một bảng cân đối thuộc nhóm mạnh nhất ngành công nghệ.",
               "score": 6.0
-            },
-            {
-              "text": "Lợi suất trái phiếu châu Âu và Mỹ tăng nhẹ trước dữ liệu lạm phát quan trọng",
-              "title": "Lợi suất trái phiếu châu Âu và Mỹ tăng nhẹ trước dữ liệu lạm phát quan trọng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/loi-suat-trai-phieu-chau-au-va-my-tang-nhe-truoc-du-lieu-lam-phat-quan-trong-2791790",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
