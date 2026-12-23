@@ -4,13 +4,31 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T05:36:24Z",
+      "updated": "2026-12-23T06:37:25Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
+              "title": "Giá vàng biến động trái chiều khi đồng USD mạnh lên và triển vọng lãi suất Fed gây sức ép",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giu-gan-muc-thap-khi-gia-dau-tang-lam-day-lo-ngai-lam-phat-va-lai-suat-fed-2791626",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
+            {
+              "text": "Chứng khoán châu Á phân hóa khi nhà đầu tư chờ dữ liệu lạm phát PCE",
+              "title": "Chứng khoán châu Á phân hóa khi nhà đầu tư chờ dữ liệu lạm phát PCE",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-phan-hoa-khi-nha-dau-tu-theo-doi-lenh-han-che-chip-my-va-cho-du-lieu-pce-2791633",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
               "title": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
@@ -25,24 +43,6 @@
               "title": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
               "ticker": "",
               "link": "https://vn.investing.com/news/economy-news/hiep-dinh-art-co-hoi-thuong-mai-va-bai-toan-canh-tranh-2791644",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Chứng khoán châu Á phân hóa khi nhà đầu tư theo dõi lệnh hạn chế chip Mỹ và chờ dữ liệu PCE",
-              "title": "Chứng khoán châu Á phân hóa khi nhà đầu tư theo dõi lệnh hạn chế chip Mỹ và chờ dữ liệu PCE",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-phan-hoa-khi-nha-dau-tu-theo-doi-lenh-han-che-chip-my-va-cho-du-lieu-pce-2791633",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Hợp đồng tương lai Mỹ ổn định sau khi Phố Wall giảm vì hạn chế xuất khẩu chip AI",
-              "title": "Hợp đồng tương lai Mỹ ổn định sau khi Phố Wall giảm vì hạn chế xuất khẩu chip AI",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/hop-dong-tuong-lai-my-on-dinh-sau-khi-pho-wall-giam-vi-han-che-xuat-khau-chip-ai-2791545",
               "source": "Investing",
               "summary": "",
               "score": 5.0
@@ -80,6 +80,15 @@
               "source": "Vietstock",
               "summary": "Tính đến 10h30 phiên giao dịch ngày 23/12/2026, thị trường giao dịch trong trạng thái thận trọng khi lực bán dần chiếm ưu thế ở nhóm cổ phiếu vốn hóa lớn. Chỉ số VN-Index giảm 8.85 điểm so với tham chiếu xuống mốc 1,610.74 điểm, áp sát v…",
               "score": 6.0
+            },
+            {
+              "text": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
+              "title": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tin-dung-tang-155-vuot-muc-du-kien-cua-nhnn-trong-nam-2026-2791673",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             },
             {
               "text": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
@@ -125,6 +134,15 @@
               "score": 5.5
             },
             {
+              "text": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+              "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+              "ticker": "",
+              "link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+              "source": "VnExpress",
+              "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
+              "score": 5.5
+            },
+            {
               "text": "ACV: Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
               "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
               "ticker": "ACV",
@@ -158,15 +176,6 @@
               "link": "https://vn.investing.com/news/economy-news/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-tang-cuong-noi-luc-tai-chinh-2791606",
               "source": "Investing",
               "summary": "",
-              "score": 4.0
-            },
-            {
-              "text": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
-              "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
-              "ticker": "",
-              "link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
-              "source": "VnExpress",
-              "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
               "score": 4.0
             }
           ]
