@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T07:53:02Z",
+      "updated": "2026-12-23T08:41:12Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -48,13 +48,13 @@
               "score": 7.0
             },
             {
-              "text": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
-              "title": "Tỷ giá hối đoái châu Á ổn định khi đồng USD gần mức cao 21 tháng",
+              "text": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
+              "title": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
               "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-on-dinh-khi-dong-usd-gan-muc-cao-21-thang-2791649",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
+              "link": "https://cafef.vn/nvidia-bi-ha-muc-tin-nhiem-du-nam-trong-tay-gan-30-ty-usd-tien-mat-188261223153418244.chn",
+              "source": "CafeF",
+              "summary": "Xét riêng về năng lực tài chính, Nvidia hiện vẫn sở hữu một bảng cân đối thuộc nhóm mạnh nhất ngành công nghệ.",
+              "score": 6.0
             }
           ]
         },
@@ -63,15 +63,6 @@
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
-            {
-              "text": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
-              "title": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
-              "source": "CafeF",
-              "summary": "Giá vàng hôm nay đi ngang so với hôm qua, dừng ở mốc thấp nhất trong 20 ngày qua.",
-              "score": 7.0
-            },
             {
               "text": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
               "title": "Tăng trưởng kinh tế xã hội TPHCM và vai trò tín dụng ngân hàng năm 2026",
@@ -100,19 +91,28 @@
               "score": 6.0
             },
             {
-              "text": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
-              "title": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
+              "text": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
+              "title": "Giá vàng hôm nay 23/12: PNJ vẫn mua vàng nhẫn thấp nhất thị trường",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
+              "source": "CafeF",
+              "summary": "Giá vàng hôm nay đi ngang so với hôm qua, dừng ở mốc thấp nhất trong 20 ngày qua.",
+              "score": 6.0
+            },
+            {
+              "text": "Giai đoạn 2 Khu công nghệ thông tin Đà Nẵng vào diện gỡ vướng theo nghị quyết của Quốc hội",
+              "title": "Giai đoạn 2 Khu công nghệ thông tin Đà Nẵng vào diện gỡ vướng theo nghị quyết của Quốc hội",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/tinh-den-2112-tang-truong-tin-dung-toan-he-thong-dat-155-2791676",
+              "link": "https://vn.investing.com/news/economy-news/giai-doan-2-khu-cong-nghe-thong-tin-da-nang-vao-dien-go-vuong-theo-nghi-quyet-cua-quoc-hoi-2791705",
               "source": "Investing",
               "summary": "",
               "score": 5.0
             },
             {
-              "text": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
-              "title": "Tín dụng tăng 15,5%, vượt mức dự kiến của NHNN trong năm 2026",
+              "text": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
+              "title": "Tính đến 21/12, tăng trưởng tín dụng toàn hệ thống đạt 15.5%",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/tin-dung-tang-155-vuot-muc-du-kien-cua-nhnn-trong-nam-2026-2791673",
+              "link": "https://vn.investing.com/news/economy-news/tinh-den-2112-tang-truong-tin-dung-toan-he-thong-dat-155-2791676",
               "source": "Investing",
               "summary": "",
               "score": 5.0
