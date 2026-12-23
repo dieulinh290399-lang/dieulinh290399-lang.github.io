@@ -4,7 +4,7 @@
       "date": "2026-12-24",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 24/12",
       "draft": true,
-      "updated": "2026-12-23T00:35:08Z",
+      "updated": "2026-12-23T01:37:23Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -22,7 +22,17 @@
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "KIS: Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
+              "title": "Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
+              "ticker": "KIS",
+              "link": "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
+              "source": "CafeF",
+              "summary": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức…",
+              "score": 5.0
+            }
+          ]
         }
       ]
     },
