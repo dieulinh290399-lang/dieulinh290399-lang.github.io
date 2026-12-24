@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T15:33:43Z",
+      "updated": "2026-12-24T23:27:07Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 8.0
+            },
+            {
+              "text": "S&P 500 và cổ phiếu chip giảm khi ông Trump tuyên bố sẽ ký luật kiểm soát xuất khẩu chip",
+              "title": "S&P 500 và cổ phiếu chip giảm khi ông Trump tuyên bố sẽ ký luật kiểm soát xuất khẩu chip",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/sp-500-va-co-phieu-chip-giam-khi-ong-trump-tuyen-bo-se-ky-luat-kiem-soat-xuat-khau-chip-2792462",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Cổ phiếu đất hiếm lao dốc sau thỏa thuận đình chiến thương mại Mỹ-Trung",
@@ -39,22 +48,13 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư đánh giá triển vọng lạm phát Mỹ",
-              "title": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư đánh giá triển vọng lạm phát Mỹ",
+              "text": "Dollar hạ nhiệt khi thỏa thuận thương mại Mỹ-Trung nâng đỡ nhân dân tệ",
+              "title": "Dollar hạ nhiệt khi thỏa thuận thương mại Mỹ-Trung nâng đỡ nhân dân tệ",
               "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-bien-dong-khi-du-lieu-chi-tieu-my-va-trien-vong-lai-suat-fed-khien-nha-dau-tu-than-trong-2792238",
+              "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
-              "title": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
-              "ticker": "E15",
-              "link": "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
-              "source": "VnExpress",
-              "summary": "Tổng thống Trump ký Đạo luật Nông nghiệp, cho phép bán xăng sinh học E15 quanh năm thay vì cấm 3,5 tháng như trước.",
-              "score": 5.5
             }
           ]
         },
@@ -82,6 +82,15 @@
               "score": 9.0
             },
             {
+              "text": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
+              "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
+              "ticker": "AFC",
+              "link": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
+              "source": "CafeF",
+              "summary": "Ngay cả huyền thoại đầu tư Warren Buffett cũng từng phải trả giá hàng trăm triệu USD cho những quyết định sai lầm. Theo ông Vicente Nguyen, Giám đốc đầu tư AFC Vietnam Fund, điều quan trọng không phải là tìm cách tránh mọi khoản thua lỗ,…",
+              "score": 8.5
+            },
+            {
               "text": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
               "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
               "ticker": "",
@@ -107,15 +116,6 @@
               "source": "CafeF",
               "summary": "Các chuyên gia cho rằng mặt bằng lãi suất và khả năng lan tỏa tăng trưởng lợi nhuận giữa các nhóm doanh nghiệp sẽ là những biến số quan trọng quyết định dư địa tăng của thị trường chứng khoán trong năm 2027.",
               "score": 7.5
-            },
-            {
-              "text": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
-              "title": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-giu-nguong-1345-trieu-dong-ty-gia-trung-tam-giam-them-6-dong-2792244",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
             }
           ]
         },
@@ -129,15 +129,6 @@
               "title": "RBI bán ròng 23,8 tỷ USD trên thị trường ngoại hối trong tháng 10",
               "ticker": "RBI",
               "link": "https://vn.investing.com/news/forex-news/rbi-ban-rong-238-ty-usd-tren-thi-truong-ngoai-hoi-trong-thang-10-93CH-2792391",
-              "source": "Investing",
-              "summary": "",
-              "score": 8.0
-            },
-            {
-              "text": "NDT: NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
-              "title": "NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
-              "ticker": "NDT",
-              "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
               "source": "Investing",
               "summary": "",
               "score": 8.0
@@ -195,6 +186,15 @@
               "source": "CafeF",
               "summary": "Vinhomes vừa thông qua kế hoạch chào bán và phát hành 3.000 tỷ đồng trái phiếu riêng lẻ trong năm 2026, kỳ hạn 36 tháng và có tài sản bảo đảm.",
               "score": 7.0
+            },
+            {
+              "text": "CII: CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
+              "title": "CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
+              "ticker": "CII",
+              "link": "https://cafef.vn/cii-huy-dong-500-ty-dong-tu-kenh-trai-phieu-de-lam-gi-188261224070002053.chn",
+              "source": "CafeF",
+              "summary": "CII vừa huy động thành công 500 tỷ đồng từ phát hành trái phiếu nhằm mục đích thực hiện Dự án đầu tư xây dựng mở rộng đường cao tốc TP.HCM - Trung Lương - Mỹ Thuận.",
+              "score": 6.5
             }
           ]
         }
