@@ -4,13 +4,22 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T03:37:11Z",
+      "updated": "2026-12-24T04:39:57Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Giá vàng biến động khi dữ liệu chi tiêu Mỹ và triển vọng lãi suất Fed khiến nhà đầu tư thận trọng",
+              "title": "Giá vàng biến động khi dữ liệu chi tiêu Mỹ và triển vọng lãi suất Fed khiến nhà đầu tư thận trọng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-bien-dong-khi-du-lieu-chi-tieu-my-va-trien-vong-lai-suat-fed-khien-nha-dau-tu-than-trong-2792238",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
               "title": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
@@ -45,6 +54,15 @@
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
+            {
+              "text": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
+              "title": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-giu-nguong-1345-trieu-dong-ty-gia-trung-tam-giam-them-6-dong-2792244",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
               "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
@@ -82,12 +100,12 @@
               "score": 5.0
             },
             {
-              "text": "Gia đình ông Đào Hữu Huyền sắp \"bỏ túi\" gần 30 tỷ đồng nhờ một giao dịch đặc biệt",
-              "title": "Gia đình ông Đào Hữu Huyền sắp \"bỏ túi\" gần 30 tỷ đồng nhờ một giao dịch đặc biệt",
-              "ticker": "PAT",
-              "link": "https://cafef.vn/gia-dinh-ong-dao-huu-huyen-sap-bo-tui-gan-30-ty-dong-nho-mot-giao-dich-dac-biet-188261224102555614.chn",
+              "text": "Bên trong căn phòng chuẩn bị cho một bước ngoặt chưa từng có của chứng khoán Việt Nam",
+              "title": "Bên trong căn phòng chuẩn bị cho một bước ngoặt chưa từng có của chứng khoán Việt Nam",
+              "ticker": "",
+              "link": "https://cafef.vn/ben-trong-can-phong-chuan-bi-cho-mot-buoc-ngoat-chua-tung-co-cua-chung-khoan-viet-nam-188261224111931776.chn",
               "source": "CafeF",
-              "summary": "Với mức 6.000 đồng/cổ phiếu, PAT dự kiến chi tổng cộng 150 tỷ đồng trong đợt tạm ứng cổ tức năm 2026. Riêng Công ty Hóa chất Đức Giang - Lào Cai, cổ đông lớn nhất của PAT, sẽ nhận khoảng 76,5 tỷ đồng.",
+              "summary": "Ngay sau khi phiên giao dịch ngày 23/12 kết thúc, các cán bộ Sở Giao dịch Chứng khoán Hà Nội (HNX) khẩn trương triển khai những công việc kỹ thuật để chuẩn bị hoàn tất một cuộc chuyển giao mang tính lịch sử của thị trường chứng khoán Việ…",
               "score": 4.5
             }
           ]
@@ -97,6 +115,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "BAB: Cổ phiếu BAB tăng trần 5 phiên trước khi ’chuyển nhà’ sang HOSE",
+              "title": "Cổ phiếu BAB tăng trần 5 phiên trước khi ’chuyển nhà’ sang HOSE",
+              "ticker": "BAB",
+              "link": "https://vn.investing.com/news/economy-news/co-phieu-bab-tang-tran-5-phien-truoc-khi-chuyen-nha-sang-hose-2792237",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
             {
               "text": "SRC: Cổ phiếu SRC giảm sàn liên tiếp, Cao su Sao Vàng giải trình gì?",
               "title": "Cổ phiếu SRC giảm sàn liên tiếp, Cao su Sao Vàng giải trình gì?",
@@ -123,6 +150,33 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
+            },
+            {
+              "text": "CIM: CIM phát triển mô hình “3 trong 1” trên hành trình UPCoM",
+              "title": "CIM phát triển mô hình “3 trong 1” trên hành trình UPCoM",
+              "ticker": "CIM",
+              "link": "https://cafef.vn/cim-phat-trien-mo-hinh-3-trong-1-tren-hanh-trinh-upcom-188261224100733363.chn",
+              "source": "CafeF",
+              "summary": "Từ những công trình thuộc hệ sinh thái AMDI, CIM từng bước phát triển mô hình tích hợp tư vấn thiết kế, tổ chức thi công và vận hành. Với dấu ấn tại Làng Thuỵ Sĩ khoáng nóng Swiss Eden – dự án có tổng vốn đầu tư trên 1.000 tỷ đồng, doanh…",
+              "score": 4.5
+            },
+            {
+              "text": "SCIC chưa thể thoái vốn tại Seaprodex",
+              "title": "SCIC chưa thể thoái vốn tại Seaprodex",
+              "ticker": "",
+              "link": "https://cafef.vn/scic-chua-the-thoai-von-tai-seaprodex-188261224102818559.chn",
+              "source": "CafeF",
+              "summary": "HNX vừa thông báo không tổ chức phiên đấu giá hơn 79,2 triệu cổ phiếu Seaprodex do SCIC sở hữu vì không có nhà đầu tư đăng ký tham gia. Đây là lần thứ 3 thương vụ bán vốn này bất thành.",
+              "score": 4.0
+            },
+            {
+              "text": "ACV: Bamboo Airways đề xuất ACV miễn 2.000 tỷ đồng tiền nợ",
+              "title": "Bamboo Airways đề xuất ACV miễn 2.000 tỷ đồng tiền nợ",
+              "ticker": "ACV",
+              "link": "https://cafef.vn/bamboo-airways-de-xuat-acv-mien-2000-ty-dong-tien-no-188261224104035475.chn",
+              "source": "CafeF",
+              "summary": "Bamboo Airways đang gánh khoản công nợ tạm tính gần 8.783 tỷ đồng, trong đó riêng Sacombank và ACV chiếm hơn 74%. Để khôi phục hoạt động, hãng đề xuất ACV xem xét miễn tối đa 2.000 tỷ đồng tiền nợ, đồng thời cơ cấu lại các khoản vay và n…",
+              "score": 4.0
             }
           ]
         }
