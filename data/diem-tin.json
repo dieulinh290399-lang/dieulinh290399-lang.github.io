@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T04:39:57Z",
+      "updated": "2026-12-24T05:38:05Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Đồng tiền châu Á tăng khi USD hạ nhiệt sau dữ liệu lạm phát Mỹ",
+              "title": "Đồng tiền châu Á tăng khi USD hạ nhiệt sau dữ liệu lạm phát Mỹ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             },
             {
               "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
@@ -54,6 +63,15 @@
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
+            {
+              "text": "HD Securities chào sàn HOSE ngày 31/12, vốn hóa 1,8 tỷ USD sau thương vụ IPO kỷ lục",
+              "title": "HD Securities chào sàn HOSE ngày 31/12, vốn hóa 1,8 tỷ USD sau thương vụ IPO kỷ lục",
+              "ticker": "HDX",
+              "link": "https://cafef.vn/hd-securities-chao-san-hose-ngay-31-12-von-hoa-18-ty-usd-sau-thuong-vu-ipo-ky-luc-18826122412153254.chn",
+              "source": "CafeF",
+              "summary": "Ngay sau thương vụ IPO lập kỷ lục trong 5 năm, HD Securities chính thức được HOSE chấp thuận niêm yết hơn 1,2 tỷ cổ phiếu HDX, với giá tham chiếu 38.900 đồng/cổ phiếu, tương ứng vốn hóa gần 47.400 tỷ đồng (1,8 tỷ USD). Chào sàn vào phiên…",
+              "score": 10.0
+            },
             {
               "text": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
               "title": "Giá vàng SJC giữ ngưỡng 134,5 triệu đồng, tỷ giá trung tâm giảm thêm 6 đồng",
@@ -98,15 +116,6 @@
               "source": "CafeF",
               "summary": "Hội Tư vấn Thuế Việt Nam kiến nghị cho phép hộ, cá nhân kinh doanh có doanh thu trên 3 tỷ đến 10 tỷ đồng được lựa chọn phương pháp tính thuế thu nhập cá nhân ngay khi quyết toán thuế năm 2026, thay vì áp dụng từ kỳ tính thuế năm 2027.",
               "score": 5.0
-            },
-            {
-              "text": "Bên trong căn phòng chuẩn bị cho một bước ngoặt chưa từng có của chứng khoán Việt Nam",
-              "title": "Bên trong căn phòng chuẩn bị cho một bước ngoặt chưa từng có của chứng khoán Việt Nam",
-              "ticker": "",
-              "link": "https://cafef.vn/ben-trong-can-phong-chuan-bi-cho-mot-buoc-ngoat-chua-tung-co-cua-chung-khoan-viet-nam-188261224111931776.chn",
-              "source": "CafeF",
-              "summary": "Ngay sau khi phiên giao dịch ngày 23/12 kết thúc, các cán bộ Sở Giao dịch Chứng khoán Hà Nội (HNX) khẩn trương triển khai những công việc kỹ thuật để chuẩn bị hoàn tất một cuộc chuyển giao mang tính lịch sử của thị trường chứng khoán Việ…",
-              "score": 4.5
             }
           ]
         },
@@ -132,6 +141,15 @@
               "source": "CafeF",
               "summary": "Theo nhận định của Cao su Sao Vàng, cổ phiếu SRC giảm sàn liên tiếp chủ yếu do yếu tố cung-cầu trên thị trường chứng khoán. Doanh nghiệp không có bất cứ tác động nào gây ảnh hưởng trực tiếp đến giá giao dịch cổ phiếu trên thị trường.",
               "score": 7.5
+            },
+            {
+              "text": "Vinhomes chuẩn bị phát hành thêm 3.000 tỷ đồng trái phiếu",
+              "title": "Vinhomes chuẩn bị phát hành thêm 3.000 tỷ đồng trái phiếu",
+              "ticker": "",
+              "link": "https://cafef.vn/vinhomes-chuan-bi-phat-hanh-them-3000-ty-dong-trai-phieu-18826122411183634.chn",
+              "source": "CafeF",
+              "summary": "Vinhomes vừa thông qua kế hoạch chào bán và phát hành 3.000 tỷ đồng trái phiếu riêng lẻ trong năm 2026, kỳ hạn 36 tháng và có tài sản bảo đảm.",
+              "score": 7.0
             },
             {
               "text": "CII: CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
