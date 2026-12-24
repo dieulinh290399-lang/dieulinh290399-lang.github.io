@@ -4,13 +4,22 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T10:40:29Z",
+      "updated": "2026-12-24T11:31:30Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "ECB nhiều khả năng tạm dừng tăng lãi suất tại cuộc họp tiếp theo",
+              "title": "ECB nhiều khả năng tạm dừng tăng lãi suất tại cuộc họp tiếp theo",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/ecb-nhieu-kha-nang-tam-dung-tang-lai-suat-tai-cuoc-hop-tiep-theo-2792326",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
             {
               "text": "Lạm phát Mỹ dai dẳng, lệnh đình chiến thương mại Mỹ-Trung được gia hạn",
               "title": "Lạm phát Mỹ dai dẳng, lệnh đình chiến thương mại Mỹ-Trung được gia hạn",
@@ -39,19 +48,10 @@
               "score": 5.5
             },
             {
-              "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
-              "title": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
+              "text": "H&M rút vốn khỏi Syre, chủ dự án tái chế polyester 1 tỷ USD tại Gia Lai",
+              "title": "H&M rút vốn khỏi Syre, chủ dự án tái chế polyester 1 tỷ USD tại Gia Lai",
               "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-dau-quay-dau-giam-3-sau-tuyen-bo-cua-ong-trump-2792219",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu bán lẻ trong năm tài khóa 2027",
-              "title": "Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu bán lẻ trong năm tài khóa 2027",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/nhat-ban-du-kien-tang-gap-doi-phat-hanh-trai-phieu-ban-le-trong-nam-tai-khoa-2027-2792204",
+              "link": "https://vn.investing.com/news/economy-news/hm-rut-von-khoi-syre-chu-du-an-tai-che-polyester-1-ty-usd-tai-gia-lai-2792335",
               "source": "Investing",
               "summary": "",
               "score": 5.0
@@ -125,8 +125,8 @@
           "title": "Doanh nghiệp",
           "items": [
             {
-              "text": "NDT: NDT dẫn đầu đà tăng nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
-              "title": "NDT dẫn đầu đà tăng nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
+              "text": "NDT: NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
+              "title": "NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
               "ticker": "NDT",
               "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
               "source": "Investing",
