@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T11:31:30Z",
+      "updated": "2026-12-24T12:32:20Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Investing",
               "summary": "",
               "score": 8.0
+            },
+            {
+              "text": "Cổ phiếu đất hiếm lao dốc sau thỏa thuận đình chiến thương mại Mỹ-Trung",
+              "title": "Cổ phiếu đất hiếm lao dốc sau thỏa thuận đình chiến thương mại Mỹ-Trung",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/co-phieu-dat-hiem-lao-doc-sau-thoa-thuan-dinh-chien-thuong-mai-mytrung-2792355",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Lạm phát Mỹ dai dẳng, lệnh đình chiến thương mại Mỹ-Trung được gia hạn",
@@ -46,15 +55,6 @@
               "source": "VnExpress",
               "summary": "Tổng thống Trump ký Đạo luật Nông nghiệp, cho phép bán xăng sinh học E15 quanh năm thay vì cấm 3,5 tháng như trước.",
               "score": 5.5
-            },
-            {
-              "text": "H&M rút vốn khỏi Syre, chủ dự án tái chế polyester 1 tỷ USD tại Gia Lai",
-              "title": "H&M rút vốn khỏi Syre, chủ dự án tái chế polyester 1 tỷ USD tại Gia Lai",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/hm-rut-von-khoi-syre-chu-du-an-tai-che-polyester-1-ty-usd-tai-gia-lai-2792335",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -152,6 +152,15 @@
               "score": 7.5
             },
             {
+              "text": "Tự doanh CTCK bất ngờ gom 430 tỷ đồng tại một cổ phiếu ngân hàng trong ngày Index giảm sâu",
+              "title": "Tự doanh CTCK bất ngờ gom 430 tỷ đồng tại một cổ phiếu ngân hàng trong ngày Index giảm sâu",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-430-ty-dong-tai-mot-co-phieu-ngan-hang-trong-ngay-index-giam-sau-188261224183309783.chn",
+              "source": "CafeF",
+              "summary": "Trong phiên thị trường giảm mạnh, một cổ phiếu ngân hàng bất ngờ được khối tự doanh mua ròng với giá trị vượt cả mức mua ròng trên toàn sàn HoSE.",
+              "score": 7.0
+            },
+            {
               "text": "Vinhomes chuẩn bị phát hành thêm 3.000 tỷ đồng trái phiếu",
               "title": "Vinhomes chuẩn bị phát hành thêm 3.000 tỷ đồng trái phiếu",
               "ticker": "",
@@ -186,15 +195,6 @@
               "source": "CafeF",
               "summary": "Sau khi mua vào 4,05 triệu cổ phiếu DXS, New Co Investment đã tăng sở hữu lên 5,26% vốn và trở thành cổ đông lớn tại Dat Xanh Services.",
               "score": 5.5
-            },
-            {
-              "text": "ACB: ACB phát huy sức mạnh của ngân hàng tư nhân hàng đầu, kết nối nguồn lực cho doanh nghiệp Việt vươn xa",
-              "title": "ACB phát huy sức mạnh của ngân hàng tư nhân hàng đầu, kết nối nguồn lực cho doanh nghiệp Việt vươn xa",
-              "ticker": "ACB",
-              "link": "https://vn.investing.com/news/economy-news/acb-phat-huy-suc-manh-cua-ngan-hang-tu-nhan-hang-dau-ket-noi-nguon-luc-cho-doanh-nghiep-viet-vuon-xa-2792207",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         }
