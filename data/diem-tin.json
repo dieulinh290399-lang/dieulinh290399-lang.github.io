@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T07:53:51Z",
+      "updated": "2026-12-24T08:43:12Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -12,13 +12,13 @@
           "title": "Thế giới",
           "items": [
             {
-              "text": "Giá vàng biến động khi dữ liệu chi tiêu Mỹ và triển vọng lãi suất Fed khiến nhà đầu tư thận trọng",
-              "title": "Giá vàng biến động khi dữ liệu chi tiêu Mỹ và triển vọng lãi suất Fed khiến nhà đầu tư thận trọng",
+              "text": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
+              "title": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/gia-vang-bien-dong-khi-du-lieu-chi-tieu-my-va-trien-vong-lai-suat-fed-khien-nha-dau-tu-than-trong-2792238",
               "source": "Investing",
               "summary": "",
-              "score": 10.0
+              "score": 7.0
             },
             {
               "text": "Đồng tiền châu Á tăng khi USD hạ nhiệt sau dữ liệu lạm phát Mỹ",
@@ -48,12 +48,12 @@
               "score": 5.0
             },
             {
-              "text": "Giá vàng hôm nay 24/12: Đi ngang ở mốc đáy 3 tuần",
-              "title": "Giá vàng hôm nay 24/12: Đi ngang ở mốc đáy 3 tuần",
+              "text": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
+              "title": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
               "ticker": "",
-              "link": "https://cafef.vn/gia-vang-hom-nay-24-12-di-ngang-o-moc-day-3-tuan-188261224090807223.chn",
-              "source": "CafeF",
-              "summary": "Giá vàng miếng trong nước duy trì phiên thứ 3 liên tiếp đi ngang ở mốc 130,5 - 134,5 triệu đồng/lượng.",
+              "link": "https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html",
+              "source": "VnExpress",
+              "summary": "Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.",
               "score": 4.0
             }
           ]
@@ -71,6 +71,15 @@
               "source": "CafeF",
               "summary": "Ngay sau thương vụ IPO lập kỷ lục trong 5 năm, HD Securities chính thức được HOSE chấp thuận niêm yết hơn 1,2 tỷ cổ phiếu HDX, với giá tham chiếu 38.900 đồng/cổ phiếu, tương ứng vốn hóa gần 47.400 tỷ đồng (1,8 tỷ USD). Chào sàn vào phiên…",
               "score": 10.0
+            },
+            {
+              "text": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+              "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+              "ticker": "",
+              "link": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+              "source": "CafeF",
+              "summary": "Sự kiện chuyển giao toàn bộ 299 cổ phiếu niêm yết từ Sở Giao dịch Chứng khoán Hà Nội (HNX) sang Sở Giao dịch Chứng khoán TP. Hồ Chí Minh (HoSE) trong một đợt duy nhất đánh dấu cột mốc quan trọng trong lộ trình tổ chức lại thị trường chứn…",
+              "score": 8.0
             },
             {
               "text": "Chuyên gia chứng khoán dự báo VN-Index năm 2027: Kịch bản lạc quan có thể hướng tới 2.000 điểm",
@@ -107,15 +116,6 @@
               "source": "CafeF",
               "summary": "Việc tập trung cổ phiếu niêm yết về HoSE được kỳ vọng giúp cải thiện thanh khoản, mở rộng cơ hội tiếp cận dòng vốn và tạo thêm lợi thế cho nhà đầu tư.",
               "score": 7.0
-            },
-            {
-              "text": "Ngày 24/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "title": "Ngày 24/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-              "ticker": "ACB",
-              "link": "http://vietstock.vn/2026/12/ngay-24122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1526782.htm",
-              "source": "Vietstock",
-              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACB, CTD, FPT, GAS, HAH, PLX, STB, SHB, VNM, VJC.",
-              "score": 6.0
             }
           ]
         },
