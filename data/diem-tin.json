@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T00:37:15Z",
+      "updated": "2026-12-24T01:34:08Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -16,13 +16,33 @@
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Trong nước",
-          "items": []
+          "items": [
+            {
+              "text": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
+              "title": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
+              "ticker": "",
+              "link": "https://cafef.vn/co-phieu-hnx-chuyen-sang-hose-nha-dau-tu-huong-loi-gi-188261224065717891.chn",
+              "source": "CafeF",
+              "summary": "Việc tập trung cổ phiếu niêm yết về HoSE được kỳ vọng giúp cải thiện thanh khoản, mở rộng cơ hội tiếp cận dòng vốn và tạo thêm lợi thế cho nhà đầu tư.",
+              "score": 7.0
+            }
+          ]
         },
         {
           "key": "doanh-nghiep",
           "icon": "⭐",
           "title": "Doanh nghiệp",
-          "items": []
+          "items": [
+            {
+              "text": "CII: CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
+              "title": "CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
+              "ticker": "CII",
+              "link": "https://cafef.vn/cii-huy-dong-500-ty-dong-tu-kenh-trai-phieu-de-lam-gi-188261224070002053.chn",
+              "source": "CafeF",
+              "summary": "CII vừa huy động thành công 500 tỷ đồng từ phát hành trái phiếu nhằm mục đích thực hiện Dự án đầu tư xây dựng mở rộng đường cao tốc TP.HCM - Trung Lương - Mỹ Thuận.",
+              "score": 6.5
+            }
+          ]
         }
       ]
     },
