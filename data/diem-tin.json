@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T09:38:06Z",
+      "updated": "2026-12-24T10:40:29Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -30,6 +30,15 @@
               "score": 7.0
             },
             {
+              "text": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
+              "title": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
+              "ticker": "E15",
+              "link": "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
+              "source": "VnExpress",
+              "summary": "Tổng thống Trump ký Đạo luật Nông nghiệp, cho phép bán xăng sinh học E15 quanh năm thay vì cấm 3,5 tháng như trước.",
+              "score": 5.5
+            },
+            {
               "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
               "title": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
               "ticker": "",
@@ -46,15 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
-              "title": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
-              "ticker": "",
-              "link": "https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html",
-              "source": "VnExpress",
-              "summary": "Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.",
-              "score": 4.0
             }
           ]
         },
@@ -125,6 +125,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "NDT: NDT dẫn đầu đà tăng nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
+              "title": "NDT dẫn đầu đà tăng nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
+              "ticker": "NDT",
+              "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "BAB: Cổ phiếu BAB tăng trần 5 phiên trước khi ’chuyển nhà’ sang HOSE",
               "title": "Cổ phiếu BAB tăng trần 5 phiên trước khi ’chuyển nhà’ sang HOSE",
               "ticker": "BAB",
@@ -161,8 +170,8 @@
               "score": 6.5
             },
             {
-              "text": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
-              "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+              "text": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng/cp",
+              "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng/cp",
               "ticker": "",
               "link": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
               "source": "CafeF",
@@ -186,15 +195,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "CIM: CIM phát triển mô hình “3 trong 1” trên hành trình UPCoM",
-              "title": "CIM phát triển mô hình “3 trong 1” trên hành trình UPCoM",
-              "ticker": "CIM",
-              "link": "https://cafef.vn/cim-phat-trien-mo-hinh-3-trong-1-tren-hanh-trinh-upcom-188261224100733363.chn",
-              "source": "CafeF",
-              "summary": "Từ những công trình thuộc hệ sinh thái AMDI, CIM từng bước phát triển mô hình tích hợp tư vấn thiết kế, tổ chức thi công và vận hành. Với dấu ấn tại Làng Thuỵ Sĩ khoáng nóng Swiss Eden – dự án có tổng vốn đầu tư trên 1.000 tỷ đồng, doanh…",
-              "score": 4.5
             }
           ]
         }
