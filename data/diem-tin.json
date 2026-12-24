@@ -4,13 +4,22 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T08:43:12Z",
+      "updated": "2026-12-24T09:38:06Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lạm phát Mỹ dai dẳng, lệnh đình chiến thương mại Mỹ-Trung được gia hạn",
+              "title": "Lạm phát Mỹ dai dẳng, lệnh đình chiến thương mại Mỹ-Trung được gia hạn",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/lam-phat-my-dai-dang-lenh-dinh-chien-thuong-mai-mytrung-duoc-gia-han-2792311",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
             {
               "text": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
               "title": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
@@ -19,15 +28,6 @@
               "source": "Investing",
               "summary": "",
               "score": 7.0
-            },
-            {
-              "text": "Đồng tiền châu Á tăng khi USD hạ nhiệt sau dữ liệu lạm phát Mỹ",
-              "title": "Đồng tiền châu Á tăng khi USD hạ nhiệt sau dữ liệu lạm phát Mỹ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/dong-tien-chau-a-tang-khi-usd-ha-nhiet-sau-du-lieu-lam-phat-my-2792253",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             },
             {
               "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
@@ -73,6 +73,15 @@
               "score": 10.0
             },
             {
+              "text": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+              "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+              "ticker": "",
+              "link": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+              "source": "CafeF",
+              "summary": "Trái ngược với diễn biến tiêu cực của thị trường, giao dịch của khối ngoại ghi nhận điểm sáng khi lực mua ròng tập trung vào nhiều cổ phiếu vốn hóa lớn.",
+              "score": 8.0
+            },
+            {
               "text": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
               "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
               "ticker": "",
@@ -106,15 +115,6 @@
               "link": "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
               "source": "Vietstock",
               "summary": "Sau gần một năm tăng, lãi suất huy động đã đổi chiều từ tháng 10/2026. Dù vậy, thanh khoản ngân hàng trong cao điểm cuối năm vẫn cần được theo dõi sát, còn dòng tiền vào thị trường chứng khoán chưa phục hồi tương ứng. Diễn biến này cho t…",
-              "score": 7.0
-            },
-            {
-              "text": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
-              "title": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
-              "ticker": "",
-              "link": "https://cafef.vn/co-phieu-hnx-chuyen-sang-hose-nha-dau-tu-huong-loi-gi-188261224065717891.chn",
-              "source": "CafeF",
-              "summary": "Việc tập trung cổ phiếu niêm yết về HoSE được kỳ vọng giúp cải thiện thanh khoản, mở rộng cơ hội tiếp cận dòng vốn và tạo thêm lợi thế cho nhà đầu tư.",
               "score": 7.0
             }
           ]
@@ -161,6 +161,15 @@
               "score": 6.5
             },
             {
+              "text": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+              "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+              "source": "CafeF",
+              "summary": "Cùng với Tổng giám đốc ABBank, ông Vũ Văn Tiền dự kiến chi tổng cộng gần 34 tỷ đồng mua thêm cổ phiếu trong đợt chào bán cho cổ đông hiện hữu của ngân hàng.",
+              "score": 6.0
+            },
+            {
               "text": "DXS: Dat Xanh Services đón cổ đông lớn mới",
               "title": "Dat Xanh Services đón cổ đông lớn mới",
               "ticker": "DXS",
@@ -186,15 +195,6 @@
               "source": "CafeF",
               "summary": "Từ những công trình thuộc hệ sinh thái AMDI, CIM từng bước phát triển mô hình tích hợp tư vấn thiết kế, tổ chức thi công và vận hành. Với dấu ấn tại Làng Thuỵ Sĩ khoáng nóng Swiss Eden – dự án có tổng vốn đầu tư trên 1.000 tỷ đồng, doanh…",
               "score": 4.5
-            },
-            {
-              "text": "SCIC chưa thể thoái vốn tại Seaprodex",
-              "title": "SCIC chưa thể thoái vốn tại Seaprodex",
-              "ticker": "",
-              "link": "https://cafef.vn/scic-chua-the-thoai-von-tai-seaprodex-188261224102818559.chn",
-              "source": "CafeF",
-              "summary": "HNX vừa thông báo không tổ chức phiên đấu giá hơn 79,2 triệu cổ phiếu Seaprodex do SCIC sở hữu vì không có nhà đầu tư đăng ký tham gia. Đây là lần thứ 3 thương vụ bán vốn này bất thành.",
-              "score": 4.0
             }
           ]
         }
