@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-24T01:34:09Z",
+  "updated": "2026-12-24T02:37:14Z",
   "source": "Vietstock",
   "indices": [
     {
       "code": "VNIndex",
       "name": "VN-Index",
-      "value": 1605.59,
-      "change": -14.0,
-      "pct": -0.86
+      "value": 1588.78,
+      "change": -16.81,
+      "pct": -1.05
     },
     {
       "code": "VN30",
       "name": "VN30",
-      "value": 1700.28,
-      "change": -11.79,
-      "pct": -0.69
+      "value": 1680.95,
+      "change": -19.33,
+      "pct": -1.14
     },
     {
       "code": "LargeCap",
       "name": "Largecap",
-      "value": 582.3,
-      "change": -5.62,
-      "pct": -0.96
+      "value": 576.31,
+      "change": -5.99,
+      "pct": -1.03
     },
     {
       "code": "MidCap",
       "name": "Midcap",
-      "value": 1223.44,
-      "change": 0.12,
-      "pct": 0.01
+      "value": 1217.92,
+      "change": -5.52,
+      "pct": -0.45
     },
     {
       "code": "SmallCap",
       "name": "Smallcap",
-      "value": 1856.3,
-      "change": -4.48,
-      "pct": -0.24
+      "value": 1851.75,
+      "change": -4.55,
+      "pct": -0.25
     }
   ],
   "history": [
@@ -117,6 +117,16 @@
         "LargeCap": 582.3,
         "MidCap": 1223.44,
         "SmallCap": 1856.3
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "values": {
+        "VNIndex": 1588.78,
+        "VN30": 1680.95,
+        "LargeCap": 576.31,
+        "MidCap": 1217.92,
+        "SmallCap": 1851.75
       }
     }
   ]

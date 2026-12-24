@@ -4,19 +4,47 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T01:34:08Z",
+      "updated": "2026-12-24T02:37:13Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
-          "items": []
+          "items": [
+            {
+              "text": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
+              "title": "Giá dầu quay đầu giảm 3% sau tuyên bố của ông Trump",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-dau-quay-dau-giam-3-sau-tuyen-bo-cua-ong-trump-2792219",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu bán lẻ trong năm tài khóa 2027",
+              "title": "Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu bán lẻ trong năm tài khóa 2027",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/nhat-ban-du-kien-tang-gap-doi-phat-hanh-trai-phieu-ban-le-trong-nam-tai-khoa-2027-2792204",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
         },
         {
           "key": "trong-nuoc",
           "icon": "🇻🇳",
           "title": "Trong nước",
           "items": [
+            {
+              "text": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
+              "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
+              "source": "Vietstock",
+              "summary": "Sau gần một năm tăng, lãi suất huy động đã đổi chiều từ tháng 10/2026. Dù vậy, thanh khoản ngân hàng trong cao điểm cuối năm vẫn cần được theo dõi sát, còn dòng tiền vào thị trường chứng khoán chưa phục hồi tương ứng. Diễn biến này cho t…",
+              "score": 7.0
+            },
             {
               "text": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
               "title": "Cổ phiếu HNX chuyển sang HoSE: Nhà đầu tư hưởng lợi gì?",
@@ -41,6 +69,15 @@
               "source": "CafeF",
               "summary": "CII vừa huy động thành công 500 tỷ đồng từ phát hành trái phiếu nhằm mục đích thực hiện Dự án đầu tư xây dựng mở rộng đường cao tốc TP.HCM - Trung Lương - Mỹ Thuận.",
               "score": 6.5
+            },
+            {
+              "text": "ACB: ACB phát huy sức mạnh của ngân hàng tư nhân hàng đầu, kết nối nguồn lực cho doanh nghiệp Việt vươn xa",
+              "title": "ACB phát huy sức mạnh của ngân hàng tư nhân hàng đầu, kết nối nguồn lực cho doanh nghiệp Việt vươn xa",
+              "ticker": "ACB",
+              "link": "https://vn.investing.com/news/economy-news/acb-phat-huy-suc-manh-cua-ngan-hang-tu-nhan-hang-dau-ket-noi-nguon-luc-cho-doanh-nghiep-viet-vuon-xa-2792207",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
             }
           ]
         }
