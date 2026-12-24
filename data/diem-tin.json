@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T13:45:50Z",
+      "updated": "2026-12-24T14:36:01Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,8 +39,8 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
-              "title": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư theo dõi lạm phát Mỹ",
+              "text": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư đánh giá triển vọng lạm phát Mỹ",
+              "title": "Giá vàng tăng khi đồng USD suy yếu, nhà đầu tư đánh giá triển vọng lạm phát Mỹ",
               "ticker": "",
               "link": "https://vn.investing.com/news/commodities-news/gia-vang-bien-dong-khi-du-lieu-chi-tieu-my-va-trien-vong-lai-suat-fed-khien-nha-dau-tu-than-trong-2792238",
               "source": "Investing",
@@ -125,6 +125,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "RBI: RBI bán ròng 23,8 tỷ USD trên thị trường ngoại hối trong tháng 10",
+              "title": "RBI bán ròng 23,8 tỷ USD trên thị trường ngoại hối trong tháng 10",
+              "ticker": "RBI",
+              "link": "https://vn.investing.com/news/forex-news/rbi-ban-rong-238-ty-usd-tren-thi-truong-ngoai-hoi-trong-thang-10-93CH-2792391",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
+            },
+            {
               "text": "NDT: NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
               "title": "NDT tăng mạnh nhờ lệnh đình chiến thương mại; USD giữ vững trước lạm phát dai dẳng",
               "ticker": "NDT",
@@ -152,6 +161,24 @@
               "score": 7.5
             },
             {
+              "text": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
+              "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
+              "ticker": "",
+              "link": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
+              "source": "CafeF",
+              "summary": "Đầu tư và Phát triển Bất động sản Phát Đạt vừa hoàn tất mua lại trước hạn 2 lô trái phiếu mã PDA12501 và PDA12602 có tổng giá trị phát hành 9.000 tỷ đồng.",
+              "score": 7.0
+            },
+            {
+              "text": "VIB: Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
+              "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
+              "ticker": "VIB",
+              "link": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
+              "source": "CafeF",
+              "summary": "Bắt đầu sự nghiệp ngân hàng ở tuổi 23, bà Dương Hoài Liên đã trải qua 2 ngân hàng gồm VIB, Sacombank từ vị trí nhân viên đến quản lý cấp trung trước khi gia nhập LPBank.",
+              "score": 7.0
+            },
+            {
               "text": "Tự doanh CTCK bất ngờ gom 430 tỷ đồng tại một cổ phiếu ngân hàng trong ngày Index giảm sâu",
               "title": "Tự doanh CTCK bất ngờ gom 430 tỷ đồng tại một cổ phiếu ngân hàng trong ngày Index giảm sâu",
               "ticker": "",
@@ -168,33 +195,6 @@
               "source": "CafeF",
               "summary": "Vinhomes vừa thông qua kế hoạch chào bán và phát hành 3.000 tỷ đồng trái phiếu riêng lẻ trong năm 2026, kỳ hạn 36 tháng và có tài sản bảo đảm.",
               "score": 7.0
-            },
-            {
-              "text": "CII: CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
-              "title": "CII huy động 500 tỷ đồng từ kênh trái phiếu để làm gì?",
-              "ticker": "CII",
-              "link": "https://cafef.vn/cii-huy-dong-500-ty-dong-tu-kenh-trai-phieu-de-lam-gi-188261224070002053.chn",
-              "source": "CafeF",
-              "summary": "CII vừa huy động thành công 500 tỷ đồng từ phát hành trái phiếu nhằm mục đích thực hiện Dự án đầu tư xây dựng mở rộng đường cao tốc TP.HCM - Trung Lương - Mỹ Thuận.",
-              "score": 6.5
-            },
-            {
-              "text": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng/cp",
-              "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng/cp",
-              "ticker": "",
-              "link": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
-              "source": "CafeF",
-              "summary": "Cùng với Tổng giám đốc ABBank, ông Vũ Văn Tiền dự kiến chi tổng cộng gần 34 tỷ đồng mua thêm cổ phiếu trong đợt chào bán cho cổ đông hiện hữu của ngân hàng.",
-              "score": 6.0
-            },
-            {
-              "text": "DXS: Dat Xanh Services đón cổ đông lớn mới",
-              "title": "Dat Xanh Services đón cổ đông lớn mới",
-              "ticker": "DXS",
-              "link": "https://cafef.vn/dat-xanh-services-don-co-dong-lon-moi-188261224132012441.chn",
-              "source": "CafeF",
-              "summary": "Sau khi mua vào 4,05 triệu cổ phiếu DXS, New Co Investment đã tăng sở hữu lên 5,26% vốn và trở thành cổ đông lớn tại Dat Xanh Services.",
-              "score": 5.5
             }
           ]
         }
