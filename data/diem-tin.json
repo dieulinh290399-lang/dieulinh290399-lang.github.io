@@ -4,7 +4,7 @@
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": true,
-      "updated": "2026-12-24T12:32:20Z",
+      "updated": "2026-12-24T13:45:50Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -73,6 +73,15 @@
               "score": 10.0
             },
             {
+              "text": "Theo dấu dòng tiền cá mập 24/12: Tự doanh gom mạnh STB, khối ngoại trở lại mua ròng",
+              "title": "Theo dấu dòng tiền cá mập 24/12: Tự doanh gom mạnh STB, khối ngoại trở lại mua ròng",
+              "ticker": "STB",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2412-tu-doanh-gom-manh-stb-khoi-ngoai-tro-lai-mua-rong-830-1527248.htm",
+              "source": "Vietstock",
+              "summary": "STB được tự doanh gom ròng hơn 430 tỷ đồng trong phiên 24/12, trong khi khối ngoại cũng trở lại mua ròng gần 146 tỷ đồng.",
+              "score": 9.0
+            },
+            {
               "text": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
               "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
               "ticker": "",
@@ -106,15 +115,6 @@
               "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-giu-nguong-1345-trieu-dong-ty-gia-trung-tam-giam-them-6-dong-2792244",
               "source": "Investing",
               "summary": "",
-              "score": 7.0
-            },
-            {
-              "text": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
-              "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
-              "ticker": "",
-              "link": "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
-              "source": "Vietstock",
-              "summary": "Sau gần một năm tăng, lãi suất huy động đã đổi chiều từ tháng 10/2026. Dù vậy, thanh khoản ngân hàng trong cao điểm cuối năm vẫn cần được theo dõi sát, còn dòng tiền vào thị trường chứng khoán chưa phục hồi tương ứng. Diễn biến này cho t…",
               "score": 7.0
             }
           ]
