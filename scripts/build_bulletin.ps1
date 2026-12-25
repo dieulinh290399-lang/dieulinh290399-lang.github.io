@@ -95,6 +95,11 @@ foreach ($ymd in $targets) {
     $sec
   }
 
+  # Bản nháp ngày mai còn quá ít tin thì chưa đưa lên, để bản đã chốt sáng nay vẫn đứng đầu trang
+  if ($end -gt $nowUtc -and @($sections | Where-Object { $_.items.Count -lt 3 }).Count) {
+    $entries = @($entries | Where-Object { $_.date -ne $ymd })
+    Write-Host "$ymd (nháp): chưa đủ tin, chưa đưa lên"; continue
+  }
   $entry = [ordered]@{
     date     = $ymd
     title    = 'TIN TỨC TRƯỚC GIỜ GIAO DỊCH ' + $d.ToString('dd/MM')
