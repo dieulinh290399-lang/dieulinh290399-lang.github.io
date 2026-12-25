@@ -12,7 +12,7 @@ $keepEntries = 120
 
 $groups = @(
   @{ key = 'the-gioi';     icon = '🌍';   title = 'Thế giới';                cats = @('the-gioi');               max = 5 },
-  @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Trong nước';              cats = @('trong-nuoc', 'vi-mo', 'thi-truong'); max = 6 },
+  @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Trong nước';              cats = @('trong-nuoc', 'vi-mo', 'thi-truong'); max = 10 },
   @{ key = 'doanh-nghiep'; icon = '⭐';   title = 'Doanh nghiệp';            cats = @('doanh-nghiep');           max = 8 }
 )
 
@@ -54,6 +54,30 @@ foreach ($ymd in $targets) {
     })
   $sections = foreach ($g in $groups) {
     $cands = @($pool | Where-Object { $g.cats -contains $_.category } | Sort-Object @{ e = { [double]$_.score }; Descending = $true }, @{ e = { (Get-Utc $_.date).ToUnixTimeSeconds() }; Descending = $true })
+    # Trong nước: lấy xen kẽ chứng khoán chung, kinh tế tài chính, chính trị; không để một chủ đề lặp quá nhiều
+    if ($g.key -eq 'trong-nuoc') {
+      $cands = @($cands | Where-Object { $_.topic })
+      $byTopic = @{}; $nFlow = 0; $nGold = 0; $nSession = 0; $nPm = 0; $nVice = 0; $nTbt = 0; $nMove = 0
+      foreach ($tp in 'chung-khoan', 'kinh-te', 'chinh-tri') { $byTopic[$tp] = New-Object System.Collections.Generic.Queue[object] }
+      foreach ($n in $cands) {
+        $x = ([string]$n.title).ToLowerInvariant()
+        if ($x -match 'khối ngoại|tự doanh') { $nFlow++; if ($nFlow -gt 1) { continue } }
+        elseif ($x -match 'tổng bí thư') { $nTbt++; if ($nTbt -gt 2) { continue } }
+        elseif ($x -match 'phó thủ tướng') { $nVice++; if ($nVice -gt 1) { continue } }
+        elseif ($x -match '(?<!phó )thủ tướng') { $nPm++; if ($nPm -gt 2) { continue } }
+        elseif ($x -match '(vn-index|chứng khoán).*(\d+ điểm|thấp nhất|cao nhất|thủng|lao dốc)' -and $x -notmatch 'dự báo|kịch bản') { $nMove++; if ($nMove -gt 2) { continue } }
+        elseif ($x -match 'giá vàng|vàng miếng') { $nGold++; if ($nGold -gt 1) { continue } }
+        elseif ($x -match 'nhịp đập|phái sinh|chứng quyền') { $nSession++; if ($nSession -gt 1) { continue } }
+        $byTopic[[string]$n.topic].Enqueue($n)
+      }
+      $mix = @()
+      while ($mix.Count -lt $cands.Count) {
+        $before = $mix.Count
+        foreach ($tp in 'chung-khoan', 'kinh-te', 'chinh-tri') { if ($byTopic[$tp].Count) { $mix += $byTopic[$tp].Dequeue() } }
+        if ($mix.Count -eq $before) { break }
+      }
+      $cands = $mix
+    }
     $seenTk = @{}
     $picked = New-Object System.Collections.Generic.List[object]
     foreach ($n in $cands) {

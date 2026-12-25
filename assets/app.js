@@ -368,7 +368,7 @@
       <div class="page-head">
         <div>
           <h1>Tin tức thị trường</h1>
-          <p>Chỉ giữ tin quan trọng về chứng khoán, tài chính (lọc tự động từ CafeF, Vietstock, VnExpress, Investing). Bấm vào tiêu đề để đọc bài gốc.</p>
+          <p>Chỉ giữ tin quan trọng về chứng khoán, kinh tế tài chính, chính trị (lọc tự động từ CafeF, Vietstock, VnExpress, VnEconomy, Báo Chính phủ, Investing). Bấm vào tiêu đề để đọc bài gốc.</p>
         </div>
         <div class="update-info"><span class="live-dot"></span><span id="upd"></span></div>
       </div>
@@ -729,7 +729,7 @@
     const idxDate = hist.length ? hist[hist.length - 1].date : (auto ? dayKey(cs.updated) : m.date);
     const mismatch = auto && idxDate !== m.date;
     const since = Date.now() - 30 * 3600e3;
-    const session = news.items.filter((n) => isImportant(n) && n.feed === 'thi-truong' && n._t > since).slice(0, 8);
+    const session = news.items.filter((n) => isImportant(n) && (n.topic ? n.topic === 'chung-khoan' : n.feed === 'thi-truong') && n._t > since).slice(0, 8);
 
     app.innerHTML = `
       <div class="page-head">
@@ -897,7 +897,7 @@
       range: win.range,
       brand: 'DIỆU LINH TÀI CHÍNH',
       footer: 'Diệu Linh - ID MBS: B225',
-      note: 'Thông tin mang tính tham khảo, không phải khuyến nghị đầu tư · Nguồn: CafeF, Vietstock, VnExpress, Investing',
+      note: 'Thông tin mang tính tham khảo, không phải khuyến nghị đầu tư · Nguồn: CafeF, Vietstock, VnExpress, VnEconomy, Báo Chính phủ, Investing',
       groups: DIGEST_GROUPS.map((g) => ({
         key: g.key,
         title: g.title,
