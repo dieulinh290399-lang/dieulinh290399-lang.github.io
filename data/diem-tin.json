@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T07:55:07Z",
+      "updated": "2026-12-25T08:40:34Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ tăng điểm trong phiên giao dịch ngày thứ Năm (24/12), khi nhà đầu tư đặt cược vào một đợt tăng giá mới của cổ phiếu trước khi năm 2026 khép lại...",
               "score": 8.0
+            },
+            {
+              "text": "Nhân dân tệ suy yếu khi Mỹ siết xuất khẩu chip, lo ngại chiến tranh thương mại",
+              "title": "Nhân dân tệ suy yếu khi Mỹ siết xuất khẩu chip, lo ngại chiến tranh thương mại",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/nhan-dan-te-suy-yeu-khi-my-siet-xuat-khau-chip-lo-ngai-chien-tranh-thuong-mai-2792530",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             },
             {
               "text": "Lãi suất năm 2026: Bài toán cân bằng giữa áp lực tỷ giá và mục tiêu hỗ trợ tăng trưởng",
@@ -46,15 +55,6 @@
               "source": "VnExpress",
               "summary": "Giá USD bán ra tại Vietcombank giảm hơn 250 đồng trong 5 phiên liên tiếp, về sát 26.000 đồng, trong khi tỷ giá trung tâm cũng hạ nhiệt.",
               "score": 5.5
-            },
-            {
-              "text": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
-              "title": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/nikkei-giam-do-co-phieu-chip-keo-lui-chung-khoan-trung-quoc-lao-doc-2792495",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -73,13 +73,13 @@
               "score": 9.5
             },
             {
-              "text": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
-              "title": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
+              "text": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
+              "title": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
               "ticker": "",
-              "link": "https://vneconomy.vn/uoc-tinh-loi-nhuan-13-ngan-hang-tang-153-trong-quy-42026-nhom-thuong-mai-co-phan-dan-dat.htm",
-              "source": "VnEconomy",
-              "summary": "Lợi nhuận sau thuế của nhóm ngân hàng thương mại cổ phần dự kiến tăng 29,8% so với cùng kỳ. Nhóm ngân hàng thương mại quốc doanh tăng 1,8% so với cùng kỳ do chi phí trích lập tăng mạnh, dù thu nhập lãi thuần vẫn tăng trưởng tốt.",
-              "score": 8.5
+              "link": "https://cafef.vn/ngan-hang-nha-nuoc-du-kien-bom-them-gan-24500-ty-dong-cho-he-thong-ngan-hang-truoc-them-nam-moi-2027-188261225152826455.chn",
+              "source": "CafeF",
+              "summary": "Ngân hàng Nhà nước tiếp tục triển khai nghiệp vụ hoán đổi ngoại tệ với quy mô tối đa 1 tỷ USD, kỳ hạn 7 ngày. Đây là đợt hoán đổi ngoại tệ thứ ba trong vòng 10 ngày và là đợt thứ năm kể từ đầu tháng 11/2026.",
+              "score": 9.0
             },
             {
               "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Hướng mạnh công tác dân vận vào giải quyết vấn đề thiết thân của nhân dân",
@@ -100,13 +100,13 @@
               "score": 8.0
             },
             {
-              "text": "Xuất nhập khẩu vượt 1.200 tỷ USD",
-              "title": "Xuất nhập khẩu vượt 1.200 tỷ USD",
+              "text": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
+              "title": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
               "ticker": "",
-              "link": "https://cafef.vn/xuat-nhap-khau-vuot-1200-ty-usd-188261225071618711.chn",
-              "source": "CafeF",
-              "summary": "Chưa hết năm 2026, xuất nhập khẩu Việt Nam đã vượt 1.200 tỷ USD, với điện tử giữ vai trò đầu tàu tăng trưởng. Trong đó, kim ngạch xuất khẩu tiến sát mốc 600 tỷ USD, với điện tử và máy móc giữ vai trò dẫn dắt.",
-              "score": 8.0
+              "link": "https://vneconomy.vn/uoc-tinh-loi-nhuan-13-ngan-hang-tang-153-trong-quy-42026-nhom-thuong-mai-co-phan-dan-dat.htm",
+              "source": "VnEconomy",
+              "summary": "Lợi nhuận sau thuế của nhóm ngân hàng thương mại cổ phần dự kiến tăng 29,8% so với cùng kỳ. Nhóm ngân hàng thương mại quốc doanh tăng 1,8% so với cùng kỳ do chi phí trích lập tăng mạnh, dù thu nhập lãi thuần vẫn tăng trưởng tốt.",
+              "score": 8.5
             },
             {
               "text": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
@@ -127,6 +127,15 @@
               "score": 4.5
             },
             {
+              "text": "Xuất nhập khẩu vượt 1.200 tỷ USD",
+              "title": "Xuất nhập khẩu vượt 1.200 tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/xuat-nhap-khau-vuot-1200-ty-usd-188261225071618711.chn",
+              "source": "CafeF",
+              "summary": "Chưa hết năm 2026, xuất nhập khẩu Việt Nam đã vượt 1.200 tỷ USD, với điện tử giữ vai trò đầu tàu tăng trưởng. Trong đó, kim ngạch xuất khẩu tiến sát mốc 600 tỷ USD, với điện tử và máy móc giữ vai trò dẫn dắt.",
+              "score": 8.0
+            },
+            {
               "text": "Giá vàng miếng, vàng nhẫn trơn sáng 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
               "title": "Giá vàng miếng, vàng nhẫn trơn sáng 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
               "ticker": "PNJ",
@@ -143,15 +152,6 @@
               "source": "CafeF",
               "summary": "Trước bài toán khó của ngành dầu khí, kỹ sư Việt đã từng bước tìm được lời giải.",
               "score": 6.0
-            },
-            {
-              "text": "Thống đốc Phạm Đức Ấn: NHNN sẽ sử dụng các giải pháp linh hoạt và phù hợp để hỗ trợ thị trường tiền tệ",
-              "title": "Thống đốc Phạm Đức Ấn: NHNN sẽ sử dụng các giải pháp linh hoạt và phù hợp để hỗ trợ thị trường tiền tệ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/thong-doc-pham-duc-an-nhnn-se-su-dung-cac-giai-phap-linh-hoat-va-phu-hop-de-ho-tro-thi-truong-tien-te-2792492",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
