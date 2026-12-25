@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T06:41:54Z",
+      "updated": "2026-12-25T07:55:07Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -82,13 +82,13 @@
               "score": 8.5
             },
             {
-              "text": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
-              "title": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Hướng mạnh công tác dân vận vào giải quyết vấn đề thiết thân của nhân dân",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Hướng mạnh công tác dân vận vào giải quyết vấn đề thiết thân của nhân dân",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/tu-dau-an-ngoai-giao-viet--my-den-khong-gian-tang-truong-moi-2792491",
-              "source": "Investing",
-              "summary": "",
-              "score": 4.5
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-huong-manh-cong-tac-dan-van-vao-giai-quyet-van-de-thiet-than-cua-nhan-dan-102261225134411674.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Sáng 25/12, tại Hà Nội, Bộ Chính trị, Ban Bí thư đã làm việc với Ban Thường vụ Đảng ủy Dân vận, Mặt trận và các đoàn thể Trung ương về tình hình nhân dân và công tác dân vận năm 2026.",
+              "score": 5.0
             },
             {
               "text": "Khối ngoại bất ngờ gom hàng",
@@ -107,6 +107,15 @@
               "source": "CafeF",
               "summary": "Chưa hết năm 2026, xuất nhập khẩu Việt Nam đã vượt 1.200 tỷ USD, với điện tử giữ vai trò đầu tàu tăng trưởng. Trong đó, kim ngạch xuất khẩu tiến sát mốc 600 tỷ USD, với điện tử và máy móc giữ vai trò dẫn dắt.",
               "score": 8.0
+            },
+            {
+              "text": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
+              "title": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tu-dau-an-ngoai-giao-viet--my-den-khong-gian-tang-truong-moi-2792491",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.5
             },
             {
               "text": "Những cổ phiếu tăng, giảm giá đáng chú ý trên thế giới năm 2026",
@@ -143,15 +152,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Giảm thuế xuất khẩu phân bón về 0% giúp nâng cao vị thế doanh nghiệp Việt",
-              "title": "Giảm thuế xuất khẩu phân bón về 0% giúp nâng cao vị thế doanh nghiệp Việt",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/giam-thue-xuat-khau-phan-bon-ve-0-giup-nang-cao-vi-the-doanh-nghiep-viet-2792485",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -170,6 +170,24 @@
               "score": 9.0
             },
             {
+              "text": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
+              "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dragon-capital-cu-soc-lai-suat-da-phan-anh-vao-dinh-gia-co-phieu-dang-co-suc-hap-dan-rieng.htm",
+              "source": "VnEconomy",
+              "summary": "Trong năm 2026, khi lãi suất tiền gửi tại Việt Nam có thời điểm lên tới 9,6%/năm, gửi tiết kiệm và chờ đợi cơ hội là lựa chọn hoàn toàn hợp lý đối với nhiều nhà đầu tư. Giờ đây, cổ phiếu lại là một kênh đầu tư có sức hấp dẫn riêng. Phần…",
+              "score": 7.0
+            },
+            {
+              "text": "PNJ: Mùa cưới, mùa lễ hội không “cứu” được lợi nhuận, PNJ có thể lỗ 6.500 tỷ trong quý 4/2026?",
+              "title": "Mùa cưới, mùa lễ hội không “cứu” được lợi nhuận, PNJ có thể lỗ 6.500 tỷ trong quý 4/2026?",
+              "ticker": "PNJ",
+              "link": "https://vneconomy.vn/mua-cuoi-mua-le-hoi-khong-cuu-duoc-loi-nhuan-pnj-co-the-lo-6500-ty-trong-quy-42026.htm",
+              "source": "VnEconomy",
+              "summary": "MBS dự báo doanh thu của PNJ đạt 6.995 tỷ đồng, giảm 34% so với cùng kỳ, và lợi nhuận sau thuế âm 6.459 tỷ đồng. Trong đó, doanh thu bán lẻ dự báo giảm 23% so với cùng kỳ do niềm tin thương hiệu suy giảm.",
+              "score": 7.0
+            },
+            {
               "text": "ABB: ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
               "title": "ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
               "ticker": "ABB",
@@ -186,6 +204,15 @@
               "source": "CafeF",
               "summary": "Bước vào nhóm quy mô triệu tỷ đồng, VPBank vẫn giữ tốc độ tăng trưởng dẫn đầu trong năm 2026. Nhịp tăng trưởng ấy không đến từ một năm thuận lợi, mà đến từ năng lực vận hành, mô hình quản trị và một hệ sinh thái khác biệt của ngân hàng.",
               "score": 6.0
+            },
+            {
+              "text": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+              "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+              "ticker": "",
+              "link": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+              "source": "CafeF",
+              "summary": "Sonadezi vừa công bố kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu lợi nhuận sau thuế hợp nhất dự kiến đạt hơn 1.511 tỷ đồng.",
+              "score": 5.5
             },
             {
               "text": "Cựu Bí thư Tỉnh ủy Bình Dương nhận 418.000 USD và 2,33 tỷ đồng từ nữ đại gia",
