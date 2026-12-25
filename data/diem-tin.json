@@ -1,6 +1,179 @@
 {
   "items": [
     {
+      "date": "2026-12-26",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
+      "draft": true,
+      "updated": "2026-12-25T03:37:20Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
+              "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
+              "ticker": "",
+              "link": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
+              "source": "VnEconomy",
+              "summary": "Thị trường chứng khoán Mỹ tăng điểm trong phiên giao dịch ngày thứ Năm (24/12), khi nhà đầu tư đặt cược vào một đợt tăng giá mới của cổ phiếu trước khi năm 2026 khép lại...",
+              "score": 8.0
+            },
+            {
+              "text": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
+              "title": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/nikkei-giam-do-co-phieu-chip-keo-lui-chung-khoan-trung-quoc-lao-doc-2792495",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Lạm phát CPI Tokyo chạm mức cao nhất 18 tháng trong tháng 12",
+              "title": "Lạm phát CPI Tokyo chạm mức cao nhất 18 tháng trong tháng 12",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/lam-phat-cpi-tokyo-cham-muc-cao-nhat-18-thang-trong-thang-12-2792479",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Giá vàng giảm ba tuần liên tiếp",
+              "title": "Giá vàng giảm ba tuần liên tiếp",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gia-vang-giam-ba-tuan-lien-tiep.htm",
+              "source": "VnEconomy",
+              "summary": "Giá vàng thế giới tăng trong phiên ngày thứ Năm (24/12), duy trì vững mốc giá chủ chốt 3.600 USD/oz trước khi thị trường bước vào nghỉ lễ...",
+              "score": 4.5
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
+              "source": "VnEconomy",
+              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 25/12/2026.",
+              "score": 9.5
+            },
+            {
+              "text": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
+              "title": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
+              "ticker": "",
+              "link": "https://vneconomy.vn/uoc-tinh-loi-nhuan-13-ngan-hang-tang-153-trong-quy-42026-nhom-thuong-mai-co-phan-dan-dat.htm",
+              "source": "VnEconomy",
+              "summary": "Lợi nhuận sau thuế của nhóm ngân hàng thương mại cổ phần dự kiến tăng 29,8% so với cùng kỳ. Nhóm ngân hàng thương mại quốc doanh tăng 1,8% so với cùng kỳ do chi phí trích lập tăng mạnh, dù thu nhập lãi thuần vẫn tăng trưởng tốt.",
+              "score": 8.5
+            },
+            {
+              "text": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
+              "title": "Từ dấu ấn ngoại giao Việt - Mỹ đến không gian tăng trưởng mới",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/tu-dau-an-ngoai-giao-viet--my-den-khong-gian-tang-truong-moi-2792491",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.5
+            },
+            {
+              "text": "Khối ngoại bất ngờ gom hàng",
+              "title": "Khối ngoại bất ngờ gom hàng",
+              "ticker": "HPG",
+              "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
+              "source": "VnEconomy",
+              "summary": "Nhà đầu tư nước ngoài mua ròng 166,7 tỷ đồng. HPG dẫn đầu danh sách được mua ròng với 60,1 tỷ đồng, tiếp đến là FPT (43,7 tỷ đồng), MBB (32,7 tỷ đồng), MSN (31,3 tỷ đồng) và VIC (29 tỷ đồng).",
+              "score": 8.0
+            },
+            {
+              "text": "Xuất nhập khẩu vượt 1.200 tỷ USD",
+              "title": "Xuất nhập khẩu vượt 1.200 tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/xuat-nhap-khau-vuot-1200-ty-usd-188261225071618711.chn",
+              "source": "CafeF",
+              "summary": "Chưa hết năm 2026, xuất nhập khẩu Việt Nam đã vượt 1.200 tỷ USD, với điện tử giữ vai trò đầu tàu tăng trưởng. Trong đó, kim ngạch xuất khẩu tiến sát mốc 600 tỷ USD, với điện tử và máy móc giữ vai trò dẫn dắt.",
+              "score": 8.0
+            },
+            {
+              "text": "Giá vàng miếng, vàng nhẫn trơn sáng 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
+              "title": "Giá vàng miếng, vàng nhẫn trơn sáng 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-phu-quy-va-bao-tin-minh-chau-188261225001812576.chn",
+              "source": "CafeF",
+              "summary": "Hiện giá bán vàng miếng phổ biến ở mức 135,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến 133,4 – 135,3 triệu đồng/lượng.",
+              "score": 6.5
+            },
+            {
+              "text": "Kỹ sư Việt \"đổi vận\" mỏ dầu ở bể Nam Côn Sơn nhờ loạt phát minh đột phá: Từ số 0 thành kho báu tỷ USD",
+              "title": "Kỹ sư Việt \"đổi vận\" mỏ dầu ở bể Nam Côn Sơn nhờ loạt phát minh đột phá: Từ số 0 thành kho báu tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/ky-su-viet-doi-van-mo-dau-o-be-nam-con-son-nho-loat-phat-minh-dot-pha-tu-so-0-thanh-kho-bau-ty-usd-188261225070627108.chn",
+              "source": "CafeF",
+              "summary": "Trước bài toán khó của ngành dầu khí, kỹ sư Việt đã từng bước tìm được lời giải.",
+              "score": 6.0
+            },
+            {
+              "text": "Thống đốc Phạm Đức Ấn: NHNN sẽ sử dụng các giải pháp linh hoạt và phù hợp để hỗ trợ thị trường tiền tệ",
+              "title": "Thống đốc Phạm Đức Ấn: NHNN sẽ sử dụng các giải pháp linh hoạt và phù hợp để hỗ trợ thị trường tiền tệ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/thong-doc-pham-duc-an-nhnn-se-su-dung-cac-giai-phap-linh-hoat-va-phu-hop-de-ho-tro-thi-truong-tien-te-2792492",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Giảm thuế xuất khẩu phân bón về 0% giúp nâng cao vị thế doanh nghiệp Việt",
+              "title": "Giảm thuế xuất khẩu phân bón về 0% giúp nâng cao vị thế doanh nghiệp Việt",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/giam-thue-xuat-khau-phan-bon-ve-0-giup-nang-cao-vi-the-doanh-nghiep-viet-2792485",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "ABB: ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
+              "title": "ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
+              "ticker": "ABB",
+              "link": "http://vietstock.vn/2026/12/abbank-du-kien-dua-gan-18-ty-cp-len-hose-vao-nam-2027-741-1527353.htm",
+              "source": "Vietstock",
+              "summary": "Ngày 24/12, Ngân hàng TMCP An Bình (ABBank, UPCoM: ABB) công bố thông tin bất thường về việc triển khai niêm yết cổ phiếu ABB tại Sở Giao dịch Chứng khoán TPHCM (HOSE).",
+              "score": 6.5
+            },
+            {
+              "text": "\"Ngân hàng của năm\" gọi tên VPBank hai năm liên tiếp: Điều gì giúp một ngân hàng quy mô triệu tỷ đồng có thể tăng trưởng cao, liên tục?",
+              "title": "\"Ngân hàng của năm\" gọi tên VPBank hai năm liên tiếp: Điều gì giúp một ngân hàng quy mô triệu tỷ đồng có thể tăng trưởng cao, liên tục?",
+              "ticker": "",
+              "link": "https://cafef.vn/ngan-hang-cua-nam-goi-ten-vpbank-hai-nam-lien-tiep-dieu-gi-giup-mot-ngan-hang-quy-mo-trieu-ty-dong-co-the-tang-truong-cao-lien-tuc-188261225102322226.chn",
+              "source": "CafeF",
+              "summary": "Bước vào nhóm quy mô triệu tỷ đồng, VPBank vẫn giữ tốc độ tăng trưởng dẫn đầu trong năm 2026. Nhịp tăng trưởng ấy không đến từ một năm thuận lợi, mà đến từ năng lực vận hành, mô hình quản trị và một hệ sinh thái khác biệt của ngân hàng.",
+              "score": 6.0
+            },
+            {
+              "text": "HAX: Haxaco hoàn tất mua lại 4,5 triệu cổ phiếu HAX",
+              "title": "Haxaco hoàn tất mua lại 4,5 triệu cổ phiếu HAX",
+              "ticker": "HAX",
+              "link": "https://cafef.vn/haxaco-hoan-tat-mua-lai-45-trieu-co-phieu-hax-188261225074129091.chn",
+              "source": "CafeF",
+              "summary": "Haxaco vừa chi hơn 34,8 tỷ đồng để mua lại 4,5 triệu cổ phiếu HAX nhằm mục đích giảm vốn điều lệ.",
+              "score": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 25/12",
       "draft": false,
