@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T09:35:03Z",
+      "updated": "2026-12-25T10:32:00Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -161,6 +161,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "EIB: Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+              "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+              "ticker": "EIB",
+              "link": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch tự doanh phiên 25/12 ghi nhận sự đột biến tại cổ phiếu HCM, trong khi EIB và STB trở thành tâm điểm mua ròng của khối này.",
+              "score": 10.0
+            },
+            {
               "text": "FPT: Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
               "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
               "ticker": "FPT",
@@ -215,22 +224,13 @@
               "score": 6.5
             },
             {
-              "text": "\"Ngân hàng của năm\" gọi tên VPBank hai năm liên tiếp: Điều gì giúp một ngân hàng quy mô triệu tỷ đồng có thể tăng trưởng cao, liên tục?",
-              "title": "\"Ngân hàng của năm\" gọi tên VPBank hai năm liên tiếp: Điều gì giúp một ngân hàng quy mô triệu tỷ đồng có thể tăng trưởng cao, liên tục?",
+              "text": "KienlongBank lên kế hoạch phát hành tối đa 2,000 tỷ đồng trái phiếu tăng vốn cấp 2",
+              "title": "KienlongBank lên kế hoạch phát hành tối đa 2,000 tỷ đồng trái phiếu tăng vốn cấp 2",
               "ticker": "",
-              "link": "https://cafef.vn/ngan-hang-cua-nam-goi-ten-vpbank-hai-nam-lien-tiep-dieu-gi-giup-mot-ngan-hang-quy-mo-trieu-ty-dong-co-the-tang-truong-cao-lien-tuc-188261225102322226.chn",
-              "source": "CafeF",
-              "summary": "Bước vào nhóm quy mô triệu tỷ đồng, VPBank vẫn giữ tốc độ tăng trưởng dẫn đầu trong năm 2026. Nhịp tăng trưởng ấy không đến từ một năm thuận lợi, mà đến từ năng lực vận hành, mô hình quản trị và một hệ sinh thái khác biệt của ngân hàng.",
+              "link": "https://vn.investing.com/news/economy-news/kienlongbank-len-ke-hoach-phat-hanh-toi-da-2000-ty-dong-trai-phieu-tang-von-cap-2-2792539",
+              "source": "Investing",
+              "summary": "",
               "score": 6.0
-            },
-            {
-              "text": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-              "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-              "ticker": "",
-              "link": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-              "source": "CafeF",
-              "summary": "Sonadezi vừa công bố kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu lợi nhuận sau thuế hợp nhất dự kiến đạt hơn 1.511 tỷ đồng.",
-              "score": 5.5
             }
           ]
         }
