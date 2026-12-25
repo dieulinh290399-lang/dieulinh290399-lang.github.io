@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T16:06:56Z",
+      "updated": "2026-12-25T23:22:24Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,13 +64,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-              "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-              "ticker": "",
-              "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
-              "source": "VnEconomy",
-              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 25/12/2026.",
-              "score": 9.5
+              "text": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+              "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+              "ticker": "FPT",
+              "link": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+              "source": "CafeF",
+              "summary": "Trong tuần giao dịch 21–25/12, khối ngoại bán ròng hơn 900 tỷ đồng. Đáng chú ý, dòng vốn ngoại tiếp tục ưu ái FPT, trong khi áp lực bán tập trung tại VJC và một loạt cổ phiếu ngân hàng.",
+              "score": 11.0
             },
             {
               "text": "Tuần 21-25/12: USD-Index hạ nhiệt trước kỳ nghỉ lễ, tỷ giá trung tâm và ngân hàng đồng loạt giảm",
@@ -91,13 +91,13 @@
               "score": 5.0
             },
             {
-              "text": "Dòng tiền tìm đến cổ phiếu thép",
-              "title": "Dòng tiền tìm đến cổ phiếu thép",
-              "ticker": "NKG",
-              "link": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
-              "source": "VnExpress",
-              "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
-              "score": 9.0
+              "text": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
+              "source": "VnEconomy",
+              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 25/12/2026.",
+              "score": 9.5
             },
             {
               "text": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
@@ -118,13 +118,13 @@
               "score": 4.5
             },
             {
-              "text": "Khối ngoại bất ngờ gom hàng",
-              "title": "Khối ngoại bất ngờ gom hàng",
-              "ticker": "HPG",
-              "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
-              "source": "VnEconomy",
-              "summary": "Nhà đầu tư nước ngoài mua ròng 166,7 tỷ đồng. HPG dẫn đầu danh sách được mua ròng với 60,1 tỷ đồng, tiếp đến là FPT (43,7 tỷ đồng), MBB (32,7 tỷ đồng), MSN (31,3 tỷ đồng) và VIC (29 tỷ đồng).",
-              "score": 8.0
+              "text": "Dòng tiền tìm đến cổ phiếu thép",
+              "title": "Dòng tiền tìm đến cổ phiếu thép",
+              "ticker": "NKG",
+              "link": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+              "source": "VnExpress",
+              "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
+              "score": 9.0
             },
             {
               "text": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
@@ -188,6 +188,24 @@
               "score": 9.0
             },
             {
+              "text": "ABB: Ông Vũ Văn Tiền và HĐQT phê duyệt triển khai đưa gần 1,8 tỷ cổ phiếu Ngân hàng An Bình lên HOSE",
+              "title": "Ông Vũ Văn Tiền và HĐQT phê duyệt triển khai đưa gần 1,8 tỷ cổ phiếu Ngân hàng An Bình lên HOSE",
+              "ticker": "ABB",
+              "link": "https://cafef.vn/ong-vu-van-tien-va-hdqt-phe-duyet-trien-khai-dua-gan-18-ty-co-phieu-ngan-hang-an-binh-len-hose-188261226011605804.chn",
+              "source": "CafeF",
+              "summary": "ABBank sẽ rời UPCoM để niêm yết gần 1,8 tỷ cổ phiếu ABB trên HOSE, dự kiến trong năm 2027.",
+              "score": 8.0
+            },
+            {
+              "text": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+              "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+              "ticker": "",
+              "link": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+              "source": "CafeF",
+              "summary": "Gần hai thập kỷ đã trôi qua kể từ cú thua lỗ năm 2007, ông Vicente Nguyen, Giám đốc đầu tư AFC Vietnam Fund, vẫn nhớ bài học từ việc mua cổ phiếu của một doanh nghiệp có lợi nhuận tăng trưởng mạnh nhưng định giá quá cao.",
+              "score": 7.0
+            },
+            {
               "text": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
               "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
               "ticker": "",
@@ -213,24 +231,6 @@
               "source": "CafeF",
               "summary": "MBS Research đánh giá xây dựng hạ tầng là động lực tăng trưởng chính của ngành xây dựng, song triển vọng lợi nhuận quý IV/2026 giữa các doanh nghiệp có sự phân hóa.",
               "score": 6.5
-            },
-            {
-              "text": "ABB: ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
-              "title": "ABBank dự kiến đưa gần 1.8 tỷ cp lên HOSE vào năm 2027",
-              "ticker": "ABB",
-              "link": "http://vietstock.vn/2026/12/abbank-du-kien-dua-gan-18-ty-cp-len-hose-vao-nam-2027-741-1527353.htm",
-              "source": "Vietstock",
-              "summary": "Ngày 24/12, Ngân hàng TMCP An Bình (ABBank, UPCoM: ABB) công bố thông tin bất thường về việc triển khai niêm yết cổ phiếu ABB tại Sở Giao dịch Chứng khoán TPHCM (HOSE).",
-              "score": 6.5
-            },
-            {
-              "text": "KienlongBank lên kế hoạch phát hành tối đa 2,000 tỷ đồng trái phiếu tăng vốn cấp 2",
-              "title": "KienlongBank lên kế hoạch phát hành tối đa 2,000 tỷ đồng trái phiếu tăng vốn cấp 2",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/kienlongbank-len-ke-hoach-phat-hanh-toi-da-2000-ty-dong-trai-phieu-tang-von-cap-2-2792539",
-              "source": "Investing",
-              "summary": "",
-              "score": 6.0
             }
           ]
         }
