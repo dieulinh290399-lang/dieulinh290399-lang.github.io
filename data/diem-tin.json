@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T12:40:22Z",
+      "updated": "2026-12-25T13:41:50Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,13 +64,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Theo dấu dòng tiền cá mập 25/12: Khối ngoại bán ròng, tự doanh xả mạnh HCM",
-              "title": "Theo dấu dòng tiền cá mập 25/12: Khối ngoại bán ròng, tự doanh xả mạnh HCM",
-              "ticker": "VIC",
-              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm",
-              "source": "Vietstock",
-              "summary": "Phiên giao dịch ngày 25/12 ghi nhận diễn biến đồng thuận khi cả khối ngoại và tự doanh công ty chứng khoán đều quay đầu bán ròng, trong đó áp lực xả của khối ngoại tập trung vào VIC và nhóm ngân hàng, còn tự doanh bán ròng đột biến tại HCM.",
-              "score": 10.0
+              "text": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
+              "source": "VnEconomy",
+              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 25/12/2026.",
+              "score": 9.5
             },
             {
               "text": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
@@ -91,13 +91,13 @@
               "score": 5.0
             },
             {
-              "text": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-              "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-              "ticker": "",
-              "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
-              "source": "VnEconomy",
-              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 25/12/2026.",
-              "score": 9.5
+              "text": "Dòng tiền tìm đến cổ phiếu thép",
+              "title": "Dòng tiền tìm đến cổ phiếu thép",
+              "ticker": "NKG",
+              "link": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+              "source": "VnExpress",
+              "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
+              "score": 9.0
             },
             {
               "text": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
@@ -118,13 +118,13 @@
               "score": 4.5
             },
             {
-              "text": "Dòng tiền tìm đến cổ phiếu thép",
-              "title": "Dòng tiền tìm đến cổ phiếu thép",
-              "ticker": "NKG",
-              "link": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
-              "source": "VnExpress",
-              "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
-              "score": 9.0
+              "text": "Khối ngoại bất ngờ gom hàng",
+              "title": "Khối ngoại bất ngờ gom hàng",
+              "ticker": "HPG",
+              "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
+              "source": "VnEconomy",
+              "summary": "Nhà đầu tư nước ngoài mua ròng 166,7 tỷ đồng. HPG dẫn đầu danh sách được mua ròng với 60,1 tỷ đồng, tiếp đến là FPT (43,7 tỷ đồng), MBB (32,7 tỷ đồng), MSN (31,3 tỷ đồng) và VIC (29 tỷ đồng).",
+              "score": 8.0
             },
             {
               "text": "Xuất nhập khẩu vượt 1.200 tỷ USD",
@@ -161,21 +161,21 @@
           "title": "Doanh nghiệp",
           "items": [
             {
-              "text": "EIB: Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
-              "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
-              "ticker": "EIB",
-              "link": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
-              "source": "CafeF",
-              "summary": "Giao dịch tự doanh phiên 25/12 ghi nhận sự đột biến tại cổ phiếu HCM, trong khi EIB và STB trở thành tâm điểm mua ròng của khối này.",
-              "score": 10.0
-            },
-            {
               "text": "FPT: Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
               "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
               "ticker": "FPT",
               "link": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
               "source": "CafeF",
               "summary": "Ở chiều mua, FPT dẫn đầu với giá trị gần 92 tỷ đồng. Hai cổ phiếu ngân hàng CTG và STB được mua ròng lần lượt 68 tỷ đồng và 62 tỷ đồng.",
+              "score": 11.5
+            },
+            {
+              "text": "EIB: Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+              "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+              "ticker": "EIB",
+              "link": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+              "source": "CafeF",
+              "summary": "Giao dịch tự doanh phiên 25/12 ghi nhận sự đột biến tại cổ phiếu HCM, trong khi EIB và STB trở thành tâm điểm mua ròng của khối này.",
               "score": 10.0
             },
             {
