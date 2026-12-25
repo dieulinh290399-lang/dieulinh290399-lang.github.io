@@ -4,7 +4,7 @@
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": true,
-      "updated": "2026-12-25T04:40:49Z",
+      "updated": "2026-12-25T05:40:08Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,19 +39,19 @@
               "score": 7.0
             },
             {
+              "text": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+              "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+              "ticker": "",
+              "link": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html",
+              "source": "VnExpress",
+              "summary": "Giá USD bán ra tại Vietcombank giảm hơn 250 đồng trong 5 phiên liên tiếp, về sát 26.000 đồng, trong khi tỷ giá trung tâm cũng hạ nhiệt.",
+              "score": 5.5
+            },
+            {
               "text": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
               "title": "Nikkei giảm do cổ phiếu chip kéo lùi; chứng khoán Trung Quốc lao dốc",
               "ticker": "",
               "link": "https://vn.investing.com/news/stock-market-news/nikkei-giam-do-co-phieu-chip-keo-lui-chung-khoan-trung-quoc-lao-doc-2792495",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Lạm phát CPI Tokyo chạm mức cao nhất 18 tháng trong tháng 12",
-              "title": "Lạm phát CPI Tokyo chạm mức cao nhất 18 tháng trong tháng 12",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economic-indicators/lam-phat-cpi-tokyo-cham-muc-cao-nhat-18-thang-trong-thang-12-2792479",
               "source": "Investing",
               "summary": "",
               "score": 5.0
