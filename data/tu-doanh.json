@@ -1,6 +1,6 @@
 {
   "source": "CafeF",
-  "updated": "2026-12-23T11:29:06Z",
+  "updated": "2026-12-25T12:40:47Z",
   "sessions": {
     "2026-12-14": {
       "date": "2026-12-14",
@@ -611,6 +611,77 @@
       ],
       "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
       "link": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn"
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "net": null,
+      "source": "Vietstock",
+      "topBuy": [
+        {
+          "code": "CTG",
+          "v": 20.0
+        },
+        {
+          "code": "STB",
+          "v": 81.0
+        },
+        {
+          "code": "HPG",
+          "v": 30.0
+        },
+        {
+          "code": "GEX",
+          "v": 24.0
+        },
+        {
+          "code": "EIB",
+          "v": 130.0
+        },
+        {
+          "code": "VIB",
+          "v": 29.0
+        },
+        {
+          "code": "MWG",
+          "v": 25.0
+        }
+      ],
+      "topSell": [
+        {
+          "code": "HCM",
+          "v": null
+        },
+        {
+          "code": "VIC",
+          "v": -24.0
+        },
+        {
+          "code": "MBB",
+          "v": -67.0
+        },
+        {
+          "code": "MSB",
+          "v": -17.0
+        },
+        {
+          "code": "TCB",
+          "v": -56.0
+        },
+        {
+          "code": "SHB",
+          "v": -55.0
+        },
+        {
+          "code": "VPB",
+          "v": -45.0
+        },
+        {
+          "code": "KBC",
+          "v": -6.0
+        }
+      ],
+      "title": "Theo dấu dòng tiền cá mập 25/12: Khối ngoại bán ròng, tự doanh xả mạnh HCM",
+      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm"
     }
   }
 }
