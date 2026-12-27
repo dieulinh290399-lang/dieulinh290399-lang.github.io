@@ -1,6 +1,196 @@
 {
   "items": [
     {
+      "date": "2026-12-27",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 27/12",
+      "draft": false,
+      "updated": "2026-12-27T00:21:21Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": []
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Khối ngoại bán ròng 4,6 tỷ USD: Khó đảo chiều nếu chỉ kỳ vọng vào vốn thụ động giải ngân theo FTSE?",
+              "title": "Khối ngoại bán ròng 4,6 tỷ USD: Khó đảo chiều nếu chỉ kỳ vọng vào vốn thụ động giải ngân theo FTSE?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/khoi-ngoai-ban-rong-46-ty-usd-kho-dao-chieu-neu-chi-ky-vong-vao-von-thu-dong-giai-ngan-theo-ftse.htm",
+              "source": "VnEconomy",
+              "summary": "\"Kể từ năm 2023, nhà đầu tư nước ngoài liên tục bán ròng cổ phiếu Việt Nam. Chỉ riêng 10 tháng đầu năm 2026, giá trị bán ròng đã lên tới 4,6 tỷ USD. Tuy nhiên, việc Việt Nam được đưa vào bộ chỉ số FTSE Global Equity Index Series có thể t…",
+              "score": 8.0
+            },
+            {
+              "text": "Thủ tướng yêu cầu giải ngân 100% vốn đầu tư công năm 2027, thúc loạt dự án hạ tầng lớn",
+              "title": "Thủ tướng yêu cầu giải ngân 100% vốn đầu tư công năm 2027, thúc loạt dự án hạ tầng lớn",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/thu-tuong-yeu-cau-giai-ngan-100-von-dau-tu-cong-nam-2027-thuc-loat-du-an-ha-tang-lon-2792618",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
+            {
+              "text": "Thủ tướng Lê Minh Hưng: Phát huy vai trò định hướng chiến lược của ngoại giao nguyên thủ",
+              "title": "Thủ tướng Lê Minh Hưng: Phát huy vai trò định hướng chiến lược của ngoại giao nguyên thủ",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/thu-tuong-le-minh-hung-phat-huy-vai-tro-dinh-huong-chien-luoc-cua-ngoai-giao-nguyen-thu-102261226215922756.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Chiều 26/12, Thủ tướng Lê Minh Hưng dự và phát biểu tại Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ trọng tâm năm 2027 của ngành Ngoại giao.",
+              "score": 6.0
+            },
+            {
+              "text": "HNX chuyển cổ phiếu sang HOSE: Bạn đã biết về Prime Board và Standard Board?",
+              "title": "HNX chuyển cổ phiếu sang HOSE: Bạn đã biết về Prime Board và Standard Board?",
+              "ticker": "",
+              "link": "http://vietstock.vn/2026/12/hnx-chuyen-co-phieu-sang-hose-ban-da-biet-ve-prime-board-va-standard-board-830-1528089.htm",
+              "source": "Vietstock",
+              "summary": "Việc tập trung cổ phiếu niêm yết về HOSE đi kèm cơ chế phân loại thành hai bảng Prime Board và Standard Board. Cổ phiếu chuyển từ HNX có được tự động vào Prime Board? Có bao nhiêu mã thuộc mỗi bảng và đâu là những điều kiện để được xếp v…",
+              "score": 7.0
+            },
+            {
+              "text": "Tuần qua, Ngân hàng Nhà nước bơm ròng hơn 36.555 tỷ đồng hỗ trợ thanh khoản",
+              "title": "Tuần qua, Ngân hàng Nhà nước bơm ròng hơn 36.555 tỷ đồng hỗ trợ thanh khoản",
+              "ticker": "",
+              "link": "https://cafef.vn/tuan-qua-ngan-hang-nha-nuoc-bom-rong-hon-36555-ty-dong-ho-tro-thanh-khoan-188261221095910994.chn",
+              "source": "CafeF",
+              "summary": "Trên thị trường tiền tệ tuần qua (từ ngày 21 đến 25-12), Ngân hàng Nhà nước (NHNN) bơm ròng 36.555,48 tỷ đồng qua kênh thị trường mở (OMO). Động thái diễn ra trong bối cảnh lãi suất liên ngân hàng tăng mạnh, nhu cầu thanh khoản gia tăng…",
+              "score": 9.0
+            },
+            {
+              "text": "TOÀN VĂN: Nghị quyết 51/2026/NQ-CP về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế",
+              "title": "TOÀN VĂN: Nghị quyết 51/2026/NQ-CP về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế",
+              "ticker": "",
+              "link": "https://cafef.vn/toan-van-nghi-quyet-51-2026-nq-cp-ve-chinh-sach-dac-thu-trong-thuc-hien-phap-luat-quan-ly-thue-de-thao-go-kho-khan-cho-nguoi-nop-thue-188261226154142708.chn",
+              "source": "CafeF",
+              "summary": "Toàn văn Nghị quyết số 51/2026/NQ-CP ngày 25/12/2026 của Chính phủ về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế.",
+              "score": 4.5
+            },
+            {
+              "text": "VN-Index mất mốc 1,600 dưới sức ép lan rộng, THD, BAB kéo HNX-Index trước khi chuyển sàn",
+              "title": "VN-Index mất mốc 1,600 dưới sức ép lan rộng, THD, BAB kéo HNX-Index trước khi chuyển sàn",
+              "ticker": "THD",
+              "link": "https://vn.investing.com/news/stock-market-news/vnindex-mat-moc-1600-duoi-suc-ep-lan-rong-thd-bab-keo-hnxindex-truoc-khi-chuyen-san-2792628",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Từ dự án FDI 2 triệu USD đầu tiên tới điểm đến của dòng vốn toàn cầu",
+              "title": "Từ dự án FDI 2 triệu USD đầu tiên tới điểm đến của dòng vốn toàn cầu",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-du-an-fdi-2-trieu-usd-dau-tien-toi-diem-den-cua-dong-von-toan-cau-188261226090647326.chn",
+              "source": "CafeF",
+              "summary": "Sau 40 năm Đổi mới, dòng vốn đầu tư nước ngoài (FDI) đưa Việt Nam từ ngưỡng mở cửa tới đỉnh lịch sử, chỉ trong 11 tháng 2026 đã vượt 58 tỷ USD vốn đăng ký và 26,8 tỷ USD giải ngân.",
+              "score": 7.5
+            },
+            {
+              "text": "Khẩn trương triển khai Nghị quyết gỡ khó về thuế",
+              "title": "Khẩn trương triển khai Nghị quyết gỡ khó về thuế",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/khan-truong-trien-khai-nghi-quyet-go-kho-ve-thue-102261226101539286.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Ngày 25/12, Chính phủ ban hành Nghị quyết số 51/2026/NQ-CP về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế. Để kịp thời triển khai Nghị quyết, Cục trưởng Cục Thuế vừa có…",
+              "score": 4.5
+            },
+            {
+              "text": "Kỳ vọng gì từ cuộc chuyển sàn gần 300 cổ phiếu HNX sang HOSE?",
+              "title": "Kỳ vọng gì từ cuộc chuyển sàn gần 300 cổ phiếu HNX sang HOSE?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/ky-vong-gi-tu-cuoc-chuyen-san-gan-300-co-phieu-hnx-sang-hose-2792598",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "MZG: Miza (MZG) được UBCKNN thông báo đã nhận đầy đủ hồ sơ chào bán cổ phiếu riêng lẻ, tăng nguồn lực cho phát triển dài hạn",
+              "title": "Miza (MZG) được UBCKNN thông báo đã nhận đầy đủ hồ sơ chào bán cổ phiếu riêng lẻ, tăng nguồn lực cho phát triển dài hạn",
+              "ticker": "MZG",
+              "link": "https://cafef.vn/miza-mzg-duoc-ubcknn-thong-bao-da-nhan-day-du-ho-so-chao-ban-co-phieu-rieng-le-tang-nguon-luc-cho-phat-trien-dai-han-188261226164204053.chn",
+              "source": "CafeF",
+              "summary": "Công ty Cổ phần Miza (HOSE: MZG) tiếp tục ghi dấu ấn trên thị trường chứng khoán khi Ủy ban Chứng khoán Nhà nước (UBCKNN) thông báo đã nhận được đầy đủ hồ sơ đăng ký chào bán cổ phiếu riêng lẻ, mở ra cơ hội tăng cường năng lực tài chính…",
+              "score": 8.5
+            },
+            {
+              "text": "ACV: Thủ tướng: Nghiên cứu lại cách triển khai giai đoạn 2 sân bay Long Thành, không nhất thiết ACV làm chủ đầu tư",
+              "title": "Thủ tướng: Nghiên cứu lại cách triển khai giai đoạn 2 sân bay Long Thành, không nhất thiết ACV làm chủ đầu tư",
+              "ticker": "ACV",
+              "link": "https://baochinhphu.vn/thu-tuong-nghien-cuu-lai-cach-trien-khai-giai-doan-2-san-bay-long-thanh-khong-nhat-thiet-acv-lam-chu-dau-tu-102261226124358951.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Sáng 26/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 ngành xây dựng. Tại Hội nghị, Thủ tướng yêu cầu nghiên cứu lại cách thức triển…",
+              "score": 8.0
+            },
+            {
+              "text": "Lịch chốt quyền cổ tức tuần 28-31/12: Cổ tức tiền mặt cao nhất 60%, ngân hàng sắp chi gần 3.200 tỷ đồng",
+              "title": "Lịch chốt quyền cổ tức tuần 28-31/12: Cổ tức tiền mặt cao nhất 60%, ngân hàng sắp chi gần 3.200 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-28-31-12-co-tuc-tien-mat-cao-nhat-60-ngan-hang-sap-chi-gan-3200-ty-dong-188261226221647233.chn",
+              "source": "CafeF",
+              "summary": "Trong tuần giao dịch cuối cùng của năm 2026, có 18 doanh nghiệp chốt quyền trả cổ tức bằng tiền mặt, với tỷ lệ cao nhất là 60% và thấp nhất là 3%.",
+              "score": 7.0
+            },
+            {
+              "text": "DSE: DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+              "title": "DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+              "ticker": "DSE",
+              "link": "http://vietstock.vn/2026/12/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-830-1527930.htm",
+              "source": "Vietstock",
+              "summary": "153 mã, tương đương khoảng 21.5% tổng số cổ phiếu HOSE sau đợt tiếp nhận cổ phiếu từ HNX được phân loại vào Bảng Chính (Prime Board). Trong đó, Chứng khoán DNSE (HOSE: DSE) đáp ứng tiêu chí phân loại vào Bảng Prime ngay kỳ đầu tiên.",
+              "score": 7.0
+            },
+            {
+              "text": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
+              "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
+              "ticker": "",
+              "link": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
+              "source": "VnExpress",
+              "summary": "22 cổ phiếu HNX được xếp vào bảng chính (prime board) sau khi hợp nhất với HoSE, tương đương hơn 7% số mã từng giao dịch trên sàn Hà Nội.",
+              "score": 6.0
+            },
+            {
+              "text": "PVI: Quản lý quỹ PVI và Địa ốc Hoàng Cát bị UBCKNN xử phạt",
+              "title": "Quản lý quỹ PVI và Địa ốc Hoàng Cát bị UBCKNN xử phạt",
+              "ticker": "PVI",
+              "link": "https://cafef.vn/quan-ly-quy-pvi-va-dia-oc-hoang-cat-bi-ubcknn-xu-phat-188261226161203953.chn",
+              "source": "CafeF",
+              "summary": "Ủy ban Chứng khoán Nhà nước (UBCKNN) vừa có các quyết định xử phạt đối với PVI AM và Địa ốc Hoàng Cát do có vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán.",
+              "score": 6.0
+            },
+            {
+              "text": "NVL: Novaland \"bốc hơi\" 50% từ đỉnh, cổ đông lớn phát thông báo nóng",
+              "title": "Novaland \"bốc hơi\" 50% từ đỉnh, cổ đông lớn phát thông báo nóng",
+              "ticker": "NVL",
+              "link": "https://cafef.vn/novaland-boc-hoi-50-tu-dinh-co-dong-lon-phat-thong-bao-nong-188261226114741591.chn",
+              "source": "CafeF",
+              "summary": "Diamond Properties bị CTCK bán giải chấp 89.455 cổ phiếu NVL trong phiên giao dịch ngày 21/12/2026 theo phương thức khớp lệnh.",
+              "score": 5.5
+            },
+            {
+              "text": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
+              "title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
+              "ticker": "",
+              "link": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
+              "source": "VnExpress",
+              "summary": "Hơn 140 cổ phiếu trả cổ tức cao hơn lãi suất tiết kiệm 12 tháng, nhưng chỉ 47 mã vừa rẻ vừa tăng trưởng.",
+              "score": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 26/12",
       "draft": false,
