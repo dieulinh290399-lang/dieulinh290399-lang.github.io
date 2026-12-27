@@ -339,7 +339,7 @@
       box.innerHTML = `
         <div class="dc-head">
           <div><h2>Lịch chia cổ tức, phát hành thêm</h2>
-            <div class="muted dc-sub">Tuần ${dmy(w.from)} – ${dmy(w.to)} (thứ 2 – thứ 6) · ${w.rows.length} sự kiện</div></div>
+            <div class="muted dc-sub">Tuần ${dmy(w.from)} – ${dmy(w.to)} (thứ 2 – thứ ${new Date(w.to + 'T00:00:00Z').getUTCDay() + 1}) · ${w.rows.length} sự kiện</div></div>
           <div class="dc-nav">
             <button class="btn btn-outline pf-sm" id="dcPrev" ${idx === 0 ? 'disabled' : ''}>‹ Tuần trước</button>
             <button class="btn btn-outline pf-sm" id="dcNext" ${idx === weeks.length - 1 ? 'disabled' : ''}>Tuần sau ›</button>
