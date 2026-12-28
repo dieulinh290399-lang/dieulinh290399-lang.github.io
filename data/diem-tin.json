@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T12:08:35Z",
+      "updated": "2026-12-28T13:35:39Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -64,13 +64,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Khối ngoại bất ngờ mua ròng phiên VN-Index giảm 16 điểm, \"gom\" mạnh một cổ phiếu bluechip",
-              "title": "Khối ngoại bất ngờ mua ròng phiên VN-Index giảm 16 điểm, \"gom\" mạnh một cổ phiếu bluechip",
-              "ticker": "",
-              "link": "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-phien-vn-index-giam-16-diem-gom-manh-mot-co-phieu-bluechip-188261228152852265.chn",
-              "source": "CafeF",
-              "summary": "Trái ngược với diễn biến tiêu cực của thị trường, giao dịch của khối ngoại ghi nhận điểm sáng khi mua ròng khoảng 188 tỷ đồng trên toàn thị trường.",
-              "score": 8.0
+              "text": "Theo dấu dòng tiền cá mập 28/12: Khối ngoại và tự doanh cùng mua ròng ngày VN-Index mất 16 điểm",
+              "title": "Theo dấu dòng tiền cá mập 28/12: Khối ngoại và tự doanh cùng mua ròng ngày VN-Index mất 16 điểm",
+              "ticker": "GEX",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vn-index-mat-16-diem-830-1528632.htm",
+              "source": "Vietstock",
+              "summary": "Gần 3/4 giá trị mua ròng của tự doanh công ty chứng khoán (CTCK) nằm ở GEX, còn khối ngoại mua nhiều nhất tại VIC. Riêng tại chứng chỉ quỹ E1VFVN30 và cổ phiếu VPB, hai nhóm giao dịch ngược chiều nhau.",
+              "score": 10.0
             },
             {
               "text": "Quỹ trái phiếu hụt hơi trước lãi suất tiết kiệm: 10/28 quỹ có hiệu suất thấp hơn gửi ngân hàng",
@@ -109,12 +109,12 @@
               "score": 9.0
             },
             {
-              "text": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
-              "title": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
+              "text": "Chủ tịch Quốc hội Trần Thanh Mẫn: Chuyển đổi số phải gắn với kết quả, sản phẩm cụ thể",
+              "title": "Chủ tịch Quốc hội Trần Thanh Mẫn: Chuyển đổi số phải gắn với kết quả, sản phẩm cụ thể",
               "ticker": "",
-              "link": "https://baochinhphu.vn/thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-102261228173404886.htm",
+              "link": "https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-chuyen-doi-so-phai-gan-voi-ket-qua-san-pham-cu-the-102261228201444588.htm",
               "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Chiều 28/12, tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc, nhân dịp tham dự Hội nghị cấp cao Mekong - Lan Thương lần thứ 5, Thủ tướng Chính phủ Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Quốc…",
+              "summary": "(Chinhphu.vn) - Chủ tịch Quốc hội Trần Thanh Mẫn nhấn mạnh, kết quả chuyển đổi số của Quốc hội phải được đánh giá bằng những chuyển biến thực chất trong công tác lập pháp, giám sát và trả lời cử tri, không chỉ căn cứ vào số lượng phần mềm.",
               "score": 6.0
             },
             {
@@ -136,22 +136,22 @@
               "score": 9.0
             },
             {
-              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng",
-              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng",
+              "text": "Thủ tướng Lê Minh Hưng về tới Hà Nội, kết thúc tốt đẹp chuyến công tác tại Trung Quốc",
+              "title": "Thủ tướng Lê Minh Hưng về tới Hà Nội, kết thúc tốt đẹp chuyến công tác tại Trung Quốc",
               "ticker": "",
-              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-tu-chu-chien-luoc-bang-ban-linh-giu-vung-muc-tieu-va-nang-luc-thich-ung-102261228183247361.htm",
+              "link": "https://baochinhphu.vn/thu-tuong-le-minh-hung-ve-toi-ha-noi-ket-thuc-tot-dep-chuyen-cong-tac-tai-trung-quoc-102261228192710597.htm",
               "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Chiều 28/12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì buổi làm việc với Ban Chính sách, chiến lược Trung ương và các cơ quan có liên quan về xây dựng Đề án “Chiến lược tự chủ quốc gia.”",
-              "score": 5.0
+              "summary": "(Chinhphu.vn) - Tối 28/12, Thủ tướng Chính phủ Lê Minh Hưng và đoàn đại biểu cấp cao Việt Nam đã về tới Hà Nội, kết thúc tốt đẹp chuyến công tác tham dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương lần thứ 5 tại Trung Quốc từ ngày 27-28/…",
+              "score": 6.0
             },
             {
-              "text": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
-              "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
+              "text": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
+              "title": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
               "ticker": "",
-              "link": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
-              "source": "VnEconomy",
-              "summary": "Những hi vọng về diễn biến phục hồi sau phiên bắt đáy cuối tuần trước nhanh chóng bị dập tắt chiều nay khi áp lực bán tăng vọt. Các blue-chips chịu sức ép rất mạnh, đặc biệt nhóm cổ phiếu ngân hàng, trong khi đà bán tháo lan tràn ở các n…",
-              "score": 5.0
+              "link": "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn",
+              "source": "CafeF",
+              "summary": "Gần 1/3 số cổ phiếu ngân hàng trên thị trường chứng khoán đang giao dịch dưới giá trị sổ sách. Trong đó, 3 mã có mức chiết khấu trên 20%, cá biệt có cổ phiếu được thị trường định giá chỉ bằng 73% giá trị sổ sách.",
+              "score": 6.0
             }
           ]
         },
@@ -197,6 +197,15 @@
               "score": 7.5
             },
             {
+              "text": "VIC: Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
+              "title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
+              "ticker": "VIC",
+              "link": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm",
+              "source": "VnEconomy",
+              "summary": "Ngay cả khi VIC rất nỗ lực tăng ngược dòng mạnh mẽ chiều nay thì VN-Index cũng không thể cưỡng lại sức ép từ rất nhiều cổ phiếu lao dốc, bao gồm cả các trụ. Số mã giảm giá lúc đóng cửa nhiều gấp 3,7 lần số tăng giá, trong đó 70 mã giảm s…",
+              "score": 6.5
+            },
+            {
               "text": "HAG: Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
               "title": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
               "ticker": "HAG",
@@ -222,15 +231,6 @@
               "source": "CafeF",
               "summary": "Thương vụ chuyển nhượng cổ phần SHBFinance giữa SHB và Krungsri không chỉ là một trong những giao dịch M&A đáng chú ý của ngành tài chính Việt Nam, mà còn cho thấy cách hai định chế tài chính đến từ Việt Nam, Thái Lan và Nhật Bản tìm thấ…",
               "score": 6.0
-            },
-            {
-              "text": "ACV: Bamboo Airways xin miễn 2.000 tỷ đồng nợ, Chủ tịch ACV nói: Muốn hai bên ngồi lại",
-              "title": "Bamboo Airways xin miễn 2.000 tỷ đồng nợ, Chủ tịch ACV nói: Muốn hai bên ngồi lại",
-              "ticker": "ACV",
-              "link": "https://cafef.vn/bamboo-airways-xin-mien-2000-ty-dong-no-chu-tich-acv-noi-muon-hai-ben-ngoi-lai-188261228154018151.chn",
-              "source": "CafeF",
-              "summary": "Ông Nguyễn Cao Cường, Chủ tịch HĐQT ACV, cho biết đến nay doanh nghiệp chưa nhận được bất kỳ văn bản hay đề nghị chính thức nào từ Bamboo Airways liên quan đến khoản công nợ và mong muốn hãng bay sớm làm việc trực tiếp với doanh nghiệp.",
-              "score": 5.5
             }
           ]
         }
