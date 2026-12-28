@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T02:38:45Z",
+      "updated": "2026-12-28T03:42:38Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "VnEconomy",
               "summary": "Tuần này, triển vọng lãi suất Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục chi phối giá vàng, trong khi mức thanh khoản giảm xuống thấp có thể khiến bất kỳ biến động giá nào dễ dàng bị khuếch đại...",
               "score": 11.0
+            },
+            {
+              "text": "Tỷ giá hối đoái châu Á: Yen chạm đáy 5 tháng khi BOJ lo ngại rủi ro lạm phát",
+              "title": "Tỷ giá hối đoái châu Á: Yen chạm đáy 5 tháng khi BOJ lo ngại rủi ro lạm phát",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-cham-day-5-thang-khi-boj-lo-ngai-rui-ro-lam-phat-2792728",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
             },
             {
               "text": "Giá vàng giảm do kỳ vọng Fed tăng lãi suất và đồng USD mạnh",
@@ -55,6 +64,15 @@
           "title": "Trong nước",
           "items": [
             {
+              "text": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
+              "title": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
+              "ticker": "",
+              "link": "https://cafef.vn/nui-tien-khong-lo-dang-cho-thoi-diem-do-bo-thi-truong-chung-khoan-188261228101716131.chn",
+              "source": "CafeF",
+              "summary": "Nhóm phân tích đánh giá, khi các khoản tiết kiệm lãi suất cao bắt đầu đáo hạn dồn dập từ quý 1/2027 và phải tái tục với mức lãi suất thấp hơn, sức hút của kênh gửi tiền được dự báo sẽ giảm đáng kể.",
+              "score": 4.5
+            },
+            {
               "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
               "title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
               "ticker": "",
@@ -82,6 +100,15 @@
               "score": 8.5
             },
             {
+              "text": "Giá vàng hôm nay 28/12: Giảm ngay trong phiên đầu tuần",
+              "title": "Giá vàng hôm nay 28/12: Giảm ngay trong phiên đầu tuần",
+              "ticker": "",
+              "link": "https://cafef.vn/gia-vang-hom-nay-28-12-giam-ngay-trong-phien-dau-tuan-188261228100753052.chn",
+              "source": "CafeF",
+              "summary": "Với mức giảm từ 300-500.000 đồng mỗi lượng, giá vàng không thể duy trì đà phục hồi từ cuối tuần trước.",
+              "score": 4.5
+            },
+            {
               "text": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
               "title": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
               "ticker": "",
@@ -105,6 +132,24 @@
               "source": "CafeF",
               "summary": "153 mã, tương đương khoảng 21,5% tổng số cổ phiếu HOSE sau đợt tiếp nhận cổ phiếu từ HNX được phân loại vào Bảng Chính (Prime Board). Trong đó, Chứng khoán DNSE (mã chứng khoán: DSE) đáp ứng tiêu chí phân loại vào Bảng Prime ngay kỳ đầu…",
               "score": 8.0
+            },
+            {
+              "text": "NVL: Cổ phiếu Novaland rơi xuống dưới mệnh giá, đợt chào bán 8.000 tỷ đồng thêm khó",
+              "title": "Cổ phiếu Novaland rơi xuống dưới mệnh giá, đợt chào bán 8.000 tỷ đồng thêm khó",
+              "ticker": "NVL",
+              "link": "https://cafef.vn/co-phieu-novaland-roi-xuong-duoi-menh-gia-dot-chao-ban-8000-ty-dong-them-kho-188261228093825385.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu Novaland (NVL) rơi xuống dưới mệnh giá 10.000 đồng, thấp hơn cả mức giá doanh nghiệp đang chào bán cho cổ đông hiện hữu. Diễn biến này khiến kế hoạch huy động hơn 8.000 tỷ đồng để cơ cấu nợ thêm phần thách thức, trong bối cảnh á…",
+              "score": 7.5
+            },
+            {
+              "text": "ACV: Tuần 28-31/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "title": "Tuần 28-31/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+              "ticker": "ACV",
+              "link": "http://vietstock.vn/2026/12/tuan-28-31122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1527923.htm",
+              "source": "Vietstock",
+              "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACV, CTD, FPT, GAS, HAH, MSN, STB, SHB, VNM, VIB.",
+              "score": 5.0
             },
             {
               "text": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
