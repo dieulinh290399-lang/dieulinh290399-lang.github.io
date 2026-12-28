@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T13:35:39Z",
+      "updated": "2026-12-28T14:40:38Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -48,12 +48,12 @@
               "score": 10.0
             },
             {
-              "text": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
-              "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
-              "ticker": "SGD",
-              "link": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+              "text": "Giá vàng, chứng khoán thế giới biến động dữ dội",
+              "title": "Giá vàng, chứng khoán thế giới biến động dữ dội",
+              "ticker": "",
+              "link": "https://cafef.vn/gia-vang-chung-khoan-the-gioi-bien-dong-du-doi-188261228210000948.chn",
               "source": "CafeF",
-              "summary": "Nền tảng ngân hàng trực tuyến của Maybank tại Singapore gặp sự cố an ninh mạng, khiến khoảng 1.160 khách hàng bị ảnh hưởng và 227.000 SGD (tương đương 175.000 USD) bị chuyển khỏi tài khoản của 138 người.",
+              "summary": "Giá vàng thế giới thủng mốc 3.600 USD/ounce, chứng khoán tương lai Mỹ đồng loạt giảm, Bitcoin lao dốc. Thị trường tài chính toàn cầu đối mặt rủi ro địa chính trị.",
               "score": 6.5
             }
           ]
@@ -145,13 +145,13 @@
               "score": 6.0
             },
             {
-              "text": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
-              "title": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
+              "text": "Cổ phiếu chứng khoán hút tiền, bất động sản ngược chiều",
+              "title": "Cổ phiếu chứng khoán hút tiền, bất động sản ngược chiều",
               "ticker": "",
-              "link": "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn",
-              "source": "CafeF",
-              "summary": "Gần 1/3 số cổ phiếu ngân hàng trên thị trường chứng khoán đang giao dịch dưới giá trị sổ sách. Trong đó, 3 mã có mức chiết khấu trên 20%, cá biệt có cổ phiếu được thị trường định giá chỉ bằng 73% giá trị sổ sách.",
-              "score": 6.0
+              "link": "https://vn.investing.com/news/stock-market-news/co-phieu-chung-khoan-hut-tien-bat-dong-san-nguoc-chieu-2792940",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
             }
           ]
         },
@@ -188,6 +188,15 @@
               "score": 8.0
             },
             {
+              "text": "BAB: Cổ phiếu BacABank (BAB) nằm sàn, “trắng bên mua” trong ngày đầu lên sàn HoSE",
+              "title": "Cổ phiếu BacABank (BAB) nằm sàn, “trắng bên mua” trong ngày đầu lên sàn HoSE",
+              "ticker": "BAB",
+              "link": "https://cafef.vn/co-phieu-bacabank-bab-nam-san-trang-ben-mua-trong-ngay-dau-len-san-hose-18826122821034218.chn",
+              "source": "CafeF",
+              "summary": "Sau chuỗi 5 phiên tăng trần liên tiếp, cổ phiếu BacABank (BAB) bất ngờ đảo chiều giảm hết biên độ trong ngày đầu tiên giao dịch trên HoSE.",
+              "score": 7.5
+            },
+            {
               "text": "NVL: Cổ phiếu Novaland rơi xuống dưới mệnh giá, đợt chào bán 8.000 tỷ đồng thêm khó",
               "title": "Cổ phiếu Novaland rơi xuống dưới mệnh giá, đợt chào bán 8.000 tỷ đồng thêm khó",
               "ticker": "NVL",
@@ -221,15 +230,6 @@
               "link": "https://baochinhphu.vn/299-co-phieu-niem-yet-tren-hnx-chinh-thuc-giao-dich-tai-hose-102261228151926218.htm",
               "source": "Báo Chính phủ",
               "summary": "(Chinhphu.vn) - Ngày 28/12, Sở Giao dịch Chứng khoán TPHCM (HoSE) tổ chức Lễ tiếp nhận cổ phiếu niêm yết chuyển giao từ Sở Giao dịch Chứng khoán Hà Nội (HNX). Với 299 mã cổ phiếu được chuyển giao, tổng số mã cổ phiếu niêm yết tại HoSE tă…",
-              "score": 6.0
-            },
-            {
-              "text": "SHB: SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
-              "title": "SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
-              "ticker": "SHB",
-              "link": "https://cafef.vn/shb-va-thuong-vu-ma-xuyen-bien-gioi-khi-ngan-hang-viet-tro-thanh-diem-den-cua-dong-von-tai-chinh-quoc-te-188261228130445879.chn",
-              "source": "CafeF",
-              "summary": "Thương vụ chuyển nhượng cổ phần SHBFinance giữa SHB và Krungsri không chỉ là một trong những giao dịch M&A đáng chú ý của ngành tài chính Việt Nam, mà còn cho thấy cách hai định chế tài chính đến từ Việt Nam, Thái Lan và Nhật Bản tìm thấ…",
               "score": 6.0
             }
           ]
