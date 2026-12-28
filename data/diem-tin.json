@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T05:46:58Z",
+      "updated": "2026-12-28T06:48:28Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -179,6 +179,24 @@
               "score": 7.5
             },
             {
+              "text": "SHB: SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
+              "title": "SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
+              "ticker": "SHB",
+              "link": "https://cafef.vn/shb-va-thuong-vu-ma-xuyen-bien-gioi-khi-ngan-hang-viet-tro-thanh-diem-den-cua-dong-von-tai-chinh-quoc-te-188261228130445879.chn",
+              "source": "CafeF",
+              "summary": "Thương vụ chuyển nhượng cổ phần SHBFinance giữa SHB và Krungsri không chỉ là một trong những giao dịch M&A đáng chú ý của ngành tài chính Việt Nam, mà còn cho thấy cách hai định chế tài chính đến từ Việt Nam, Thái Lan và Nhật Bản tìm thấ…",
+              "score": 6.0
+            },
+            {
+              "text": "Phó Chủ tịch UBCKNN: Thị trường chứng khoán Việt Nam sẽ tiếp tục phát triển an toàn, minh bạch, hiệu quả và bền vững",
+              "title": "Phó Chủ tịch UBCKNN: Thị trường chứng khoán Việt Nam sẽ tiếp tục phát triển an toàn, minh bạch, hiệu quả và bền vững",
+              "ticker": "",
+              "link": "https://cafef.vn/pho-chu-tich-ubcknn-thi-truong-chung-khoan-viet-nam-se-tiep-tuc-phat-trien-an-toan-minh-bach-hieu-qua-va-ben-vung-188261228125841997.chn",
+              "source": "CafeF",
+              "summary": "Lãnh đạo UBCKNN đề nghị các doanh nghiệp niêm yết và các thành viên thị trường tiếp tục phát huy tinh thần trách nhiệm, chủ động phối hợp với các Sở Giao dịch chứng khoán, cùng chung tay xây dựng thị trường chứng khoán Việt Nam phát triể…",
+              "score": 5.5
+            },
+            {
               "text": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành, VPBank cũng dưới 1",
               "title": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành, VPBank cũng dưới 1",
               "ticker": "",
@@ -204,24 +222,6 @@
               "source": "CafeF",
               "summary": "Tuần 21–25/12, chỉ số ngành ngân hàng giảm 4,82%, sâu hơn mức giảm 4,27% của VN-Index.",
               "score": 4.5
-            },
-            {
-              "text": "NLG: Lãnh đạo doanh nghiệp đua nhau mua cổ phiếu dịp cuối năm",
-              "title": "Lãnh đạo doanh nghiệp đua nhau mua cổ phiếu dịp cuối năm",
-              "ticker": "NLG",
-              "link": "https://cafef.vn/lanh-dao-doanh-nghiep-dua-nhau-mua-co-phieu-dip-cuoi-nam-188261228073231962.chn",
-              "source": "CafeF",
-              "summary": "Ông Nguyễn Xuân Quang - Chủ tịch Hội đồng quản trị Công ty CP Đầu tư Nam Long - đăng ký mua 1 triệu cổ phiếu NLG. Quyền Tổng giám đốc công ty này cũng đăng ký mua 250.000 cổ phiếu. Tương tự, các lãnh đạo cấp cao của Chứng khoán Kafi đồng…",
-              "score": 4.5
-            },
-            {
-              "text": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-              "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-              "ticker": "",
-              "link": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-              "source": "CafeF",
-              "summary": "Đứng sau doanh nghiệp này là “nữ hoàng cá tra” Việt Nam. Chỉ trong chưa đầy 5 năm, công ty đã chia cho công ty mẹ 430 tỷ đồng lợi nhuận, gấp 4 lần giá gốc khoản đầu tư.",
-              "score": 4.0
             }
           ]
         }
