@@ -78,7 +78,7 @@ foreach ($it in $cands) {
 # ---------- Dự phòng: bài "Theo dấu dòng tiền cá mập dd/mm" của Vietstock (khi CafeF không đăng bài phiên đó) ----------
 # Bài viết dạng văn xuôi: lấy các mã được nêu trong phần nói về tự doanh (trước đoạn khối ngoại),
 # xếp vào mua hay bán theo từ khoá gần nhất phía trước mã (mua ròng, gom, giải ngân / bán ròng, rút vốn, xả).
-$notCodes = @('CTCK', 'VND', 'USD', 'HOSE', 'HNX', 'ETF', 'TCTD', 'NĐT', 'GDP', 'FILI', 'QUAN', 'UPCOM', 'VNINDEX')
+$notCodes = @('CTCK', 'VND', 'USD', 'HOSE', 'HNX', 'ETF', 'TCTD', 'NĐT', 'GDP', 'FILI', 'QUAN', 'UPCOM', 'VNINDEX', 'VN30', 'VN-INDEX')
 $vsCands = @($news.items | Where-Object {
   $_.link -match 'vietstock\.vn' -and $_.title -match '(?i)cá mập' -and $_.title -match '(?i)tự doanh' -and $seenVs -notcontains $_.link -and
   (-not $_.date -or (Get-Utc $_.date) -gt $cut)
@@ -106,7 +106,7 @@ foreach ($it in $vsCands) {
       if ($mt.Groups[5].Value -ne 'tỷ') { $num *= 1000 }
       $net = [Math]::Round($(if ($mt.Groups[2].Value -match '(?i)bán') { -$num } else { $num }), 2)
       $seg = $body.Substring($mt.Index)
-      $ke = [regex]::Match($seg.Substring([Math]::Min(20, $seg.Length)), '(?i)khối ngoại')
+      $ke = [regex]::Match($seg.Substring([Math]::Min(20, $seg.Length)), '(?<=[.!?] {1,3})(Khối ngoại|Nhà đầu tư nước ngoài)')   # chỉ cắt khi bắt đầu câu mới
       if ($ke.Success) { $seg = $seg.Substring(0, $ke.Index + 20) }
       $body = $seg
     }
@@ -117,13 +117,24 @@ foreach ($it in $vsCands) {
       if ($mv.Groups[4].Value -ne 'tỷ') { $vv *= 1000 }
       $vals[$mv.Groups[1].Value] = $vv
     }
-    $buyRx = '(?i)(mua ròng|gom|giải ngân|dòng tiền mua|được mua|mua vào)'
-    $sellRx = '(?i)(bán ròng|rút vốn|rút ròng|xả|bị bán|bán ra|bán mạnh)'
+    # Dạng "GEX dẫn đầu với hơn 211 tỷ đồng, tiếp đến là VIB 87 tỷ đồng"; bỏ các con số chung chung ("đều dưới 14 tỷ")
+    foreach ($mv in [regex]::Matches($body, '(?<![\p{L}\d])([A-Z][A-Z0-9]{2,7})(?![\p{L}\d]) ?([^,.();A-Z\d]{0,30}?)(?:hơn |gần |khoảng )?([\d.,]+) ?(tỷ|nghìn tỷ|ngàn tỷ)')) {
+      if ($vals.ContainsKey($mv.Groups[1].Value) -or $mv.Groups[2].Value -match '(?i)dưới|trên|từ|mỗi|đều|tổng|cùng|và|khối ngoại') { continue }
+      $vv = [double]::Parse(($mv.Groups[3].Value -replace ',', '.'), [Globalization.CultureInfo]::InvariantCulture)
+      if ($mv.Groups[4].Value -ne 'tỷ') { $vv *= 1000 }
+      $vals[$mv.Groups[1].Value] = $vv
+    }
+    $buyRx = '(?i)(mua ròng|dồn vào|chiều mua|gom|giải ngân|dòng tiền mua|được mua|mua vào)'
+    $sellRx = '(?i)(bán ròng|chiều bán|rút vốn|rút ròng|xả|bị bán|bán ra|bán mạnh)'
     $buy = New-Object System.Collections.Generic.List[string]; $sell = New-Object System.Collections.Generic.List[string]
     $ctx = ''
     foreach ($sent in ($body -split '(?<=(?<!\.)[\.!?])\s+')) {
       # Câu chỉ nói về khối ngoại (không nhắc tự doanh): bỏ qua, tránh lẫn mã của khối ngoại
       if ($sent -match '(?i)khối ngoại|nước ngoài' -and $sent -notmatch '(?i)tự doanh|CTCK') { continue }
+      # "Nếu không tính GEX và VIB, tự doanh bán ròng...": không phải mã bị bán
+      if ($sent -match '(?i)nếu không tính|không kể|loại trừ|sau phiên|từ đầu tháng') { continue }
+      # Câu dẫn không nêu mã ("Tiền của tự doanh dồn vào rất ít mã."): nhớ chiều cho câu sau
+      if ($sent -cnotmatch '(?<![\p{L}\d])[A-Z][A-Z0-9]{2,7}(?![\p{L}\d])') { if ($sent -match '(?i)dồn vào') { $ctx = 'buy' }; continue }
       foreach ($mm in [regex]::Matches($sent, '(?<![\p{L}\d])([A-Z][A-Z0-9]{2,7})(?![\p{L}\d])')) {
         $code = $mm.Groups[1].Value
         if ($notCodes -contains $code) { continue }

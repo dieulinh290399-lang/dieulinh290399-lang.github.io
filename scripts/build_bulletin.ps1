@@ -11,7 +11,7 @@ $outFile = Join-Path $root 'data/diem-tin.json'
 $keepEntries = 120
 
 $groups = @(
-  @{ key = 'the-gioi';     icon = '🌍';   title = 'Thế giới';                cats = @('the-gioi');               max = 5 },
+  @{ key = 'the-gioi';     icon = '🌍';   title = 'Thế giới';                cats = @('the-gioi');               max = 7 },
   @{ key = 'trong-nuoc';   icon = '🇻🇳'; title = 'Trong nước';              cats = @('trong-nuoc', 'vi-mo', 'thi-truong'); max = 10 },
   @{ key = 'doanh-nghiep'; icon = '⭐';   title = 'Doanh nghiệp';            cats = @('doanh-nghiep');           max = 8 }
 )
@@ -77,6 +77,17 @@ foreach ($ymd in $targets) {
         if ($mix.Count -eq $before) { break }
       }
       $cands = $mix
+    }
+    # Thế giới: không để một câu chuyện chiếm hết chỗ
+    if ($g.key -eq 'the-gioi') {
+      $cnt = @{}; $keep = @()
+      foreach ($n in $cands) {
+        $x = ([string]$n.title).ToLowerInvariant()
+        $story = if ($x -match 'cuba|havana' -and $x -notmatch 'đô la|usd|cổ phiếu|chứng khoán|yên|yen|giá ') { 'cuba' } elseif ($x -match 'ukraine|kyiv') { 'ukraine' } elseif ($x -match 'iran|israel|trung đông|gaza|hezbollah|hormuz') { 'trung-dong' } elseif ($x -match 'giá vàng') { 'vang' } elseif ($x -match '(?<![\p{L}])fed(?![\p{L}])') { 'fed' } elseif ($x -match 'giá dầu|dầu brent') { 'dau' } else { '' }
+        if ($story) { $cnt[$story] = 1 + [int]$cnt[$story]; $lim = if ($story -eq 'cuba') { 3 } elseif ($story -in 'vang','dau','fed') { 1 } else { 2 }; if ($cnt[$story] -gt $lim) { continue } }
+        $keep += $n
+      }
+      $cands = $keep
     }
     $seenTk = @{}
     $picked = New-Object System.Collections.Generic.List[object]

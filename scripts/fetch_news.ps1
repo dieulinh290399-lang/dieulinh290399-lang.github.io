@@ -25,6 +25,9 @@ $feeds = @(
   @{ source = 'Báo Chính phủ'; url = 'https://baochinhphu.vn/chinh-tri.rss';                    category = 'vi-mo' },
   @{ source = 'Báo Chính phủ'; url = 'https://baochinhphu.vn/kinh-te.rss';                      category = 'vi-mo' },
   @{ source = 'Vietstock';   url = 'https://vietstock.vn/772/the-gioi/tai-chinh-quoc-te.rss';   category = 'the-gioi' },
+  @{ source = 'VnExpress';   url = 'https://vnexpress.net/rss/the-gioi.rss';                    category = 'quoc-te' },  # thời sự quốc tế
+  @{ source = 'Tuổi Trẻ';    url = 'https://tuoitre.vn/rss/the-gioi.rss';                       category = 'quoc-te' },
+  @{ source = 'VnEconomy';   url = 'https://vneconomy.vn/the-gioi.rss';                         category = 'quoc-te' },
   @{ source = 'VnExpress';   url = 'https://vnexpress.net/rss/kinh-doanh.rss';                  category = 'auto' },
   @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_1.rss';                   category = 'the-gioi' },  # tỷ giá, lãi suất
   @{ source = 'Investing';   url = 'https://vn.investing.com/rss/news_11.rss';                  category = 'the-gioi' },  # hàng hóa
@@ -96,6 +99,12 @@ foreach ($f in $feeds) {
       $title = Get-PlainText (Get-NodeText $it.title)
       $link = (Get-NodeText $it.link).Trim()
       if (-not $title -or -not $link) { continue }
+      # Chuyên mục Thế giới tổng hợp: chỉ lấy chiến sự, ngoại giao, kinh tế; bỏ chuyện bên lề
+      if ($f.category -eq 'quoc-te') {
+        $tl0 = $title.ToLowerInvariant()
+        if ($triviaRx.IsMatch($tl0)) { continue }
+        if ($f.source -ne 'VnEconomy' -and -not ($warRx.IsMatch($tl0) -or $diploRx.IsMatch($tl0))) { continue }
+      }
       $descHtml = Get-NodeText $it.description
       $img = ''
       $mImg = [regex]::Match($descHtml, 'src=[''"]([^''"]+)[''"]')
@@ -204,6 +213,14 @@ for ($ia = 0; $ia -lt $asc.Count; $ia++) {
     }
   }
 }
+# Điểm nóng: nơi được nhiều tin thế giới nhắc tới trong 36 giờ (trừ các nước lúc nào cũng có tin)
+$placeCount = @{}
+foreach ($r in $rows) {
+  if ($r.category -ne 'the-gioi' -or $nowSec - $r._t -gt 129600) { continue }
+  foreach ($p in @($placeRx.Matches($r.title.ToLowerInvariant()) | ForEach-Object { $_.Value } | Select-Object -Unique)) { $placeCount[$p] = 1 + [int]$placeCount[$p] }
+}
+$hotPlaces = @($placeCount.Keys | Where-Object { $placeCount[$_] -ge 6 -and $_ -notin 'mỹ','nga','trung quốc','eu','châu âu','nhật bản','hàn quốc','washington','nhà trắng','ấn độ','thái lan' })
+if ($hotPlaces.Count) { Write-Host "Điểm nóng: $($hotPlaces -join ', ')" }
 foreach ($r in $rows) {
   $tl = $r.title.ToLowerInvariant()
   $all = $tl + ' ' + $r.summary.ToLowerInvariant()
@@ -224,6 +241,14 @@ foreach ($r in $rows) {
     elseif ($topLeader.IsMatch($tl)) { $s += 3 }
     elseif ($r.topic -eq 'chinh-tri') { $s += 1.5 }
     if ($r.topic -eq 'kinh-te') { $s += $(if ($topMacro.IsMatch($tl)) { 2 } else { 0.5 }) }
+  }
+  # Thế giới: chiến sự, ngoại giao lớn
+  if ($r.category -eq 'the-gioi') {
+    $isHot = @($hotPlaces | Where-Object { $tl -match ('(?<![\p{L}])' + $_ + '(?![\p{L}])') }).Count -gt 0
+    $isWar = Test-War $r.title
+    if ($isWar) { $s += $(if ($isHot) { 5 } else { 3 }) }
+    if ($isHot -and $diploRx.IsMatch($tl)) { $s += $(if ($isWar) { 1 } else { 4 }) }
+    if ($tl -match '^mỹ (tấn công|tập kích|không kích)|(mỹ|quân đội mỹ) đã tấn công|cắt (đứt )?quan hệ') { $s += 5 }
   }
   if ($tl -match 'hộ (kinh )?doanh|quỹ tín dụng nhân dân') { $s -= 2.5 }
   $s += [Math]::Min($r.alsoIn.Count * 1.5, 3)

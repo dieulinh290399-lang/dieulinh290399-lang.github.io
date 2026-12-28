@@ -368,7 +368,7 @@
       <div class="page-head">
         <div>
           <h1>Tin tức thị trường</h1>
-          <p>Chỉ giữ tin quan trọng về chứng khoán, kinh tế tài chính, chính trị (lọc tự động từ CafeF, Vietstock, VnExpress, VnEconomy, Báo Chính phủ, Investing). Bấm vào tiêu đề để đọc bài gốc.</p>
+          <p>Chỉ giữ tin quan trọng về chứng khoán, kinh tế tài chính, chính trị (lọc tự động từ CafeF, Vietstock, VnExpress, VnEconomy, Tuổi Trẻ, Báo Chính phủ, Investing). Bấm vào tiêu đề để đọc bài gốc.</p>
         </div>
         <div class="update-info"><span class="live-dot"></span><span id="upd"></span></div>
       </div>
@@ -897,7 +897,7 @@
       range: win.range,
       brand: 'DIỆU LINH TÀI CHÍNH',
       footer: 'Diệu Linh - ID MBS: B225',
-      note: 'Thông tin mang tính tham khảo, không phải khuyến nghị đầu tư · Nguồn: CafeF, Vietstock, VnExpress, VnEconomy, Báo Chính phủ, Investing',
+      note: 'Thông tin mang tính tham khảo, không phải khuyến nghị đầu tư · Nguồn: CafeF, Vietstock, VnExpress, VnEconomy, Tuổi Trẻ, Báo Chính phủ, Investing',
       groups: DIGEST_GROUPS.map((g) => ({
         key: g.key,
         title: g.title,
