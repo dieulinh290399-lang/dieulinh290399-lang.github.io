@@ -1,6 +1,206 @@
 {
   "items": [
     {
+      "date": "2026-12-28",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 28/12",
+      "draft": false,
+      "updated": "2026-12-28T00:24:59Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Cấp phép cho 2 ngân hàng đầu tiên, VIFC-HCMC dự kiến huy động 9.2 tỷ USD đến năm 2030",
+              "title": "Cấp phép cho 2 ngân hàng đầu tiên, VIFC-HCMC dự kiến huy động 9.2 tỷ USD đến năm 2030",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/cap-phep-cho-2-ngan-hang-dau-tien-vifchcmc-du-kien-huy-dong-92-ty-usd-den-nam-2030-2792667",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
+              "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
+              "ticker": "",
+              "link": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
+              "source": "CafeF",
+              "summary": "Trong bối cảnh định giá thị trường đã xuống thấp, chuyên gia Mirae Asset cho rằng tăng trưởng lợi nhuận doanh nghiệp sẽ tạo động lực cho nhịp tăng bền vững, còn diễn biến lãi suất quyết định thời điểm dòng tiền nhập cuộc.",
+              "score": 8.0
+            },
+            {
+              "text": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
+              "title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
+              "ticker": "HPG",
+              "link": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn",
+              "source": "CafeF",
+              "summary": "Đầu tư hạ tầng tiếp tục trở thành động lực tăng trưởng cho ngành xây dựng và thép trong năm 2026. Tuy nhiên, triển vọng lợi nhuận nhóm xây lắp có sự phân hóa rõ nét giữa các doanh nghiệp, trong khi Hòa Phát (HPG), Hoa Sen (HSG) và Nam Ki…",
+              "score": 9.5
+            },
+            {
+              "text": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
+              "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-102261227162353903.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Chiều 27/12, tại Khu kinh tế Vũng Áng, tỉnh Hà Tĩnh, Ủy viên Bộ Chính trị, Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc dự và thực hiện nghi thức khởi công dự án Kho cảng khí thiên nhiên hóa lỏng (LNG) Vũng Áng. Dự án…",
+              "score": 7.5
+            },
+            {
+              "text": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
+              "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
+              "ticker": "",
+              "link": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm",
+              "source": "VnEconomy",
+              "summary": "Thanh khoản phục hồi chủ yếu tại các nhóm ngành chịu áp lực bán mạnh, trong khi không có ngành nào đồng thời ghi nhận sự cải thiện về giá và thanh khoản. Thị trường tiếp tục thiếu động lực dẫn dắt.",
+              "score": 8.0
+            },
+            {
+              "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "ticker": "",
+              "link": "https://cafef.vn/mat-hang-ty-usd-don-co-hoi-khi-thue-xuat-khau-ve-0-18826122719531234.chn",
+              "source": "CafeF",
+              "summary": "Kim ngạch xuất khẩu phân bón tiến sát mức 1,4 tỷ USD, nhiều thị trường ghi nhận sức mua tăng mạnh. Thuế xuất khẩu một số sản phẩm giảm 5% xuống 0% từ đầu tháng 2/2027 được kỳ vọng giúp doanh nghiệp có thêm lợi thế chào giá, mở rộng đầu r…",
+              "score": 9.0
+            },
+            {
+              "text": "Thủ tướng yêu cầu không để thiếu hàng, tăng giá bất hợp lý dịp Tết Nguyên đán 2027",
+              "title": "Thủ tướng yêu cầu không để thiếu hàng, tăng giá bất hợp lý dịp Tết Nguyên đán 2027",
+              "ticker": "",
+              "link": "https://vneconomy.vn/thu-tuong-yeu-cau-khong-de-thieu-hang-tang-gia-bat-hop-ly-dip-tet-nguyen-dan-2027.htm",
+              "source": "VnEconomy",
+              "summary": "Thủ tướng Chính phủ Lê Minh Hưng yêu cầu bảo đảm nguồn cung hàng hóa thiết yếu, ổn định giá cả thị trường, chi trả đầy đủ tiền lương, tiền thưởng cho người lao động; thực hiện chi trả gộp hai tháng lương hưu và trợ cấp bảo hiểm xã hội hằ…",
+              "score": 6.5
+            },
+            {
+              "text": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
+              "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
+              "ticker": "",
+              "link": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm",
+              "source": "VnEconomy",
+              "summary": "Thị trường chứng khoán giảm mạnh trong tháng 11/2026 đã kéo hiệu suất của toàn bộ 103 quỹ cổ phiếu xuống mức âm. Có 72/103 quỹ ghi nhận mức giảm thấp hơn VN-Index, cho thấy phần lớn quỹ vẫn hạn chế được mức độ suy giảm so với chỉ số tham…",
+              "score": 7.0
+            },
+            {
+              "text": "Hải Phòng thu hút gần 4,46 tỷ USD vốn FDI năm 2026",
+              "title": "Hải Phòng thu hút gần 4,46 tỷ USD vốn FDI năm 2026",
+              "ticker": "",
+              "link": "https://cafef.vn/hai-phong-thu-hut-gan-446-ty-usd-von-fdi-nam-2026-188261227072330687.chn",
+              "source": "CafeF",
+              "summary": "Hải Phòng thu hút gần 4,46 tỷ USD vốn đầu tư trực tiếp nước ngoài (FDI) trong năm 2026, tăng 54% so với năm trước, trong đó nổi bật là các dự án sản xuất bán dẫn, linh kiện điện tử và robot.",
+              "score": 9.0
+            },
+            {
+              "text": "Thủ tướng đề nghị sớm vận hành cửa khẩu thông minh với Quảng Tây",
+              "title": "Thủ tướng đề nghị sớm vận hành cửa khẩu thông minh với Quảng Tây",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/thu-tuong-de-nghi-som-van-hanh-cua-khau-thong-minh-voi-quang-tay-2792678",
+              "source": "Investing",
+              "summary": "",
+              "score": 6.0
+            },
+            {
+              "text": "Chứng khoán sẽ khép lại năm 2026 ra sao?",
+              "title": "Chứng khoán sẽ khép lại năm 2026 ra sao?",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-se-khep-lai-nam-2026-ra-sao-188261227191413616.chn",
+              "source": "CafeF",
+              "summary": "Sau tuần giảm 70 điểm, VN-Index bước vào bốn phiên giao dịch cuối cùng của năm 2026 trong bối cảnh dòng tiền còn thận trọng. Những biến động của nhóm cổ phiếu vốn hóa lớn tiếp tục khiến bức tranh thị trường có nhiều khác biệt so với diễn…",
+              "score": 6.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "MTV: VIFC-HCMC trao giấy phép thành lập và hoạt động ngân hàng thành viên, mở đường cho những giao dịch đầu tiên 2027",
+              "title": "VIFC-HCMC trao giấy phép thành lập và hoạt động ngân hàng thành viên, mở đường cho những giao dịch đầu tiên 2027",
+              "ticker": "MTV",
+              "link": "https://cafef.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-2027-188261227112256655.chn",
+              "source": "CafeF",
+              "summary": "Ngày 27/12/2026, Trung tâm tài chính quốc tế Việt Nam tại Thành phố Hồ Chí Minh (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành…",
+              "score": 7.0
+            },
+            {
+              "text": "MBS: Dự báo lợi nhuận quý 4/2026 của 13 ngân hàng: Vietcombank, VietinBank, BIDV, VPBank, Techcombank...",
+              "title": "Dự báo lợi nhuận quý 4/2026 của 13 ngân hàng: Vietcombank, VietinBank, BIDV, VPBank, Techcombank...",
+              "ticker": "MBS",
+              "link": "https://cafef.vn/du-bao-loi-nhuan-quy-4-2026-cua-13-ngan-hang-vietcombank-vietinbank-bidv-vpbank-techcombank-188261227012137651.chn",
+              "source": "CafeF",
+              "summary": "Lợi nhuận sau thuế quý 4/2026 của 13 ngân hàng niêm yết mà MBS Research theo dõi được dự báo đạt 69.616 tỷ đồng, tăng 15,3% so với cùng kỳ.",
+              "score": 7.0
+            },
+            {
+              "text": "Công ty vận tải đường sắt đặt mục tiêu doanh thu hơn 6.300 tỷ đồng: Áp lực tăng trưởng trong cuộc đua logistics",
+              "title": "Công ty vận tải đường sắt đặt mục tiêu doanh thu hơn 6.300 tỷ đồng: Áp lực tăng trưởng trong cuộc đua logistics",
+              "ticker": "",
+              "link": "https://cafef.vn/cong-ty-van-tai-duong-sat-dat-muc-tieu-doanh-thu-hon-6300-ty-dong-ap-luc-tang-truong-trong-cuoc-dua-logistics-188261227093546932.chn",
+              "source": "CafeF",
+              "summary": "Vượt qua những sức ép từ cạnh tranh vận tải, suy giảm nguồn hàng truyền thống và hàng loạt sự cố hạ tầng, Công ty cổ phần Vận tải đường sắt dự kiến đạt doanh thu hợp nhất 5.746 tỷ đồng trong năm 2026. Bước sang năm 2027, doanh nghiệp đặt…",
+              "score": 7.0
+            },
+            {
+              "text": "Gặp Thủ tướng Lê Minh Hưng, Tiến sĩ Nguyễn Thị Phương Thảo hiến kế thu hút hàng chục tỷ USD mỗi năm cho Việt Nam, Sun Group, VIngroup, Đèo Cả kiến nghị",
+              "title": "Gặp Thủ tướng Lê Minh Hưng, Tiến sĩ Nguyễn Thị Phương Thảo hiến kế thu hút hàng chục tỷ USD mỗi năm cho Việt Nam, Sun Group, VIngroup, Đèo Cả kiến nghị",
+              "ticker": "",
+              "link": "https://cafef.vn/gap-thu-tuong-le-minh-hung-tien-si-nguyen-thi-phuong-thao-hien-ke-thu-hut-hang-chuc-ty-usd-moi-nam-cho-viet-nam-sun-group-vingroup-deo-ca-kien-nghi-188261227201059903.chn",
+              "source": "CafeF",
+              "summary": "Lãnh đạo Vingroup và Đèo Cả cũng đưa ra những đề xuất đáng chú ý tại hội nghị tổng kết năm 2026 của Bộ Xây dựng.",
+              "score": 6.0
+            },
+            {
+              "text": "Tuần tới, ngân hàng cuối cùng trả cổ tức tiền mặt trong năm 2026 sẽ chốt quyền, gần 3.200 tỷ đồng sắp về tay cổ đông",
+              "title": "Tuần tới, ngân hàng cuối cùng trả cổ tức tiền mặt trong năm 2026 sẽ chốt quyền, gần 3.200 tỷ đồng sắp về tay cổ đông",
+              "ticker": "",
+              "link": "https://cafef.vn/tuan-toi-ngan-hang-cuoi-cung-tra-co-tuc-tien-mat-trong-nam-2026-se-chot-quyen-gan-3200-ty-dong-sap-ve-tay-co-dong-188261227141522662.chn",
+              "source": "CafeF",
+              "summary": "Đây là ngân hàng cuối cùng trong số 11 nhà băng chia cổ tức bằng tiền mặt trong năm 2026. Tiền cổ tức dự kiến sẽ về tài khoản nhà đầu tư ngay trong tuần đầu tiên của năm 2027.",
+              "score": 6.0
+            },
+            {
+              "text": "PNJ: PNJ lại có biến ở công ty giám định kim cương",
+              "title": "PNJ lại có biến ở công ty giám định kim cương",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn",
+              "source": "CafeF",
+              "summary": "Nữ lãnh đạo có 36 năm gắn bó với PNJ vừa rời ghế Chủ tịch công ty giám định kim cương.",
+              "score": 5.5
+            },
+            {
+              "text": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
+              "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
+              "source": "CafeF",
+              "summary": "Nhịp phục hồi của cổ phiếu này chỉ kéo dài vỏn vẹn hai phiên trước khi áp lực bán quay trở lại.",
+              "score": 5.0
+            },
+            {
+              "text": "Ngân hàng đấu giá khoản nợ của Công ty cổ phần thương mại Ngôi Nhà Mới",
+              "title": "Ngân hàng đấu giá khoản nợ của Công ty cổ phần thương mại Ngôi Nhà Mới",
+              "ticker": "",
+              "link": "https://cafef.vn/ngan-hang-dau-gia-khoan-no-cua-cong-ty-co-phan-thuong-mai-ngoi-nha-moi-188261227153133037.chn",
+              "source": "CafeF",
+              "summary": "Agribank Chi nhánh Phú Nhuận tổ chức đấu giá toàn bộ khoản nợ của Công ty cổ phần thương mại Ngôi Nhà Mới. Khoản nợ có tài sản bảo đảm là hai bất động sản tại TPHCM, giá khởi điểm 25,5 tỷ đồng.",
+              "score": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 27/12",
       "draft": false,
