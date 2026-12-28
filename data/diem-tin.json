@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T09:30:34Z",
+      "updated": "2026-12-28T10:25:26Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -136,13 +136,13 @@
               "score": 8.5
             },
             {
-              "text": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
-              "title": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
+              "text": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
+              "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
               "ticker": "",
-              "link": "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn",
-              "source": "CafeF",
-              "summary": "Gần 1/3 số cổ phiếu ngân hàng trên thị trường chứng khoán đang giao dịch dưới giá trị sổ sách. Trong đó, 3 mã có mức chiết khấu trên 20%, cá biệt có cổ phiếu được thị trường định giá chỉ bằng 73% giá trị sổ sách.",
-              "score": 6.0
+              "link": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
+              "source": "VnEconomy",
+              "summary": "Những hi vọng về diễn biến phục hồi sau phiên bắt đáy cuối tuần trước nhanh chóng bị dập tắt chiều nay khi áp lực bán tăng vọt. Các blue-chips chịu sức ép rất mạnh, đặc biệt nhóm cổ phiếu ngân hàng, trong khi đà bán tháo lan tràn ở các n…",
+              "score": 5.0
             },
             {
               "text": "Gần 38.600 tỷ đồng bị rút khỏi các quỹ đầu tư trong 11 tháng, ETF trở thành tâm điểm tháo vốn",
@@ -160,6 +160,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "PNJ: PNJ giảm sàn",
+              "title": "PNJ giảm sàn",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/pnj-giam-san-188261228153144191.chn",
+              "source": "CafeF",
+              "summary": "Chỉ sau 7 phiên giao dịch, cổ phiếu PNJ đã giảm gần 24%, gần như xóa sạch thành quả của chuỗi 4 phiên tăng trần liên tiếp trước đó.",
+              "score": 8.5
+            },
             {
               "text": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE",
               "title": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE",
@@ -186,15 +195,6 @@
               "source": "CafeF",
               "summary": "Cổ phiếu Novaland (NVL) rơi xuống dưới mệnh giá 10.000 đồng, thấp hơn cả mức giá doanh nghiệp đang chào bán cho cổ đông hiện hữu. Diễn biến này khiến kế hoạch huy động hơn 8.000 tỷ đồng để cơ cấu nợ thêm phần thách thức, trong bối cảnh á…",
               "score": 7.5
-            },
-            {
-              "text": "PNJ: PNJ giảm sàn",
-              "title": "PNJ giảm sàn",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/pnj-giam-san-188261228153144191.chn",
-              "source": "CafeF",
-              "summary": "Chỉ sau 7 phiên giao dịch, cổ phiếu PNJ đã giảm gần 24%, gần như xóa sạch thành quả của chuỗi 4 phiên tăng trần liên tiếp trước đó.",
-              "score": 7.0
             },
             {
               "text": "HAG: Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
@@ -224,12 +224,12 @@
               "score": 6.0
             },
             {
-              "text": "ACV: Bamboo Airways xin miễn 2.000 tỷ đồng nợ, Chủ tịch ACV nói: Muốn hai bên ngồi lại",
-              "title": "Bamboo Airways xin miễn 2.000 tỷ đồng nợ, Chủ tịch ACV nói: Muốn hai bên ngồi lại",
-              "ticker": "ACV",
-              "link": "https://cafef.vn/bamboo-airways-xin-mien-2000-ty-dong-no-chu-tich-acv-noi-muon-hai-ben-ngoi-lai-188261228154018151.chn",
-              "source": "CafeF",
-              "summary": "Ông Nguyễn Cao Cường, Chủ tịch HĐQT ACV, cho biết đến nay doanh nghiệp chưa nhận được bất kỳ văn bản hay đề nghị chính thức nào từ Bamboo Airways liên quan đến khoản công nợ và mong muốn hãng bay sớm làm việc trực tiếp với doanh nghiệp.",
+              "text": "VIC: Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
+              "title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
+              "ticker": "VIC",
+              "link": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm",
+              "source": "VnEconomy",
+              "summary": "Ngay cả khi VIC rất nỗ lực tăng ngược dòng mạnh mẽ chiều nay thì VN-Index cũng không thể cưỡng lại sức ép từ rất nhiều cổ phiếu lao dốc, bao gồm cả các trụ. Số mã giảm giá lúc đóng cửa nhiều gấp 3,7 lần số tăng giá, trong đó 70 mã giảm s…",
               "score": 5.5
             }
           ]
