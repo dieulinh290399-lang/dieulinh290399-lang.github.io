@@ -4,13 +4,22 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T06:48:28Z",
+      "updated": "2026-12-28T08:17:05Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tổng thống Trump lại chỉ trích Fed, kêu gọi cắt giảm lãi suất",
+              "title": "Tổng thống Trump lại chỉ trích Fed, kêu gọi cắt giảm lãi suất",
+              "ticker": "",
+              "link": "https://vneconomy.vn/tong-thong-trump-lai-chi-trich-fed-keu-goi-cat-giam-lai-suat.htm",
+              "source": "VnEconomy",
+              "summary": "Ông chủ Nhà Trắng cáo buộc ngân hàng trung ương Mỹ gây trở ngại cho sự thịnh vượng của nước Mỹ và ngăn cản “cỗ máy kinh tế vĩ đại”...",
+              "score": 11.0
+            },
             {
               "text": "Giá vàng tiếp tục bị chi phối bởi triển vọng lãi suất Fed trong tuần giao dịch cuối cùng của năm",
               "title": "Giá vàng tiếp tục bị chi phối bởi triển vọng lãi suất Fed trong tuần giao dịch cuối cùng của năm",
@@ -21,8 +30,17 @@
               "score": 11.0
             },
             {
-              "text": "Tỷ giá hối đoái châu Á: Yen chạm đáy 5 tháng khi BOJ lo ngại rủi ro lạm phát",
-              "title": "Tỷ giá hối đoái châu Á: Yen chạm đáy 5 tháng khi BOJ lo ngại rủi ro lạm phát",
+              "text": "Ông Trump lại giục Fed giảm lãi suất",
+              "title": "Ông Trump lại giục Fed giảm lãi suất",
+              "ticker": "",
+              "link": "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html",
+              "source": "VnExpress",
+              "summary": "Tổng thống Mỹ tiếp tục chỉ trích ngân hàng trung ương nước này, đồng thời thúc giục họ quay về giảm lãi suất.",
+              "score": 10.0
+            },
+            {
+              "text": "Tỷ giá hối đoái châu Á: Yen tiến gần mức thấp nhất 5 tháng khi BOJ cảnh báo rủi ro lạm phát từ tiền tệ",
+              "title": "Tỷ giá hối đoái châu Á: Yen tiến gần mức thấp nhất 5 tháng khi BOJ cảnh báo rủi ro lạm phát từ tiền tệ",
               "ticker": "",
               "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-cham-day-5-thang-khi-boj-lo-ngai-rui-ro-lam-phat-2792728",
               "source": "Investing",
@@ -37,24 +55,6 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
-            },
-            {
-              "text": "Yên Nhật chạm mức thấp nhất 5 tháng sau tín hiệu chính sách của BOJ",
-              "title": "Yên Nhật chạm mức thấp nhất 5 tháng sau tín hiệu chính sách của BOJ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/yen-nhat-cham-muc-thap-nhat-5-thang-sau-tin-hieu-chinh-sach-cua-boj-2792725",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
-            },
-            {
-              "text": "Từ lấn sân robotics, bắt tay Google Labs đến ký MOU với Nasdaq: VNG có gì trong năm 2026?",
-              "title": "Từ lấn sân robotics, bắt tay Google Labs đến ký MOU với Nasdaq: VNG có gì trong năm 2026?",
-              "ticker": "VNG",
-              "link": "https://cafef.vn/tu-lan-san-robotics-bat-tay-google-labs-den-ky-mou-voi-nasdaq-vng-co-gi-trong-nam-2026-188261226143534668.chn",
-              "source": "CafeF",
-              "summary": "Lập phòng lab chuyên về robotics và phần cứng, cùng Google Labs triển khai mô hình Applied AI Lab đầu tiên tại Việt Nam, ký biên bản ghi nhớ với Nasdaq tại Mỹ: năm 2026 của VNG ghi nhận nhiều dấu ấn mới.",
-              "score": 5.0
             }
           ]
         },
@@ -82,13 +82,13 @@
               "score": 9.0
             },
             {
-              "text": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
-              "title": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
+              "text": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
+              "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
               "ticker": "",
-              "link": "https://cafef.vn/nui-tien-khong-lo-dang-cho-thoi-diem-do-bo-thi-truong-chung-khoan-188261228101716131.chn",
-              "source": "CafeF",
-              "summary": "Nhóm phân tích đánh giá, khi các khoản tiết kiệm lãi suất cao bắt đầu đáo hạn dồn dập từ quý 1/2027 và phải tái tục với mức lãi suất thấp hơn, sức hút của kênh gửi tiền được dự báo sẽ giảm đáng kể.",
-              "score": 4.5
+              "link": "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm",
+              "source": "VnEconomy",
+              "summary": "Chỉ cần 5% – 10% lượng tiền gửi dân cư đáo hạn (tương đương 500.000 – 1.000.000 tỷ đồng) tìm đường quay trở lại kênh đầu tư rủi ro, thanh khoản thị trường chứng khoán sẽ lập tức thoát khỏi vùng trũng 14.800 tỷ đồng và bứt phá mạnh mẽ.",
+              "score": 7.5
             },
             {
               "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
@@ -100,6 +100,15 @@
               "score": 9.0
             },
             {
+              "text": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
+              "title": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán",
+              "ticker": "",
+              "link": "https://cafef.vn/nui-tien-khong-lo-dang-cho-thoi-diem-do-bo-thi-truong-chung-khoan-188261228101716131.chn",
+              "source": "CafeF",
+              "summary": "Nhóm phân tích đánh giá, khi các khoản tiết kiệm lãi suất cao bắt đầu đáo hạn dồn dập từ quý 1/2027 và phải tái tục với mức lãi suất thấp hơn, sức hút của kênh gửi tiền được dự báo sẽ giảm đáng kể.",
+              "score": 4.5
+            },
+            {
               "text": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
               "title": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
               "ticker": "",
@@ -107,6 +116,15 @@
               "source": "CafeF",
               "summary": "Kỳ hạn hoán đổi ngoại tệ của Ngân hàng Nhà nước đã giảm từ khoảng 6 tháng xuống chỉ còn 7 ngày. Đằng sau sự thay đổi này là bài toán cung ứng thanh khoản đúng thời điểm, giảm áp lực lãi suất nhưng vẫn phải đảm bảo mục tiêu ổn định tỷ giá…",
               "score": 8.5
+            },
+            {
+              "text": "Một năm đầy biến động tại thị trường chứng khoán “nóng” nhất thế giới",
+              "title": "Một năm đầy biến động tại thị trường chứng khoán “nóng” nhất thế giới",
+              "ticker": "",
+              "link": "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm",
+              "source": "VnEconomy",
+              "summary": "Trong năm 2026, hàng triệu nhà đầu tư Hàn Quốc đã trải qua cả cảm giác hưng phấn lẫn tuyệt vọng khi thị trường chứng khoán nước này tăng vọt nhờ cơn sốt trí tuệ nhân tạo (AI) rồi nhanh chóng lao dốc...",
+              "score": 4.0
             },
             {
               "text": "Gần 38.600 tỷ đồng bị rút khỏi các quỹ đầu tư trong 11 tháng, ETF trở thành tâm điểm tháo vốn",
@@ -118,13 +136,13 @@
               "score": 8.5
             },
             {
-              "text": "Giá vàng SJC giảm tới 1,1 triệu đồng mỗi lượng phiên đầu tuần",
-              "title": "Giá vàng SJC giảm tới 1,1 triệu đồng mỗi lượng phiên đầu tuần",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-giam-toi-11-trieu-dong-moi-luong-phien-dau-tuan-2792743",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.5
+              "text": "Giá vàng miếng, vàng nhẫn trơn chiều 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+              "title": "Giá vàng miếng, vàng nhẫn trơn chiều 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-dau-gio-sang-28-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261228010315307.chn",
+              "source": "CafeF",
+              "summary": "So với thời điểm đầu giờ sáng, giá vàng trong nước đã được các doanh nghiệp điều chỉnh giảm khá mạnh.",
+              "score": 6.5
             },
             {
               "text": "Tuần 21-25/12: NHNN đảo chiều bơm ròng 36,553 tỷ, hoán đổi ngoại tệ kỳ hạn ngắn",
@@ -134,15 +152,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
-              "title": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
-              "ticker": "",
-              "link": "https://cafef.vn/khoi-thong-bon-dong-chay-cho-tang-truong-nam-2027-188261228075033358.chn",
-              "source": "CafeF",
-              "summary": "Tăng trưởng 10,4% trong năm 2027 không thể chỉ trông vào một nguồn lực. Thành phố bên sông Sài Gòn hiểu hơn ai hết: dòng sông lớn được nuôi bằng nhiều nhánh. Với TPHCM, đó là bốn dòng chảy: vốn đầu tư công, vốn của các nhà đầu tư lớn, sứ…",
-              "score": 4.0
             }
           ]
         },
@@ -179,6 +188,15 @@
               "score": 7.5
             },
             {
+              "text": "HAG: Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+              "title": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+              "ticker": "HAG",
+              "link": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
+              "source": "CafeF",
+              "summary": "Khối lượng cổ phiếu bầu Đức đăng ký mua lần này gấp hơn 2 lần tổng số cổ phiếu vị doanh nhân đã mua trong 5 đợt giao dịch trước đó kể từ đầu năm 2026.",
+              "score": 6.5
+            },
+            {
               "text": "SHB: SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
               "title": "SHB và thương vụ M&A xuyên biên giới: Khi ngân hàng Việt trở thành điểm đến của dòng vốn tài chính quốc tế",
               "ticker": "SHB",
@@ -213,15 +231,6 @@
               "source": "Vietstock",
               "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: ACV, CTD, FPT, GAS, HAH, MSN, STB, SHB, VNM, VIB.",
               "score": 5.0
-            },
-            {
-              "text": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
-              "title": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
-              "ticker": "",
-              "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-32-tuan-qua-188261228085634592.chn",
-              "source": "CafeF",
-              "summary": "Tuần 21–25/12, chỉ số ngành ngân hàng giảm 4,82%, sâu hơn mức giảm 4,27% của VN-Index.",
-              "score": 4.5
             }
           ]
         }
