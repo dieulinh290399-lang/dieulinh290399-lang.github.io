@@ -1,6 +1,143 @@
 {
   "items": [
     {
+      "date": "2026-12-29",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
+      "draft": true,
+      "updated": "2026-12-28T02:38:45Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Giá vàng tiếp tục bị chi phối bởi triển vọng lãi suất Fed trong tuần giao dịch cuối cùng của năm",
+              "title": "Giá vàng tiếp tục bị chi phối bởi triển vọng lãi suất Fed trong tuần giao dịch cuối cùng của năm",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gia-vang-tiep-tuc-bi-chi-phoi-boi-trien-vong-lai-suat-fed-trong-tuan-giao-dich-cuoi-cung-cua-nam.htm",
+              "source": "VnEconomy",
+              "summary": "Tuần này, triển vọng lãi suất Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục chi phối giá vàng, trong khi mức thanh khoản giảm xuống thấp có thể khiến bất kỳ biến động giá nào dễ dàng bị khuếch đại...",
+              "score": 11.0
+            },
+            {
+              "text": "Giá vàng giảm do kỳ vọng Fed tăng lãi suất và đồng USD mạnh",
+              "title": "Giá vàng giảm do kỳ vọng Fed tăng lãi suất và đồng USD mạnh",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-giam-do-ky-vong-fed-tang-lai-suat-va-dong-usd-manh-2792718",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
+            {
+              "text": "Yên Nhật chạm mức thấp nhất 5 tháng sau tín hiệu chính sách của BOJ",
+              "title": "Yên Nhật chạm mức thấp nhất 5 tháng sau tín hiệu chính sách của BOJ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/yen-nhat-cham-muc-thap-nhat-5-thang-sau-tin-hieu-chinh-sach-cua-boj-2792725",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Từ lấn sân robotics, bắt tay Google Labs đến ký MOU với Nasdaq: VNG có gì trong năm 2026?",
+              "title": "Từ lấn sân robotics, bắt tay Google Labs đến ký MOU với Nasdaq: VNG có gì trong năm 2026?",
+              "ticker": "VNG",
+              "link": "https://cafef.vn/tu-lan-san-robotics-bat-tay-google-labs-den-ky-mou-voi-nasdaq-vng-co-gi-trong-nam-2026-188261226143534668.chn",
+              "source": "CafeF",
+              "summary": "Lập phòng lab chuyên về robotics và phần cứng, cùng Google Labs triển khai mô hình Applied AI Lab đầu tiên tại Việt Nam, ký biên bản ghi nhớ với Nasdaq tại Mỹ: năm 2026 của VNG ghi nhận nhiều dấu ấn mới.",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/mat-hang-ty-usd-don-co-hoi-khi-thue-xuat-khau-ve-0-2792721",
+              "source": "Investing",
+              "summary": "",
+              "score": 9.0
+            },
+            {
+              "text": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
+              "title": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
+              "ticker": "",
+              "link": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn",
+              "source": "CafeF",
+              "summary": "Kỳ hạn hoán đổi ngoại tệ của Ngân hàng Nhà nước đã giảm từ khoảng 6 tháng xuống chỉ còn 7 ngày. Đằng sau sự thay đổi này là bài toán cung ứng thanh khoản đúng thời điểm, giảm áp lực lãi suất nhưng vẫn phải đảm bảo mục tiêu ổn định tỷ giá…",
+              "score": 8.5
+            },
+            {
+              "text": "Gần 38.600 tỷ đồng bị rút khỏi các quỹ đầu tư trong 11 tháng, ETF trở thành tâm điểm tháo vốn",
+              "title": "Gần 38.600 tỷ đồng bị rút khỏi các quỹ đầu tư trong 11 tháng, ETF trở thành tâm điểm tháo vốn",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gan-38600-ty-dong-bi-rut-khoi-cac-quy-dau-tu-trong-11-thang-etf-tro-thanh-tam-diem-thao-von.htm",
+              "source": "VnEconomy",
+              "summary": "Dòng vốn tiếp tục rút khỏi các quỹ đầu tư trong tháng 11/2026, đánh dấu tháng thứ 25 liên tiếp ghi nhận trạng thái rút ròng, vgiá trị rút ròng tại nhóm ETF tăng gấp 5 lần so với tháng trước.",
+              "score": 8.5
+            },
+            {
+              "text": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
+              "title": "Khơi thông bốn dòng chảy cho tăng trưởng năm 2027",
+              "ticker": "",
+              "link": "https://cafef.vn/khoi-thong-bon-dong-chay-cho-tang-truong-nam-2027-188261228075033358.chn",
+              "source": "CafeF",
+              "summary": "Tăng trưởng 10,4% trong năm 2027 không thể chỉ trông vào một nguồn lực. Thành phố bên sông Sài Gòn hiểu hơn ai hết: dòng sông lớn được nuôi bằng nhiều nhánh. Với TPHCM, đó là bốn dòng chảy: vốn đầu tư công, vốn của các nhà đầu tư lớn, sứ…",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "DSE: DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+              "title": "DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+              "ticker": "DSE",
+              "link": "https://cafef.vn/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
+              "source": "CafeF",
+              "summary": "153 mã, tương đương khoảng 21,5% tổng số cổ phiếu HOSE sau đợt tiếp nhận cổ phiếu từ HNX được phân loại vào Bảng Chính (Prime Board). Trong đó, Chứng khoán DNSE (mã chứng khoán: DSE) đáp ứng tiêu chí phân loại vào Bảng Prime ngay kỳ đầu…",
+              "score": 8.0
+            },
+            {
+              "text": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
+              "title": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-32-tuan-qua-188261228085634592.chn",
+              "source": "CafeF",
+              "summary": "Tuần 21–25/12, chỉ số ngành ngân hàng giảm 4,82%, sâu hơn mức giảm 4,27% của VN-Index.",
+              "score": 4.5
+            },
+            {
+              "text": "NLG: Lãnh đạo doanh nghiệp đua nhau mua cổ phiếu dịp cuối năm",
+              "title": "Lãnh đạo doanh nghiệp đua nhau mua cổ phiếu dịp cuối năm",
+              "ticker": "NLG",
+              "link": "https://cafef.vn/lanh-dao-doanh-nghiep-dua-nhau-mua-co-phieu-dip-cuoi-nam-188261228073231962.chn",
+              "source": "CafeF",
+              "summary": "Ông Nguyễn Xuân Quang - Chủ tịch Hội đồng quản trị Công ty CP Đầu tư Nam Long - đăng ký mua 1 triệu cổ phiếu NLG. Quyền Tổng giám đốc công ty này cũng đăng ký mua 250.000 cổ phiếu. Tương tự, các lãnh đạo cấp cao của Chứng khoán Kafi đồng…",
+              "score": 4.5
+            },
+            {
+              "text": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
+              "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
+              "ticker": "",
+              "link": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
+              "source": "CafeF",
+              "summary": "Đứng sau doanh nghiệp này là “nữ hoàng cá tra” Việt Nam. Chỉ trong chưa đầy 5 năm, công ty đã chia cho công ty mẹ 430 tỷ đồng lợi nhuận, gấp 4 lần giá gốc khoản đầu tư.",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 28/12",
       "draft": false,
