@@ -4,7 +4,7 @@
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": true,
-      "updated": "2026-12-28T11:14:01Z",
+      "updated": "2026-12-28T12:08:35Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,15 +39,6 @@
               "score": 10.0
             },
             {
-              "text": "Tỷ giá hối đoái châu Á: Yen tiến gần mức thấp nhất 5 tháng khi BOJ cảnh báo rủi ro lạm phát từ tiền tệ",
-              "title": "Tỷ giá hối đoái châu Á: Yen tiến gần mức thấp nhất 5 tháng khi BOJ cảnh báo rủi ro lạm phát từ tiền tệ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-cham-day-5-thang-khi-boj-lo-ngai-rui-ro-lam-phat-2792728",
-              "source": "Investing",
-              "summary": "",
-              "score": 10.0
-            },
-            {
               "text": "Giá vàng giảm do kỳ vọng Fed tăng lãi suất và đồng USD mạnh",
               "title": "Giá vàng giảm do kỳ vọng Fed tăng lãi suất và đồng USD mạnh",
               "ticker": "",
@@ -55,6 +46,15 @@
               "source": "Investing",
               "summary": "",
               "score": 10.0
+            },
+            {
+              "text": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+              "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+              "ticker": "SGD",
+              "link": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+              "source": "CafeF",
+              "summary": "Nền tảng ngân hàng trực tuyến của Maybank tại Singapore gặp sự cố an ninh mạng, khiến khoảng 1.160 khách hàng bị ảnh hưởng và 227.000 SGD (tương đương 175.000 USD) bị chuyển khỏi tài khoản của 138 người.",
+              "score": 6.5
             }
           ]
         },
@@ -73,13 +73,13 @@
               "score": 8.0
             },
             {
-              "text": "Nhìn lại một năm điều hành chính sách tiền tệ: Giữ vững ổn định, tạo đà tăng trưởng",
-              "title": "Nhìn lại một năm điều hành chính sách tiền tệ: Giữ vững ổn định, tạo đà tăng trưởng",
+              "text": "Quỹ trái phiếu hụt hơi trước lãi suất tiết kiệm: 10/28 quỹ có hiệu suất thấp hơn gửi ngân hàng",
+              "title": "Quỹ trái phiếu hụt hơi trước lãi suất tiết kiệm: 10/28 quỹ có hiệu suất thấp hơn gửi ngân hàng",
               "ticker": "",
-              "link": "https://cafef.vn/nhin-lai-mot-nam-dieu-hanh-chinh-sach-tien-te-giu-vung-on-dinh-tao-da-tang-truong-188261228114033557.chn",
-              "source": "CafeF",
-              "summary": "Trong một năm kinh tế thế giới nhiều biến động, áp lực điều hành gia tăng từ cả bên trong và bên ngoài, Ngân hàng Nhà nước Việt Nam (NHNN) đã chủ động, linh hoạt sử dụng đồng bộ các công cụ chính sách tiền tệ, góp phần kiểm soát lạm phát…",
-              "score": 9.0
+              "link": "https://vneconomy.vn/quy-trai-phieu-hut-hoi-truoc-lai-suat-tiet-kiem-1028-quy-co-hieu-suat-thap-hon-gui-ngan-hang.htm",
+              "source": "VnEconomy",
+              "summary": "Quỹ trái phiếu tiếp tục duy trì vai trò tạo thu nhập ổn định, nhưng lợi thế so với kênh tiết kiệm đang thu hẹp.",
+              "score": 10.0
             },
             {
               "text": "Phó thủ tướng yêu cầu truy dòng tiền hàng giả online",
@@ -100,12 +100,12 @@
               "score": 8.0
             },
             {
-              "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
-              "title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "text": "Nhìn lại một năm điều hành chính sách tiền tệ: Giữ vững ổn định, tạo đà tăng trưởng",
+              "title": "Nhìn lại một năm điều hành chính sách tiền tệ: Giữ vững ổn định, tạo đà tăng trưởng",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/mat-hang-ty-usd-don-co-hoi-khi-thue-xuat-khau-ve-0-2792721",
-              "source": "Investing",
-              "summary": "",
+              "link": "https://cafef.vn/nhin-lai-mot-nam-dieu-hanh-chinh-sach-tien-te-giu-vung-on-dinh-tao-da-tang-truong-188261228114033557.chn",
+              "source": "CafeF",
+              "summary": "Trong một năm kinh tế thế giới nhiều biến động, áp lực điều hành gia tăng từ cả bên trong và bên ngoài, Ngân hàng Nhà nước Việt Nam (NHNN) đã chủ động, linh hoạt sử dụng đồng bộ các công cụ chính sách tiền tệ, góp phần kiểm soát lạm phát…",
               "score": 9.0
             },
             {
@@ -127,31 +127,31 @@
               "score": 7.5
             },
             {
-              "text": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
-              "title": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
+              "text": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
+              "title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
               "ticker": "",
-              "link": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn",
-              "source": "CafeF",
-              "summary": "Kỳ hạn hoán đổi ngoại tệ của Ngân hàng Nhà nước đã giảm từ khoảng 6 tháng xuống chỉ còn 7 ngày. Đằng sau sự thay đổi này là bài toán cung ứng thanh khoản đúng thời điểm, giảm áp lực lãi suất nhưng vẫn phải đảm bảo mục tiêu ổn định tỷ giá…",
-              "score": 8.5
+              "link": "https://vn.investing.com/news/economy-news/mat-hang-ty-usd-don-co-hoi-khi-thue-xuat-khau-ve-0-2792721",
+              "source": "Investing",
+              "summary": "",
+              "score": 9.0
             },
             {
-              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tiếp tục nâng tầm nhận thức xây dựng Đảng, hoàn thiện thể chế và tổ chức thực hiện",
-              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tiếp tục nâng tầm nhận thức xây dựng Đảng, hoàn thiện thể chế và tổ chức thực hiện",
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng",
               "ticker": "",
-              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tuc-nang-tam-nhan-thuc-xay-dung-dang-hoan-thien-the-che-va-to-chuc-thuc-hien-102261228152150262.htm",
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-tu-chu-chien-luoc-bang-ban-linh-giu-vung-muc-tieu-va-nang-luc-thich-ung-102261228183247361.htm",
               "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Sáng 28/12, tại Hà Nội, Ban Tổ chức Trung ương đã tổ chức Hội nghị toàn quốc tổng kết công tác tổ chức xây dựng Đảng năm 2026 và triển khai nhiệm vụ năm 2027.",
+              "summary": "(Chinhphu.vn) - Chiều 28/12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì buổi làm việc với Ban Chính sách, chiến lược Trung ương và các cơ quan có liên quan về xây dựng Đề án “Chiến lược tự chủ quốc gia.”",
               "score": 5.0
             },
             {
-              "text": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
-              "title": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành",
+              "text": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
+              "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
               "ticker": "",
-              "link": "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn",
-              "source": "CafeF",
-              "summary": "Gần 1/3 số cổ phiếu ngân hàng trên thị trường chứng khoán đang giao dịch dưới giá trị sổ sách. Trong đó, 3 mã có mức chiết khấu trên 20%, cá biệt có cổ phiếu được thị trường định giá chỉ bằng 73% giá trị sổ sách.",
-              "score": 6.0
+              "link": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
+              "source": "VnEconomy",
+              "summary": "Những hi vọng về diễn biến phục hồi sau phiên bắt đáy cuối tuần trước nhanh chóng bị dập tắt chiều nay khi áp lực bán tăng vọt. Các blue-chips chịu sức ép rất mạnh, đặc biệt nhóm cổ phiếu ngân hàng, trong khi đà bán tháo lan tràn ở các n…",
+              "score": 5.0
             }
           ]
         },
