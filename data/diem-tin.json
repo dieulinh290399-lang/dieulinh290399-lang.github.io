@@ -1,6 +1,179 @@
 {
   "items": [
     {
+      "date": "2026-12-30",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
+      "draft": true,
+      "updated": "2026-12-29T03:11:52Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
+              "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
+              "ticker": "",
+              "link": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm",
+              "source": "VnEconomy",
+              "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Hai (28/12) vì nhà đầu tư lại xả cổ phiếu công nghệ...",
+              "score": 7.0
+            },
+            {
+              "text": "Giá vàng mất mốc 3.600 USD/oz vì USD phát huy vai trò \"hầm trú ẩn\" trước bất ổn địa chính trị",
+              "title": "Giá vàng mất mốc 3.600 USD/oz vì USD phát huy vai trò \"hầm trú ẩn\" trước bất ổn địa chính trị",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gia-vang-mat-moc-3600-usdoz-vi-usd-phat-huy-vai-tro-ham-tru-an-truoc-bat-on-dia-chinh-tri.htm",
+              "source": "VnEconomy",
+              "summary": "Giá vàng thế giới giảm trong phiên giao dịch ngày thứ Hai (28/12), trượt khỏi mốc 3.600 USD/oz, dưới sức ép từ đà tăng mạnh của đồng USD và kỳ vọng rằng Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục tăng lãi suất trong năm tới...",
+              "score": 6.0
+            },
+            {
+              "text": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
+              "title": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.",
+              "score": 5.0
+            },
+            {
+              "text": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+              "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+              "ticker": "",
+              "link": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html",
+              "source": "VnExpress",
+              "summary": "Các thượng nghị sĩ Mỹ cho rằng Cuba không gây ra mối đe dọa nào, chỉ trích chính quyền Trump không đưa ra được lý do cho vụ tấn công.",
+              "score": 4.0
+            },
+            {
+              "text": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
+              "title": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
+              "ticker": "",
+              "link": "https://vnexpress.net/chu-tich-cuba-dan-dau-hang-nghin-nguoi-bieu-tinh-truoc-su-quan-my-5161257.html",
+              "source": "VnExpress",
+              "summary": "Chủ tịch Miguel Diaz-Canel cầm cờ Cuba, đi trước đoàn người biểu tình bên ngoài sứ quán Mỹ tại Havana, phản đối cuộc tấn công nhắm vào nước này.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
+              "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
+              "ticker": "",
+              "link": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
+              "source": "VnEconomy",
+              "summary": "Năm 2026 ghi dấu một bước ngoặt đặc biệt trong hành trình phát triển của thị trường chứng khoán Việt Nam, khi cột mốc nâng hạng lên “Thị trường mới nổi thứ cấp” mở ra chương mới trong tiến trình hội nhập với dòng vốn toàn cầu. Tuy nhiên…",
+              "score": 6.0
+            },
+            {
+              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
+              "source": "CafeF",
+              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
+              "score": 5.5
+            },
+            {
+              "text": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
+              "title": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
+              "ticker": "",
+              "link": "https://cafef.vn/nghien-cuu-thanh-lap-trung-tam-tri-tue-nhan-tao-cua-quoc-hoi-theo-mo-hinh-kieng-3-chan-1882612290559176.chn",
+              "source": "CafeF",
+              "summary": "Chủ tịch Quốc hội đề nghị nghiên cứu quy trình phải loại bỏ khi xây dựng khung kiến trúc số 2.0; thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân.",
+              "score": 6.0
+            },
+            {
+              "text": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
+              "title": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/nha-dau-tu-crypto-chi-con-6-thang-de-dua-giao-dich-ve-san-duoc-bo-tai-chinh-cap-phep-2793190",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Giá vàng hôm nay 29/12: Lao dốc xuống mức thấp nhất 3 tuần",
+              "title": "Giá vàng hôm nay 29/12: Lao dốc xuống mức thấp nhất 3 tuần",
+              "ticker": "",
+              "link": "https://cafef.vn/gia-vang-hom-nay-29-12-lao-doc-xuong-muc-thap-nhat-3-tuan-188261229094801302.chn",
+              "source": "CafeF",
+              "summary": "Với mức giảm từ 300.000 đồng đến 1 triệu đồng mỗi lượng, giá vàng trong nước lùi về mức giá ngày 2/12",
+              "score": 4.5
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "Ông Nguyễn Đăng Quang chúc mừng 2.300 cửa hàng trưởng WinCommerce trở thành cổ đông, mỗi người nhận 1.000 cổ phần ESOP, hướng tới IPO 10 tỷ USD",
+              "title": "Ông Nguyễn Đăng Quang chúc mừng 2.300 cửa hàng trưởng WinCommerce trở thành cổ đông, mỗi người nhận 1.000 cổ phần ESOP, hướng tới IPO 10 tỷ USD",
+              "ticker": "",
+              "link": "https://cafef.vn/ong-nguyen-dang-quang-chuc-mung-2300-cua-hang-truong-wincommerce-tro-thanh-co-dong-moi-nguoi-nhan-1000-co-phan-esop-huong-toi-ipo-10-ty-usd-18826122908171354.chn",
+              "source": "CafeF",
+              "summary": "Trước thềm kế hoạch đưa WinCommerce lên sàn chứng khoán với định giá kỳ vọng 10 tỷ USD, hàng nghìn cửa hàng trưởng trong hệ thống bán lẻ của tỷ phú Nguyễn Đăng Quang đã trở thành cổ đông của doanh nghiệp.",
+              "score": 6.0
+            },
+            {
+              "text": "HAG: Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
+              "title": "Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
+              "ticker": "HAG",
+              "link": "https://cafef.vn/chu-tich-doan-nguyen-duc-dang-ky-mua-50-trieu-co-phieu-hag-188261229073555417.chn",
+              "source": "CafeF",
+              "summary": "Ông Đoàn Nguyên Đức- Chủ tịch HĐQT của HAGL, vừa đăng ký mua vào 50 triệu cổ phiếu HAG nhằm mục đích tăng tỷ lệ sở hữu.",
+              "score": 5.5
+            },
+            {
+              "text": "153 cổ phiếu vào bảng chính: Ngân hàng áp đảo, nhiều ‘ông lớn’ lỡ hẹn",
+              "title": "153 cổ phiếu vào bảng chính: Ngân hàng áp đảo, nhiều ‘ông lớn’ lỡ hẹn",
+              "ticker": "",
+              "link": "https://cafef.vn/153-co-phieu-vao-bang-chinh-ngan-hang-ap-dao-nhieu-ong-lon-lo-hen-188261229084626063.chn",
+              "source": "CafeF",
+              "summary": "Từ ngày 28/12/2026, 153 cổ phiếu vào Bảng Chính (Prime Board), gồm 22 gương mặt vừa chuyển sàn.",
+              "score": 5.0
+            },
+            {
+              "text": "TNG: TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
+              "title": "TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
+              "ticker": "TNG",
+              "link": "https://cafef.vn/tng-chot-ngay-tam-ung-co-tuc-tien-mat-ty-le-5-188261229073731134.chn",
+              "source": "CafeF",
+              "summary": "Ngày 15/1/2027 tới đây, TNG sẽ chốt danh sách cổ đông để thực hiện tạm ứng cổ tức đợt 3 năm 2026 bằng tiền với tỷ lệ 5%.",
+              "score": 4.5
+            },
+            {
+              "text": "IPA: IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
+              "title": "IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
+              "ticker": "IPA",
+              "link": "https://cafef.vn/ipa-dung-60-trieu-co-phieu-vnd-de-gop-von-vao-cong-ty-con-nao-188261229073837982.chn",
+              "source": "CafeF",
+              "summary": "IPA hoàn tất việc đem 60 triệu cổ phiếu VND góp vốn vào CTCP IPA Living.",
+              "score": 4.0
+            },
+            {
+              "text": "Tín hiệu dòng tiền trở lại: Hàng loạt \"cá mập\" giảm tỷ trọng tiền mặt",
+              "title": "Tín hiệu dòng tiền trở lại: Hàng loạt \"cá mập\" giảm tỷ trọng tiền mặt",
+              "ticker": "",
+              "link": "https://vneconomy.vn/tin-hieu-dong-tien-tro-lai-hang-loat-ca-map-giam-ty-trong-tien-mat.htm",
+              "source": "VnEconomy",
+              "summary": "Sau nhiều tháng gia tăng nắm giữ tiền mặt, một bộ phận quỹ đầu tư cổ phiếu bắt đầu điều chỉnh danh mục trong tháng 11/2026. Có 21/43 quỹ mở cổ phiếu giảm tỷ trọng tiền mặt, tương đương 49% số quỹ được thống kê, trong đó có nhiều quỹ lớn...",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 29/12",
       "draft": false,
