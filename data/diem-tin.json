@@ -4,7 +4,7 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T15:36:04Z",
+      "updated": "2026-12-29T23:22:11Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -118,12 +118,12 @@
               "score": 10.0
             },
             {
-              "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại tăng mạnh",
-              "title": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại tăng mạnh",
+              "text": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+              "title": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
               "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-trong-nuoc-di-ngang-ty-gia-tai-ngan-hang-thuong-mai-tang-manh-2793200",
-              "source": "Investing",
-              "summary": "",
+              "link": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+              "source": "VnExpress",
+              "summary": "Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.",
               "score": 9.0
             },
             {
@@ -133,6 +133,33 @@
               "link": "https://vn.investing.com/news/economy-news/pho-thu-tuong-thuong-truc-pham-gia-tuc-nam-2027-cung-co-va-phat-trien-doanh-nghiep-trong-nuoc-2793413",
               "source": "Investing",
               "summary": "",
+              "score": 7.5
+            },
+            {
+              "text": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
+              "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
+              "ticker": "",
+              "link": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm",
+              "source": "VnEconomy",
+              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 30/12/2026.",
+              "score": 9.5
+            },
+            {
+              "text": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+              "title": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+              "ticker": "",
+              "link": "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
+              "source": "VnExpress",
+              "summary": "Thu ngân sách cả năm ước đạt 3,134 triệu tỷ đồng, vượt 23,9% dự toán và tăng 18,3% so với năm trước, theo Bộ Tài chính.",
+              "score": 9.0
+            },
+            {
+              "text": "10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026",
+              "title": "10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026",
+              "ticker": "",
+              "link": "https://vneconomy.vn/10-su-kien-hoat-dong-tieu-bieu-cua-quoc-hoi-nam-2026.htm",
+              "source": "VnEconomy",
+              "summary": "Ngày 29/12, Văn phòng Quốc hội công bố 10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026.",
               "score": 6.0
             },
             {
@@ -143,33 +170,6 @@
               "source": "Vietstock",
               "summary": "Sau nhịp hồi cuối phiên sáng, VN-Index khởi đầu phiên chiều tương đối rung lắc và liên tục giao dịch trong biên độ hẹp. Bất ngờ lớn chỉ diễn ra trong phiên ATC giúp chỉ số đóng cửa đầy tích cực.",
               "score": 9.0
-            },
-            {
-              "text": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
-              "title": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
-              "ticker": "",
-              "link": "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
-              "source": "VnExpress",
-              "summary": "Thu ngân sách cả năm ước đạt 3,134 triệu tỷ đồng, vượt 23,9% dự toán và tăng 18,3% so với năm trước, theo Bộ Tài chính.",
-              "score": 7.5
-            },
-            {
-              "text": "Chủ tịch Quốc hội Trần Thanh Mẫn: Giữ nghiêm kỷ cương, lấy chất lượng thực hiện để đánh giá",
-              "title": "Chủ tịch Quốc hội Trần Thanh Mẫn: Giữ nghiêm kỷ cương, lấy chất lượng thực hiện để đánh giá",
-              "ticker": "",
-              "link": "https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-giu-nghiem-ky-cuong-lay-chat-luong-thuc-hien-de-danh-gia-102261229185554497.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Chiều 29/12, tại Nhà Quốc hội, Ủy viên Bộ Chính trị, Bí thư Đảng ủy Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn dự Hội nghị tổng kết công tác năm 2026, triển khai phương hướng, nhiệm vụ năm 2027 của Đảng bộ Quốc hội.",
-              "score": 6.0
-            },
-            {
-              "text": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
-              "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
-              "ticker": "",
-              "link": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm",
-              "source": "VnEconomy",
-              "summary": "Quán tính giảm chững lại trong phiên sáng nay khi dòng tiền bắt đáy có dấu hiệu hoạt động mạnh lên, đẩy thanh khoản khớp lệnh sàn HoSE tăng hơn 52% so với sáng hôm qua. Nhóm blue-chips phục hồi khá tốt thậm chí kéo VN-Index vượt nhẹ tham…",
-              "score": 8.0
             }
           ]
         },
@@ -178,6 +178,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "VIB: So sánh LPBank, VIB và TPBank: Ngân hàng nào vượt trội về quy mô, tăng trưởng, khả năng sinh lời và chất lượng tài sản?",
+              "title": "So sánh LPBank, VIB và TPBank: Ngân hàng nào vượt trội về quy mô, tăng trưởng, khả năng sinh lời và chất lượng tài sản?",
+              "ticker": "VIB",
+              "link": "https://cafef.vn/so-sanh-lpbank-vib-va-tpbank-ngan-hang-nao-vuot-troi-ve-quy-mo-tang-truong-kha-nang-sinh-loi-va-chat-luong-tai-san-188261229224158642.chn",
+              "source": "CafeF",
+              "summary": "LPBank dẫn đầu về quy mô tài sản, lợi nhuận và khả năng sinh lời, trong khi TPBank nổi bật với tốc độ tăng trưởng và tỷ lệ CASA.",
+              "score": 7.5
+            },
             {
               "text": "HHV: Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
               "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
@@ -224,30 +233,21 @@
               "score": 6.0
             },
             {
+              "text": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+              "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+              "ticker": "",
+              "link": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+              "source": "CafeF",
+              "summary": "Năm 1995, mang theo những tấm ảnh chụp nhà máy ép nhựa và 50 bộ tài liệu có chữ \"Vietnam\" sang Mỹ gọi vốn, ông Dominic Scriven bị hải quan sân bay Los Angeles giữ lại tra hỏi vì sự xa lạ và nghi ngại. Hơn ba thập kỷ sau, quỹ đầu tư do ôn…",
+              "score": 5.5
+            },
+            {
               "text": "SHB: Phó Chủ tịch SHB Đỗ Quang Vinh: Đừng chỉ nhìn lợi nhuận trên hợp đồng, doanh nghiệp phải biết khi nào mình thiếu tiền và thiếu bao nhiêu",
               "title": "Phó Chủ tịch SHB Đỗ Quang Vinh: Đừng chỉ nhìn lợi nhuận trên hợp đồng, doanh nghiệp phải biết khi nào mình thiếu tiền và thiếu bao nhiêu",
               "ticker": "SHB",
               "link": "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-dung-chi-nhin-loi-nhuan-tren-hop-dong-doanh-nghiep-phai-biet-khi-nao-minh-thieu-tien-va-thieu-bao-nhieu-188261229201618427.chn",
               "source": "CafeF",
               "summary": "Phó Chủ tịch SHB Đỗ Quang Vinh cho rằng doanh nghiệp nhỏ muốn mở rộng quy mô không chỉ cần vốn mà còn phải biết quản trị dòng tiền, phân quyền và tổ chức vận hành để đủ sức thực hiện những đơn hàng lớn.",
-              "score": 5.5
-            },
-            {
-              "text": "VNM: VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 2)",
-              "title": "VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 2)",
-              "ticker": "VNM",
-              "link": "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-2-582-1526511.htm",
-              "source": "Vietstock",
-              "summary": "CTCP Sữa Việt Nam (HOSE: VNM) tiếp tục đẩy mạnh chiến lược phát triển đa kênh, mở rộng hiện diện tại thị trường quốc tế và củng cố chuỗi giá trị tích hợp. Dù vậy, áp lực từ giá sữa bột nguyên liệu vẫn đặt ra thách thức đối với việc duy t…",
-              "score": 5.5
-            },
-            {
-              "text": "HAG: Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
-              "title": "Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
-              "ticker": "HAG",
-              "link": "https://cafef.vn/chu-tich-doan-nguyen-duc-dang-ky-mua-50-trieu-co-phieu-hag-188261229073555417.chn",
-              "source": "CafeF",
-              "summary": "Ông Đoàn Nguyên Đức- Chủ tịch HĐQT của HAGL, vừa đăng ký mua vào 50 triệu cổ phiếu HAG nhằm mục đích tăng tỷ lệ sở hữu.",
               "score": 5.5
             }
           ]
