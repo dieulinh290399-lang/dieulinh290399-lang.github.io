@@ -4,22 +4,13 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T07:59:33Z",
+      "updated": "2026-12-29T08:46:48Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
-            {
-              "text": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi căng thẳng Cuba hỗ trợ đồng đô la",
-              "title": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi căng thẳng Cuba hỗ trợ đồng đô la",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-nhat-tien-gan-nguong-can-thiep-khi-cang-thang-cuba-ho-tro-dong-do-la-2793208",
-              "source": "Investing",
-              "summary": "",
-              "score": 11.0
-            },
             {
               "text": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
               "title": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
@@ -39,6 +30,15 @@
               "score": 8.0
             },
             {
+              "text": "Tỷ giá hối đoái châu Á: Yên giữ gần mức thấp 5 tháng khi đồng đô la tăng",
+              "title": "Tỷ giá hối đoái châu Á: Yên giữ gần mức thấp 5 tháng khi đồng đô la tăng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-nhat-tien-gan-nguong-can-thiep-khi-cang-thang-cuba-ho-tro-dong-do-la-2793208",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
               "text": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
               "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
               "ticker": "",
@@ -46,6 +46,15 @@
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Hai (28/12) vì nhà đầu tư lại xả cổ phiếu công nghệ...",
               "score": 7.0
+            },
+            {
+              "text": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
+              "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
+              "ticker": "",
+              "link": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm",
+              "source": "VnEconomy",
+              "summary": "Những mối bất định trên diện rộng liên quan tới các thương vụ đầu tư vào lĩnh vực trí tuệ nhân tạo (AI), lãi suất tăng cao và tốc độ tăng trưởng lợi nhuận doanh nghiệp suy giảm sẽ là những thách thức đối với triển vọng của thị trường chứ…",
+              "score": 6.5
             },
             {
               "text": "Từ châu Á tới châu Mỹ, làn sóng phản đối Mỹ tấn công Cuba dâng cao tại 5 châu lục",
@@ -64,15 +73,6 @@
               "source": "VnEconomy",
               "summary": "Giá vàng thế giới giảm trong phiên giao dịch ngày thứ Hai (28/12), trượt khỏi mốc 3.600 USD/oz, dưới sức ép từ đà tăng mạnh của đồng USD và kỳ vọng rằng Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục tăng lãi suất trong năm tới...",
               "score": 6.0
-            },
-            {
-              "text": "Chứng khoán châu Á phục hồi khi nhà đầu tư phớt lờ lo ngại về Cuba và hạn chế chip",
-              "title": "Chứng khoán châu Á phục hồi khi nhà đầu tư phớt lờ lo ngại về Cuba và hạn chế chip",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-phuc-hoi-khi-nha-dau-tu-phot-lo-lo-ngai-ve-cuba-va-han-che-chip-2793199",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -82,13 +82,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
-              "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
-              "ticker": "MBS",
-              "link": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm",
-              "source": "VnEconomy",
-              "summary": "Theo MBS, năm 2027 là năm của sự phân hóa giữa các kênh tài sản. Lãi suất cao tiếp tục hạn chế dư địa tăng giá của cổ phiếu và bất động sản trong nửa đầu năm, trong khi vàng và trái phiếu chất lượng cao tạo thêm lựa chọn đa dạng hóa danh…",
-              "score": 10.0
+              "text": "Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index hồi phục, tâm điểm bộ đôi cổ phiếu ngân hàng",
+              "title": "Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index hồi phục, tâm điểm bộ đôi cổ phiếu ngân hàng",
+              "ticker": "VIC",
+              "link": "https://cafef.vn/khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-hoi-phuc-tam-diem-bo-doi-co-phieu-ngan-hang-188261229153828308.chn",
+              "source": "CafeF",
+              "summary": "Ở chiều ngược lại, VIC bị bán ròng gần 324 tỷ đồng, vượt xa các cổ phiếu còn lại.",
+              "score": 11.0
             },
             {
               "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại tăng mạnh",
@@ -109,6 +109,33 @@
               "score": 6.0
             },
             {
+              "text": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+              "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+              "ticker": "MBS",
+              "link": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm",
+              "source": "VnEconomy",
+              "summary": "Theo MBS, năm 2027 là năm của sự phân hóa giữa các kênh tài sản. Lãi suất cao tiếp tục hạn chế dư địa tăng giá của cổ phiếu và bất động sản trong nửa đầu năm, trong khi vàng và trái phiếu chất lượng cao tạo thêm lựa chọn đa dạng hóa danh…",
+              "score": 10.0
+            },
+            {
+              "text": "Thu ngân sách vượt dự toán gần 24%, ngành Tài chính tăng tốc năm 2027",
+              "title": "Thu ngân sách vượt dự toán gần 24%, ngành Tài chính tăng tốc năm 2027",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/thu-ngan-sach-vuot-du-toan-gan-24-nganh-tai-chinh-tang-toc-nam-2027-102261229151004508.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Năm 2026, thu ngân sách nhà nước ước vượt dự toán 23,9%, giải ngân đầu tư công đạt 96,2% kế hoạch. Bước sang năm 2027, ngành Tài chính tập trung cải cách thể chế, nâng hiệu quả sử dụng vốn và thúc đẩy tăng trưởng kinh tế…",
+              "score": 6.0
+            },
+            {
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-102261229125256204.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Ban Bí thư Trung ương Đảng tổ chức Hội nghị toàn quốc tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì và…",
+              "score": 5.0
+            },
+            {
               "text": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
               "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
               "ticker": "",
@@ -127,12 +154,12 @@
               "score": 5.5
             },
             {
-              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
-              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "text": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
+              "title": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
               "ticker": "",
-              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-102261229125256204.htm",
+              "link": "https://baochinhphu.vn/thu-tuong-xac-lap-van-hoa-la-tru-cot-phat-trien-dong-luc-tang-truong-moi-hien-dien-trong-moi-quyet-sach-quoc-gia-102261229121331453.htm",
               "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Ban Bí thư Trung ương Đảng tổ chức Hội nghị toàn quốc tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì và…",
+              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị toàn quốc tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của ngành văn hóa, thông tin, thể thao và du lịch.",
               "score": 5.0
             },
             {
@@ -143,33 +170,6 @@
               "source": "VnEconomy",
               "summary": "Nhóm quỹ ETF nước ngoài ghi nhận vào ròng 46 tỷ đồng, sau khi bị rút ròng 47,4 tỷ đồng trong tuần trước. Hai quỹ Fubon FTSE Vietnam ETF và CGS Fullgoal Vietnam 30 Sector Cap ETF đồng loạt chuyển sang trạng thái vào ròng với giá trị lần l…",
               "score": 8.0
-            },
-            {
-              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
-              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
-              "ticker": "",
-              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
-              "source": "CafeF",
-              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
-              "score": 5.5
-            },
-            {
-              "text": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
-              "title": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
-              "ticker": "",
-              "link": "https://baochinhphu.vn/thu-tuong-xac-lap-van-hoa-la-tru-cot-phat-trien-dong-luc-tang-truong-moi-hien-dien-trong-moi-quyet-sach-quoc-gia-102261229121331453.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị toàn quốc tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của ngành văn hóa, thông tin, thể thao và du lịch.",
-              "score": 5.0
-            },
-            {
-              "text": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
-              "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
-              "ticker": "",
-              "link": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
-              "source": "VnEconomy",
-              "summary": "Năm 2026 ghi dấu một bước ngoặt đặc biệt trong hành trình phát triển của thị trường chứng khoán Việt Nam, khi cột mốc nâng hạng lên “Thị trường mới nổi thứ cấp” mở ra chương mới trong tiến trình hội nhập với dòng vốn toàn cầu. Tuy nhiên…",
-              "score": 7.5
             }
           ]
         },
@@ -178,6 +178,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "HHV: Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+              "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+              "ticker": "HHV",
+              "link": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
+              "source": "CafeF",
+              "summary": "Tập đoàn Đèo Cả vừa đăng ký mua thêm 25 triệu cổ phiếu HHV. Động thái gia tăng tỷ lệ sở hữu của công ty mẹ thể hiện niềm tin vào triển vọng tăng trưởng dài hạn của HHV trong bối cảnh kết quả kinh doanh tiếp tục tăng trưởng tích cực, nguồ…",
+              "score": 7.5
+            },
             {
               "text": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
               "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
@@ -194,15 +203,6 @@
               "link": "https://cafef.vn/sau-loat-du-an-bat-dong-san-45-ty-usd-mot-tap-doan-viet-nam-muon-lan-san-linh-vuc-ngan-hang-tai-uzbekistan-188261229121720195.chn",
               "source": "CafeF",
               "summary": "ROX Group đang nghiên cứu cơ hội hợp tác với các ngân hàng thương mại tại Uzbekistan, tiếp tục mở rộng hoạt động đầu tư tại quốc gia Trung Á này.",
-              "score": 6.0
-            },
-            {
-              "text": "HHV: Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-              "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-              "ticker": "HHV",
-              "link": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-              "source": "CafeF",
-              "summary": "Tập đoàn Đèo Cả vừa đăng ký mua thêm 25 triệu cổ phiếu HHV. Động thái gia tăng tỷ lệ sở hữu của công ty mẹ thể hiện niềm tin vào triển vọng tăng trưởng dài hạn của HHV trong bối cảnh kết quả kinh doanh tiếp tục tăng trưởng tích cực, nguồ…",
               "score": 6.0
             },
             {
