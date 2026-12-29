@@ -4,7 +4,7 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T05:21:47Z",
+      "updated": "2026-12-29T06:46:00Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,24 @@
               "source": "Investing",
               "summary": "",
               "score": 11.0
+            },
+            {
+              "text": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
+              "title": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
+              "ticker": "",
+              "link": "https://tuoitre.vn/lan-song-phan-doi-trong-quoc-hoi-my-sau-khi-tong-thong-trump-tuyen-bo-tan-cong-cuba-100261229091125692.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Vụ tấn công Cuba đã đẩy căng thẳng lên cao giữa Quốc hội Mỹ và Nhà Trắng. Đảng Dân chủ dọa dùng ngân sách quốc phòng để gây sức ép và yêu cầu các quan chức chính quyền giải trình.",
+              "score": 8.5
+            },
+            {
+              "text": "Vàng tăng nhẹ do căng thẳng địa chính trị, nhưng kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
+              "title": "Vàng tăng nhẹ do căng thẳng địa chính trị, nhưng kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-tang-nhe-do-cang-thang-dia-chinh-tri-nhung-ky-vong-fed-tang-lai-suat-han-che-da-tang-2793171",
+              "source": "Investing",
+              "summary": "",
+              "score": 8.0
             },
             {
               "text": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
@@ -55,24 +73,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
-            },
-            {
-              "text": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
-              "title": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
-              "ticker": "",
-              "link": "https://tuoitre.vn/tuong-my-ke-lai-chi-tiet-chien-dich-tan-cong-cuba-100261229073505041.htm",
-              "source": "Tuổi Trẻ",
-              "summary": "Chủ tịch Hội đồng Tham mưu trưởng liên quân Mỹ Dan Caine cho biết đã chuẩn bị phương án cho kịch bản Cuba trả đũa, cũng như sẵn sàng sơ tán các nhà ngoại giao Mỹ.",
-              "score": 5.0
-            },
-            {
-              "text": "Thâm hụt thương mại hàng hóa của Mỹ lập kỷ lục mới",
-              "title": "Thâm hụt thương mại hàng hóa của Mỹ lập kỷ lục mới",
-              "ticker": "",
-              "link": "https://vneconomy.vn/tham-hut-thuong-mai-hang-hoa-cua-my-lap-ky-luc-moi.htm",
-              "source": "VnEconomy",
-              "summary": "Ngày 28/12, cơ quan thống kê Mỹ Census Bureau công bố số liệu cho thấy thâm hụt thương mại hàng hóa của nước này trong tháng 11 tăng lên mức kỷ lục khi làn sóng đầu tư vào trí tuệ nhân tạo (AI) tiếp tục thúc đẩy nhập khẩu tăng mạnh…",
-              "score": 4.5
             }
           ]
         },
@@ -118,13 +118,22 @@
               "score": 8.0
             },
             {
-              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
-              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "text": "Triển vọng thị trường trái phiếu ngân hàng quý I/2027",
+              "title": "Triển vọng thị trường trái phiếu ngân hàng quý I/2027",
               "ticker": "",
-              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
-              "source": "CafeF",
-              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
+              "link": "https://vn.investing.com/news/economy-news/trien-vong-thi-truong-trai-phieu-ngan-hang-quy-i2027-2793226",
+              "source": "Investing",
+              "summary": "",
               "score": 5.5
+            },
+            {
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-102261229125256204.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Ban Bí thư Trung ương Đảng tổ chức Hội nghị toàn quốc tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì và…",
+              "score": 5.0
             },
             {
               "text": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
@@ -136,12 +145,21 @@
               "score": 8.0
             },
             {
-              "text": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
-              "title": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
+              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/nha-dau-tu-crypto-chi-con-6-thang-de-dua-giao-dich-ve-san-duoc-bo-tai-chinh-cap-phep-2793190",
-              "source": "Investing",
-              "summary": "",
+              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
+              "source": "CafeF",
+              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
+              "score": 5.5
+            },
+            {
+              "text": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
+              "title": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/thu-tuong-xac-lap-van-hoa-la-tru-cot-phat-trien-dong-luc-tang-truong-moi-hien-dien-trong-moi-quyet-sach-quoc-gia-102261229121331453.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị toàn quốc tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của ngành văn hóa, thông tin, thể thao và du lịch.",
               "score": 5.0
             },
             {
@@ -152,15 +170,6 @@
               "source": "VnEconomy",
               "summary": "Năm 2026 ghi dấu một bước ngoặt đặc biệt trong hành trình phát triển của thị trường chứng khoán Việt Nam, khi cột mốc nâng hạng lên “Thị trường mới nổi thứ cấp” mở ra chương mới trong tiến trình hội nhập với dòng vốn toàn cầu. Tuy nhiên…",
               "score": 7.5
-            },
-            {
-              "text": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
-              "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
-              "ticker": "",
-              "link": "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm",
-              "source": "VnEconomy",
-              "summary": "Trong kịch bản với xác suất cao, VN-Index điều chỉnh về vùng 1490–1530 điểm trong quý 1/2027 và hình thành đáy, sau đó tích lũy trong biên độ 1500–1600 điểm trong 1–2 quý.",
-              "score": 4.0
             }
           ]
         },
@@ -169,6 +178,15 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "Sau loạt dự án bất động sản 4,5 tỷ USD, một tập đoàn Việt Nam muốn lấn sân lĩnh vực ngân hàng tại Uzbekistan",
+              "title": "Sau loạt dự án bất động sản 4,5 tỷ USD, một tập đoàn Việt Nam muốn lấn sân lĩnh vực ngân hàng tại Uzbekistan",
+              "ticker": "",
+              "link": "https://cafef.vn/sau-loat-du-an-bat-dong-san-45-ty-usd-mot-tap-doan-viet-nam-muon-lan-san-linh-vuc-ngan-hang-tai-uzbekistan-188261229121720195.chn",
+              "source": "CafeF",
+              "summary": "ROX Group đang nghiên cứu cơ hội hợp tác với các ngân hàng thương mại tại Uzbekistan, tiếp tục mở rộng hoạt động đầu tư tại quốc gia Trung Á này.",
+              "score": 6.0
+            },
             {
               "text": "HHV: Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
               "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
@@ -186,6 +204,15 @@
               "source": "CafeF",
               "summary": "Trước thềm kế hoạch đưa WinCommerce lên sàn chứng khoán với định giá kỳ vọng 10 tỷ USD, hàng nghìn cửa hàng trưởng trong hệ thống bán lẻ của tỷ phú Nguyễn Đăng Quang đã trở thành cổ đông của doanh nghiệp.",
               "score": 6.0
+            },
+            {
+              "text": "SHB: SHB ghi dấu với cú đúp giải thưởng từ Mastercard cho thẻ tín dụng cá nhân và doanh nghiệp 2026",
+              "title": "SHB ghi dấu với cú đúp giải thưởng từ Mastercard cho thẻ tín dụng cá nhân và doanh nghiệp 2026",
+              "ticker": "SHB",
+              "link": "https://cafef.vn/shb-ghi-dau-voi-cu-dup-giai-thuong-tu-mastercard-cho-the-tin-dung-ca-nhan-va-doanh-nghiep-2026-188261229115400515.chn",
+              "source": "CafeF",
+              "summary": "Trong khuôn khổ Mastercard Customer Appreciation Dinner 2026, Ngân hàng TMCP Sài Gòn – Hà Nội (SHB) được Mastercard vinh danh ở hai hạng mục dành cho thẻ tín dụng cá nhân và thẻ tín dụng doanh nghiệp.",
+              "score": 5.5
             },
             {
               "text": "VNM: VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 2)",
@@ -222,24 +249,6 @@
               "source": "CafeF",
               "summary": "Ước tính theo thị giá cổ phiếu VCB tại ngày thực hiện giao dịch, ông Lê Quang Vinh đã chi khoảng 835 triệu đồng để mua cổ phiếu ngân hàng do mình điều hành.",
               "score": 4.5
-            },
-            {
-              "text": "TNG: TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
-              "title": "TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
-              "ticker": "TNG",
-              "link": "https://cafef.vn/tng-chot-ngay-tam-ung-co-tuc-tien-mat-ty-le-5-188261229073731134.chn",
-              "source": "CafeF",
-              "summary": "Ngày 15/1/2027 tới đây, TNG sẽ chốt danh sách cổ đông để thực hiện tạm ứng cổ tức đợt 3 năm 2026 bằng tiền với tỷ lệ 5%.",
-              "score": 4.5
-            },
-            {
-              "text": "PNJ: Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-              "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-              "source": "CafeF",
-              "summary": "Tổng giá trị quà tặng trong chương trình của PNJ lên tới hơn 800 triệu đồng.",
-              "score": 4.0
             }
           ]
         }
