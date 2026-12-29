@@ -4,13 +4,22 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T08:46:48Z",
+      "updated": "2026-12-29T09:39:53Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Căng thẳng Cuba, giá dầu tăng và kỳ vọng lãi suất Fed",
+              "title": "Căng thẳng Cuba, giá dầu tăng và kỳ vọng lãi suất Fed",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/cang-thang-cuba-gia-dau-tang-va-ky-vong-lai-suat-fed-2793272",
+              "source": "Investing",
+              "summary": "",
+              "score": 14.0
+            },
             {
               "text": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
               "title": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
@@ -19,15 +28,6 @@
               "source": "Tuổi Trẻ",
               "summary": "Vụ tấn công Cuba đã đẩy căng thẳng lên cao giữa Quốc hội Mỹ và Nhà Trắng. Đảng Dân chủ dọa dùng ngân sách quốc phòng để gây sức ép và yêu cầu các quan chức chính quyền giải trình.",
               "score": 8.5
-            },
-            {
-              "text": "Vàng tăng nhẹ do căng thẳng địa chính trị, nhưng kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
-              "title": "Vàng tăng nhẹ do căng thẳng địa chính trị, nhưng kỳ vọng Fed tăng lãi suất hạn chế đà tăng",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-tang-nhe-do-cang-thang-dia-chinh-tri-nhung-ky-vong-fed-tang-lai-suat-han-che-da-tang-2793171",
-              "source": "Investing",
-              "summary": "",
-              "score": 8.0
             },
             {
               "text": "Tỷ giá hối đoái châu Á: Yên giữ gần mức thấp 5 tháng khi đồng đô la tăng",
@@ -100,12 +100,12 @@
               "score": 9.0
             },
             {
-              "text": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
-              "title": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
+              "text": "10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026",
+              "title": "10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026",
               "ticker": "",
-              "link": "https://cafef.vn/nghien-cuu-thanh-lap-trung-tam-tri-tue-nhan-tao-cua-quoc-hoi-theo-mo-hinh-kieng-3-chan-1882612290559176.chn",
-              "source": "CafeF",
-              "summary": "Chủ tịch Quốc hội đề nghị nghiên cứu quy trình phải loại bỏ khi xây dựng khung kiến trúc số 2.0; thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân.",
+              "link": "https://baochinhphu.vn/10-su-kien-hoat-dong-tieu-bieu-cua-quoc-hoi-nam-2026-102261229144450275.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) – Văn phòng Quốc hội vừa công bố 10 sự kiện, hoạt động tiêu biểu của Quốc hội năm 2026.",
               "score": 6.0
             },
             {
@@ -127,13 +127,13 @@
               "score": 6.0
             },
             {
-              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
-              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "text": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
+              "title": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
               "ticker": "",
-              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-102261229125256204.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Ban Bí thư Trung ương Đảng tổ chức Hội nghị toàn quốc tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì và…",
-              "score": 5.0
+              "link": "https://cafef.vn/nghien-cuu-thanh-lap-trung-tam-tri-tue-nhan-tao-cua-quoc-hoi-theo-mo-hinh-kieng-3-chan-1882612290559176.chn",
+              "source": "CafeF",
+              "summary": "Chủ tịch Quốc hội đề nghị nghiên cứu quy trình phải loại bỏ khi xây dựng khung kiến trúc số 2.0; thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân.",
+              "score": 6.0
             },
             {
               "text": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
@@ -154,12 +154,12 @@
               "score": 5.5
             },
             {
-              "text": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
-              "title": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tác kiểm tra, giám sát phải chủ động hơn, góp phần thúc đẩy phát triển",
               "ticker": "",
-              "link": "https://baochinhphu.vn/thu-tuong-xac-lap-van-hoa-la-tru-cot-phat-trien-dong-luc-tang-truong-moi-hien-dien-trong-moi-quyet-sach-quoc-gia-102261229121331453.htm",
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-102261229125256204.htm",
               "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị toàn quốc tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của ngành văn hóa, thông tin, thể thao và du lịch.",
+              "summary": "(Chinhphu.vn) - Sáng 29/12, tại Hà Nội, Ban Bí thư Trung ương Đảng tổ chức Hội nghị toàn quốc tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì và…",
               "score": 5.0
             },
             {
