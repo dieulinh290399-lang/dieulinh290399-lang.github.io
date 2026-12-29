@@ -4,13 +4,22 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T03:11:52Z",
+      "updated": "2026-12-29T05:21:47Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi căng thẳng Cuba hỗ trợ đồng đô la",
+              "title": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi căng thẳng Cuba hỗ trợ đồng đô la",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-nhat-tien-gan-nguong-can-thiep-khi-cang-thang-cuba-ho-tro-dong-do-la-2793208",
+              "source": "Investing",
+              "summary": "",
+              "score": 11.0
+            },
             {
               "text": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
               "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
@@ -19,6 +28,15 @@
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Hai (28/12) vì nhà đầu tư lại xả cổ phiếu công nghệ...",
               "score": 7.0
+            },
+            {
+              "text": "Từ châu Á tới châu Mỹ, làn sóng phản đối Mỹ tấn công Cuba dâng cao tại 5 châu lục",
+              "title": "Từ châu Á tới châu Mỹ, làn sóng phản đối Mỹ tấn công Cuba dâng cao tại 5 châu lục",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tu-chau-a-toi-chau-my-lan-song-phan-doi-my-tan-cong-cuba-dang-cao-tai-5-chau-luc-100261229092402377.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Làn sóng phản đối cuộc tấn công của Mỹ nhằm vào Cuba đang lan rộng tại châu Mỹ, châu Á, châu Âu, châu Phi, châu Đại Dương. Các tổ chức quốc tế cũng đã lên tiếng.",
+              "score": 6.0
             },
             {
               "text": "Giá vàng mất mốc 3.600 USD/oz vì USD phát huy vai trò \"hầm trú ẩn\" trước bất ổn địa chính trị",
@@ -30,6 +48,15 @@
               "score": 6.0
             },
             {
+              "text": "Chứng khoán châu Á phục hồi khi nhà đầu tư phớt lờ lo ngại về Cuba và hạn chế chip",
+              "title": "Chứng khoán châu Á phục hồi khi nhà đầu tư phớt lờ lo ngại về Cuba và hạn chế chip",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/chung-khoan-chau-a-phuc-hoi-khi-nha-dau-tu-phot-lo-lo-ngai-ve-cuba-va-han-che-chip-2793199",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
               "text": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
               "title": "Tướng Mỹ kể lại chi tiết chiến dịch tấn công Cuba",
               "ticker": "",
@@ -39,22 +66,13 @@
               "score": 5.0
             },
             {
-              "text": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
-              "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+              "text": "Thâm hụt thương mại hàng hóa của Mỹ lập kỷ lục mới",
+              "title": "Thâm hụt thương mại hàng hóa của Mỹ lập kỷ lục mới",
               "ticker": "",
-              "link": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html",
-              "source": "VnExpress",
-              "summary": "Các thượng nghị sĩ Mỹ cho rằng Cuba không gây ra mối đe dọa nào, chỉ trích chính quyền Trump không đưa ra được lý do cho vụ tấn công.",
-              "score": 4.0
-            },
-            {
-              "text": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
-              "title": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
-              "ticker": "",
-              "link": "https://vnexpress.net/chu-tich-cuba-dan-dau-hang-nghin-nguoi-bieu-tinh-truoc-su-quan-my-5161257.html",
-              "source": "VnExpress",
-              "summary": "Chủ tịch Miguel Diaz-Canel cầm cờ Cuba, đi trước đoàn người biểu tình bên ngoài sứ quán Mỹ tại Havana, phản đối cuộc tấn công nhắm vào nước này.",
-              "score": 4.0
+              "link": "https://vneconomy.vn/tham-hut-thuong-mai-hang-hoa-cua-my-lap-ky-luc-moi.htm",
+              "source": "VnEconomy",
+              "summary": "Ngày 28/12, cơ quan thống kê Mỹ Census Bureau công bố số liệu cho thấy thâm hụt thương mại hàng hóa của nước này trong tháng 11 tăng lên mức kỷ lục khi làn sóng đầu tư vào trí tuệ nhân tạo (AI) tiếp tục thúc đẩy nhập khẩu tăng mạnh…",
+              "score": 4.5
             }
           ]
         },
@@ -64,22 +82,22 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
-              "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
-              "ticker": "",
-              "link": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
+              "text": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+              "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+              "ticker": "MBS",
+              "link": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm",
               "source": "VnEconomy",
-              "summary": "Năm 2026 ghi dấu một bước ngoặt đặc biệt trong hành trình phát triển của thị trường chứng khoán Việt Nam, khi cột mốc nâng hạng lên “Thị trường mới nổi thứ cấp” mở ra chương mới trong tiến trình hội nhập với dòng vốn toàn cầu. Tuy nhiên…",
-              "score": 6.0
+              "summary": "Theo MBS, năm 2027 là năm của sự phân hóa giữa các kênh tài sản. Lãi suất cao tiếp tục hạn chế dư địa tăng giá của cổ phiếu và bất động sản trong nửa đầu năm, trong khi vàng và trái phiếu chất lượng cao tạo thêm lựa chọn đa dạng hóa danh…",
+              "score": 10.0
             },
             {
-              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
-              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "text": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại tăng mạnh",
+              "title": "Giá vàng trong nước đi ngang, tỷ giá tại ngân hàng thương mại tăng mạnh",
               "ticker": "",
-              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
-              "source": "CafeF",
-              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
-              "score": 5.5
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-trong-nuoc-di-ngang-ty-gia-tai-ngan-hang-thuong-mai-tang-manh-2793200",
+              "source": "Investing",
+              "summary": "",
+              "score": 9.0
             },
             {
               "text": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
@@ -91,6 +109,33 @@
               "score": 6.0
             },
             {
+              "text": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
+              "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
+              "ticker": "",
+              "link": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm",
+              "source": "VnEconomy",
+              "summary": "Quán tính giảm chững lại trong phiên sáng nay khi dòng tiền bắt đáy có dấu hiệu hoạt động mạnh lên, đẩy thanh khoản khớp lệnh sàn HoSE tăng hơn 52% so với sáng hôm qua. Nhóm blue-chips phục hồi khá tốt thậm chí kéo VN-Index vượt nhẹ tham…",
+              "score": 8.0
+            },
+            {
+              "text": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "title": "Doanh thu năm không quá 1 tỷ đồng, người bán hàng có được hoàn thuế sàn đã nộp?",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn",
+              "source": "CafeF",
+              "summary": "Doanh thu mọi kênh cộng lại từ 1 tỷ đồng trở xuống thì số thuế sàn đã trừ là nộp thừa, người bán hàng được hoàn thuế sàn đã nộp.",
+              "score": 5.5
+            },
+            {
+              "text": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
+              "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
+              "ticker": "",
+              "link": "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm",
+              "source": "VnEconomy",
+              "summary": "Nhóm quỹ ETF nước ngoài ghi nhận vào ròng 46 tỷ đồng, sau khi bị rút ròng 47,4 tỷ đồng trong tuần trước. Hai quỹ Fubon FTSE Vietnam ETF và CGS Fullgoal Vietnam 30 Sector Cap ETF đồng loạt chuyển sang trạng thái vào ròng với giá trị lần l…",
+              "score": 8.0
+            },
+            {
               "text": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
               "title": "Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được Bộ Tài chính cấp phép",
               "ticker": "",
@@ -100,13 +145,22 @@
               "score": 5.0
             },
             {
-              "text": "Giá vàng hôm nay 29/12: Lao dốc xuống mức thấp nhất 3 tuần",
-              "title": "Giá vàng hôm nay 29/12: Lao dốc xuống mức thấp nhất 3 tuần",
+              "text": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
+              "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
               "ticker": "",
-              "link": "https://cafef.vn/gia-vang-hom-nay-29-12-lao-doc-xuong-muc-thap-nhat-3-tuan-188261229094801302.chn",
-              "source": "CafeF",
-              "summary": "Với mức giảm từ 300.000 đồng đến 1 triệu đồng mỗi lượng, giá vàng trong nước lùi về mức giá ngày 2/12",
-              "score": 4.5
+              "link": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
+              "source": "VnEconomy",
+              "summary": "Năm 2026 ghi dấu một bước ngoặt đặc biệt trong hành trình phát triển của thị trường chứng khoán Việt Nam, khi cột mốc nâng hạng lên “Thị trường mới nổi thứ cấp” mở ra chương mới trong tiến trình hội nhập với dòng vốn toàn cầu. Tuy nhiên…",
+              "score": 7.5
+            },
+            {
+              "text": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
+              "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
+              "ticker": "",
+              "link": "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm",
+              "source": "VnEconomy",
+              "summary": "Trong kịch bản với xác suất cao, VN-Index điều chỉnh về vùng 1490–1530 điểm trong quý 1/2027 và hình thành đáy, sau đó tích lũy trong biên độ 1500–1600 điểm trong 1–2 quý.",
+              "score": 4.0
             }
           ]
         },
@@ -116,6 +170,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "HHV: Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+              "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+              "ticker": "HHV",
+              "link": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
+              "source": "CafeF",
+              "summary": "Tập đoàn Đèo Cả vừa đăng ký mua thêm 25 triệu cổ phiếu HHV. Động thái gia tăng tỷ lệ sở hữu của công ty mẹ thể hiện niềm tin vào triển vọng tăng trưởng dài hạn của HHV trong bối cảnh kết quả kinh doanh tiếp tục tăng trưởng tích cực, nguồ…",
+              "score": 6.0
+            },
+            {
               "text": "Ông Nguyễn Đăng Quang chúc mừng 2.300 cửa hàng trưởng WinCommerce trở thành cổ đông, mỗi người nhận 1.000 cổ phần ESOP, hướng tới IPO 10 tỷ USD",
               "title": "Ông Nguyễn Đăng Quang chúc mừng 2.300 cửa hàng trưởng WinCommerce trở thành cổ đông, mỗi người nhận 1.000 cổ phần ESOP, hướng tới IPO 10 tỷ USD",
               "ticker": "",
@@ -123,6 +186,15 @@
               "source": "CafeF",
               "summary": "Trước thềm kế hoạch đưa WinCommerce lên sàn chứng khoán với định giá kỳ vọng 10 tỷ USD, hàng nghìn cửa hàng trưởng trong hệ thống bán lẻ của tỷ phú Nguyễn Đăng Quang đã trở thành cổ đông của doanh nghiệp.",
               "score": 6.0
+            },
+            {
+              "text": "VNM: VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 2)",
+              "title": "VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 2)",
+              "ticker": "VNM",
+              "link": "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-2-582-1526511.htm",
+              "source": "Vietstock",
+              "summary": "CTCP Sữa Việt Nam (HOSE: VNM) tiếp tục đẩy mạnh chiến lược phát triển đa kênh, mở rộng hiện diện tại thị trường quốc tế và củng cố chuỗi giá trị tích hợp. Dù vậy, áp lực từ giá sữa bột nguyên liệu vẫn đặt ra thách thức đối với việc duy t…",
+              "score": 5.5
             },
             {
               "text": "HAG: Chủ tịch Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG",
@@ -143,6 +215,15 @@
               "score": 5.0
             },
             {
+              "text": "VCB: Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
+              "title": "Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
+              "ticker": "VCB",
+              "link": "https://cafef.vn/tong-giam-doc-vietcombank-da-mua-khop-lenh-co-phieu-vcb-o-vung-gia-thap-nhat-4-nam-qua-188261229120120862.chn",
+              "source": "CafeF",
+              "summary": "Ước tính theo thị giá cổ phiếu VCB tại ngày thực hiện giao dịch, ông Lê Quang Vinh đã chi khoảng 835 triệu đồng để mua cổ phiếu ngân hàng do mình điều hành.",
+              "score": 4.5
+            },
+            {
               "text": "TNG: TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
               "title": "TNG chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 5%",
               "ticker": "TNG",
@@ -152,21 +233,12 @@
               "score": 4.5
             },
             {
-              "text": "IPA: IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
-              "title": "IPA dùng 60 triệu cổ phiếu VND để góp vốn vào công ty con nào?",
-              "ticker": "IPA",
-              "link": "https://cafef.vn/ipa-dung-60-trieu-co-phieu-vnd-de-gop-von-vao-cong-ty-con-nao-188261229073837982.chn",
+              "text": "PNJ: Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
+              "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
               "source": "CafeF",
-              "summary": "IPA hoàn tất việc đem 60 triệu cổ phiếu VND góp vốn vào CTCP IPA Living.",
-              "score": 4.0
-            },
-            {
-              "text": "Tín hiệu dòng tiền trở lại: Hàng loạt \"cá mập\" giảm tỷ trọng tiền mặt",
-              "title": "Tín hiệu dòng tiền trở lại: Hàng loạt \"cá mập\" giảm tỷ trọng tiền mặt",
-              "ticker": "",
-              "link": "https://vneconomy.vn/tin-hieu-dong-tien-tro-lai-hang-loat-ca-map-giam-ty-trong-tien-mat.htm",
-              "source": "VnEconomy",
-              "summary": "Sau nhiều tháng gia tăng nắm giữ tiền mặt, một bộ phận quỹ đầu tư cổ phiếu bắt đầu điều chỉnh danh mục trong tháng 11/2026. Có 21/43 quỹ mở cổ phiếu giảm tỷ trọng tiền mặt, tương đương 49% số quỹ được thống kê, trong đó có nhiều quỹ lớn...",
+              "summary": "Tổng giá trị quà tặng trong chương trình của PNJ lên tới hơn 800 triệu đồng.",
               "score": 4.0
             }
           ]
