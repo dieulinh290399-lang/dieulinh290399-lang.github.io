@@ -4,7 +4,7 @@
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": true,
-      "updated": "2026-12-29T06:46:00Z",
+      "updated": "2026-12-29T07:59:33Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -179,6 +179,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
+              "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
+              "ticker": "",
+              "link": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm",
+              "source": "VnEconomy",
+              "summary": "Trong bối cảnh lãi suất cao, chiến lược “Cash is King” (Tiền mặt là vua) hướng dòng tiền đầu tư tới những doanh nghiệp có khả năng tạo tiền tốt, duy trì tỷ lệ trả cổ tức tiền mặt hấp dẫn và sở hữu lượng tiền mặt ròng lớn so với vốn hóa.",
+              "score": 7.0
+            },
+            {
               "text": "Sau loạt dự án bất động sản 4,5 tỷ USD, một tập đoàn Việt Nam muốn lấn sân lĩnh vực ngân hàng tại Uzbekistan",
               "title": "Sau loạt dự án bất động sản 4,5 tỷ USD, một tập đoàn Việt Nam muốn lấn sân lĩnh vực ngân hàng tại Uzbekistan",
               "ticker": "",
@@ -240,15 +249,6 @@
               "source": "CafeF",
               "summary": "Từ ngày 28/12/2026, 153 cổ phiếu vào Bảng Chính (Prime Board), gồm 22 gương mặt vừa chuyển sàn.",
               "score": 5.0
-            },
-            {
-              "text": "VCB: Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
-              "title": "Tổng Giám đốc Vietcombank đã mua khớp lệnh cổ phiếu VCB ở vùng giá thấp nhất 4 năm qua",
-              "ticker": "VCB",
-              "link": "https://cafef.vn/tong-giam-doc-vietcombank-da-mua-khop-lenh-co-phieu-vcb-o-vung-gia-thap-nhat-4-nam-qua-188261229120120862.chn",
-              "source": "CafeF",
-              "summary": "Ước tính theo thị giá cổ phiếu VCB tại ngày thực hiện giao dịch, ông Lê Quang Vinh đã chi khoảng 835 triệu đồng để mua cổ phiếu ngân hàng do mình điều hành.",
-              "score": 4.5
             }
           ]
         }
