@@ -1,21 +1,16 @@
 {
   "source": "SSI FastConnect",
-  "updated": "2026-12-29T23:22:19Z",
-  "date": "2026-12-29",
+  "updated": "2026-12-30T09:38:15Z",
+  "date": "2026-12-30",
   "complete": true,
   "intraday": false,
   "liquidity": {
-    "value": 14232.0,
-    "match": 10231.0,
-    "putThrough": 4001.0,
+    "value": 10437.0,
+    "match": 7092.0,
+    "putThrough": 3345.0,
     "putThroughExchange": "HSX",
-    "vsPrev": 3.1,
+    "vsPrev": -26.7,
     "history": [
-      {
-        "date": "2026-12-16",
-        "t": "16/12",
-        "v": 12314.5
-      },
       {
         "date": "2026-12-17",
         "t": "17/12",
@@ -60,111 +55,111 @@
         "date": "2026-12-29",
         "t": "29/12",
         "v": 14232.0
+      },
+      {
+        "date": "2026-12-30",
+        "t": "30/12",
+        "v": 10436.8
       }
     ]
   },
   "breadth": {
-    "up": 267,
-    "down": 184,
-    "flat": 70,
-    "ceiling": 15,
-    "floor": 28
+    "up": 198,
+    "down": 211,
+    "flat": 103,
+    "ceiling": 12,
+    "floor": 25
   },
   "ma": [
     {
       "name": "MA20",
       "pct": 24.0,
-      "count": 563
+      "count": 549
     },
     {
       "name": "MA50",
-      "pct": 19.0,
-      "count": 556
+      "pct": 20.0,
+      "count": 542
     },
     {
       "name": "MA200",
-      "pct": 11.0,
-      "count": 425
+      "pct": 12.0,
+      "count": 421
     }
   ],
   "contributors": {
     "up": [
-      "VCB",
-      "BID",
-      "TCB"
+      "VIC",
+      "VHM",
+      "VJC"
     ],
     "down": [
-      "VHM",
-      "THD",
-      "BAB"
+      "GEE",
+      "GAS",
+      "MCH"
     ],
     "estimated": true,
     "upPts": [
       {
-        "code": "VCB",
-        "v": 2.75
+        "code": "VIC",
+        "v": 1.54
       },
       {
-        "code": "BID",
-        "v": 1.47
+        "code": "VHM",
+        "v": 0.98
       },
       {
-        "code": "TCB",
-        "v": 1.16
+        "code": "VJC",
+        "v": 0.63
       }
     ],
     "downPts": [
       {
-        "code": "VHM",
-        "v": -1.64
+        "code": "GEE",
+        "v": -0.56
       },
       {
-        "code": "THD",
-        "v": -0.41
+        "code": "GAS",
+        "v": -0.53
       },
       {
-        "code": "BAB",
-        "v": -0.24
+        "code": "MCH",
+        "v": -0.42
       }
     ],
-    "indexChange": 14.72
+    "indexChange": 2.8
   },
   "foreign": {
-    "net": 556.6,
+    "net": 236.8,
     "topBuy": [
       {
         "code": "TCB",
-        "v": 112.0
+        "v": 106.5
       },
       {
-        "code": "VCB",
-        "v": 104.1
+        "code": "VNM",
+        "v": 62.0
       },
       {
-        "code": "SSI",
-        "v": 70.8
+        "code": "HSG",
+        "v": 55.6
       }
     ],
     "topSell": [
       {
         "code": "VIC",
-        "v": -324.0
+        "v": -56.8
       },
       {
-        "code": "HDB",
-        "v": -50.5
+        "code": "SHB",
+        "v": -31.1
       },
       {
-        "code": "STB",
-        "v": -27.5
+        "code": "CEO",
+        "v": -21.9
       }
     ],
     "history": [
-      {
-        "date": "2026-12-16",
-        "t": "16/12",
-        "v": -588.7
-      },
       {
         "date": "2026-12-17",
         "t": "17/12",
@@ -209,6 +204,11 @@
         "date": "2026-12-29",
         "t": "29/12",
         "v": 556.6
+      },
+      {
+        "date": "2026-12-30",
+        "t": "30/12",
+        "v": 236.8
       }
     ]
   },
@@ -220,11 +220,6 @@
     "topBuy": [],
     "topSell": [],
     "history": [
-      {
-        "date": "2026-12-16",
-        "t": "16/12",
-        "v": -156.3
-      },
       {
         "date": "2026-12-17",
         "t": "17/12",
@@ -274,915 +269,933 @@
   },
   "sectorsUp": [
     {
-      "name": "Gỗ",
-      "pct": 4.95,
-      "value": 2.1,
-      "stocks": 5,
-      "pts": 0.12,
+      "name": "Bia & rượu",
+      "pct": 3.02,
+      "value": 34.1,
+      "stocks": 3,
+      "pts": 0.32,
       "upCodes": [
-        "ACG",
-        "VIF",
-        "PTB"
+        "SAB",
+        "SMB"
       ],
       "downCodes": [
-        "TTF"
+        "THB"
+      ]
+    },
+    {
+      "name": "Nước",
+      "pct": 2.75,
+      "value": 18.5,
+      "stocks": 3,
+      "pts": 0.1,
+      "upCodes": [
+        "BWE"
+      ],
+      "downCodes": []
+    },
+    {
+      "name": "Cao su",
+      "pct": 1.85,
+      "value": 37.6,
+      "stocks": 9,
+      "pts": 0.41,
+      "upCodes": [
+        "GVR",
+        "SRC",
+        "DPR"
+      ],
+      "downCodes": [
+        "TNC",
+        "CSM"
+      ]
+    },
+    {
+      "name": "Hàng không",
+      "pct": 1.8,
+      "value": 628.6,
+      "stocks": 3,
+      "pts": 0.62,
+      "upCodes": [
+        "VJC"
+      ],
+      "downCodes": [
+        "SCS"
       ]
     },
     {
       "name": "Vận tải biển hàng hóa",
-      "pct": 3.27,
-      "value": 43.8,
-      "stocks": 9,
-      "pts": 0.09,
+      "pct": 1.44,
+      "value": 30.4,
+      "stocks": 7,
+      "pts": 0.04,
       "upCodes": [
         "PVT",
+        "VIP"
+      ],
+      "downCodes": [
+        "PJT",
         "VOS",
-        "GSP"
-      ],
-      "downCodes": [
-        "HTV",
-        "PJT"
+        "VTO"
       ]
     },
     {
-      "name": "PP xăng dầu & khí đốt",
-      "pct": 2.96,
-      "value": 77.9,
-      "stocks": 11,
-      "pts": 0.97,
+      "name": "Gỗ",
+      "pct": 1.36,
+      "value": 2.7,
+      "stocks": 5,
+      "pts": 0.03,
       "upCodes": [
-        "GAS",
-        "PGC",
-        "PGD"
+        "ACG",
+        "PTB",
+        "TTF"
       ],
       "downCodes": [
-        "CNG",
-        "PJC",
-        "PPT"
+        "VIF",
+        "SAV"
       ]
     },
     {
-      "name": "Sữa",
-      "pct": 2.72,
-      "value": 180.7,
-      "stocks": 2,
-      "pts": 0.62,
+      "name": "Dịch vụ tiện ích",
+      "pct": 1.31,
+      "value": 14.6,
+      "stocks": 7,
+      "pts": 0.04,
       "upCodes": [
-        "VNM"
+        "IPA",
+        "EVF",
+        "TV2"
       ],
       "downCodes": [
-        "MCM"
+        "TV3",
+        "SVT"
       ]
     },
     {
-      "name": "Thép",
-      "pct": 2.72,
-      "value": 501.3,
-      "stocks": 16,
-      "pts": 0.92,
-      "upCodes": [
-        "HPG",
-        "HSG",
-        "NKG"
-      ],
-      "downCodes": [
-        "GDA",
-        "SMC",
-        "VCA"
-      ]
-    },
-    {
-      "name": "Bảo hiểm",
-      "pct": 2.46,
-      "value": 29.8,
-      "stocks": 6,
-      "pts": 0.3,
-      "upCodes": [
-        "BVH",
-        "PTI"
-      ],
-      "downCodes": [
-        "PVI",
-        "MIG",
-        "BIC"
-      ]
-    },
-    {
-      "name": "Thủy sản",
-      "pct": 2.35,
-      "value": 36.6,
+      "name": "Khai khoáng",
+      "pct": 1.02,
+      "value": 2.0,
       "stocks": 9,
-      "pts": 0.09,
+      "pts": 0.06,
       "upCodes": [
-        "VHC",
-        "ANV",
-        "ASM"
+        "KSV"
       ],
       "downCodes": [
-        "FMC",
-        "ABT",
-        "CMX"
+        "MVB",
+        "YBM",
+        "BMJ"
       ]
     },
     {
       "name": "Chứng khoán",
-      "pct": 2.3,
-      "value": 2380.9,
+      "pct": 0.87,
+      "value": 1470.8,
       "stocks": 30,
-      "pts": 1.85,
+      "pts": 0.72,
       "upCodes": [
+        "LPS",
         "TCX",
-        "SSI",
-        "LPS"
+        "VPX"
       ],
       "downCodes": [
-        "HCM",
-        "DSC",
-        "APS"
+        "VIX",
+        "VND",
+        "MBS"
       ]
     },
     {
-      "name": "Thiết bị điện & điện tử",
-      "pct": 2.28,
-      "value": 197.4,
-      "stocks": 12,
-      "pts": 0.29,
+      "name": "Điện",
+      "pct": 0.62,
+      "value": 85.5,
+      "stocks": 27,
+      "pts": 0.18,
       "upCodes": [
-        "GEE",
-        "GEX",
-        "RAL"
+        "POW",
+        "VSH",
+        "NT2"
       ],
       "downCodes": [
-        "NAG",
-        "TSB"
-      ]
-    },
-    {
-      "name": "Nông nghiệp & thực phẩm",
-      "pct": 2.23,
-      "value": 505.6,
-      "stocks": 30,
-      "pts": 1.46,
-      "upCodes": [
-        "MCH",
-        "MSN",
-        "DBC"
-      ],
-      "downCodes": [
-        "HAG",
-        "SSC",
-        "TCO"
+        "PGV",
+        "HDG",
+        "PIC"
       ]
     }
   ],
   "sectorsDown": [
     {
-      "name": "Khai khoáng",
-      "pct": -3.84,
-      "value": 3.4,
-      "stocks": 7,
-      "pts": -0.2,
+      "name": "Thiết bị điện & điện tử",
+      "pct": -5.01,
+      "value": 395.7,
+      "stocks": 11,
+      "pts": -0.66,
       "upCodes": [
-        "HGM",
-        "VPG",
-        "BKC"
+        "PAC",
+        "NAG",
+        "TSB"
       ],
       "downCodes": [
-        "KSV",
-        "BMJ",
-        "BMC"
-      ]
-    },
-    {
-      "name": "Dược phẩm & thiết bị y tế",
-      "pct": -1.03,
-      "value": 103.5,
-      "stocks": 20,
-      "pts": -0.07,
-      "upCodes": [
-        "VDP",
-        "DP3",
-        "FIT"
-      ],
-      "downCodes": [
-        "IMP",
-        "TRA",
-        "DCL"
+        "GEE",
+        "GEX",
+        "DQC"
       ]
     },
     {
       "name": "Ô tô & phụ tùng",
-      "pct": -0.77,
-      "value": 137.4,
-      "stocks": 7,
-      "pts": -0.03,
+      "pct": -2.17,
+      "value": 135.3,
+      "stocks": 8,
+      "pts": -0.1,
       "upCodes": [
-        "VVS",
-        "TMT",
-        "HHS"
+        "HTL"
       ],
       "downCodes": [
         "HUT",
-        "HAX",
-        "CTF"
+        "HHS",
+        "VVS"
       ]
     },
     {
-      "name": "Truyền thông & VP phẩm",
-      "pct": -0.3,
-      "value": 76.2,
-      "stocks": 16,
-      "pts": -0.01,
+      "name": "Công nghệ viễn thông",
+      "pct": -1.74,
+      "value": 192.6,
+      "stocks": 10,
+      "pts": -0.33,
       "upCodes": [
-        "DVV",
-        "TLG",
-        "ADG"
+        "UNI",
+        "ITD",
+        "SMT"
       ],
       "downCodes": [
-        "YEG",
-        "DHC",
-        "HAP"
+        "FPT",
+        "CMG",
+        "ELC"
       ]
     },
     {
-      "name": "Họ Vingroup",
-      "pct": -0.28,
-      "value": 1247.9,
-      "stocks": 4,
-      "pts": -1.38,
+      "name": "PP xăng dầu & khí đốt",
+      "pct": -1.73,
+      "value": 36.4,
+      "stocks": 13,
+      "pts": -0.6,
       "upCodes": [
-        "VPL",
-        "VRE"
+        "CNG",
+        "ASP",
+        "TMC"
       ],
       "downCodes": [
-        "VHM"
+        "GAS",
+        "PGS",
+        "PGD"
       ]
     },
     {
       "name": "Bất động sản",
-      "pct": -0.26,
-      "value": 1176.7,
+      "pct": -1.49,
+      "value": 788.3,
       "stocks": 58,
-      "pts": -0.13,
+      "pts": -0.76,
       "upCodes": [
-        "DXG",
-        "KDH",
-        "NVL"
+        "SJS",
+        "CRE",
+        "TEG"
       ],
       "downCodes": [
         "THD",
-        "KSF",
+        "TAL",
         "VPI"
       ]
     },
     {
-      "name": "Bia & rượu",
-      "pct": -0.09,
-      "value": 75.2,
+      "name": "DV Du lịch & giải trí",
+      "pct": -1.21,
+      "value": 1.4,
       "stocks": 4,
-      "pts": -0.01,
-      "upCodes": [
-        "SAB"
-      ],
-      "downCodes": [
-        "BHN",
-        "SMB",
-        "HAD"
-      ]
-    },
-    {
-      "name": "Đường",
-      "pct": -0.08,
-      "value": 90.2,
-      "stocks": 3,
       "pts": -0.0,
       "upCodes": [],
       "downCodes": [
-        "SLS",
-        "LSS"
+        "DSN",
+        "DAH",
+        "VNG"
+      ]
+    },
+    {
+      "name": "Hàng công nghiệp",
+      "pct": -1.14,
+      "value": 8.5,
+      "stocks": 10,
+      "pts": -0.01,
+      "upCodes": [
+        "APH",
+        "SRF",
+        "VBC"
+      ],
+      "downCodes": [
+        "TDP",
+        "L10",
+        "PBP"
+      ]
+    },
+    {
+      "name": "Nông nghiệp & thực phẩm",
+      "pct": -0.73,
+      "value": 354.5,
+      "stocks": 23,
+      "pts": -0.47,
+      "upCodes": [
+        "HAG",
+        "NAF",
+        "TFC"
+      ],
+      "downCodes": [
+        "MCH",
+        "BAF",
+        "PAN"
+      ]
+    },
+    {
+      "name": "Vật liệu xây dựng",
+      "pct": -0.73,
+      "value": 44.6,
+      "stocks": 32,
+      "pts": -0.1,
+      "upCodes": [
+        "HT1",
+        "NTP",
+        "HDA"
+      ],
+      "downCodes": [
+        "GEL",
+        "AMY",
+        "VIT"
+      ]
+    },
+    {
+      "name": "Dược phẩm & thiết bị y tế",
+      "pct": -0.65,
+      "value": 19.5,
+      "stocks": 18,
+      "pts": -0.04,
+      "upCodes": [
+        "VDP",
+        "TNH",
+        "DTG"
+      ],
+      "downCodes": [
+        "DBD",
+        "TRA",
+        "DHT"
       ]
     }
   ],
   "sectorsAll": [
     {
-      "name": "Gỗ",
-      "pct": 4.95,
-      "value": 2.1,
-      "stocks": 5,
-      "pts": 0.12,
+      "name": "Bia & rượu",
+      "pct": 3.02,
+      "value": 34.1,
+      "stocks": 3,
+      "pts": 0.32,
       "upCodes": [
-        "ACG",
-        "VIF",
-        "PTB"
+        "SAB",
+        "SMB"
       ],
       "downCodes": [
-        "TTF"
+        "THB"
+      ]
+    },
+    {
+      "name": "Nước",
+      "pct": 2.75,
+      "value": 18.5,
+      "stocks": 3,
+      "pts": 0.1,
+      "upCodes": [
+        "BWE"
+      ],
+      "downCodes": []
+    },
+    {
+      "name": "Cao su",
+      "pct": 1.85,
+      "value": 37.6,
+      "stocks": 9,
+      "pts": 0.41,
+      "upCodes": [
+        "GVR",
+        "SRC",
+        "DPR"
+      ],
+      "downCodes": [
+        "TNC",
+        "CSM"
+      ]
+    },
+    {
+      "name": "Hàng không",
+      "pct": 1.8,
+      "value": 628.6,
+      "stocks": 3,
+      "pts": 0.62,
+      "upCodes": [
+        "VJC"
+      ],
+      "downCodes": [
+        "SCS"
       ]
     },
     {
       "name": "Vận tải biển hàng hóa",
-      "pct": 3.27,
-      "value": 43.8,
-      "stocks": 9,
-      "pts": 0.09,
+      "pct": 1.44,
+      "value": 30.4,
+      "stocks": 7,
+      "pts": 0.04,
       "upCodes": [
         "PVT",
+        "VIP"
+      ],
+      "downCodes": [
+        "PJT",
         "VOS",
-        "GSP"
-      ],
-      "downCodes": [
-        "HTV",
-        "PJT"
+        "VTO"
       ]
     },
     {
-      "name": "PP xăng dầu & khí đốt",
-      "pct": 2.96,
-      "value": 77.9,
-      "stocks": 11,
-      "pts": 0.97,
+      "name": "Gỗ",
+      "pct": 1.36,
+      "value": 2.7,
+      "stocks": 5,
+      "pts": 0.03,
       "upCodes": [
-        "GAS",
-        "PGC",
-        "PGD"
+        "ACG",
+        "PTB",
+        "TTF"
       ],
       "downCodes": [
-        "CNG",
-        "PJC",
-        "PPT"
-      ]
-    },
-    {
-      "name": "Sữa",
-      "pct": 2.72,
-      "value": 180.7,
-      "stocks": 2,
-      "pts": 0.62,
-      "upCodes": [
-        "VNM"
-      ],
-      "downCodes": [
-        "MCM"
-      ]
-    },
-    {
-      "name": "Thép",
-      "pct": 2.72,
-      "value": 501.3,
-      "stocks": 16,
-      "pts": 0.92,
-      "upCodes": [
-        "HPG",
-        "HSG",
-        "NKG"
-      ],
-      "downCodes": [
-        "GDA",
-        "SMC",
-        "VCA"
-      ]
-    },
-    {
-      "name": "Bảo hiểm",
-      "pct": 2.46,
-      "value": 29.8,
-      "stocks": 6,
-      "pts": 0.3,
-      "upCodes": [
-        "BVH",
-        "PTI"
-      ],
-      "downCodes": [
-        "PVI",
-        "MIG",
-        "BIC"
-      ]
-    },
-    {
-      "name": "Thủy sản",
-      "pct": 2.35,
-      "value": 36.6,
-      "stocks": 9,
-      "pts": 0.09,
-      "upCodes": [
-        "VHC",
-        "ANV",
-        "ASM"
-      ],
-      "downCodes": [
-        "FMC",
-        "ABT",
-        "CMX"
-      ]
-    },
-    {
-      "name": "Chứng khoán",
-      "pct": 2.3,
-      "value": 2380.9,
-      "stocks": 30,
-      "pts": 1.85,
-      "upCodes": [
-        "TCX",
-        "SSI",
-        "LPS"
-      ],
-      "downCodes": [
-        "HCM",
-        "DSC",
-        "APS"
-      ]
-    },
-    {
-      "name": "Thiết bị điện & điện tử",
-      "pct": 2.28,
-      "value": 197.4,
-      "stocks": 12,
-      "pts": 0.29,
-      "upCodes": [
-        "GEE",
-        "GEX",
-        "RAL"
-      ],
-      "downCodes": [
-        "NAG",
-        "TSB"
-      ]
-    },
-    {
-      "name": "Nông nghiệp & thực phẩm",
-      "pct": 2.23,
-      "value": 505.6,
-      "stocks": 30,
-      "pts": 1.46,
-      "upCodes": [
-        "MCH",
-        "MSN",
-        "DBC"
-      ],
-      "downCodes": [
-        "HAG",
-        "SSC",
-        "TCO"
-      ]
-    },
-    {
-      "name": "Vận tải du lịch & đường bộ",
-      "pct": 2.2,
-      "value": 25.8,
-      "stocks": 11,
-      "pts": 0.05,
-      "upCodes": [
-        "VTP",
-        "PVP",
-        "HMH"
-      ],
-      "downCodes": [
-        "SKG",
-        "TCT",
-        "TCL"
-      ]
-    },
-    {
-      "name": "Ngân hàng",
-      "pct": 2.0,
-      "value": 4141.2,
-      "stocks": 24,
-      "pts": 8.61,
-      "upCodes": [
-        "VCB",
-        "BID",
-        "TCB"
-      ],
-      "downCodes": [
-        "BAB",
-        "SHB"
+        "VIF",
+        "SAV"
       ]
     },
     {
       "name": "Dịch vụ tiện ích",
-      "pct": 1.94,
-      "value": 78.9,
-      "stocks": 8,
-      "pts": 0.05,
+      "pct": 1.31,
+      "value": 14.6,
+      "stocks": 7,
+      "pts": 0.04,
       "upCodes": [
-        "EVF",
         "IPA",
+        "EVF",
+        "TV2"
+      ],
+      "downCodes": [
+        "TV3",
         "SVT"
-      ],
-      "downCodes": [
-        "PPS",
-        "VNC",
-        "TV4"
       ]
     },
     {
-      "name": "Phân bón & thuốc BVTV",
-      "pct": 1.92,
-      "value": 74.5,
-      "stocks": 5,
-      "pts": 0.11,
-      "upCodes": [
-        "DCM",
-        "DPM",
-        "BFC"
-      ],
-      "downCodes": [
-        "SFG"
-      ]
-    },
-    {
-      "name": "Xây dựng",
-      "pct": 1.38,
-      "value": 427.7,
-      "stocks": 56,
-      "pts": 0.19,
-      "upCodes": [
-        "CII",
-        "CTD",
-        "HHV"
-      ],
-      "downCodes": [
-        "L40",
-        "CIG",
-        "MST"
-      ]
-    },
-    {
-      "name": "Cao su",
-      "pct": 1.35,
-      "value": 54.7,
+      "name": "Khai khoáng",
+      "pct": 1.02,
+      "value": 2.0,
       "stocks": 9,
-      "pts": 0.29,
+      "pts": 0.06,
       "upCodes": [
-        "GVR",
-        "TRC",
-        "PHR"
+        "KSV"
       ],
       "downCodes": [
-        "SRC",
-        "TNC",
-        "DRC"
+        "MVB",
+        "YBM",
+        "BMJ"
       ]
     },
     {
-      "name": "Công nghệ viễn thông",
-      "pct": 1.27,
-      "value": 213.8,
-      "stocks": 12,
-      "pts": 0.24,
+      "name": "Chứng khoán",
+      "pct": 0.87,
+      "value": 1470.8,
+      "stocks": 30,
+      "pts": 0.72,
       "upCodes": [
-        "FPT",
-        "CMG",
-        "ICT"
+        "LPS",
+        "TCX",
+        "VPX"
       ],
       "downCodes": [
-        "ITD",
-        "KST",
-        "UNI"
+        "VIX",
+        "VND",
+        "MBS"
+      ]
+    },
+    {
+      "name": "Điện",
+      "pct": 0.62,
+      "value": 85.5,
+      "stocks": 27,
+      "pts": 0.18,
+      "upCodes": [
+        "POW",
+        "VSH",
+        "NT2"
+      ],
+      "downCodes": [
+        "PGV",
+        "HDG",
+        "PIC"
+      ]
+    },
+    {
+      "name": "Bảo hiểm",
+      "pct": 0.55,
+      "value": 12.7,
+      "stocks": 6,
+      "pts": 0.07,
+      "upCodes": [
+        "BIC",
+        "MIG",
+        "PTI"
+      ],
+      "downCodes": [
+        "BVH"
+      ]
+    },
+    {
+      "name": "Nhựa",
+      "pct": 0.52,
+      "value": 22.2,
+      "stocks": 10,
+      "pts": 0.01,
+      "upCodes": [
+        "AAA",
+        "HII",
+        "PLP"
+      ],
+      "downCodes": [
+        "VTZ",
+        "PGN",
+        "HCD"
+      ]
+    },
+    {
+      "name": "Họ Vingroup",
+      "pct": 0.49,
+      "value": 822.9,
+      "stocks": 4,
+      "pts": 2.47,
+      "upCodes": [
+        "VIC",
+        "VHM",
+        "VPL"
+      ],
+      "downCodes": [
+        "VRE"
+      ]
+    },
+    {
+      "name": "Bán lẻ",
+      "pct": 0.38,
+      "value": 530.1,
+      "stocks": 14,
+      "pts": 0.18,
+      "upCodes": [
+        "MWG",
+        "PNJ",
+        "FRT"
+      ],
+      "downCodes": [
+        "PET",
+        "PSD",
+        "DGW"
       ]
     },
     {
       "name": "Dầu khí",
-      "pct": 1.16,
-      "value": 509.0,
+      "pct": 0.36,
+      "value": 795.0,
       "stocks": 6,
-      "pts": 0.35,
+      "pts": 0.11,
       "upCodes": [
+        "PVD",
         "PLX",
-        "BSR",
-        "PVD"
+        "PVS"
       ],
       "downCodes": [
+        "BSR",
         "PVC",
         "PVB"
       ]
     },
     {
-      "name": "Bán lẻ",
-      "pct": 1.13,
-      "value": 739.4,
-      "stocks": 14,
-      "pts": 0.54,
-      "upCodes": [
-        "MWG",
-        "FRT",
-        "PNJ"
-      ],
-      "downCodes": [
-        "BTT",
-        "PET",
-        "NET"
-      ]
-    },
-    {
-      "name": "DV Du lịch & giải trí",
-      "pct": 1.0,
-      "value": 5.0,
-      "stocks": 3,
-      "pts": 0.0,
-      "upCodes": [
-        "DAH"
-      ],
-      "downCodes": [
-        "NHT"
-      ]
-    },
-    {
-      "name": "Hàng công nghiệp",
-      "pct": 0.95,
-      "value": 9.4,
-      "stocks": 12,
+      "name": "Thủy sản",
+      "pct": 0.35,
+      "value": 13.3,
+      "stocks": 9,
       "pts": 0.01,
       "upCodes": [
-        "APH",
-        "SRF",
-        "CTB"
+        "FMC",
+        "ASM",
+        "VHC"
       ],
       "downCodes": [
-        "SDG",
-        "VBC",
-        "L10"
-      ]
-    },
-    {
-      "name": "May mặc",
-      "pct": 0.92,
-      "value": 23.3,
-      "stocks": 13,
-      "pts": 0.02,
-      "upCodes": [
-        "TNG",
-        "TCM",
-        "HTG"
-      ],
-      "downCodes": [
-        "MSH",
-        "SVD",
-        "X20"
-      ]
-    },
-    {
-      "name": "Hóa chất",
-      "pct": 0.74,
-      "value": 45.3,
-      "stocks": 12,
-      "pts": 0.03,
-      "upCodes": [
-        "DGC",
-        "PLC",
-        "HVT"
-      ],
-      "downCodes": [
-        "VFG",
-        "VPS",
-        "PCE"
-      ]
-    },
-    {
-      "name": "Khu công nghiệp",
-      "pct": 0.59,
-      "value": 88.9,
-      "stocks": 11,
-      "pts": 0.12,
-      "upCodes": [
-        "VGC",
-        "IDC",
-        "SIP"
-      ],
-      "downCodes": [
-        "BCM",
-        "KBC",
-        "LHG"
-      ]
-    },
-    {
-      "name": "Hàng không",
-      "pct": 0.45,
-      "value": 169.9,
-      "stocks": 3,
-      "pts": 0.16,
-      "upCodes": [
-        "VJC"
-      ],
-      "downCodes": [
-        "HVN",
-        "SCS"
-      ]
-    },
-    {
-      "name": "Nhựa",
-      "pct": 0.28,
-      "value": 25.7,
-      "stocks": 9,
-      "pts": 0.0,
-      "upCodes": [
-        "AAA",
-        "HII",
-        "NHH"
-      ],
-      "downCodes": [
-        "BRC",
-        "HCD"
-      ]
-    },
-    {
-      "name": "Vật liệu xây dựng",
-      "pct": 0.23,
-      "value": 213.7,
-      "stocks": 34,
-      "pts": 0.03,
-      "upCodes": [
-        "BMP",
-        "GEL",
-        "MDG"
-      ],
-      "downCodes": [
-        "NTP",
-        "HT1",
-        "AMY"
-      ]
-    },
-    {
-      "name": "Cảng & Kho bãi",
-      "pct": 0.22,
-      "value": 187.3,
-      "stocks": 20,
-      "pts": 0.03,
-      "upCodes": [
-        "HAH",
-        "STG",
-        "VSC"
-      ],
-      "downCodes": [
-        "TMS",
-        "CDN",
-        "SGN"
-      ]
-    },
-    {
-      "name": "Điện",
-      "pct": 0.11,
-      "value": 173.0,
-      "stocks": 29,
-      "pts": 0.03,
-      "upCodes": [
-        "HDG",
-        "HNA",
-        "DTK"
-      ],
-      "downCodes": [
-        "NT2",
-        "TMP",
-        "REE"
-      ]
-    },
-    {
-      "name": "Nước",
-      "pct": 0.02,
-      "value": 98.5,
-      "stocks": 5,
-      "pts": 0.0,
-      "upCodes": [
-        "TDM"
-      ],
-      "downCodes": [
-        "NBW",
-        "TDW"
+        "IDI",
+        "CMX",
+        "ABT"
       ]
     },
     {
       "name": "Đa ngành",
-      "pct": 0.0,
+      "pct": 0.34,
       "value": 0.6,
       "stocks": 1,
       "pts": 0.0,
-      "upCodes": [],
+      "upCodes": [
+        "SBG"
+      ],
       "downCodes": []
     },
     {
-      "name": "Đường",
-      "pct": -0.08,
-      "value": 90.2,
-      "stocks": 3,
+      "name": "Xây dựng",
+      "pct": 0.32,
+      "value": 221.3,
+      "stocks": 56,
+      "pts": 0.04,
+      "upCodes": [
+        "CTD",
+        "HHV",
+        "VCG"
+      ],
+      "downCodes": [
+        "PC1",
+        "CII",
+        "L40"
+      ]
+    },
+    {
+      "name": "Hóa chất",
+      "pct": 0.31,
+      "value": 17.4,
+      "stocks": 11,
+      "pts": 0.01,
+      "upCodes": [
+        "DGC",
+        "CSV",
+        "VPS"
+      ],
+      "downCodes": [
+        "SPC",
+        "PSW"
+      ]
+    },
+    {
+      "name": "Sữa",
+      "pct": 0.18,
+      "value": 254.8,
+      "stocks": 2,
+      "pts": 0.04,
+      "upCodes": [
+        "VNM"
+      ],
+      "downCodes": []
+    },
+    {
+      "name": "Thép",
+      "pct": 0.15,
+      "value": 481.3,
+      "stocks": 16,
+      "pts": 0.05,
+      "upCodes": [
+        "HSG",
+        "NKG",
+        "SHI"
+      ],
+      "downCodes": [
+        "MEL",
+        "TLH",
+        "ITQ"
+      ]
+    },
+    {
+      "name": "Cảng & Kho bãi",
+      "pct": 0.11,
+      "value": 126.4,
+      "stocks": 20,
+      "pts": 0.01,
+      "upCodes": [
+        "STG",
+        "PDN",
+        "DVP"
+      ],
+      "downCodes": [
+        "CDN",
+        "HAH",
+        "VSC"
+      ]
+    },
+    {
+      "name": "Ngân hàng",
+      "pct": 0.08,
+      "value": 2611.7,
+      "stocks": 24,
+      "pts": 0.34,
+      "upCodes": [
+        "HDB",
+        "VBB",
+        "MSB"
+      ],
+      "downCodes": [
+        "VCB",
+        "BAB",
+        "CTG"
+      ]
+    },
+    {
+      "name": "Phân bón & thuốc BVTV",
+      "pct": 0.03,
+      "value": 56.2,
+      "stocks": 5,
+      "pts": 0.0,
+      "upCodes": [
+        "DCM"
+      ],
+      "downCodes": [
+        "BFC",
+        "LAS"
+      ]
+    },
+    {
+      "name": "Khu công nghiệp",
+      "pct": -0.02,
+      "value": 48.2,
+      "stocks": 11,
       "pts": -0.0,
-      "upCodes": [],
+      "upCodes": [
+        "IDC",
+        "NTC",
+        "SIP"
+      ],
       "downCodes": [
-        "SLS",
-        "LSS"
+        "VGC",
+        "BCM"
       ]
     },
     {
-      "name": "Bia & rượu",
-      "pct": -0.09,
-      "value": 75.2,
-      "stocks": 4,
-      "pts": -0.01,
+      "name": "May mặc",
+      "pct": -0.06,
+      "value": 14.3,
+      "stocks": 13,
+      "pts": -0.0,
       "upCodes": [
-        "SAB"
+        "MSH",
+        "TNG",
+        "TDT"
       ],
       "downCodes": [
-        "BHN",
-        "SMB",
-        "HAD"
-      ]
-    },
-    {
-      "name": "Bất động sản",
-      "pct": -0.26,
-      "value": 1176.7,
-      "stocks": 58,
-      "pts": -0.13,
-      "upCodes": [
-        "DXG",
-        "KDH",
-        "NVL"
-      ],
-      "downCodes": [
-        "THD",
-        "KSF",
-        "VPI"
-      ]
-    },
-    {
-      "name": "Họ Vingroup",
-      "pct": -0.28,
-      "value": 1247.9,
-      "stocks": 4,
-      "pts": -1.38,
-      "upCodes": [
-        "VPL",
-        "VRE"
-      ],
-      "downCodes": [
-        "VHM"
+        "GIL",
+        "TVT",
+        "TCM"
       ]
     },
     {
       "name": "Truyền thông & VP phẩm",
-      "pct": -0.3,
-      "value": 76.2,
-      "stocks": 16,
-      "pts": -0.01,
+      "pct": -0.15,
+      "value": 52.1,
+      "stocks": 15,
+      "pts": -0.0,
       "upCodes": [
-        "DVV",
+        "CAP",
         "TLG",
-        "ADG"
+        "DST"
       ],
       "downCodes": [
-        "YEG",
         "DHC",
-        "HAP"
+        "HAP",
+        "SED"
       ]
     },
     {
-      "name": "Ô tô & phụ tùng",
-      "pct": -0.77,
-      "value": 137.4,
-      "stocks": 7,
-      "pts": -0.03,
+      "name": "Đường",
+      "pct": -0.22,
+      "value": 26.5,
+      "stocks": 3,
+      "pts": -0.01,
+      "upCodes": [],
+      "downCodes": [
+        "SBT"
+      ]
+    },
+    {
+      "name": "Vận tải du lịch & đường bộ",
+      "pct": -0.63,
+      "value": 12.2,
+      "stocks": 14,
+      "pts": -0.02,
       "upCodes": [
-        "VVS",
-        "TMT",
-        "HHS"
+        "TCL",
+        "VNS",
+        "MHC"
       ],
       "downCodes": [
-        "HUT",
-        "HAX",
-        "CTF"
+        "VTP",
+        "PCT",
+        "TOT"
       ]
     },
     {
       "name": "Dược phẩm & thiết bị y tế",
-      "pct": -1.03,
-      "value": 103.5,
-      "stocks": 20,
-      "pts": -0.07,
+      "pct": -0.65,
+      "value": 19.5,
+      "stocks": 18,
+      "pts": -0.04,
       "upCodes": [
         "VDP",
-        "DP3",
-        "FIT"
+        "TNH",
+        "DTG"
       ],
       "downCodes": [
-        "IMP",
+        "DBD",
         "TRA",
-        "DCL"
+        "DHT"
       ]
     },
     {
-      "name": "Khai khoáng",
-      "pct": -3.84,
-      "value": 3.4,
-      "stocks": 7,
-      "pts": -0.2,
+      "name": "Nông nghiệp & thực phẩm",
+      "pct": -0.73,
+      "value": 354.5,
+      "stocks": 23,
+      "pts": -0.47,
       "upCodes": [
-        "HGM",
-        "VPG",
-        "BKC"
+        "HAG",
+        "NAF",
+        "TFC"
       ],
       "downCodes": [
-        "KSV",
-        "BMJ",
-        "BMC"
+        "MCH",
+        "BAF",
+        "PAN"
+      ]
+    },
+    {
+      "name": "Vật liệu xây dựng",
+      "pct": -0.73,
+      "value": 44.6,
+      "stocks": 32,
+      "pts": -0.1,
+      "upCodes": [
+        "HT1",
+        "NTP",
+        "HDA"
+      ],
+      "downCodes": [
+        "GEL",
+        "AMY",
+        "VIT"
+      ]
+    },
+    {
+      "name": "Hàng công nghiệp",
+      "pct": -1.14,
+      "value": 8.5,
+      "stocks": 10,
+      "pts": -0.01,
+      "upCodes": [
+        "APH",
+        "SRF",
+        "VBC"
+      ],
+      "downCodes": [
+        "TDP",
+        "L10",
+        "PBP"
+      ]
+    },
+    {
+      "name": "DV Du lịch & giải trí",
+      "pct": -1.21,
+      "value": 1.4,
+      "stocks": 4,
+      "pts": -0.0,
+      "upCodes": [],
+      "downCodes": [
+        "DSN",
+        "DAH",
+        "VNG"
+      ]
+    },
+    {
+      "name": "Bất động sản",
+      "pct": -1.49,
+      "value": 788.3,
+      "stocks": 58,
+      "pts": -0.76,
+      "upCodes": [
+        "SJS",
+        "CRE",
+        "TEG"
+      ],
+      "downCodes": [
+        "THD",
+        "TAL",
+        "VPI"
+      ]
+    },
+    {
+      "name": "PP xăng dầu & khí đốt",
+      "pct": -1.73,
+      "value": 36.4,
+      "stocks": 13,
+      "pts": -0.6,
+      "upCodes": [
+        "CNG",
+        "ASP",
+        "TMC"
+      ],
+      "downCodes": [
+        "GAS",
+        "PGS",
+        "PGD"
+      ]
+    },
+    {
+      "name": "Công nghệ viễn thông",
+      "pct": -1.74,
+      "value": 192.6,
+      "stocks": 10,
+      "pts": -0.33,
+      "upCodes": [
+        "UNI",
+        "ITD",
+        "SMT"
+      ],
+      "downCodes": [
+        "FPT",
+        "CMG",
+        "ELC"
+      ]
+    },
+    {
+      "name": "Ô tô & phụ tùng",
+      "pct": -2.17,
+      "value": 135.3,
+      "stocks": 8,
+      "pts": -0.1,
+      "upCodes": [
+        "HTL"
+      ],
+      "downCodes": [
+        "HUT",
+        "HHS",
+        "VVS"
+      ]
+    },
+    {
+      "name": "Thiết bị điện & điện tử",
+      "pct": -5.01,
+      "value": 395.7,
+      "stocks": 11,
+      "pts": -0.66,
+      "upCodes": [
+        "PAC",
+        "NAG",
+        "TSB"
+      ],
+      "downCodes": [
+        "GEE",
+        "GEX",
+        "DQC"
       ]
     }
   ],
@@ -1190,57 +1203,57 @@
   "sectorImpact": {
     "up": [
       {
-        "name": "Ngân hàng",
-        "pts": 8.61,
+        "name": "Họ Vingroup",
+        "pts": 2.47,
         "codes": [
-          "VCB",
-          "BID",
-          "TCB"
+          "VIC",
+          "VHM",
+          "VPL"
         ]
       },
       {
         "name": "Chứng khoán",
-        "pts": 1.85,
+        "pts": 0.72,
         "codes": [
+          "LPS",
           "TCX",
-          "SSI",
-          "LPS"
+          "VPX"
         ]
       },
       {
-        "name": "Nông nghiệp & thực phẩm",
-        "pts": 1.46,
+        "name": "Hàng không",
+        "pts": 0.62,
         "codes": [
-          "MCH",
-          "MSN",
-          "DBC"
+          "VJC"
         ]
       }
     ],
     "down": [
       {
-        "name": "Họ Vingroup",
-        "pts": -1.38,
-        "codes": [
-          "VHM"
-        ]
-      },
-      {
-        "name": "Khai khoáng",
-        "pts": -0.2,
-        "codes": [
-          "KSV",
-          "BMJ",
-          "BMC"
-        ]
-      },
-      {
         "name": "Bất động sản",
-        "pts": -0.13,
+        "pts": -0.76,
         "codes": [
           "THD",
-          "KSF",
+          "TAL",
           "VPI"
+        ]
+      },
+      {
+        "name": "Thiết bị điện & điện tử",
+        "pts": -0.66,
+        "codes": [
+          "GEE",
+          "GEX",
+          "DQC"
+        ]
+      },
+      {
+        "name": "PP xăng dầu & khí đốt",
+        "pts": -0.6,
+        "codes": [
+          "GAS",
+          "PGS",
+          "PGD"
         ]
       }
     ]
