@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T04:42:20Z",
+      "updated": "2026-12-30T05:41:13Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -154,6 +154,15 @@
               "score": 7.0
             },
             {
+              "text": "Nhịp đập Thị trường 30/12: Sắc đỏ lan rộng trên HOSE, VN-Index nới đà giảm dù khối ngoại đảo chiều mua ròng",
+              "title": "Nhịp đập Thị trường 30/12: Sắc đỏ lan rộng trên HOSE, VN-Index nới đà giảm dù khối ngoại đảo chiều mua ròng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/nhip-dap-thi-truong-3012-sac-do-lan-rong-tren-hose-vnindex-noi-da-giam-du-khoi-ngoai-dao-chieu-mua-rong-2793648",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
               "text": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
               "title": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
               "ticker": "",
@@ -161,15 +170,6 @@
               "source": "Investing",
               "summary": "",
               "score": 5.5
-            },
-            {
-              "text": "Những giải pháp nào đã giúp Hà Nội đứng đầu cả nước về giá trị giải ngân vốn đầu tư công năm 2026?",
-              "title": "Những giải pháp nào đã giúp Hà Nội đứng đầu cả nước về giá trị giải ngân vốn đầu tư công năm 2026?",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/nhung-giai-phap-nao-da-giup-ha-noi-dung-dau-ca-nuoc-ve-gia-tri-giai-ngan-von-dau-tu-cong-nam-2026-2793629",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.0
             }
           ]
         },
@@ -213,6 +213,15 @@
               "source": "Báo Chính phủ",
               "summary": "(Chinhphu.vn) - Năm 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) đạt doanh thu hợp nhất 261 nghìn tỷ đồng, tăng 18,2% - mức cao nhất trong 10 năm qua, nộp ngân sách 44,8 nghìn tỷ đồng. Kết quả này khẳng định vai trò dẫn dắt…",
               "score": 6.0
+            },
+            {
+              "text": "CIG: CIG, DCL nói gì về chuỗi giảm sàn liên tiếp?",
+              "title": "CIG, DCL nói gì về chuỗi giảm sàn liên tiếp?",
+              "ticker": "CIG",
+              "link": "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm",
+              "source": "Vietstock",
+              "summary": "CTCP COMA 18 (HOSE: CIG) và CTCP Dược phẩm Cửu Long (HOSE: DCL) vừa giải trình về chuỗi giảm sàn liên tiếp.",
+              "score": 4.5
             },
             {
               "text": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
