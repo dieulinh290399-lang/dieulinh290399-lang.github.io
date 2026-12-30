@@ -1,6 +1,233 @@
 {
   "items": [
     {
+      "date": "2026-12-31",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
+      "draft": true,
+      "updated": "2026-12-30T04:42:20Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Điện Kremlin: Tổng thống Trump không trao đổi trước với Tổng thống Putin về việc tấn công Cuba",
+              "title": "Điện Kremlin: Tổng thống Trump không trao đổi trước với Tổng thống Putin về việc tấn công Cuba",
+              "ticker": "",
+              "link": "https://tuoitre.vn/dien-kremlin-tong-thong-trump-khong-trao-doi-truoc-voi-tong-thong-putin-ve-viec-tan-cong-cuba-100261230100940711.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Nga cho biết Tổng thống Trump không thông báo với Tổng thống Putin về kế hoạch tấn công Cuba, nhưng khẳng định đối thoại với Washington vẫn sẽ tiếp tục.",
+              "score": 9.0
+            },
+            {
+              "text": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi đồng đô la hướng tới năm tốt nhất thập kỷ",
+              "title": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi đồng đô la hướng tới năm tốt nhất thập kỷ",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-nhat-tien-gan-nguong-can-thiep-khi-dong-do-la-huong-toi-nam-tot-nhat-thap-ky-2793642",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Trung Quốc vẫn tăng công suất thép HRC dù thua lỗ, nguy cơ dư cung gia tăng trong năm 2027",
+              "title": "Trung Quốc vẫn tăng công suất thép HRC dù thua lỗ, nguy cơ dư cung gia tăng trong năm 2027",
+              "ticker": "HRC",
+              "link": "https://vn.investing.com/news/commodities-news/trung-quoc-van-tang-cong-suat-thep-hrc-du-thua-lo-nguy-co-du-cung-gia-tang-trong-nam-2027-2793637",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
+              "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
+              "ticker": "",
+              "link": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm",
+              "source": "VnEconomy",
+              "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Ba (29/12), khi lợi suất trái phiếu kho bạc Mỹ tăng gây áp lực lên giá cổ phiếu...",
+              "score": 7.0
+            },
+            {
+              "text": "Tại Liên hợp quốc, Việt Nam kêu gọi chấm dứt ngay các cuộc tấn công quân sự nhằm vào Cuba",
+              "title": "Tại Liên hợp quốc, Việt Nam kêu gọi chấm dứt ngay các cuộc tấn công quân sự nhằm vào Cuba",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tai-lien-hop-quoc-viet-nam-keu-goi-cham-dut-ngay-cac-cuoc-tan-cong-quan-su-nham-vao-cuba-100261230080841455.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Đại sứ Đỗ Hùng Việt, Trưởng phái đoàn Việt Nam tại Liên hợp quốc, đã tham dự và phát biểu khi Hội đồng Bảo an tổ chức họp khẩn về tình hình Cuba sau cuộc tấn công quân sự của Mỹ nhằm vào đảo quốc Caribe.",
+              "score": 6.5
+            },
+            {
+              "text": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
+              "title": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
+              "ticker": "",
+              "link": "https://tuoitre.vn/truyen-thong-israel-tong-thong-trump-can-nhac-tan-cong-iran-tro-lai-100261230095746516.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Tổng thống Trump được cho là đang cân nhắc nối lại chiến dịch quân sự quy mô lớn nhằm vào Iran \"trong vài tuần tới\".",
+              "score": 6.0
+            },
+            {
+              "text": "Giá vàng tiếp tục trượt dốc, USD không ngừng tăng",
+              "title": "Giá vàng tiếp tục trượt dốc, USD không ngừng tăng",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gia-vang-tiep-tuc-truot-doc-usd-khong-ngung-tang.htm",
+              "source": "VnEconomy",
+              "summary": "Trong lúc chờ Cục Dự trữ Liên bang Mỹ (Fed) công bố biên bản cuộc họp tháng 12, quỹ vàng khổng lồ SPDR Gold Trust có động thái bán ròng...",
+              "score": 6.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
+              "title": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-co-phieu-ban-le-di-nguoc-voi-trien-vong-loi-nhuan-cua-doanh-nghiep-188261230100003461.chn",
+              "source": "CafeF",
+              "summary": "Dự báo lợi nhuận sau thuế quý IV/2026 của các doanh nghiệp tiêu dùng - bán lẻ được theo dõi, không bao gồm PNJ, tăng 30,8% so với cùng kỳ. Tuy nhiên, diễn biến trên thị trường chứng khoán lại cho thấy một bức tranh khác khi phần lớn cổ p…",
+              "score": 9.5
+            },
+            {
+              "text": "Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao",
+              "title": "Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao",
+              "ticker": "",
+              "link": "https://cafef.vn/giai-ngan-von-dau-tu-cong-dat-939-ke-hoach-thu-tuong-chinh-phu-giao-188261230083138839.chn",
+              "source": "CafeF",
+              "summary": "Bộ Tài chính cho biết, số giải ngân vốn đầu tư công từ đầu năm đến hết ngày 24/12/2026 là 905.078,4 tỷ đồng, đạt 93,9% kế hoạch Thủ tướng Chính phủ giao.",
+              "score": 11.0
+            },
+            {
+              "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
+              "source": "VnEconomy",
+              "summary": "Dòng vốn vào các quỹ ETF tại Mỹ giảm mạnh xuống 33,83 tỷ USD, giảm 72,9% so với tuần trước, chủ yếu do dòng tiền đảo chiều rút ròng khỏi ETF cổ phiếu Mỹ.",
+              "score": 8.0
+            },
+            {
+              "text": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
+              "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
+              "ticker": "",
+              "link": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
+              "source": "CafeF",
+              "summary": "Theo báo cáo của VBMA, giá trị giao dịch trái phiếu doanh nghiệp riêng lẻ bình quân trong tuần từ ngày 21/12-25/12/2026 đạt 7.710 tỷ đồng/ngày, giảm 30% so với tuần trước.",
+              "score": 8.5
+            },
+            {
+              "text": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+              "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
+              "source": "VnEconomy",
+              "summary": "Với kỳ vọng thanh khoản và khẩu vị rủi ro của nhà đầu tư cải thiện, nhóm cổ phiếu chứng khoán có khả năng mang lại tỷ suất sinh lời tốt trong nhịp phục hồi của thị trường nhờ hệ số beta cao và sự cộng hưởng từ tăng trưởng lợi nhuận.",
+              "score": 8.0
+            },
+            {
+              "text": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
+              "title": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
+              "ticker": "",
+              "link": "https://cafef.vn/dieu-hanh-lai-suat-nam-2027-giu-nhip-tang-truong-khong-danh-doi-on-dinh-vi-mo-188261230074320719.chn",
+              "source": "CafeF",
+              "summary": "Nhu cầu vốn phục vụ mục tiêu tăng trưởng cao tiếp tục đặt áp lực lên hệ thống ngân hàng, trong khi dư địa giảm lãi suất không đơn thuần phụ thuộc vào quyết định điều hành. Năm 2027, bài toán đặt ra là vừa duy trì mặt bằng lãi suất hợp lý…",
+              "score": 7.5
+            },
+            {
+              "text": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
+              "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
+              "ticker": "",
+              "link": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
+              "source": "VnEconomy",
+              "summary": "Từ quý 3/2027, triển vọng cải thiện của cán cân thương mại, ổn định tỷ giá cùng việc các khoản tiền gửi lãi suất cao dần đáo hạn có thể tạo dư địa giảm lãi suất cho vay. Tuy nhiên, mức độ cải thiện còn phụ thuộc vào diễn biến lạm phát và…",
+              "score": 7.5
+            },
+            {
+              "text": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
+              "title": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/doi-moi-dieu-hanh-thao-go-diem-nghen-trong-dau-tu-cong-de-tao-suc-bat-tang-truong-2027-102261229222501229.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Giải ngân đầu tư công năm 2026 đạt kết quả tích cực, nhưng vẫn còn vốn chưa phân bổ, dự án chậm tiến độ và những điểm nghẽn về thể chế, đất đai, mặt bằng. Tháo gỡ các nút thắt này là yêu cầu cấp thiết cho năm 2027.",
+              "score": 7.0
+            },
+            {
+              "text": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
+              "title": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-trong-nuoc-giam-manh-toi-2-trieu-dong-moi-luong-2793638",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.5
+            },
+            {
+              "text": "Những giải pháp nào đã giúp Hà Nội đứng đầu cả nước về giá trị giải ngân vốn đầu tư công năm 2026?",
+              "title": "Những giải pháp nào đã giúp Hà Nội đứng đầu cả nước về giá trị giải ngân vốn đầu tư công năm 2026?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/nhung-giai-phap-nao-da-giup-ha-noi-dung-dau-ca-nuoc-ve-gia-tri-giai-ngan-von-dau-tu-cong-nam-2026-2793629",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
+              "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
+              "ticker": "",
+              "link": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
+              "source": "CafeF",
+              "summary": "Trong bối cảnh các quỹ đầu tư đảo chiều bán ròng mạnh nhóm cổ phiếu ngân hàng, cổ phiếu này lại ghi nhận diễn biến trái ngược.",
+              "score": 6.0
+            },
+            {
+              "text": "Vietcombank dùng hơn 20.000 tỷ đồng để chia cổ tức: Kho lợi nhuận tích lũy lớn thế nào?",
+              "title": "Vietcombank dùng hơn 20.000 tỷ đồng để chia cổ tức: Kho lợi nhuận tích lũy lớn thế nào?",
+              "ticker": "",
+              "link": "https://cafef.vn/vietcombank-dung-hon-20000-ty-dong-de-chia-co-tuc-kho-loi-nhuan-tich-luy-lon-the-nao-188261230111856835.chn",
+              "source": "CafeF",
+              "summary": "Vietcombank sở hữu gần 110.000 tỷ đồng lợi nhuận chưa phân phối tại thời điểm cuối quý III/2026, chiếm khoảng 1/5 tổng số dư của 28 ngân hàng trên sàn chứng khoán.",
+              "score": 6.0
+            },
+            {
+              "text": "TPBank chốt tên, trụ sở ngân hàng con 3.000 tỷ đồng tại Trung tâm tài chính quốc tế",
+              "title": "TPBank chốt tên, trụ sở ngân hàng con 3.000 tỷ đồng tại Trung tâm tài chính quốc tế",
+              "ticker": "",
+              "link": "https://cafef.vn/tpbank-chot-ten-tru-so-ngan-hang-con-3000-ty-dong-tai-trung-tam-tai-chinh-quoc-te-188261230100849385.chn",
+              "source": "CafeF",
+              "summary": "Sau hơn nửa năm kể từ khi cổ đông thông qua chủ trương, ngân hàng con của TPBank tại Trung tâm tài chính quốc tế Việt Nam đã có tên gọi mới, địa điểm đặt trụ sở và phương án nhân sự dự kiến.",
+              "score": 6.0
+            },
+            {
+              "text": "Viettel đạt doanh thu 261 nghìn tỷ đồng, tăng trưởng cao nhất 10 năm",
+              "title": "Viettel đạt doanh thu 261 nghìn tỷ đồng, tăng trưởng cao nhất 10 năm",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/viettel-dat-doanh-thu-261-nghin-ty-dong-tang-truong-cao-nhat-10-nam-102261230092234407.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Năm 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) đạt doanh thu hợp nhất 261 nghìn tỷ đồng, tăng 18,2% - mức cao nhất trong 10 năm qua, nộp ngân sách 44,8 nghìn tỷ đồng. Kết quả này khẳng định vai trò dẫn dắt…",
+              "score": 6.0
+            },
+            {
+              "text": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
+              "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
+              "ticker": "",
+              "link": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
+              "source": "CafeF",
+              "summary": "Chủ tịch DatVietVAC Đinh Bá Thành cho rằng Việt Nam cần thay đổi cách phát triển công nghiệp văn hóa, từ cơ chế ưu đãi, phát triển tài sản trí tuệ đến xây dựng các trung tâm sáng tạo ở nước ngoài.",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 30/12",
       "draft": false,
