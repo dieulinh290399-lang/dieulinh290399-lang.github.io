@@ -4,13 +4,22 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T10:33:51Z",
+      "updated": "2026-12-30T11:30:57Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Bảng Anh chạm đáy 52 tuần khi đô la tăng nhờ kỳ vọng Fed tăng lãi suất",
+              "title": "Bảng Anh chạm đáy 52 tuần khi đô la tăng nhờ kỳ vọng Fed tăng lãi suất",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/forex-news/bang-anh-cham-day-52-tuan-khi-do-la-tang-nho-ky-vong-fed-tang-lai-suat-2793722",
+              "source": "Investing",
+              "summary": "",
+              "score": 10.0
+            },
             {
               "text": "Điện Kremlin: Tổng thống Trump không trao đổi trước với Tổng thống Putin về việc tấn công Cuba",
               "title": "Điện Kremlin: Tổng thống Trump không trao đổi trước với Tổng thống Putin về việc tấn công Cuba",
@@ -27,15 +36,6 @@
               "link": "https://tuoitre.vn/tong-thong-trump-ngoai-truong-rubio-dang-co-cac-cuoc-trao-doi-cuc-ky-tot-dep-voi-cuba-100261230131801322.htm",
               "source": "Tuổi Trẻ",
               "summary": "Tổng thống Trump cho biết Ngoại trưởng Rubio đã được giao nhiệm vụ truyền đạt các điều kiện của Washington, và đang trao đổi với phía Cuba 'hằng ngày, thậm chí hằng giờ'.",
-              "score": 7.0
-            },
-            {
-              "text": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi đồng đô la hướng tới năm tốt nhất thập kỷ",
-              "title": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi đồng đô la hướng tới năm tốt nhất thập kỷ",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/forex-news/ty-gia-hoi-doai-chau-a-yen-nhat-tien-gan-nguong-can-thiep-khi-dong-do-la-huong-toi-nam-tot-nhat-thap-ky-2793642",
-              "source": "Investing",
-              "summary": "",
               "score": 7.0
             },
             {
@@ -66,12 +66,12 @@
               "score": 6.5
             },
             {
-              "text": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
-              "title": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
+              "text": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
+              "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
               "ticker": "",
-              "link": "https://tuoitre.vn/truyen-thong-israel-tong-thong-trump-can-nhac-tan-cong-iran-tro-lai-100261230095746516.htm",
-              "source": "Tuổi Trẻ",
-              "summary": "Tổng thống Trump được cho là đang cân nhắc nối lại chiến dịch quân sự quy mô lớn nhằm vào Iran \"trong vài tuần tới\".",
+              "link": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html",
+              "source": "VnExpress",
+              "summary": "Hơn 100 học giả luật quốc tế tại Mỹ đã ký thư ngỏ tuyên bố cuộc tập kích của Mỹ nhằm vào Cuba vi phạm luật pháp quốc tế.",
               "score": 6.0
             }
           ]
@@ -100,6 +100,15 @@
               "score": 13.0
             },
             {
+              "text": "Phó Thủ tướng Thường trực Phạm Gia Túc: Tận dụng cơ hội APEC 2027 phục vụ phát triển đất nước",
+              "title": "Phó Thủ tướng Thường trực Phạm Gia Túc: Tận dụng cơ hội APEC 2027 phục vụ phát triển đất nước",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-tan-dung-co-hoi-apec-2027-phuc-vu-phat-trien-dat-nuoc-102261230170637858.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc nhấn mạnh, thành công của Năm APEC 2027 phải được thể hiện trên cả hai phương diện: Kết quả thực chất mang đậm dấu ấn Việt Nam và công tác tổ chức chuyên nghiệp, chu đáo, a…",
+              "score": 6.0
+            },
+            {
               "text": "Khối ngoại \"tung\" hơn trăm tỷ gom một cổ phiếu ngân hàng phiên 30/12",
               "title": "Khối ngoại \"tung\" hơn trăm tỷ gom một cổ phiếu ngân hàng phiên 30/12",
               "ticker": "",
@@ -116,6 +125,15 @@
               "source": "CafeF",
               "summary": "Bộ Tài chính cho biết, số giải ngân vốn đầu tư công từ đầu năm đến hết ngày 24/12/2026 là 905.078,4 tỷ đồng, đạt 93,9% kế hoạch Thủ tướng Chính phủ giao.",
               "score": 11.0
+            },
+            {
+              "text": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tuyệt đối không để lợi ích cục bộ, lợi ích nhóm chi phối kiến nghị chính sách",
+              "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tuyệt đối không để lợi ích cục bộ, lợi ích nhóm chi phối kiến nghị chính sách",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-102261230180559426.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Chiều 30/12, tại Hà Nội, Ban Chính sách, chiến lược Trung ương tổ chức Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu chỉ đạo Hội nghị.",
+              "score": 5.0
             },
             {
               "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
@@ -152,24 +170,6 @@
               "source": "CafeF",
               "summary": "Theo báo cáo của VBMA, giá trị giao dịch trái phiếu doanh nghiệp riêng lẻ bình quân trong tuần từ ngày 21/12-25/12/2026 đạt 7.710 tỷ đồng/ngày, giảm 30% so với tuần trước.",
               "score": 8.5
-            },
-            {
-              "text": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
-              "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
-              "ticker": "",
-              "link": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
-              "source": "VnEconomy",
-              "summary": "Từ quý 3/2027, triển vọng cải thiện của cán cân thương mại, ổn định tỷ giá cùng việc các khoản tiền gửi lãi suất cao dần đáo hạn có thể tạo dư địa giảm lãi suất cho vay. Tuy nhiên, mức độ cải thiện còn phụ thuộc vào diễn biến lạm phát và…",
-              "score": 7.5
-            },
-            {
-              "text": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
-              "title": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
-              "ticker": "",
-              "link": "https://cafef.vn/dieu-hanh-lai-suat-nam-2027-giu-nhip-tang-truong-khong-danh-doi-on-dinh-vi-mo-188261230074320719.chn",
-              "source": "CafeF",
-              "summary": "Nhu cầu vốn phục vụ mục tiêu tăng trưởng cao tiếp tục đặt áp lực lên hệ thống ngân hàng, trong khi dư địa giảm lãi suất không đơn thuần phụ thuộc vào quyết định điều hành. Năm 2027, bài toán đặt ra là vừa duy trì mặt bằng lãi suất hợp lý…",
-              "score": 7.5
             }
           ]
         },
