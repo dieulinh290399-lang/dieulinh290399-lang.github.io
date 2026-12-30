@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T06:41:43Z",
+      "updated": "2026-12-30T07:54:45Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "Tuổi Trẻ",
               "summary": "Nga cho biết Tổng thống Trump không thông báo với Tổng thống Putin về kế hoạch tấn công Cuba, nhưng khẳng định đối thoại với Washington vẫn sẽ tiếp tục.",
               "score": 9.0
+            },
+            {
+              "text": "Tổng thống Trump: Ngoại trưởng Rubio đang có 'các cuộc trao đổi cực kỳ tốt đẹp' với Cuba",
+              "title": "Tổng thống Trump: Ngoại trưởng Rubio đang có 'các cuộc trao đổi cực kỳ tốt đẹp' với Cuba",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tong-thong-trump-ngoai-truong-rubio-dang-co-cac-cuoc-trao-doi-cuc-ky-tot-dep-voi-cuba-100261230131801322.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Tổng thống Trump cho biết Ngoại trưởng Rubio đã được giao nhiệm vụ truyền đạt các điều kiện của Washington, và đang trao đổi với phía Cuba 'hằng ngày, thậm chí hằng giờ'.",
+              "score": 7.0
             },
             {
               "text": "Tỷ giá hối đoái châu Á: Yên Nhật tiến gần ngưỡng can thiệp khi đồng đô la hướng tới năm tốt nhất thập kỷ",
@@ -64,15 +73,6 @@
               "source": "Tuổi Trẻ",
               "summary": "Tổng thống Trump được cho là đang cân nhắc nối lại chiến dịch quân sự quy mô lớn nhằm vào Iran \"trong vài tuần tới\".",
               "score": 6.0
-            },
-            {
-              "text": "Giá vàng tiếp tục trượt dốc, USD không ngừng tăng",
-              "title": "Giá vàng tiếp tục trượt dốc, USD không ngừng tăng",
-              "ticker": "",
-              "link": "https://vneconomy.vn/gia-vang-tiep-tuc-truot-doc-usd-khong-ngung-tang.htm",
-              "source": "VnEconomy",
-              "summary": "Trong lúc chờ Cục Dự trữ Liên bang Mỹ (Fed) công bố biên bản cuộc họp tháng 12, quỹ vàng khổng lồ SPDR Gold Trust có động thái bán ròng...",
-              "score": 6.0
             }
           ]
         },
@@ -91,6 +91,24 @@
               "score": 9.5
             },
             {
+              "text": "Bộ Tài chính, Bộ Công an, Ngân hàng Nhà nước Việt Nam phối hợp quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa",
+              "title": "Bộ Tài chính, Bộ Công an, Ngân hàng Nhà nước Việt Nam phối hợp quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa",
+              "ticker": "",
+              "link": "https://cafef.vn/bo-tai-chinh-bo-cong-an-ngan-hang-nha-nuoc-viet-nam-phoi-hop-quan-ly-nha-nuoc-doi-voi-viec-trien-khai-thi-diem-thi-truong-tai-san-ma-hoa-188261230141738917.chn",
+              "source": "CafeF",
+              "summary": "Việc ban hành Quy chế phối hợp có ý nghĩa quan trọng trong việc đảm bảo thị trường tài sản mã hoá phát triển lành mạnh, minh bạch, an toàn, bảo vệ quyền và lợi ích hợp pháp của nhà đầu tư tham gia thị trường.",
+              "score": 11.5
+            },
+            {
+              "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
+              "source": "VnEconomy",
+              "summary": "Dòng vốn vào các quỹ ETF tại Mỹ giảm mạnh xuống 33,83 tỷ USD, giảm 72,9% so với tuần trước, chủ yếu do dòng tiền đảo chiều rút ròng khỏi ETF cổ phiếu Mỹ.",
+              "score": 8.0
+            },
+            {
               "text": "Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao",
               "title": "Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao",
               "ticker": "",
@@ -100,12 +118,12 @@
               "score": 11.0
             },
             {
-              "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
-              "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "text": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+              "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
               "ticker": "",
-              "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
+              "link": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
               "source": "VnEconomy",
-              "summary": "Dòng vốn vào các quỹ ETF tại Mỹ giảm mạnh xuống 33,83 tỷ USD, giảm 72,9% so với tuần trước, chủ yếu do dòng tiền đảo chiều rút ròng khỏi ETF cổ phiếu Mỹ.",
+              "summary": "Với kỳ vọng thanh khoản và khẩu vị rủi ro của nhà đầu tư cải thiện, nhóm cổ phiếu chứng khoán có khả năng mang lại tỷ suất sinh lời tốt trong nhịp phục hồi của thị trường nhờ hệ số beta cao và sự cộng hưởng từ tăng trưởng lợi nhuận.",
               "score": 8.0
             },
             {
@@ -118,13 +136,13 @@
               "score": 8.5
             },
             {
-              "text": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
-              "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+              "text": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
+              "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
               "ticker": "",
-              "link": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
+              "link": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
               "source": "VnEconomy",
-              "summary": "Với kỳ vọng thanh khoản và khẩu vị rủi ro của nhà đầu tư cải thiện, nhóm cổ phiếu chứng khoán có khả năng mang lại tỷ suất sinh lời tốt trong nhịp phục hồi của thị trường nhờ hệ số beta cao và sự cộng hưởng từ tăng trưởng lợi nhuận.",
-              "score": 8.0
+              "summary": "Từ quý 3/2027, triển vọng cải thiện của cán cân thương mại, ổn định tỷ giá cùng việc các khoản tiền gửi lãi suất cao dần đáo hạn có thể tạo dư địa giảm lãi suất cho vay. Tuy nhiên, mức độ cải thiện còn phụ thuộc vào diễn biến lạm phát và…",
+              "score": 7.5
             },
             {
               "text": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
@@ -136,24 +154,6 @@
               "score": 7.5
             },
             {
-              "text": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
-              "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
-              "ticker": "",
-              "link": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
-              "source": "VnEconomy",
-              "summary": "Từ quý 3/2027, triển vọng cải thiện của cán cân thương mại, ổn định tỷ giá cùng việc các khoản tiền gửi lãi suất cao dần đáo hạn có thể tạo dư địa giảm lãi suất cho vay. Tuy nhiên, mức độ cải thiện còn phụ thuộc vào diễn biến lạm phát và…",
-              "score": 7.5
-            },
-            {
-              "text": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
-              "title": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
-              "ticker": "",
-              "link": "https://baochinhphu.vn/doi-moi-dieu-hanh-thao-go-diem-nghen-trong-dau-tu-cong-de-tao-suc-bat-tang-truong-2027-102261229222501229.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Giải ngân đầu tư công năm 2026 đạt kết quả tích cực, nhưng vẫn còn vốn chưa phân bổ, dự án chậm tiến độ và những điểm nghẽn về thể chế, đất đai, mặt bằng. Tháo gỡ các nút thắt này là yêu cầu cấp thiết cho năm 2027.",
-              "score": 7.0
-            },
-            {
               "text": "Nhịp đập Thị trường 30/12: Sắc đỏ lan rộng trên HOSE, VN-Index nới đà giảm dù khối ngoại đảo chiều mua ròng",
               "title": "Nhịp đập Thị trường 30/12: Sắc đỏ lan rộng trên HOSE, VN-Index nới đà giảm dù khối ngoại đảo chiều mua ròng",
               "ticker": "",
@@ -163,13 +163,13 @@
               "score": 7.0
             },
             {
-              "text": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
-              "title": "Giá vàng SJC trong nước giảm mạnh tới 2 triệu đồng mỗi lượng",
+              "text": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
+              "title": "Đổi mới điều hành, tháo gỡ điểm nghẽn trong đầu tư công để tạo sức bật tăng trưởng 2027",
               "ticker": "",
-              "link": "https://vn.investing.com/news/commodities-news/gia-vang-sjc-trong-nuoc-giam-manh-toi-2-trieu-dong-moi-luong-2793638",
-              "source": "Investing",
-              "summary": "",
-              "score": 5.5
+              "link": "https://baochinhphu.vn/doi-moi-dieu-hanh-thao-go-diem-nghen-trong-dau-tu-cong-de-tao-suc-bat-tang-truong-2027-102261229222501229.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Giải ngân đầu tư công năm 2026 đạt kết quả tích cực, nhưng vẫn còn vốn chưa phân bổ, dự án chậm tiến độ và những điểm nghẽn về thể chế, đất đai, mặt bằng. Tháo gỡ các nút thắt này là yêu cầu cấp thiết cho năm 2027.",
+              "score": 7.0
             }
           ]
         },
@@ -178,6 +178,33 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "HNG: Cổ phiếu công ty nông nghiệp của ông Trần Bá Dương xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
+              "title": "Cổ phiếu công ty nông nghiệp của ông Trần Bá Dương xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
+              "ticker": "HNG",
+              "link": "https://cafef.vn/co-phieu-cong-ty-nong-nghiep-cua-ong-tran-ba-duong-xuong-day-lich-su-von-hoa-boc-hoi-gan-2000-ty-dong-sau-chua-day-mot-tuan-188261230134157104.chn",
+              "source": "CafeF",
+              "summary": "Cổ phiếu HNG có thời điểm giảm xuống mức giá sàn 2.700 đồng/cổ phiếu trong phiên sáng 30/12, giữa lúc doanh nghiệp của tỷ phú Trần Bá Dương chuẩn bị kiện toàn bộ máy lãnh đạo.",
+              "score": 8.0
+            },
+            {
+              "text": "VBB: Chủ tịch Vietbank Dương Nhất Nguyên sắp chi hơn 142 tỷ đồng mua thêm cổ phiếu VBB",
+              "title": "Chủ tịch Vietbank Dương Nhất Nguyên sắp chi hơn 142 tỷ đồng mua thêm cổ phiếu VBB",
+              "ticker": "VBB",
+              "link": "https://cafef.vn/chu-tich-vietbank-duong-nhat-nguyen-sap-chi-hon-142-ty-dong-mua-them-co-phieu-vbb-188261230140458442.chn",
+              "source": "CafeF",
+              "summary": "Ông Dương Nhất Nguyên đăng ký thực hiện toàn bộ quyền mua được phân bổ, qua đó dự kiến nâng lượng nắm giữ lên hơn 71 triệu cổ phiếu VBB.",
+              "score": 6.0
+            },
+            {
+              "text": "Viettel lập kỷ lục tăng trưởng 18,2% năm 2026, đóng góp 44,8 nghìn tỷ đồng vào ngân sách",
+              "title": "Viettel lập kỷ lục tăng trưởng 18,2% năm 2026, đóng góp 44,8 nghìn tỷ đồng vào ngân sách",
+              "ticker": "",
+              "link": "https://cafef.vn/viettel-lap-ky-luc-tang-truong-182-nam-2026-dong-gop-448-nghin-ty-dong-vao-ngan-sach-188261230125822905.chn",
+              "source": "CafeF",
+              "summary": "Năm 2026, Tập đoàn Viettel ghi nhận mức tăng trưởng 18,2% - cao nhất trong 10 năm qua, nộp ngân sách 44,8 nghìn tỷ đồng. Không chỉ bứt phá ở thị trường nước ngoài với lợi nhuận gần 800 triệu USD, Viettel còn chính thức mở rộng đầu tư san…",
+              "score": 6.0
+            },
             {
               "text": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
               "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
@@ -222,33 +249,6 @@
               "source": "CafeF",
               "summary": "Với 3 kỷ lục về sản lượng, doanh thu và lợi nhuận trong năm 2026, Tổng công ty Lọc hóa dầu Việt Nam (BSR, đơn vị thành viên của PETROVIETNAM) đã tạo dựng nền tảng quan trọng cho giai đoạn phát triển mới.",
               "score": 5.0
-            },
-            {
-              "text": "ACB: ACB được vinh danh 'Ngân hàng nổi bật về minh bạch, bản lĩnh quản trị' tại Vietnam ESG Awards 2026",
-              "title": "ACB được vinh danh 'Ngân hàng nổi bật về minh bạch, bản lĩnh quản trị' tại Vietnam ESG Awards 2026",
-              "ticker": "ACB",
-              "link": "https://baochinhphu.vn/acb-duoc-vinh-danh-ngan-hang-noi-bat-ve-minh-bach-ban-linh-quan-tri-tai-vietnam-esg-awards-2026-102261230124234387.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Với việc đưa phát triển bền vững vào hệ thống quản trị cấp cao cùng chuỗi thành tích về minh bạch thông tin và kiểm soát rủi ro, Ngân hàng TMCP Á Châu (ACB) vừa xuất sắc được vinh danh tại hạng mục G - Quản trị thuộc khuô…",
-              "score": 5.0
-            },
-            {
-              "text": "Ông lớn phân bón đặt mục tiêu doanh thu 21.000 tỷ đồng năm 2027, sản xuất gần 1 triệu tấn urê",
-              "title": "Ông lớn phân bón đặt mục tiêu doanh thu 21.000 tỷ đồng năm 2027, sản xuất gần 1 triệu tấn urê",
-              "ticker": "",
-              "link": "https://cafef.vn/ong-lon-phan-bon-dat-muc-tieu-doanh-thu-21000-ty-dong-nam-2027-san-xuat-gan-1-trieu-tan-ure-188261230125915108.chn",
-              "source": "CafeF",
-              "summary": "Lợi nhuận trước thuế dự kiến đạt 1.002 tỷ đồng và lợi nhuận sau thuế 802 tỷ đồng, giảm lần lượt 43,4% và 44,5% so với các mức 1.770 tỷ đồng và 1.445 tỷ đồng của kế hoạch 2026 sau điều chỉnh.",
-              "score": 4.5
-            },
-            {
-              "text": "Viettel mang hơn nửa tỷ USD từ quốc tế về Việt Nam",
-              "title": "Viettel mang hơn nửa tỷ USD từ quốc tế về Việt Nam",
-              "ticker": "",
-              "link": "https://vnexpress.net/viettel-mang-hon-nua-ty-usd-tu-quoc-te-ve-viet-nam-5161765.html",
-              "source": "VnExpress",
-              "summary": "Năm 2026, Viettel lãi gần 800 triệu USD từ kinh doanh viễn thông ở quốc tế, dòng tiền chuyển về Việt Nam cao kỷ lục - hơn 500 triệu USD.",
-              "score": 4.5
             }
           ]
         }
