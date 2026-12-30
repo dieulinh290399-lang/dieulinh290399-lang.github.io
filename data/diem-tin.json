@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T14:20:41Z",
+      "updated": "2026-12-30T15:14:27Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -197,6 +197,15 @@
               "score": 7.0
             },
             {
+              "text": "HSG: Tập đoàn Hoa Sen của ông Lê Phước Vũ muốn mua lại tối đa 100 triệu cổ phiếu, giảm vốn điều lệ cả nghìn tỷ đồng",
+              "title": "Tập đoàn Hoa Sen của ông Lê Phước Vũ muốn mua lại tối đa 100 triệu cổ phiếu, giảm vốn điều lệ cả nghìn tỷ đồng",
+              "ticker": "HSG",
+              "link": "https://cafef.vn/tap-doan-hoa-sen-cua-ong-le-phuoc-vu-muon-mua-lai-toi-da-100-trieu-co-phieu-giam-von-dieu-le-ca-nghin-ty-dong-188261230212446759.chn",
+              "source": "CafeF",
+              "summary": "Hoa Sen xin cổ đông chấp thuận chủ trương mua lại tối đa 100 triệu cổ phiếu HSG và giảm vốn điều lệ tương ứng. Nếu mua đủ, mức giảm tính theo mệnh giá là 1.000 tỷ đồng. Cổ đông có thời hạn đến hết ngày 15/1/2027 để trả lời.",
+              "score": 6.5
+            },
+            {
               "text": "HNG: HAGL Agrico xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
               "title": "HAGL Agrico xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
               "ticker": "HNG",
@@ -239,15 +248,6 @@
               "link": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
               "source": "CafeF",
               "summary": "Trong bối cảnh các quỹ đầu tư đảo chiều bán ròng mạnh nhóm cổ phiếu ngân hàng, cổ phiếu này lại ghi nhận diễn biến trái ngược.",
-              "score": 6.0
-            },
-            {
-              "text": "Vietcombank dùng hơn 20.000 tỷ đồng để chia cổ tức: Kho lợi nhuận tích lũy lớn thế nào?",
-              "title": "Vietcombank dùng hơn 20.000 tỷ đồng để chia cổ tức: Kho lợi nhuận tích lũy lớn thế nào?",
-              "ticker": "",
-              "link": "https://cafef.vn/vietcombank-dung-hon-20000-ty-dong-de-chia-co-tuc-kho-loi-nhuan-tich-luy-lon-the-nao-188261230111856835.chn",
-              "source": "CafeF",
-              "summary": "Vietcombank sở hữu gần 110.000 tỷ đồng lợi nhuận chưa phân phối tại thời điểm cuối quý III/2026, chiếm khoảng 1/5 tổng số dư của 28 ngân hàng trên sàn chứng khoán.",
               "score": 6.0
             }
           ]
