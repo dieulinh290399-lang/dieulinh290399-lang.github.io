@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T09:38:08Z",
+      "updated": "2026-12-30T10:33:51Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -179,13 +179,22 @@
           "title": "Doanh nghiệp",
           "items": [
             {
-              "text": "HNG: Cổ phiếu công ty nông nghiệp của ông Trần Bá Dương xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
-              "title": "Cổ phiếu công ty nông nghiệp của ông Trần Bá Dương xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
+              "text": "Tân binh 1,8 tỷ USD chào sàn chứng khoán vào ngày chốt sổ năm 2026 có gì đặc biệt?",
+              "title": "Tân binh 1,8 tỷ USD chào sàn chứng khoán vào ngày chốt sổ năm 2026 có gì đặc biệt?",
+              "ticker": "",
+              "link": "https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn",
+              "source": "CafeF",
+              "summary": "Giá trị vốn hóa là một trong những thước đo phản ánh quá trình chuyển mình mạnh mẽ của HDS những năm gần đây.",
+              "score": 7.0
+            },
+            {
+              "text": "HNG: HAGL Agrico xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
+              "title": "HAGL Agrico xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
               "ticker": "HNG",
               "link": "https://cafef.vn/co-phieu-cong-ty-nong-nghiep-cua-ong-tran-ba-duong-xuong-day-lich-su-von-hoa-boc-hoi-gan-2000-ty-dong-sau-chua-day-mot-tuan-188261230134157104.chn",
               "source": "CafeF",
               "summary": "Cổ phiếu HNG có thời điểm giảm xuống mức giá sàn 2.700 đồng/cổ phiếu trong phiên sáng 30/12, giữa lúc doanh nghiệp của tỷ phú Trần Bá Dương chuẩn bị kiện toàn bộ máy lãnh đạo.",
-              "score": 8.0
+              "score": 6.5
             },
             {
               "text": "SGC: Vinhomes bảo lãnh hơn 255.600 tỷ đồng cho SGC, 7 ngân hàng lớn cùng tham gia",
@@ -239,15 +248,6 @@
               "link": "https://cafef.vn/tpbank-chot-ten-tru-so-ngan-hang-con-3000-ty-dong-tai-trung-tam-tai-chinh-quoc-te-188261230100849385.chn",
               "source": "CafeF",
               "summary": "Sau hơn nửa năm kể từ khi cổ đông thông qua chủ trương, ngân hàng con của TPBank tại Trung tâm tài chính quốc tế Việt Nam đã có tên gọi mới, địa điểm đặt trụ sở và phương án nhân sự dự kiến.",
-              "score": 6.0
-            },
-            {
-              "text": "Viettel đạt doanh thu 261 nghìn tỷ đồng, tăng trưởng cao nhất 10 năm",
-              "title": "Viettel đạt doanh thu 261 nghìn tỷ đồng, tăng trưởng cao nhất 10 năm",
-              "ticker": "",
-              "link": "https://baochinhphu.vn/viettel-dat-doanh-thu-261-nghin-ty-dong-tang-truong-cao-nhat-10-nam-102261230092234407.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Năm 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) đạt doanh thu hợp nhất 261 nghìn tỷ đồng, tăng 18,2% - mức cao nhất trong 10 năm qua, nộp ngân sách 44,8 nghìn tỷ đồng. Kết quả này khẳng định vai trò dẫn dắt…",
               "score": 6.0
             }
           ]
