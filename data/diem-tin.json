@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T15:14:27Z",
+      "updated": "2026-12-30T16:12:46Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -39,13 +39,13 @@
               "score": 9.0
             },
             {
-              "text": "Tổng thống Trump: Ngoại trưởng Rubio đang có 'các cuộc trao đổi cực kỳ tốt đẹp' với Cuba",
-              "title": "Tổng thống Trump: Ngoại trưởng Rubio đang có 'các cuộc trao đổi cực kỳ tốt đẹp' với Cuba",
-              "ticker": "",
-              "link": "https://tuoitre.vn/tong-thong-trump-ngoai-truong-rubio-dang-co-cac-cuoc-trao-doi-cuc-ky-tot-dep-voi-cuba-100261230131801322.htm",
+              "text": "Đài Mỹ: Phó Tổng thống Vance không can dự vào kế hoạch tập kích Cuba",
+              "title": "Đài Mỹ: Phó Tổng thống Vance không can dự vào kế hoạch tập kích Cuba",
+              "ticker": "CBS",
+              "link": "https://tuoitre.vn/dai-my-pho-tong-thong-vance-khong-can-du-vao-ke-hoach-tap-kich-cuba-100261230215004797.htm",
               "source": "Tuổi Trẻ",
-              "summary": "Tổng thống Trump cho biết Ngoại trưởng Rubio đã được giao nhiệm vụ truyền đạt các điều kiện của Washington, và đang trao đổi với phía Cuba 'hằng ngày, thậm chí hằng giờ'.",
-              "score": 7.0
+              "summary": "Đài CBS dẫn nhiều nguồn thạo tin khẳng định ông Vance đã không tham gia quá sâu vào quá trình lên kế hoạch và triển khai chiến dịch không kích Havana.",
+              "score": 8.0
             },
             {
               "text": "Trung Quốc vẫn tăng công suất thép HRC dù thua lỗ, nguy cơ dư cung gia tăng trong năm 2027",
@@ -82,12 +82,12 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
-              "title": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/gia-co-phieu-ban-le-di-nguoc-voi-trien-vong-loi-nhuan-cua-doanh-nghiep-188261230100003461.chn",
-              "source": "CafeF",
-              "summary": "Dự báo lợi nhuận sau thuế quý IV/2026 của các doanh nghiệp tiêu dùng - bán lẻ được theo dõi, không bao gồm PNJ, tăng 30,8% so với cùng kỳ. Tuy nhiên, diễn biến trên thị trường chứng khoán lại cho thấy một bức tranh khác khi phần lớn cổ p…",
+              "text": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
+              "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
+              "ticker": "",
+              "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm",
+              "source": "VnEconomy",
+              "summary": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 31/12/2026.",
               "score": 9.5
             },
             {
@@ -109,13 +109,13 @@
               "score": 6.0
             },
             {
-              "text": "Theo dấu dòng tiền cá mập 30/12: Tự doanh dồn lực mua, khối ngoại ‘thổi làn gió mát’",
-              "title": "Theo dấu dòng tiền cá mập 30/12: Tự doanh dồn lực mua, khối ngoại ‘thổi làn gió mát’",
-              "ticker": "PVD",
-              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3012-tu-doanh-don-luc-mua-khoi-ngoai-8216thoi-lan-gio-mat8217-830-1529635.htm",
-              "source": "Vietstock",
-              "summary": "Trong ngày giao dịch cận kề kết năm, cả hai dòng tiền lớn đều nghiêng về chiều mua. Trong đó, tự doanh công ty chứng khoán gom ròng gần 870 tỷ đồng, hầu như chỉ xoay quanh 2 cái tên PVD và VJC, còn khối ngoại nối dài chuỗi mua ròng sang…",
-              "score": 9.0
+              "text": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
+              "title": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
+              "ticker": "PNJ",
+              "link": "https://cafef.vn/gia-co-phieu-ban-le-di-nguoc-voi-trien-vong-loi-nhuan-cua-doanh-nghiep-188261230100003461.chn",
+              "source": "CafeF",
+              "summary": "Dự báo lợi nhuận sau thuế quý IV/2026 của các doanh nghiệp tiêu dùng - bán lẻ được theo dõi, không bao gồm PNJ, tăng 30,8% so với cùng kỳ. Tuy nhiên, diễn biến trên thị trường chứng khoán lại cho thấy một bức tranh khác khi phần lớn cổ p…",
+              "score": 9.5
             },
             {
               "text": "Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao",
@@ -136,13 +136,13 @@
               "score": 5.0
             },
             {
-              "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
-              "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
-              "ticker": "",
-              "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
-              "source": "VnEconomy",
-              "summary": "Dòng vốn vào các quỹ ETF tại Mỹ giảm mạnh xuống 33,83 tỷ USD, giảm 72,9% so với tuần trước, chủ yếu do dòng tiền đảo chiều rút ròng khỏi ETF cổ phiếu Mỹ.",
-              "score": 8.0
+              "text": "Theo dấu dòng tiền cá mập 30/12: Tự doanh dồn lực mua, khối ngoại ‘thổi làn gió mát’",
+              "title": "Theo dấu dòng tiền cá mập 30/12: Tự doanh dồn lực mua, khối ngoại ‘thổi làn gió mát’",
+              "ticker": "PVD",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3012-tu-doanh-don-luc-mua-khoi-ngoai-8216thoi-lan-gio-mat8217-830-1529635.htm",
+              "source": "Vietstock",
+              "summary": "Trong ngày giao dịch cận kề kết năm, cả hai dòng tiền lớn đều nghiêng về chiều mua. Trong đó, tự doanh công ty chứng khoán gom ròng gần 870 tỷ đồng, hầu như chỉ xoay quanh 2 cái tên PVD và VJC, còn khối ngoại nối dài chuỗi mua ròng sang…",
+              "score": 9.0
             },
             {
               "text": "Không phải lãi suất, tăng trưởng lợi nhuận và vốn ngoại sẽ hỗ trợ tái định giá thị trường năm 2027",
@@ -163,12 +163,12 @@
               "score": 5.0
             },
             {
-              "text": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
-              "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+              "text": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+              "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
               "ticker": "",
-              "link": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
+              "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
               "source": "VnEconomy",
-              "summary": "Với kỳ vọng thanh khoản và khẩu vị rủi ro của nhà đầu tư cải thiện, nhóm cổ phiếu chứng khoán có khả năng mang lại tỷ suất sinh lời tốt trong nhịp phục hồi của thị trường nhờ hệ số beta cao và sự cộng hưởng từ tăng trưởng lợi nhuận.",
+              "summary": "Dòng vốn vào các quỹ ETF tại Mỹ giảm mạnh xuống 33,83 tỷ USD, giảm 72,9% so với tuần trước, chủ yếu do dòng tiền đảo chiều rút ròng khỏi ETF cổ phiếu Mỹ.",
               "score": 8.0
             }
           ]
@@ -186,6 +186,15 @@
               "source": "CafeF",
               "summary": "HĐQT Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận (HoSE: PNJ) vừa công bố Nghị quyết thông qua việc triệu tập Đại hội đồng cổ đông (ĐHĐCĐ) bất thường lần 1 năm 2027.",
               "score": 8.0
+            },
+            {
+              "text": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+              "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+              "ticker": "",
+              "link": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+              "source": "CafeF",
+              "summary": "Tiếp nối thành công của thương vụ IPO ấn tượng, ngay trước thời khắc chính thức chào sàn HOSE, Hội đồng Quản trị HD Securities đã thông qua việc chốt danh sách cổ đông để lấy ý kiến về chủ trương trình ĐHĐCĐ phương án chia cổ tức bằng ti…",
+              "score": 7.0
             },
             {
               "text": "Tân binh 1,8 tỷ USD chào sàn chứng khoán vào ngày chốt sổ năm 2026 có gì đặc biệt?",
@@ -239,15 +248,6 @@
               "link": "https://cafef.vn/viettel-lap-ky-luc-tang-truong-182-nam-2026-dong-gop-448-nghin-ty-dong-vao-ngan-sach-188261230125822905.chn",
               "source": "CafeF",
               "summary": "Năm 2026, Tập đoàn Viettel ghi nhận mức tăng trưởng 18,2% - cao nhất trong 10 năm qua, nộp ngân sách 44,8 nghìn tỷ đồng. Không chỉ bứt phá ở thị trường nước ngoài với lợi nhuận gần 800 triệu USD, Viettel còn chính thức mở rộng đầu tư san…",
-              "score": 6.0
-            },
-            {
-              "text": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-              "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-              "ticker": "",
-              "link": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-              "source": "CafeF",
-              "summary": "Trong bối cảnh các quỹ đầu tư đảo chiều bán ròng mạnh nhóm cổ phiếu ngân hàng, cổ phiếu này lại ghi nhận diễn biến trái ngược.",
               "score": 6.0
             }
           ]
