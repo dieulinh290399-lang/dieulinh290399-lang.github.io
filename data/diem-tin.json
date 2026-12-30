@@ -4,13 +4,22 @@
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": true,
-      "updated": "2026-12-30T11:30:57Z",
+      "updated": "2026-12-30T12:04:28Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Quốc hội Mỹ sắp bỏ phiếu ngăn Tổng thống Trump cho tấn công Cuba lần nữa",
+              "title": "Quốc hội Mỹ sắp bỏ phiếu ngăn Tổng thống Trump cho tấn công Cuba lần nữa",
+              "ticker": "",
+              "link": "https://tuoitre.vn/quoc-hoi-my-sap-bo-phieu-ngan-tong-thong-trump-cho-tan-cong-cuba-lan-nua-100261230150410824.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Đảng Dân chủ sẽ tổ chức bỏ phiếu về nghị quyết nhằm ngăn các hoạt động quân sự của Mỹ ở Cuba vào ngày 5-1.",
+              "score": 11.5
+            },
             {
               "text": "Bảng Anh chạm đáy 52 tuần khi đô la tăng nhờ kỳ vọng Fed tăng lãi suất",
               "title": "Bảng Anh chạm đáy 52 tuần khi đô la tăng nhờ kỳ vọng Fed tăng lãi suất",
@@ -55,15 +64,6 @@
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Ba (29/12), khi lợi suất trái phiếu kho bạc Mỹ tăng gây áp lực lên giá cổ phiếu...",
               "score": 7.0
-            },
-            {
-              "text": "Tại Liên hợp quốc, Việt Nam kêu gọi chấm dứt ngay các cuộc tấn công quân sự nhằm vào Cuba",
-              "title": "Tại Liên hợp quốc, Việt Nam kêu gọi chấm dứt ngay các cuộc tấn công quân sự nhằm vào Cuba",
-              "ticker": "",
-              "link": "https://tuoitre.vn/tai-lien-hop-quoc-viet-nam-keu-goi-cham-dut-ngay-cac-cuoc-tan-cong-quan-su-nham-vao-cuba-100261230080841455.htm",
-              "source": "Tuổi Trẻ",
-              "summary": "Đại sứ Đỗ Hùng Việt, Trưởng phái đoàn Việt Nam tại Liên hợp quốc, đã tham dự và phát biểu khi Hội đồng Bảo an tổ chức họp khẩn về tình hình Cuba sau cuộc tấn công quân sự của Mỹ nhằm vào đảo quốc Caribe.",
-              "score": 6.5
             },
             {
               "text": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
@@ -145,12 +145,12 @@
               "score": 8.0
             },
             {
-              "text": "Năm 2027: Đồng Tháp hướng tới tăng trưởng từ 9%, xuất khẩu 10,9 tỷ USD",
-              "title": "Năm 2027: Đồng Tháp hướng tới tăng trưởng từ 9%, xuất khẩu 10,9 tỷ USD",
+              "text": "TP HCM thu hút gần 22 tỷ USD vốn FDI năm 2026",
+              "title": "TP HCM thu hút gần 22 tỷ USD vốn FDI năm 2026",
               "ticker": "",
-              "link": "https://baochinhphu.vn/nam-2027-dong-thap-huong-toi-tang-truong-tu-9-xuat-khau-109-ty-usd-102261230153504849.htm",
-              "source": "Báo Chính phủ",
-              "summary": "(Chinhphu.vn) - Ngày 30/12, HĐND tỉnh Đồng Tháp khóa XI, nhiệm kỳ 2026-2031 khai mạc Kỳ họp thứ 9, kỳ họp thường lệ cuối năm đầu tiên của nhiệm kỳ.",
+              "link": "https://vnexpress.net/tp-hcm-thu-hut-gan-22-ty-usd-von-fdi-nam-2026-5161884.html",
+              "source": "VnExpress",
+              "summary": "Vốn ngoại vào TP HCM năm 2026 dự kiến đạt gần 22 tỷ USD, gấp đôi kế hoạch, góp phần đưa tăng trưởng GRDP đạt 10,12%.",
               "score": 9.0
             },
             {
@@ -163,13 +163,13 @@
               "score": 8.0
             },
             {
-              "text": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-              "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
+              "text": "Năm 2027: Đồng Tháp hướng tới tăng trưởng từ 9%, xuất khẩu 10,9 tỷ USD",
+              "title": "Năm 2027: Đồng Tháp hướng tới tăng trưởng từ 9%, xuất khẩu 10,9 tỷ USD",
               "ticker": "",
-              "link": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-              "source": "CafeF",
-              "summary": "Theo báo cáo của VBMA, giá trị giao dịch trái phiếu doanh nghiệp riêng lẻ bình quân trong tuần từ ngày 21/12-25/12/2026 đạt 7.710 tỷ đồng/ngày, giảm 30% so với tuần trước.",
-              "score": 8.5
+              "link": "https://baochinhphu.vn/nam-2027-dong-thap-huong-toi-tang-truong-tu-9-xuat-khau-109-ty-usd-102261230153504849.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Ngày 30/12, HĐND tỉnh Đồng Tháp khóa XI, nhiệm kỳ 2026-2031 khai mạc Kỳ họp thứ 9, kỳ họp thường lệ cuối năm đầu tiên của nhiệm kỳ.",
+              "score": 9.0
             }
           ]
         },
