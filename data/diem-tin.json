@@ -4,22 +4,13 @@
       "date": "2027-01-01",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
       "draft": true,
-      "updated": "2026-12-31T04:20:12Z",
+      "updated": "2026-12-31T05:21:17Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
-            {
-              "text": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
-              "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
-              "ticker": "",
-              "link": "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm",
-              "source": "VnEconomy",
-              "summary": "Một số ý kiến được đưa ra trong cuộc họp thậm chí còn gợi ý Fed có thể phải tăng lãi suất với bước nhảy lớn hơn...",
-              "score": 11.0
-            },
             {
               "text": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
               "title": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
@@ -30,13 +21,40 @@
               "score": 11.0
             },
             {
+              "text": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
+              "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
+              "ticker": "",
+              "link": "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm",
+              "source": "VnEconomy",
+              "summary": "Một số ý kiến được đưa ra trong cuộc họp thậm chí còn gợi ý Fed có thể phải tăng lãi suất với bước nhảy lớn hơn...",
+              "score": 10.0
+            },
+            {
+              "text": "Giá dầu tăng 4% khi mối đe dọa từ Houthi và nguy cơ tấn công Iran làm dấy lên lo ngại nguồn cung",
+              "title": "Giá dầu tăng 4% khi mối đe dọa từ Houthi và nguy cơ tấn công Iran làm dấy lên lo ngại nguồn cung",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-dau-bien-dong-trai-chieu-khi-ton-kho-my-tang-manh-bu-dap-lo-ngai-tan-cong-o-hormuz-2794016",
+              "source": "Investing",
+              "summary": "",
+              "score": 9.0
+            },
+            {
+              "text": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
+              "title": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
+              "ticker": "",
+              "link": "https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html",
+              "source": "VnExpress",
+              "summary": "Báo Mỹ cho biết Tổng thống Trump đang cân nhắc nối lại chiến dịch quy mô lớn nhằm vào Iran, sau thời gian \"tập kích nhằm mục đích phòng vệ\".",
+              "score": 8.5
+            },
+            {
               "text": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
               "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
               "ticker": "",
               "link": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ tiếp tục giảm điểm trong phiên giao dịch ngày thứ Tư (30/12), khi nhóm cổ phiếu công nghệ vẫn đương đầu áp lực bán mạnh và nhà đầu tư đánh giá triển vọng lãi suất qua biên bản cuộc họp của Cục Dự trữ Liên bang M…",
-              "score": 8.0
+              "score": 7.0
             },
             {
               "text": "Lạm phát CPI Hàn Quốc tăng tốc trong tháng 12, gây áp lực lên ngân hàng trung ương",
@@ -55,24 +73,6 @@
               "source": "Vietstock",
               "summary": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BVH, CTD, FPT, GAS, HAH, MSN, SHB, VJC, VNM, VIB.",
               "score": 6.0
-            },
-            {
-              "text": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
-              "title": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
-              "ticker": "",
-              "link": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-giam-ve-sat-3-500-usd-5162075.html",
-              "source": "VnExpress",
-              "summary": "Sau nhiều phiên liên tiếp đi xuống, giá vàng thế giới đang hướng đến năm giảm mạnh nhất kể từ 2013.",
-              "score": 5.0
-            },
-            {
-              "text": "Cuba bác tin 'đang đàm phán với Mỹ'",
-              "title": "Cuba bác tin 'đang đàm phán với Mỹ'",
-              "ticker": "",
-              "link": "https://vnexpress.net/cuba-bac-tin-dang-dam-phan-voi-my-5162081.html",
-              "source": "VnExpress",
-              "summary": "Thứ trưởng Ngoại giao Cuba cho biết Havana và Washington không tiến hành đàm phán, trái với thông tin do Tổng thống Trump đưa ra.",
-              "score": 4.5
             }
           ]
         },
@@ -91,12 +91,12 @@
               "score": 8.0
             },
             {
-              "text": "Xuất khẩu thủy sản năm 2026 ước đạt 12.5 tỷ USD, cao nhất từ trước đến nay",
-              "title": "Xuất khẩu thủy sản năm 2026 ước đạt 12.5 tỷ USD, cao nhất từ trước đến nay",
+              "text": "Kỷ lục 2026: Vốn FDI cao nhất 17 năm, thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+              "title": "Kỷ lục 2026: Vốn FDI cao nhất 17 năm, thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
               "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/xuat-khau-thuy-san-nam-2026-uoc-dat-125-ty-usd-cao-nhat-tu-truoc-den-nay-2794039",
-              "source": "Investing",
-              "summary": "",
+              "link": "https://cafef.vn/ky-luc-2026-von-fdi-cao-nhat-17-nam-thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-188261231111540208.chn",
+              "source": "CafeF",
+              "summary": "Những con số ấn tượng này được Bộ Tài chính thống kê khi công bố 10 sự kiện nổi bật của ngành Tài chính năm 2026.",
               "score": 9.0
             },
             {
@@ -118,12 +118,12 @@
               "score": 6.5
             },
             {
-              "text": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
-              "title": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
+              "text": "Kỳ 1: Đà tăng của đồng USD trong năm 2026 và dấu ấn điều tiết của Ngân hàng Nhà nước",
+              "title": "Kỳ 1: Đà tăng của đồng USD trong năm 2026 và dấu ấn điều tiết của Ngân hàng Nhà nước",
               "ticker": "",
-              "link": "https://cafef.vn/doanh-nghiep-nang-luong-kin-tieng-huy-dong-300-ty-dong-trai-phieu-ky-han-7-nam-lai-suat-chi-73-nam-thap-hon-nhom-ngan-hang-188261231074237554.chn",
-              "source": "CafeF",
-              "summary": "Thuận Hải Energy vừa hoàn tất phát hành lô trái phiếu riêng lẻ trị giá 300 tỷ đồng, kỳ hạn 7 năm với lãi suất cố định 7,3%/năm. Đáng chú ý, doanh nghiệp cam kết mua lại trước hạn 50% tổng giá trị phát hành theo lộ trình từ năm thứ 3 đến…",
+              "link": "https://vn.investing.com/news/economy-news/ky-1-da-tang-cua-dong-usd-trong-nam-2026-va-dau-an-dieu-tiet-cua-ngan-hang-nha-nuoc-2794060",
+              "source": "Investing",
+              "summary": "",
               "score": 9.0
             },
             {
@@ -145,31 +145,31 @@
               "score": 4.5
             },
             {
-              "text": "Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh, làn sóng AI,...: Những dấu ấn lớn của ngành ngân hàng năm 2026",
-              "title": "Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh, làn sóng AI,...: Những dấu ấn lớn của ngành ngân hàng năm 2026",
+              "text": "Xuất khẩu thủy sản năm 2026 ước đạt 12.5 tỷ USD, cao nhất từ trước đến nay",
+              "title": "Xuất khẩu thủy sản năm 2026 ước đạt 12.5 tỷ USD, cao nhất từ trước đến nay",
               "ticker": "",
-              "link": "https://cafef.vn/tan-thong-doc-thong-tu-50-lai-suat-tang-manh-lan-song-ai-nhung-dau-an-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn",
-              "source": "CafeF",
-              "summary": "Khép lại năm 2026, cùng nhìn lại một năm đầy biến động của ngành ngân hàng....",
-              "score": 7.0
-            },
-            {
-              "text": "Kiều hối về TPHCM năm 2026 ước gần 10 tỷ USD",
-              "title": "Kiều hối về TPHCM năm 2026 ước gần 10 tỷ USD",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/kieu-hoi-ve-tphcm-nam-2026-uoc-gan-10-ty-usd-2794045",
+              "link": "https://vn.investing.com/news/economy-news/xuat-khau-thuy-san-nam-2026-uoc-dat-125-ty-usd-cao-nhat-tu-truoc-den-nay-2794039",
               "source": "Investing",
               "summary": "",
-              "score": 7.0
+              "score": 9.0
             },
             {
-              "text": "Thuế VAT trở lại 10% từ ngày mai, Bộ Tài chính nói gì?",
-              "title": "Thuế VAT trở lại 10% từ ngày mai, Bộ Tài chính nói gì?",
+              "text": "Nhịp đập Thị trường 31/12: Xuất hiện rung lắc nhưng VN-Index kịp bật lại từ tham chiếu",
+              "title": "Nhịp đập Thị trường 31/12: Xuất hiện rung lắc nhưng VN-Index kịp bật lại từ tham chiếu",
               "ticker": "",
-              "link": "https://cafef.vn/thue-vat-tro-lai-10-tu-ngay-mai-bo-tai-chinh-noi-gi-188261231100411607.chn",
+              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-xuat-hien-rung-lac-nhung-vn-index-kip-bat-lai-tu-tham-chieu-1636-1529808.htm",
+              "source": "Vietstock",
+              "summary": "Dù xuất hiện rung lắc sau những phút đầu hưng phấn, VN-Index bật tăng trở lại sau khi chạm tham chiếu.",
+              "score": 4.0
+            },
+            {
+              "text": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
+              "title": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-nghiep-nang-luong-kin-tieng-huy-dong-300-ty-dong-trai-phieu-ky-han-7-nam-lai-suat-chi-73-nam-thap-hon-nhom-ngan-hang-188261231074237554.chn",
               "source": "CafeF",
-              "summary": "Từ ngày 1/1/2027, hàng hóa, dịch vụ thuộc diện được giảm thuế giá trị gia tăng (VAT) từ 10% xuống 8% trong thời gian qua sẽ áp dụng trở lại mức thuế suất 10%.",
-              "score": 5.0
+              "summary": "Thuận Hải Energy vừa hoàn tất phát hành lô trái phiếu riêng lẻ trị giá 300 tỷ đồng, kỳ hạn 7 năm với lãi suất cố định 7,3%/năm. Đáng chú ý, doanh nghiệp cam kết mua lại trước hạn 50% tổng giá trị phát hành theo lộ trình từ năm thứ 3 đến…",
+              "score": 9.0
             }
           ]
         },
@@ -188,13 +188,13 @@
               "score": 7.0
             },
             {
-              "text": "HD Securities chào sàn HOSE với vốn hóa 1,8 tỷ USD: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
-              "title": "HD Securities chào sàn HOSE với vốn hóa 1,8 tỷ USD: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+              "text": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+              "title": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
               "ticker": "",
-              "link": "https://cafef.vn/hd-securities-chao-san-hose-voi-von-hoa-18-ty-usd-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
+              "link": "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
               "source": "CafeF",
               "summary": "Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu của HD Securities chính thức chào sàn HOSE, tiếp nối những dấu mốc lịch sử của thị trường chứng khoán Việt Nam trên hành trình nâng hạng và hội nhập quốc tế. Tiếng cồng HD…",
-              "score": 7.0
+              "score": 6.0
             },
             {
               "text": "SMC: SMC lần thứ ba gia hạn đợt chào bán 36,8 triệu cổ phiếu cho cổ đông",
@@ -204,6 +204,15 @@
               "source": "CafeF",
               "summary": "SMC tiếp tục kéo dài chào bán hơn 36,8 triệu cổ phiếu cho cổ đông tới ngày 19/1/2027.",
               "score": 6.0
+            },
+            {
+              "text": "SHB: Phó Chủ tịch SHB Đỗ Quang Vinh chia sẻ tại Phiên cấp cao Diễn đàn Kinh tế tư nhân Việt Nam 2026",
+              "title": "Phó Chủ tịch SHB Đỗ Quang Vinh chia sẻ tại Phiên cấp cao Diễn đàn Kinh tế tư nhân Việt Nam 2026",
+              "ticker": "SHB",
+              "link": "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn",
+              "source": "CafeF",
+              "summary": "Ông Đỗ Quang Vinh – Phó Chủ tịch HĐQT kiêm Phó Tổng Giám đốc Ngân hàng SHB, Chủ tịch HĐQT Chứng khoán SHS, Ủy viên Đoàn Chủ tịch Hội Doanh nhân trẻ Việt Nam – đã chia sẻ những góc nhìn thực tiễn về nâng cao năng lực quản trị, giúp doanh…",
+              "score": 4.5
             },
             {
               "text": "REE: REE lập hai công ty để làm điện gió hơn 21.000 tỷ đồng, vốn điều lệ ban đầu chỉ 80 tỷ đồng",
@@ -224,21 +233,21 @@
               "score": 4.5
             },
             {
+              "text": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+              "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+              "ticker": "",
+              "link": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
+              "source": "VnExpress",
+              "summary": "Hơn 1,21 tỷ cổ phiếu HDX của HD Securities chính thức giao dịch trên HoSE ngày 31/12, với giá tham chiếu 38.900 đồng một cổ phiếu, hướng đến mục tiêu kết nối dòng vốn toàn cầu.",
+              "score": 4.0
+            },
+            {
               "text": "PNJ: PNJ biến động lớn: 4 lãnh đạo lần lượt xin rời ghế",
               "title": "PNJ biến động lớn: 4 lãnh đạo lần lượt xin rời ghế",
               "ticker": "PNJ",
               "link": "https://cafef.vn/pnj-bien-dong-lon-4-lanh-dao-lan-luot-xin-roi-ghe-188261231110703648.chn",
               "source": "CafeF",
               "summary": "Nhân sự mới nhất xin từ nhiệm là nữ lãnh đạo đã có 36 năm gắn bó với PNJ, từng đảm nhiệm nhiều vị trí quan trọng trong lĩnh vực tài chính của doanh nghiệp.",
-              "score": 4.0
-            },
-            {
-              "text": "VCB: Thêm lãnh đạo cấp cao Vietcombank đăng ký mua cổ phiếu VCB để đầu tư",
-              "title": "Thêm lãnh đạo cấp cao Vietcombank đăng ký mua cổ phiếu VCB để đầu tư",
-              "ticker": "VCB",
-              "link": "https://cafef.vn/them-lanh-dao-cap-cao-vietcombank-dang-ky-mua-co-phieu-vcb-de-dau-tu-188261231080018174.chn",
-              "source": "CafeF",
-              "summary": "Trong tháng 12/2026, ba thành viên Ban điều hành Vietcombank đã đăng ký mua tổng cộng 142.000 cổ phiếu VCB. Trong đó, Tổng Giám đốc Lê Quang Vinh đã hoàn tất mua 19.000 cổ phiếu.",
               "score": 4.0
             }
           ]
