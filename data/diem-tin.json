@@ -4,7 +4,7 @@
       "date": "2027-01-01",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
       "draft": true,
-      "updated": "2026-12-31T15:36:40Z",
+      "updated": "2026-12-31T23:23:06Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -48,6 +48,15 @@
               "score": 9.0
             },
             {
+              "text": "Nvidia kết thúc năm 2026 với mức giảm 28%, mất 1,3 nghìn tỷ USD vốn hóa",
+              "title": "Nvidia kết thúc năm 2026 với mức giảm 28%, mất 1,3 nghìn tỷ USD vốn hóa",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/stock-market-news/nvidia-ket-thuc-nam-2026-voi-muc-giam-28-mat-13-nghin-ty-usd-von-hoa-2794271",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
               "text": "Sở hữu 49% FE Credit, SMFG tiếp tục mở rộng đế chế ngân hàng tại châu Á bằng thương vụ 8 tỷ USD",
               "title": "Sở hữu 49% FE Credit, SMFG tiếp tục mở rộng đế chế ngân hàng tại châu Á bằng thương vụ 8 tỷ USD",
               "ticker": "",
@@ -63,15 +72,6 @@
               "link": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ tiếp tục giảm điểm trong phiên giao dịch ngày thứ Tư (30/12), khi nhóm cổ phiếu công nghệ vẫn đương đầu áp lực bán mạnh và nhà đầu tư đánh giá triển vọng lãi suất qua biên bản cuộc họp của Cục Dự trữ Liên bang M…",
-              "score": 7.0
-            },
-            {
-              "text": "Lạm phát CPI Hàn Quốc tăng tốc trong tháng 12, gây áp lực lên ngân hàng trung ương",
-              "title": "Lạm phát CPI Hàn Quốc tăng tốc trong tháng 12, gây áp lực lên ngân hàng trung ương",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economic-indicators/lam-phat-cpi-han-quoc-tang-toc-trong-thang-12-gay-ap-luc-len-ngan-hang-trung-uong-2794002",
-              "source": "Investing",
-              "summary": "",
               "score": 7.0
             }
           ]
@@ -206,6 +206,15 @@
               "score": 8.0
             },
             {
+              "text": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+              "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
+              "source": "CafeF",
+              "summary": "Trong kịch bản bất lợi được công ty chứng khoán đưa ra, lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống còn khoảng 9.000 tỷ đồng.",
+              "score": 7.0
+            },
+            {
               "text": "TNI: Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
               "title": "Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
               "ticker": "TNI",
@@ -215,39 +224,30 @@
               "score": 7.0
             },
             {
+              "text": "BSR: CTCK dự báo bất ngờ về lợi nhuận BSR sau năm bứt tốc",
+              "title": "CTCK dự báo bất ngờ về lợi nhuận BSR sau năm bứt tốc",
+              "ticker": "BSR",
+              "link": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-bsr-sau-nam-but-toc-188261231225659195.chn",
+              "source": "CafeF",
+              "summary": "Sau một năm lợi nhuận bứt phá mạnh nhờ chênh lệch giá xăng dầu và dầu thô tăng cao, BSR được dự báo sẽ bước vào giai đoạn lợi nhuận hạ nhiệt.",
+              "score": 6.0
+            },
+            {
+              "text": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+              "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+              "ticker": "",
+              "link": "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn",
+              "source": "CafeF",
+              "summary": "Ngày 28/12, bảng thống kê chỉ ghi nhận khối ngoại mua ròng 21 tỷ đồng ở cổ phiếu này. Cùng ngày, một thương vụ hơn 12.817 tỷ đồng của nhóm nhà đầu tư ngoại hoàn tất bên ngoài sàn.",
+              "score": 6.0
+            },
+            {
               "text": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
               "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
               "ticker": "",
               "link": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
               "source": "VnEconomy",
               "summary": "Dự báo VN-Index dao động trong vùng 1.648–2.261 điểm, kịch bản cơ sở đạt 1.994 điểm (tăng 20,2% so với ngày 15/12/2026), trong đó tăng trưởng EPS và định giá đóng góp gần tương đương nhau.",
-              "score": 6.0
-            },
-            {
-              "text": "HDX: Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
-              "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
-              "ticker": "HDX",
-              "link": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
-              "source": "VnExpress",
-              "summary": "Hơn 1,21 tỷ cổ phiếu HDX của HD Securities chính thức giao dịch trên HoSE ngày 31/12, với giá tham chiếu 38.900 đồng một cổ phiếu, hướng đến mục tiêu kết nối dòng vốn toàn cầu.",
-              "score": 6.0
-            },
-            {
-              "text": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
-              "title": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
-              "ticker": "",
-              "link": "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
-              "source": "CafeF",
-              "summary": "Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu của HD Securities chính thức chào sàn HOSE, tiếp nối những dấu mốc lịch sử của thị trường chứng khoán Việt Nam trên hành trình nâng hạng và hội nhập quốc tế. Tiếng cồng HD…",
-              "score": 6.0
-            },
-            {
-              "text": "SMC: SMC lần thứ ba gia hạn đợt chào bán 36,8 triệu cổ phiếu cho cổ đông",
-              "title": "SMC lần thứ ba gia hạn đợt chào bán 36,8 triệu cổ phiếu cho cổ đông",
-              "ticker": "SMC",
-              "link": "https://cafef.vn/smc-lan-thu-ba-gia-han-dot-chao-ban-368-trieu-co-phieu-cho-co-dong-188261231073542953.chn",
-              "source": "CafeF",
-              "summary": "SMC tiếp tục kéo dài chào bán hơn 36,8 triệu cổ phiếu cho cổ đông tới ngày 19/1/2027.",
               "score": 6.0
             }
           ]
