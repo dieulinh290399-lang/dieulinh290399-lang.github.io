@@ -1,6 +1,134 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
+      "draft": true,
+      "updated": "2026-12-31T02:19:58Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
+              "title": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tong-thong-trump-chinh-thuc-thong-bao-toi-quoc-hoi-vu-tan-cong-cuba-havana-tuyen-bo-khong-khuat-phuc-100261231070856128.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Tổng thống Trump đã có thư gửi Chủ tịch lâm thời Thượng viện Mỹ về vụ tấn công Cuba hôm 28-12. Trong khi đó, Chủ tịch Cuba Diaz-Canel tuyên bố đất nước này sẽ không khuất phục trước Mỹ.",
+              "score": 11.0
+            },
+            {
+              "text": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
+              "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
+              "ticker": "",
+              "link": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
+              "source": "VnEconomy",
+              "summary": "Thị trường chứng khoán Mỹ tiếp tục giảm điểm trong phiên giao dịch ngày thứ Tư (30/12), khi nhóm cổ phiếu công nghệ vẫn đương đầu áp lực bán mạnh và nhà đầu tư đánh giá triển vọng lãi suất qua biên bản cuộc họp của Cục Dự trữ Liên bang M…",
+              "score": 7.0
+            },
+            {
+              "text": "Lạm phát CPI Hàn Quốc tăng tốc trong tháng 12, gây áp lực lên ngân hàng trung ương",
+              "title": "Lạm phát CPI Hàn Quốc tăng tốc trong tháng 12, gây áp lực lên ngân hàng trung ương",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economic-indicators/lam-phat-cpi-han-quoc-tang-toc-trong-thang-12-gay-ap-luc-len-ngan-hang-trung-uong-2794002",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Vàng hướng tới tháng giảm thứ 4 liên tiếp do Fed diều hâu",
+              "title": "Vàng hướng tới tháng giảm thứ 4 liên tiếp do Fed diều hâu",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/vang-huong-toi-thang-giam-thu-4-lien-tiep-do-fed-dieu-hau-2794027",
+              "source": "Investing",
+              "summary": "",
+              "score": 5.0
+            },
+            {
+              "text": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
+              "title": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
+              "ticker": "",
+              "link": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-giam-ve-sat-3-500-usd-5162075.html",
+              "source": "VnExpress",
+              "summary": "Sau nhiều phiên liên tiếp đi xuống, giá vàng thế giới đang hướng đến năm giảm mạnh nhất kể từ 2013.",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "ticker": "",
+              "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
+              "source": "VnEconomy",
+              "summary": "Theo lộ trình được VnDirect dự báo, Việt Nam được kỳ vọng vào danh sách theo dõi nâng hạng của MSCI (Watch List) trong tháng 6/2027. Sau đó, kịch bản lạc quan đặt mục tiêu nâng hạng vào tháng 6/2028, trong khi kịch bản cơ sở hướng tới th…",
+              "score": 8.0
+            },
+            {
+              "text": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
+              "title": "Doanh nghiệp năng lượng “kín tiếng” huy động 300 tỷ đồng trái phiếu kỳ hạn 7 năm, lãi suất chỉ 7,3%/năm, thấp hơn nhóm ngân hàng",
+              "ticker": "",
+              "link": "https://cafef.vn/doanh-nghiep-nang-luong-kin-tieng-huy-dong-300-ty-dong-trai-phieu-ky-han-7-nam-lai-suat-chi-73-nam-thap-hon-nhom-ngan-hang-188261231074237554.chn",
+              "source": "CafeF",
+              "summary": "Thuận Hải Energy vừa hoàn tất phát hành lô trái phiếu riêng lẻ trị giá 300 tỷ đồng, kỳ hạn 7 năm với lãi suất cố định 7,3%/năm. Đáng chú ý, doanh nghiệp cam kết mua lại trước hạn 50% tổng giá trị phát hành theo lộ trình từ năm thứ 3 đến…",
+              "score": 9.0
+            },
+            {
+              "text": "Lịch nghỉ Tết Dương lịch 2027 của hệ thống ngân hàng",
+              "title": "Lịch nghỉ Tết Dương lịch 2027 của hệ thống ngân hàng",
+              "ticker": "",
+              "link": "https://cafef.vn/lich-nghi-tet-duong-lich-2027-cua-he-thong-ngan-hang-188261231084800992.chn",
+              "source": "CafeF",
+              "summary": "Những ngày cuối năm 2026, các ngân hàng thương mại đã phát đi thông báo về lịch nghỉ giao dịch dịp Tết Dương lịch 2027, đồng thời hướng dẫn khách hàng chủ động sắp xếp các giao dịch và sử dụng kênh ngân hàng điện tử trong thời gian nghỉ lễ.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "SMC: SMC lần thứ ba gia hạn đợt chào bán 36,8 triệu cổ phiếu cho cổ đông",
+              "title": "SMC lần thứ ba gia hạn đợt chào bán 36,8 triệu cổ phiếu cho cổ đông",
+              "ticker": "SMC",
+              "link": "https://cafef.vn/smc-lan-thu-ba-gia-han-dot-chao-ban-368-trieu-co-phieu-cho-co-dong-188261231073542953.chn",
+              "source": "CafeF",
+              "summary": "SMC tiếp tục kéo dài chào bán hơn 36,8 triệu cổ phiếu cho cổ đông tới ngày 19/1/2027.",
+              "score": 6.0
+            },
+            {
+              "text": "ANT: Antesco (ANT) đổi mới quản trị và điều hành: Tăng tốc cho mục tiêu vượt 100 triệu USD năm 2027",
+              "title": "Antesco (ANT) đổi mới quản trị và điều hành: Tăng tốc cho mục tiêu vượt 100 triệu USD năm 2027",
+              "ticker": "ANT",
+              "link": "https://cafef.vn/antesco-ant-doi-moi-quan-tri-va-dieu-hanh-tang-toc-cho-muc-tieu-vuot-100-trieu-usd-nam-2027-188261230170908966.chn",
+              "source": "CafeF",
+              "summary": "Việc sắp xếp lại bộ máy diễn ra trước thời điểm nhà máy Antafood và hệ thống SAP ERP đi vào vận hành, trong bối cảnh lợi nhuận 2026 chịu sức ép chi phí.",
+              "score": 4.5
+            },
+            {
+              "text": "VCB: Thêm lãnh đạo cấp cao Vietcombank đăng ký mua cổ phiếu VCB để đầu tư",
+              "title": "Thêm lãnh đạo cấp cao Vietcombank đăng ký mua cổ phiếu VCB để đầu tư",
+              "ticker": "VCB",
+              "link": "https://cafef.vn/them-lanh-dao-cap-cao-vietcombank-dang-ky-mua-co-phieu-vcb-de-dau-tu-188261231080018174.chn",
+              "source": "CafeF",
+              "summary": "Trong tháng 12/2026, ba thành viên Ban điều hành Vietcombank đã đăng ký mua tổng cộng 142.000 cổ phiếu VCB. Trong đó, Tổng Giám đốc Lê Quang Vinh đã hoàn tất mua 19.000 cổ phiếu.",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 31/12",
       "draft": false,
