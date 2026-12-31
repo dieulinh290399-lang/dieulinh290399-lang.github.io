@@ -4,7 +4,7 @@
       "date": "2027-01-01",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
       "draft": true,
-      "updated": "2026-12-31T05:21:17Z",
+      "updated": "2026-12-31T06:16:11Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -179,6 +179,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "VIC: Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
+              "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
+              "ticker": "VIC",
+              "link": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
+              "source": "VnEconomy",
+              "summary": "Gần như toàn bộ thời gian giao dịch của phiên sáng nay VN-Index “xanh” nhờ sự nâng đỡ từ nhóm cổ phiếu blue-chips. Tuy VIC và VHM tăng yếu nhưng cổ phiếu ngân hàng, chứng khoán đã thay thế kịp thời. Nền thanh khoản cực thấp cho thấy hiệu…",
+              "score": 10.0
+            },
+            {
               "text": "TNI: Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
               "title": "Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
               "ticker": "TNI",
@@ -233,21 +242,12 @@
               "score": 4.5
             },
             {
-              "text": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
-              "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+              "text": "Con trai cả tỷ phú Phạm Nhật Vượng làm CEO tại một công ty bất động sản 44 tỷ đồng",
+              "title": "Con trai cả tỷ phú Phạm Nhật Vượng làm CEO tại một công ty bất động sản 44 tỷ đồng",
               "ticker": "",
-              "link": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
-              "source": "VnExpress",
-              "summary": "Hơn 1,21 tỷ cổ phiếu HDX của HD Securities chính thức giao dịch trên HoSE ngày 31/12, với giá tham chiếu 38.900 đồng một cổ phiếu, hướng đến mục tiêu kết nối dòng vốn toàn cầu.",
-              "score": 4.0
-            },
-            {
-              "text": "PNJ: PNJ biến động lớn: 4 lãnh đạo lần lượt xin rời ghế",
-              "title": "PNJ biến động lớn: 4 lãnh đạo lần lượt xin rời ghế",
-              "ticker": "PNJ",
-              "link": "https://cafef.vn/pnj-bien-dong-lon-4-lanh-dao-lan-luot-xin-roi-ghe-188261231110703648.chn",
+              "link": "https://cafef.vn/con-trai-ca-ty-phu-pham-nhat-vuong-lam-ceo-tai-mot-cong-ty-bat-dong-san-44-ty-dong-188261231122248157.chn",
               "source": "CafeF",
-              "summary": "Nhân sự mới nhất xin từ nhiệm là nữ lãnh đạo đã có 36 năm gắn bó với PNJ, từng đảm nhiệm nhiều vị trí quan trọng trong lĩnh vực tài chính của doanh nghiệp.",
+              "summary": "Ông Phạm Nhật Quân Anh đứng tên Tổng giám đốc một công ty có vốn điều lệ hơn 44 tỷ đồng, đăng ký hoạt động trong 45 ngành nghề kinh doanh.",
               "score": 4.0
             }
           ]
