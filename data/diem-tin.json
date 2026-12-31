@@ -4,7 +4,7 @@
       "date": "2027-01-01",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
       "draft": true,
-      "updated": "2026-12-31T12:34:54Z",
+      "updated": "2026-12-31T13:48:58Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -82,13 +82,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Chứng khoán mất hơn 200 điểm trong năm 2026",
-              "title": "Chứng khoán mất hơn 200 điểm trong năm 2026",
-              "ticker": "",
-              "link": "https://cafef.vn/chung-khoan-mat-hon-200-diem-trong-nam-2026-18826123117245521.chn",
-              "source": "CafeF",
-              "summary": "Sau khi lập đỉnh lịch sử hồi tháng 5, thị trường chứng khoán trải qua nhiều tháng điều chỉnh. VN-Index khép lại năm 2026 giảm 204 điểm, dù có ba phiên tăng liên tiếp vào những ngày cuối năm.",
-              "score": 9.5
+              "text": "Theo dấu dòng tiền cá mập 31/12: Cổ phiếu ngân hàng hút tiền phiên cuối năm",
+              "title": "Theo dấu dòng tiền cá mập 31/12: Cổ phiếu ngân hàng hút tiền phiên cuối năm",
+              "ticker": "VCB",
+              "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3112-co-phieu-ngan-hang-hut-tien-phien-cuoi-nam-830-1530240.htm",
+              "source": "Vietstock",
+              "summary": "VCB và VIB lần lượt dẫn đầu danh sách mua ròng của khối ngoại và tự doanh trong phiên cuối năm 2026, khi hai nhóm cùng giải ngân ròng gần 660 tỷ đồng.",
+              "score": 10.0
             },
             {
               "text": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam",
@@ -109,13 +109,13 @@
               "score": 5.0
             },
             {
-              "text": "Chứng khoán giảm gần 205 điểm trong năm 2026",
-              "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
+              "text": "Chứng khoán mất hơn 200 điểm trong năm 2026",
+              "title": "Chứng khoán mất hơn 200 điểm trong năm 2026",
               "ticker": "",
-              "link": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
-              "source": "VnExpress",
-              "summary": "VN-Index tăng nhẹ ở phiên cuối, chốt năm nay ở mức sát 1.580 điểm, giảm gần 11,5% và là năm giảm mạnh nhất kể từ 2022.",
-              "score": 8.5
+              "link": "https://cafef.vn/chung-khoan-mat-hon-200-diem-trong-nam-2026-18826123117245521.chn",
+              "source": "CafeF",
+              "summary": "Sau khi lập đỉnh lịch sử hồi tháng 5, thị trường chứng khoán trải qua nhiều tháng điều chỉnh. VN-Index khép lại năm 2026 giảm 204 điểm, dù có ba phiên tăng liên tiếp vào những ngày cuối năm.",
+              "score": 9.5
             },
             {
               "text": "Tăng trưởng GDP Việt Nam lọt nhóm dẫn đầu thế giới trong 2026, chuyên gia dự báo thời điểm quy mô GDP vượt 1.000 tỷ USD, lọt TOP 25 thế giới, vượt Thái Lan, Singapore, Malaysia",
@@ -136,13 +136,13 @@
               "score": 5.0
             },
             {
-              "text": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
-              "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "text": "Chứng khoán giảm gần 205 điểm trong năm 2026",
+              "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
               "ticker": "",
-              "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
-              "source": "VnEconomy",
-              "summary": "Theo lộ trình được VnDirect dự báo, Việt Nam được kỳ vọng vào danh sách theo dõi nâng hạng của MSCI (Watch List) trong tháng 6/2027. Sau đó, kịch bản lạc quan đặt mục tiêu nâng hạng vào tháng 6/2028, trong khi kịch bản cơ sở hướng tới th…",
-              "score": 8.0
+              "link": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
+              "source": "VnExpress",
+              "summary": "VN-Index tăng nhẹ ở phiên cuối, chốt năm nay ở mức sát 1.580 điểm, giảm gần 11,5% và là năm giảm mạnh nhất kể từ 2022.",
+              "score": 8.5
             },
             {
               "text": "Kỷ lục 2026: Vốn FDI cao nhất 17 năm, thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
@@ -154,13 +154,13 @@
               "score": 9.0
             },
             {
-              "text": "Vốn hóa thị trường chứng khoán Việt Nam năm 2026 đạt 9.3 triệu tỷ đồng",
-              "title": "Vốn hóa thị trường chứng khoán Việt Nam năm 2026 đạt 9.3 triệu tỷ đồng",
+              "text": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
               "ticker": "",
-              "link": "https://vn.investing.com/news/stock-market-news/von-hoa-thi-truong-chung-khoan-viet-nam-nam-2026-dat-93-trieu-ty-dong-2794149",
-              "source": "Investing",
-              "summary": "",
-              "score": 7.0
+              "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
+              "source": "VnEconomy",
+              "summary": "Theo lộ trình được VnDirect dự báo, Việt Nam được kỳ vọng vào danh sách theo dõi nâng hạng của MSCI (Watch List) trong tháng 6/2027. Sau đó, kịch bản lạc quan đặt mục tiêu nâng hạng vào tháng 6/2028, trong khi kịch bản cơ sở hướng tới th…",
+              "score": 8.0
             },
             {
               "text": "Kỳ 1: Đà tăng của đồng USD trong năm 2026 và dấu ấn điều tiết của Ngân hàng Nhà nước",
@@ -195,6 +195,15 @@
               "source": "VnEconomy",
               "summary": "Gần như toàn bộ thời gian giao dịch của phiên sáng nay VN-Index “xanh” nhờ sự nâng đỡ từ nhóm cổ phiếu blue-chips. Tuy VIC và VHM tăng yếu nhưng cổ phiếu ngân hàng, chứng khoán đã thay thế kịp thời. Nền thanh khoản cực thấp cho thấy hiệu…",
               "score": 9.0
+            },
+            {
+              "text": "PVC: PVChem (PVC) đạt doanh thu kỷ lục 7.500 tỷ đồng, triển khai tăng vốn gần gấp đôi",
+              "title": "PVChem (PVC) đạt doanh thu kỷ lục 7.500 tỷ đồng, triển khai tăng vốn gần gấp đôi",
+              "ticker": "PVC",
+              "link": "https://cafef.vn/pvchem-pvc-dat-doanh-thu-ky-luc-7500-ty-dong-trien-khai-tang-von-gan-gap-doi-188261231203931544.chn",
+              "source": "CafeF",
+              "summary": "Sau năm thứ hai liên tiếp ghi nhận mức tăng trưởng doanh thu hai con số, PVChem bước vào năm 2027 với trọng tâm tăng tốc đầu tư, mở rộng năng lực sản xuất và nâng cao hiệu quả kinh doanh. Đợt chào bán cổ phiếu đang triển khai dự kiến bổ…",
+              "score": 8.0
             },
             {
               "text": "TNI: Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
@@ -240,15 +249,6 @@
               "source": "CafeF",
               "summary": "SMC tiếp tục kéo dài chào bán hơn 36,8 triệu cổ phiếu cho cổ đông tới ngày 19/1/2027.",
               "score": 6.0
-            },
-            {
-              "text": "Becamex hé lộ kế hoạch đầu tư 353.000 tỷ đồng: Từ khu công nghiệp, metro đến nhà ở xã hội, tính huy động vốn qua IPO, M&A",
-              "title": "Becamex hé lộ kế hoạch đầu tư 353.000 tỷ đồng: Từ khu công nghiệp, metro đến nhà ở xã hội, tính huy động vốn qua IPO, M&A",
-              "ticker": "",
-              "link": "https://cafef.vn/becamex-he-lo-ke-hoach-dau-tu-353000-ty-dong-tu-khu-cong-nghiep-metro-den-nha-o-xa-hoi-tinh-huy-dong-von-qua-ipo-ma-188261231175641872.chn",
-              "source": "CafeF",
-              "summary": "Ngoài danh mục đầu tư quy mô lớn, Becamex đồng thời tính đến việc tái cơ cấu các đơn vị thành viên và huy động vốn từ thị trường chứng khoán và nhiều kênh khác để triển khai các dự án trọng điểm.",
-              "score": 5.5
             }
           ]
         }
