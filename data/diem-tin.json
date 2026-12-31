@@ -4,13 +4,22 @@
       "date": "2027-01-01",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 01/01",
       "draft": true,
-      "updated": "2026-12-31T08:41:16Z",
+      "updated": "2026-12-31T09:40:34Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Fed diều hành diều hâu, căng thẳng Iran và thuế quan đồng - Điều gì đang tác động thị trường?",
+              "title": "Fed diều hành diều hâu, căng thẳng Iran và thuế quan đồng - Điều gì đang tác động thị trường?",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/fed-dieu-hanh-dieu-hau-cang-thang-iran-va-thue-quan-dong--dieu-gi-dang-tac-dong-thi-truong-2794101",
+              "source": "Investing",
+              "summary": "",
+              "score": 11.0
+            },
             {
               "text": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
               "title": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
@@ -37,15 +46,6 @@
               "source": "Investing",
               "summary": "",
               "score": 9.0
-            },
-            {
-              "text": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
-              "title": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
-              "ticker": "",
-              "link": "https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html",
-              "source": "VnExpress",
-              "summary": "Báo Mỹ cho biết Tổng thống Trump đang cân nhắc nối lại chiến dịch quy mô lớn nhằm vào Iran, sau thời gian \"tập kích nhằm mục đích phòng vệ\".",
-              "score": 8.5
             },
             {
               "text": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
@@ -82,13 +82,13 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
-              "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "text": "Chứng khoán giảm gần 205 điểm trong năm 2026",
+              "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
               "ticker": "",
-              "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
-              "source": "VnEconomy",
-              "summary": "Theo lộ trình được VnDirect dự báo, Việt Nam được kỳ vọng vào danh sách theo dõi nâng hạng của MSCI (Watch List) trong tháng 6/2027. Sau đó, kịch bản lạc quan đặt mục tiêu nâng hạng vào tháng 6/2028, trong khi kịch bản cơ sở hướng tới th…",
-              "score": 8.0
+              "link": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
+              "source": "VnExpress",
+              "summary": "VN-Index tăng nhẹ ở phiên cuối, chốt năm nay ở mức sát 1.580 điểm, giảm gần 11,5% và là năm giảm mạnh nhất kể từ 2022.",
+              "score": 8.5
             },
             {
               "text": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam",
@@ -109,13 +109,13 @@
               "score": 5.0
             },
             {
-              "text": "Nhịp đập Thị trường 31/12: Nhóm vốn hóa lớn tạo lực nâng, VN-Index liên tục cải thiện điểm số",
-              "title": "Nhịp đập Thị trường 31/12: Nhóm vốn hóa lớn tạo lực nâng, VN-Index liên tục cải thiện điểm số",
+              "text": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
+              "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
               "ticker": "",
-              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm",
-              "source": "Vietstock",
-              "summary": "Càng về cuối phiên sáng, điểm số VN-Index ngày càng được cải thiện, qua đó kết phiên sáng tại 1,584.04 điểm, tăng 9.58 điểm. Trong khi đó, UPCoM-Index quay đầu về 119.52 điểm, tương ứng giảm 0.65 điểm.",
-              "score": 6.5
+              "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
+              "source": "VnEconomy",
+              "summary": "Theo lộ trình được VnDirect dự báo, Việt Nam được kỳ vọng vào danh sách theo dõi nâng hạng của MSCI (Watch List) trong tháng 6/2027. Sau đó, kịch bản lạc quan đặt mục tiêu nâng hạng vào tháng 6/2028, trong khi kịch bản cơ sở hướng tới th…",
+              "score": 8.0
             },
             {
               "text": "Tăng trưởng GDP Việt Nam lọt nhóm dẫn đầu thế giới trong 2026, chuyên gia dự báo thời điểm quy mô GDP vượt 1.000 tỷ USD, lọt TOP 25 thế giới, vượt Thái Lan, Singapore, Malaysia",
@@ -136,12 +136,12 @@
               "score": 5.0
             },
             {
-              "text": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
-              "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
+              "text": "Nhịp đập Thị trường 31/12: Nhóm vốn hóa lớn tạo lực nâng, VN-Index liên tục cải thiện điểm số",
+              "title": "Nhịp đập Thị trường 31/12: Nhóm vốn hóa lớn tạo lực nâng, VN-Index liên tục cải thiện điểm số",
               "ticker": "",
-              "link": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
-              "source": "VnEconomy",
-              "summary": "Tính tới cuối tháng 11/2026, chỉ số ngành ngân hàng giảm 5,5% từ đầu năm, thấp hơn mức giảm 7,4% của VN-Index. Sau nhịp hồi phục trong quý 2/2026, cả hai chỉ số trở lại dưới mốc cuối năm 2025 trong nửa cuối năm.",
+              "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm",
+              "source": "Vietstock",
+              "summary": "Càng về cuối phiên sáng, điểm số VN-Index ngày càng được cải thiện, qua đó kết phiên sáng tại 1,584.04 điểm, tăng 9.58 điểm. Trong khi đó, UPCoM-Index quay đầu về 119.52 điểm, tương ứng giảm 0.65 điểm.",
               "score": 6.5
             },
             {
@@ -154,13 +154,13 @@
               "score": 9.0
             },
             {
-              "text": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
-              "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
+              "text": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
+              "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
               "ticker": "",
-              "link": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
+              "link": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
               "source": "VnEconomy",
-              "summary": "Chứng khoán Mirae Asset lưu ý khả năng hiệu ứng lan tỏa của đầu tư công lên thu nhập và tiền gửi có thể diễn ra chậm hơn kỳ vọng.",
-              "score": 4.5
+              "summary": "Tính tới cuối tháng 11/2026, chỉ số ngành ngân hàng giảm 5,5% từ đầu năm, thấp hơn mức giảm 7,4% của VN-Index. Sau nhịp hồi phục trong quý 2/2026, cả hai chỉ số trở lại dưới mốc cuối năm 2025 trong nửa cuối năm.",
+              "score": 6.5
             },
             {
               "text": "Kỳ 1: Đà tăng của đồng USD trong năm 2026 và dấu ấn điều tiết của Ngân hàng Nhà nước",
@@ -179,13 +179,22 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "SSI: HD Securities ngày chào sàn: Thanh khoản “vô địch” thị trường, vốn hóa vượt ngưỡng 2 tỷ USD",
+              "title": "HD Securities ngày chào sàn: Thanh khoản “vô địch” thị trường, vốn hóa vượt ngưỡng 2 tỷ USD",
+              "ticker": "SSI",
+              "link": "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn",
+              "source": "CafeF",
+              "summary": "Với mức tăng 18% trong phiên giao dịch đầu tiên, vốn hóa thị trường của HD Securities đã đạt gần 56.000 tỷ đồng, tương đương khoảng 2,13 tỷ USD, lọt top 3 CTCK giá trị nhất ngành, vượt loạt tên trong ngành như SSI, VPBankS, HSC, Vietcap,…",
+              "score": 9.0
+            },
+            {
               "text": "VIC: Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
               "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
               "ticker": "VIC",
               "link": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
               "source": "VnEconomy",
               "summary": "Gần như toàn bộ thời gian giao dịch của phiên sáng nay VN-Index “xanh” nhờ sự nâng đỡ từ nhóm cổ phiếu blue-chips. Tuy VIC và VHM tăng yếu nhưng cổ phiếu ngân hàng, chứng khoán đã thay thế kịp thời. Nền thanh khoản cực thấp cho thấy hiệu…",
-              "score": 10.0
+              "score": 9.0
             },
             {
               "text": "TNI: Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
@@ -203,6 +212,15 @@
               "link": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
               "source": "VnEconomy",
               "summary": "Dự báo VN-Index dao động trong vùng 1.648–2.261 điểm, kịch bản cơ sở đạt 1.994 điểm (tăng 20,2% so với ngày 15/12/2026), trong đó tăng trưởng EPS và định giá đóng góp gần tương đương nhau.",
+              "score": 6.0
+            },
+            {
+              "text": "HDX: Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+              "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+              "ticker": "HDX",
+              "link": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
+              "source": "VnExpress",
+              "summary": "Hơn 1,21 tỷ cổ phiếu HDX của HD Securities chính thức giao dịch trên HoSE ngày 31/12, với giá tham chiếu 38.900 đồng một cổ phiếu, hướng đến mục tiêu kết nối dòng vốn toàn cầu.",
               "score": 6.0
             },
             {
@@ -224,31 +242,13 @@
               "score": 6.0
             },
             {
-              "text": "SHB: Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-              "title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-              "ticker": "SHB",
-              "link": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
+              "text": "Sau 27 phiên không biết giảm, một cổ phiếu ngân hàng bất ngờ nằm sàn đúng ngày cuối năm",
+              "title": "Sau 27 phiên không biết giảm, một cổ phiếu ngân hàng bất ngờ nằm sàn đúng ngày cuối năm",
+              "ticker": "",
+              "link": "https://cafef.vn/sau-27-phien-khong-biet-giam-mot-co-phieu-ngan-hang-bat-ngo-nam-san-dung-ngay-cuoi-nam-188261231155428884.chn",
               "source": "CafeF",
-              "summary": "Với khoản tiền gửi tiết kiệm kỳ hạn 12 tháng, khách hàng có thể được hưởng lãi suất lên tới 7%/năm. Trong đó, 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên, bao gồm cả những ngân hàng có quy mô lớn nhất hệ thống.",
-              "score": 4.5
-            },
-            {
-              "text": "REE: REE lập hai công ty để làm điện gió hơn 21.000 tỷ đồng, vốn điều lệ ban đầu chỉ 80 tỷ đồng",
-              "title": "REE lập hai công ty để làm điện gió hơn 21.000 tỷ đồng, vốn điều lệ ban đầu chỉ 80 tỷ đồng",
-              "ticker": "REE",
-              "link": "https://cafef.vn/ree-lap-hai-cong-ty-de-lam-dien-gio-hon-21000-ty-dong-von-dieu-le-ban-dau-chi-80-ty-dong-188261231094859302.chn",
-              "source": "CafeF",
-              "summary": "Hai công ty mới của REE có vốn điều lệ ban đầu lần lượt là 30 tỷ và 50 tỷ đồng. Song, hai dự án điện gió mà họ sẽ thực hiện tại Vĩnh Long có tổng mức đầu tư dự kiến hơn 21.000 tỷ đồng, trong đó 75% là vốn vay thương mại.",
-              "score": 4.5
-            },
-            {
-              "text": "ANT: Antesco (ANT) đổi mới quản trị và điều hành: Tăng tốc cho mục tiêu vượt 100 triệu USD năm 2027",
-              "title": "Antesco (ANT) đổi mới quản trị và điều hành: Tăng tốc cho mục tiêu vượt 100 triệu USD năm 2027",
-              "ticker": "ANT",
-              "link": "https://cafef.vn/antesco-ant-doi-moi-quan-tri-va-dieu-hanh-tang-toc-cho-muc-tieu-vuot-100-trieu-usd-nam-2027-188261230170908966.chn",
-              "source": "CafeF",
-              "summary": "Việc sắp xếp lại bộ máy diễn ra trước thời điểm nhà máy Antafood và hệ thống SAP ERP đi vào vận hành, trong bối cảnh lợi nhuận 2026 chịu sức ép chi phí.",
-              "score": 4.5
+              "summary": "Trước khi bất ngờ đảo chiều, cổ phiếu ngân hàng này đã tăng gần 190% chỉ trong hơn một tháng, bất chấp diễn biến ảm đạm của thị trường chứng khoán Việt Nam.",
+              "score": 5.5
             }
           ]
         }
