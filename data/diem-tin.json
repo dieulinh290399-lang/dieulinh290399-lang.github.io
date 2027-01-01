@@ -4,7 +4,7 @@
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": true,
-      "updated": "2027-01-01T14:38:46Z",
+      "updated": "2027-01-01T15:39:07Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -36,15 +36,6 @@
               "link": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm",
               "source": "VnEconomy",
               "summary": "Thị trường chứng khoán Mỹ giảm điểm trong phiên giao dịch ngày thứ Năm (31/12), hoàn tất năm 2026 bằng một chuỗi 4 phiên giảm liên tiếp, khi nhà đầu tư bất an vì thông tin Tổng thống Donald Trump có thể đang cân nhắc mở một đợt tấn công…",
-              "score": 5.0
-            },
-            {
-              "text": "Trước khả năng Mỹ không kích trở lại, Iran tuyên bố cứng rắn 'sẵn sàng chiến đấu'",
-              "title": "Trước khả năng Mỹ không kích trở lại, Iran tuyên bố cứng rắn 'sẵn sàng chiến đấu'",
-              "ticker": "",
-              "link": "https://tuoitre.vn/truoc-kha-nang-my-khong-kich-tro-lai-iran-tuyen-bo-cung-ran-san-sang-chien-dau-100270101084252038.htm",
-              "source": "Tuổi Trẻ",
-              "summary": "Iran tuyên bố sẵn sàng đối đầu nếu Mỹ tiếp tục tấn công, đồng thời thúc đẩy đối thoại với các nước khu vực.",
               "score": 5.0
             },
             {
@@ -197,6 +188,15 @@
               "score": 6.0
             },
             {
+              "text": "ACB: Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+              "title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+              "ticker": "ACB",
+              "link": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn",
+              "source": "CafeF",
+              "summary": "Khảo sát ngày đầu năm 2027 cho thấy có sự chênh lệch lãi suất giữa 2 kênh tiền gửi của các ngân hàng TMCP.",
+              "score": 5.5
+            },
+            {
               "text": "Bất ngờ danh sách cổ phiếu ngân hàng tăng mạnh nhất năm 2026: Vắng bóng những ông lớn, một mã tăng hơn 110%",
               "title": "Bất ngờ danh sách cổ phiếu ngân hàng tăng mạnh nhất năm 2026: Vắng bóng những ông lớn, một mã tăng hơn 110%",
               "ticker": "",
@@ -221,15 +221,6 @@
               "link": "https://cafef.vn/loi-nhuan-mobifone-len-dinh-lich-su-trong-nam-2026-dung-thu-2-toan-nganh-vien-thong-188270101185141192.chn",
               "source": "CafeF",
               "summary": "Khép lại năm 2026 - năm đầu tiên triển khai Chiến lược phát triển đến năm 2030, tầm nhìn 2045, Tổng công ty Viễn thông MobiFone ghi nhận tổng doanh thu hợp nhất ước đạt 35.734 tỷ đồng và lợi nhuận trước thuế hợp nhất gấp 3 lần năm 2025,…",
-              "score": 4.0
-            },
-            {
-              "text": "Gần 2,000 tỷ đồng nộp ngân sách năm 2026, Nam A Bank ghi dấu mức đóng góp cao nhất trong 5 năm qua",
-              "title": "Gần 2,000 tỷ đồng nộp ngân sách năm 2026, Nam A Bank ghi dấu mức đóng góp cao nhất trong 5 năm qua",
-              "ticker": "",
-              "link": "https://vn.investing.com/news/economy-news/gan-2000-ty-dong-nop-ngan-sach-nam-2026-nam-a-bank-ghi-dau-muc-dong-gop-cao-nhat-trong-5-nam-qua-2794372",
-              "source": "Investing",
-              "summary": "",
               "score": 4.0
             }
           ]
