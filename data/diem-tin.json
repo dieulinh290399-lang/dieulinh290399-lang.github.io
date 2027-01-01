@@ -4,13 +4,31 @@
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": true,
-      "updated": "2027-01-01T15:39:07Z",
+      "updated": "2027-01-01T23:20:41Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Tổng thống Trump khẳng định chưa có kế hoạch tấn công Iran",
+              "title": "Tổng thống Trump khẳng định chưa có kế hoạch tấn công Iran",
+              "ticker": "",
+              "link": "https://tuoitre.vn/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-100270101221531981.htm",
+              "source": "Tuổi Trẻ",
+              "summary": "Tổng thống Trump cho biết Mỹ chưa có kế hoạch tấn công Iran, song ông chỉ trích Tehran đang \"hành xử không đúng mực\".",
+              "score": 6.0
+            },
+            {
+              "text": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+              "title": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+              "ticker": "",
+              "link": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+              "source": "VnExpress",
+              "summary": "Hết năm 2026, tỷ phú Elon Musk sở hữu 953,2 tỷ USD, tăng gần 227 tỷ USD so với đầu năm và vượt quy mô GDP dự báo của một số quốc gia.",
+              "score": 5.5
+            },
             {
               "text": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
               "title": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
@@ -46,6 +64,15 @@
               "source": "Investing",
               "summary": "",
               "score": 5.0
+            },
+            {
+              "text": "Nữ hacker Nga bị truy nã vì cáo buộc tấn công tủ lạnh siêu thị châu Âu",
+              "title": "Nữ hacker Nga bị truy nã vì cáo buộc tấn công tủ lạnh siêu thị châu Âu",
+              "ticker": "",
+              "link": "https://vnexpress.net/nu-hacker-nga-bi-truy-na-vi-cao-buoc-tan-cong-tu-lanh-sieu-thi-chau-au-5162668.html",
+              "source": "VnExpress",
+              "summary": "Cảnh sát Đức phát lệnh truy nã nữ hacker Olga Evstratova với cáo buộc tấn công các tủ đông ở siêu thị trên khắp châu Âu.",
+              "score": 4.5
             }
           ]
         },
@@ -55,12 +82,12 @@
           "title": "Trong nước",
           "items": [
             {
-              "text": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
-              "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
+              "text": "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân vào chứng khoán Việt Nam",
+              "title": "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân vào chứng khoán Việt Nam",
               "ticker": "",
-              "link": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm",
-              "source": "VnEconomy",
-              "summary": "Trong phiên giao dịch cuối năm nhà đầu tư nước ngoài mua ròng 317,2 tỷ đồng. Đây là phiên mua ròng thứ tư liên tiếp...",
+              "link": "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn",
+              "source": "CafeF",
+              "summary": "Theo ước tính của VNDIRECT, khoảng 90% dòng vốn thụ động liên quan đến việc FTSE Russell nâng hạng thị trường chứng khoán Việt Nam sẽ được giải ngân trong năm 2027.",
               "score": 8.0
             },
             {
@@ -82,13 +109,13 @@
               "score": 6.0
             },
             {
-              "text": "Nhìn lại dòng vốn ngoại năm 2026: Rút ròng 140 ngàn tỷ, vì sao nâng hạng rồi vẫn không thể giữ chân?",
-              "title": "Nhìn lại dòng vốn ngoại năm 2026: Rút ròng 140 ngàn tỷ, vì sao nâng hạng rồi vẫn không thể giữ chân?",
+              "text": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
+              "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
               "ticker": "",
-              "link": "http://vietstock.vn/2027/01/nhin-lai-dong-von-ngoai-nam-2026-rut-rong-140-ngan-ty-vi-sao-nang-hang-roi-van-khong-the-giu-chan-830-1529755.htm",
-              "source": "Vietstock",
-              "summary": "Khối ngoại bán ròng kỷ lục 140 ngàn tỷ đồng trên HOSE trong năm 2026, bất chấp thị trường chứng khoán Việt Nam đón nhận nhiều kỳ vọng tích cực, trong đó có sự kiện nâng hạng. Bước sang năm 2027, lộ trình nâng hạng tiếp tục được kỳ vọng t…",
-              "score": 5.5
+              "link": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm",
+              "source": "VnEconomy",
+              "summary": "Trong phiên giao dịch cuối năm nhà đầu tư nước ngoài mua ròng 317,2 tỷ đồng. Đây là phiên mua ròng thứ tư liên tiếp...",
+              "score": 8.0
             },
             {
               "text": "Ngân hàng Nhà nước yêu cầu bảo đảm thanh toán an toàn, thông suốt dịp Tết",
@@ -107,6 +134,15 @@
               "source": "Báo Chính phủ",
               "summary": "(Chinhphu.vn) - Năm 2026 ghi dấu những bước tiến quan trọng của ngành Xây dựng trong phát triển kết cấu hạ tầng chiến lược, nâng cao chất lượng đô thị và mở rộng cơ hội an cư cho người dân, tạo nền tảng cho giai đoạn phát triển mới của đ…",
               "score": 4.5
+            },
+            {
+              "text": "Nhìn lại dòng vốn ngoại năm 2026: Rút ròng 140 ngàn tỷ, vì sao nâng hạng rồi vẫn không thể giữ chân?",
+              "title": "Nhìn lại dòng vốn ngoại năm 2026: Rút ròng 140 ngàn tỷ, vì sao nâng hạng rồi vẫn không thể giữ chân?",
+              "ticker": "",
+              "link": "http://vietstock.vn/2027/01/nhin-lai-dong-von-ngoai-nam-2026-rut-rong-140-ngan-ty-vi-sao-nang-hang-roi-van-khong-the-giu-chan-830-1529755.htm",
+              "source": "Vietstock",
+              "summary": "Khối ngoại bán ròng kỷ lục 140 ngàn tỷ đồng trên HOSE trong năm 2026, bất chấp thị trường chứng khoán Việt Nam đón nhận nhiều kỳ vọng tích cực, trong đó có sự kiện nâng hạng. Bước sang năm 2027, lộ trình nâng hạng tiếp tục được kỳ vọng t…",
+              "score": 5.5
             },
             {
               "text": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội",
@@ -133,15 +169,6 @@
               "link": "https://cafef.vn/quang-ninh-lan-dau-thu-ngan-sach-vuot-100000-ty-dong-188270101110402112.chn",
               "source": "CafeF",
               "summary": "Năm 2026, thu ngân sách nhà nước trên địa bàn Quảng Ninh lần đầu vượt 100.000 tỷ đồng, tăng 19,7% so với cùng kỳ và vượt gần 39% dự toán Trung ương giao.",
-              "score": 7.0
-            },
-            {
-              "text": "Thu ngân sách kỷ lục chưa từng có, TPHCM đặt mục tiêu 1,1 triệu tỷ đồng năm 2027",
-              "title": "Thu ngân sách kỷ lục chưa từng có, TPHCM đặt mục tiêu 1,1 triệu tỷ đồng năm 2027",
-              "ticker": "",
-              "link": "https://cafef.vn/thu-ngan-sach-ky-luc-chua-tung-co-tphcm-dat-muc-tieu-11-trieu-ty-dong-nam-2027-188270101072716967.chn",
-              "source": "CafeF",
-              "summary": "Tính đến ngày làm việc cuối cùng của năm 2026, TP.HCM đã thu ngân sách cán mốc 1.001.158 tỷ đồng, vượt 24,6% dự toán Trung ương giao và bằng 1/3 tổng thu cả nước.",
               "score": 7.0
             }
           ]
@@ -170,6 +197,15 @@
               "score": 7.0
             },
             {
+              "text": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị",
+              "title": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị",
+              "ticker": "",
+              "link": "https://cafef.vn/bi-loai-khoi-ro-vn-diamond-mot-co-phieu-bat-dong-san-bat-ngo-duoc-cac-quy-gom-rong-gan-30-trieu-don-vi-188270101224701258.chn",
+              "source": "CafeF",
+              "summary": "Bất chấp việc bị loại khỏi rổ VN-Diamond trong kỳ cơ cấu tháng 11, cổ phiếu này lại dẫn đầu danh sách được các quỹ đầu tư mua ròng mạnh nhất thị trường xét theo khối lượng.",
+              "score": 6.0
+            },
+            {
               "text": "HDC: Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu HDC",
               "title": "Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu HDC",
               "ticker": "HDC",
@@ -188,6 +224,15 @@
               "score": 6.0
             },
             {
+              "text": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm",
+              "title": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm",
+              "ticker": "",
+              "link": "https://cafef.vn/mot-ca-map-dinh-dam-tren-thi-truong-chung-khoan-viet-nam-bi-rut-rong-hon-19000-ty-dong-trong-3-nam-188270101224555908.chn",
+              "source": "CafeF",
+              "summary": "Từng quản lý khối tài sản trị giá hơn 19.000 tỷ đồng, quy mô của quỹ ETF này đến cuối tháng 11/2026 chỉ còn gần 7.500 tỷ đồng.",
+              "score": 5.5
+            },
+            {
               "text": "ACB: Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
               "title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
               "ticker": "ACB",
@@ -204,24 +249,6 @@
               "source": "CafeF",
               "summary": "Trong bối cảnh VN-Index giảm hơn 11% và phần lớn cổ phiếu ngân hàng đi xuống, một số mã vẫn ghi nhận mức tăng trưởng ấn tượng từ 30% đến hơn 110%. Đáng chú ý, cả 5 vị trí dẫn đầu đều thuộc về các ngân hàng có quy mô vừa và nhỏ.",
               "score": 5.0
-            },
-            {
-              "text": "Dabaco đặt mục tiêu lãi sau thuế hơn 1.200 tỷ đồng năm 2027",
-              "title": "Dabaco đặt mục tiêu lãi sau thuế hơn 1.200 tỷ đồng năm 2027",
-              "ticker": "",
-              "link": "https://cafef.vn/dabaco-dat-muc-tieu-lai-sau-thue-hon-1200-ty-dong-nam-2027-188270101185309912.chn",
-              "source": "CafeF",
-              "summary": "Dabaco lên kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu tổng doanh thu dự kiến đạt 33.824 tỷ đồng và lợi nhuận sau thuế 1.239 tỷ đồng.",
-              "score": 4.0
-            },
-            {
-              "text": "Lợi nhuận MobiFone lên đỉnh lịch sử trong năm 2026, đứng thứ 2 toàn ngành viễn thông",
-              "title": "Lợi nhuận MobiFone lên đỉnh lịch sử trong năm 2026, đứng thứ 2 toàn ngành viễn thông",
-              "ticker": "",
-              "link": "https://cafef.vn/loi-nhuan-mobifone-len-dinh-lich-su-trong-nam-2026-dung-thu-2-toan-nganh-vien-thong-188270101185141192.chn",
-              "source": "CafeF",
-              "summary": "Khép lại năm 2026 - năm đầu tiên triển khai Chiến lược phát triển đến năm 2030, tầm nhìn 2045, Tổng công ty Viễn thông MobiFone ghi nhận tổng doanh thu hợp nhất ước đạt 35.734 tỷ đồng và lợi nhuận trước thuế hợp nhất gấp 3 lần năm 2025,…",
-              "score": 4.0
             }
           ]
         }
