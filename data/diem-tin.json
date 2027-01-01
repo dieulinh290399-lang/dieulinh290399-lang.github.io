@@ -4,7 +4,7 @@
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": true,
-      "updated": "2027-01-01T10:38:50Z",
+      "updated": "2027-01-01T11:31:40Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -19,6 +19,15 @@
               "source": "VnEconomy",
               "summary": "Giá vàng thế giới tăng mạnh trong phiên giao dịch ngày thứ Năm (31/12), nhưng hoàn tất năm giảm mạnh nhất trong 13 năm trở lại đây dưới áp lực từ triển vọng lãi suất cao hơn lâu hơn và xu hướng tăng của USD...",
               "score": 5.5
+            },
+            {
+              "text": "Tổng thống Trump tăng thuế quan đối với ô tô Canada lên 35%",
+              "title": "Tổng thống Trump tăng thuế quan đối với ô tô Canada lên 35%",
+              "ticker": "",
+              "link": "https://vneconomy.vn/tong-thong-trump-tang-thue-quan-doi-voi-o-to-canada-len-35.htm",
+              "source": "VnEconomy",
+              "summary": "Vào ngày 31/12, Nhà Trắng cho biết Tổng thống Mỹ Donald Trump đã nâng thuế quan đối với ô tô con và linh kiện ô tô nhập khẩu từ Canada lên 35% từ mức 25% trước đó...",
+              "score": 5.0
             },
             {
               "text": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
