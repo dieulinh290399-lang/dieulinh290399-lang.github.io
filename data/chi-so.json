@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:40:40Z",
+  "updated": "2027-01-01T02:40:32Z",
   "source": "Vietstock",
   "indices": [
     {
@@ -171,6 +171,16 @@
     },
     {
       "date": "2026-12-31",
+      "values": {
+        "VNIndex": 1579.95,
+        "VN30": 1675.51,
+        "LargeCap": 572.8,
+        "MidCap": 1197.86,
+        "SmallCap": 1844.93
+      }
+    },
+    {
+      "date": "2027-01-01",
       "values": {
         "VNIndex": 1579.95,
         "VN30": 1675.51,
