@@ -4,7 +4,7 @@
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": true,
-      "updated": "2027-01-01T08:00:20Z",
+      "updated": "2027-01-01T08:44:17Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -91,12 +91,12 @@
               "score": 5.5
             },
             {
-              "text": "Quảng Ninh lần đầu thu ngân sách vượt 100.000 tỷ đồng",
-              "title": "Quảng Ninh lần đầu thu ngân sách vượt 100.000 tỷ đồng",
+              "text": "Hải Phòng thu ngân sách hơn 211.000 tỷ đồng năm 2026, đứng thứ 3 cả nước",
+              "title": "Hải Phòng thu ngân sách hơn 211.000 tỷ đồng năm 2026, đứng thứ 3 cả nước",
               "ticker": "",
-              "link": "https://cafef.vn/quang-ninh-lan-dau-thu-ngan-sach-vuot-100000-ty-dong-188270101110402112.chn",
+              "link": "https://cafef.vn/hai-phong-thu-ngan-sach-hon-211000-ty-dong-nam-2026-dung-thu-3-ca-nuoc-188270101132035276.chn",
               "source": "CafeF",
-              "summary": "Năm 2026, thu ngân sách nhà nước trên địa bàn Quảng Ninh lần đầu vượt 100.000 tỷ đồng, tăng 19,7% so với cùng kỳ và vượt gần 39% dự toán Trung ương giao.",
+              "summary": "Năm 2026, TP Hải Phòng thu ngân sách đạt hơn 211.256 tỷ đồng, trong đó thu nội địa hơn 104.800 tỷ, thu từ hoạt động xuất nhập khẩu 97.400 tỷ đồng, tiếp tục đứng thứ 3 cả nước.",
               "score": 7.0
             },
             {
@@ -107,6 +107,15 @@
               "source": "Báo Chính phủ",
               "summary": "(Chinhphu.vn) - Năm 2026 ghi dấu những bước tiến quan trọng của ngành Xây dựng trong phát triển kết cấu hạ tầng chiến lược, nâng cao chất lượng đô thị và mở rộng cơ hội an cư cho người dân, tạo nền tảng cho giai đoạn phát triển mới của đ…",
               "score": 4.5
+            },
+            {
+              "text": "Quảng Ninh lần đầu thu ngân sách vượt 100.000 tỷ đồng",
+              "title": "Quảng Ninh lần đầu thu ngân sách vượt 100.000 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/quang-ninh-lan-dau-thu-ngan-sach-vuot-100000-ty-dong-188270101110402112.chn",
+              "source": "CafeF",
+              "summary": "Năm 2026, thu ngân sách nhà nước trên địa bàn Quảng Ninh lần đầu vượt 100.000 tỷ đồng, tăng 19,7% so với cùng kỳ và vượt gần 39% dự toán Trung ương giao.",
+              "score": 7.0
             },
             {
               "text": "Thu ngân sách kỷ lục chưa từng có, TPHCM đặt mục tiêu 1,1 triệu tỷ đồng năm 2027",
@@ -127,12 +136,12 @@
               "score": 6.5
             },
             {
-              "text": "Người dân bớt để tiền trong tài khoản thanh toán: Các ngân hàng làm gì để giữ chân dòng vốn giá rẻ?",
-              "title": "Người dân bớt để tiền trong tài khoản thanh toán: Các ngân hàng làm gì để giữ chân dòng vốn giá rẻ?",
+              "text": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
+              "title": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
               "ticker": "",
-              "link": "https://cafef.vn/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-cac-ngan-hang-lam-gi-de-giu-chan-dong-von-gia-re-188270101130647497.chn",
+              "link": "https://cafef.vn/ngan-hang-nha-nuoc-co-chi-dao-nong-toi-cac-ngan-hang-dip-cuoi-nam-va-tet-nguyen-dan-188270101141520832.chn",
               "source": "CafeF",
-              "summary": "Trong bối cảnh lãi suất huy động khó giảm sâu, các nhà băng đối mặt thách thức giữ chân dòng vốn giá rẻ.",
+              "summary": "Ngân hàng Nhà nước yêu cầu các ngân hàng chủ động phương án ứng phó khi nhu cầu giao dịch tăng đột biến dịp Tết Nguyên đán 2027, chuẩn bị đầy đủ tiền mặt, kịp thời tiếp quỹ ATM và siết chặt các biện pháp phòng, chống gian lận, lừa đảo tr…",
               "score": 4.0
             }
           ]
@@ -142,6 +151,24 @@
           "icon": "⭐",
           "title": "Doanh nghiệp",
           "items": [
+            {
+              "text": "EVF: EVF huy động thành công 500 tỷ đồng trái phiếu “3 không”",
+              "title": "EVF huy động thành công 500 tỷ đồng trái phiếu “3 không”",
+              "ticker": "EVF",
+              "link": "https://cafef.vn/evf-huy-dong-thanh-cong-500-ty-dong-trai-phieu-3-khong-188270101141155846.chn",
+              "source": "CafeF",
+              "summary": "EVF vừa hoàn tất phát hành lô trái phiếu EVFL12603 trị giá 500 tỷ đồng, kỳ hạn 3 năm. Đây là lô trái phiếu “3 không”: Không chuyển đổi, không kèm chứng quyền và không có tài sản đảm bảo.",
+              "score": 7.5
+            },
+            {
+              "text": "OCBS phát hành lô trái phiếu 200 tỷ đồng",
+              "title": "OCBS phát hành lô trái phiếu 200 tỷ đồng",
+              "ticker": "",
+              "link": "https://cafef.vn/ocbs-phat-hanh-lo-trai-phieu-200-ty-dong-188270101141249848.chn",
+              "source": "CafeF",
+              "summary": "OCBS đã phát hành lô trái phiếu mã OCXL12601 trị giá 200 tỷ đồng vào ngày 29/12/2026.",
+              "score": 7.0
+            },
             {
               "text": "BSR: BSR dự kiến lợi nhuận trước thuế năm 2027 vượt 5.000 tỷ đồng",
               "title": "BSR dự kiến lợi nhuận trước thuế năm 2027 vượt 5.000 tỷ đồng",
