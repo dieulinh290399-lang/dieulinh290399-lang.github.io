@@ -4,7 +4,7 @@
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": true,
-      "updated": "2027-01-01T08:44:17Z",
+      "updated": "2027-01-01T09:41:00Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -127,6 +127,15 @@
               "score": 7.0
             },
             {
+              "text": "Không trồng hạt dẻ cười, Việt Nam vẫn thu hơn nửa tỷ USD",
+              "title": "Không trồng hạt dẻ cười, Việt Nam vẫn thu hơn nửa tỷ USD",
+              "ticker": "",
+              "link": "https://vnexpress.net/khong-trong-hat-de-cuoi-viet-nam-van-thu-hon-nua-ty-usd-5162557.html",
+              "source": "VnExpress",
+              "summary": "Gần như không có vùng trồng thương mại, Việt Nam vẫn thu khoảng 637 triệu USD từ xuất khẩu hạt dẻ cười trong 11 tháng, chủ yếu nhờ hàng chế biến.",
+              "score": 6.5
+            },
+            {
               "text": "Dự báo lợi nhuận năm 2026 của 10 ngân hàng",
               "title": "Dự báo lợi nhuận năm 2026 của 10 ngân hàng",
               "ticker": "",
@@ -134,15 +143,6 @@
               "source": "CafeF",
               "summary": "Công ty chứng khoán VCBS vừa có báo cáo dự báo kết quả kinh doanh quý 4/2026 và năm 2027.",
               "score": 6.5
-            },
-            {
-              "text": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
-              "title": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
-              "ticker": "",
-              "link": "https://cafef.vn/ngan-hang-nha-nuoc-co-chi-dao-nong-toi-cac-ngan-hang-dip-cuoi-nam-va-tet-nguyen-dan-188270101141520832.chn",
-              "source": "CafeF",
-              "summary": "Ngân hàng Nhà nước yêu cầu các ngân hàng chủ động phương án ứng phó khi nhu cầu giao dịch tăng đột biến dịp Tết Nguyên đán 2027, chuẩn bị đầy đủ tiền mặt, kịp thời tiếp quỹ ATM và siết chặt các biện pháp phòng, chống gian lận, lừa đảo tr…",
-              "score": 4.0
             }
           ]
         },
@@ -186,6 +186,15 @@
               "source": "CafeF",
               "summary": "Trong bối cảnh VN-Index giảm hơn 11% và phần lớn cổ phiếu ngân hàng đi xuống, một số mã vẫn ghi nhận mức tăng trưởng ấn tượng từ 30% đến hơn 110%. Đáng chú ý, cả 5 vị trí dẫn đầu đều thuộc về các ngân hàng có quy mô vừa và nhỏ.",
               "score": 5.0
+            },
+            {
+              "text": "Gần 2,000 tỷ đồng nộp ngân sách năm 2026, Nam A Bank ghi dấu mức đóng góp cao nhất trong 5 năm qua",
+              "title": "Gần 2,000 tỷ đồng nộp ngân sách năm 2026, Nam A Bank ghi dấu mức đóng góp cao nhất trong 5 năm qua",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/gan-2000-ty-dong-nop-ngan-sach-nam-2026-nam-a-bank-ghi-dau-muc-dong-gop-cao-nhat-trong-5-nam-qua-2794372",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.0
             },
             {
               "text": "NVL: Chủ tịch Novaland và tổ chức liên quan bị bán giải chấp cổ phiếu",
