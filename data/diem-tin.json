@@ -1,6 +1,143 @@
 {
   "items": [
     {
+      "date": "2027-01-03",
+      "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 03/01",
+      "draft": true,
+      "updated": "2027-01-02T04:12:40Z",
+      "sections": [
+        {
+          "key": "the-gioi",
+          "icon": "🌍",
+          "title": "Thế giới",
+          "items": [
+            {
+              "text": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
+              "title": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
+              "ticker": "",
+              "link": "http://vietstock.vn/2027/01/bai-toan-lam-phat-danh-cho-tan-chu-tich-ngan-hang-trung-uong-chau-au-772-1530349.htm",
+              "source": "Vietstock",
+              "summary": "Lạm phát tiêu dùng tại Khu vực đồng tiền chung châu Âu lên tới 3,6% vào cuối năm 2026, mức này giảm nhẹ so với 3,7% của tháng trước đó nhưng vẫn cao hơn đáng kể so với mục tiêu 2% của ECB.",
+              "score": 10.0
+            },
+            {
+              "text": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+              "title": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-27122026-212027-hai-dong-thai-thue-quan-cu-tang-manh-cua-gia-dau-vi-tin-ve-iran-nhin-lai-nam-cu-va-du-bao-ve-nam-moi.htm",
+              "source": "VnEconomy",
+              "summary": "Trong tuần nối giữa năm cũ 2026 và năm mới 2027, Tổng thống Mỹ Donald Trump tiếp tục khẳng định lập trường bảo hộ thương mại bằng những động thái mới về thuế quan.",
+              "score": 9.5
+            },
+            {
+              "text": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
+              "title": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dong-usd-dat-muc-cao-moi-khep-lai-nam-tang-gia-manh-nhat-hon-1-thap-ky.htm",
+              "source": "VnEconomy",
+              "summary": "Đồng USD vừa hoàn tất năm tăng giá mạnh nhất trong hơn 1 thập kỷ trở lại đây, khi các nhà giao dịch đánh giá khả năng Cục Dự trữ Liên bang Mỹ (Fed) tăng tần suất nâng lãi suất trong năm tới.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "key": "trong-nuoc",
+          "icon": "🇻🇳",
+          "title": "Trong nước",
+          "items": [
+            {
+              "text": "Chứng khoán Việt Nam ưu tiên gì để hút vốn ngoại?",
+              "title": "Chứng khoán Việt Nam ưu tiên gì để hút vốn ngoại?",
+              "ticker": "",
+              "link": "https://cafef.vn/chung-khoan-viet-nam-uu-tien-gi-de-hut-von-ngoai-188270102084323794.chn",
+              "source": "CafeF",
+              "summary": "Trao đổi với PV Tiền Phong nhân dịp năm mới 2027, bà Vũ Thị Chân Phương - Chủ tịch Ủy ban Chứng khoán Nhà nước (UBCKNN) - chia sẻ về những ưu tiên cải cách, nâng cao chất lượng thị trường và cải thiện khả năng tiếp cận nhằm duy trì sức h…",
+              "score": 5.0
+            },
+            {
+              "text": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội",
+              "title": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/economy-news/mot-ngan-hang-tang-lai-suat-cho-vay-mua-nha-o-xa-hoi-2794400",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "TP.HCM đặt mục tiêu thu hút 3-5 tỷ USD từ kiều bào, kết nối 1.000 doanh nghiệp",
+              "title": "TP.HCM đặt mục tiêu thu hút 3-5 tỷ USD từ kiều bào, kết nối 1.000 doanh nghiệp",
+              "ticker": "",
+              "link": "https://cafef.vn/tphcm-dat-muc-tieu-thu-hut-3-5-ty-usd-tu-kieu-bao-ket-noi-1000-doanh-nghiep-188270102093346059.chn",
+              "source": "CafeF",
+              "summary": "TP.HCM đặt mục tiêu đến năm 2030 kết nối ít nhất 1.000 doanh nghiệp người Việt Nam ở nước ngoài, thu hút từ 3-5 tỷ USD vốn đầu tư vào hạ tầng, công nghệ cao...",
+              "score": 5.5
+            },
+            {
+              "text": "Hà Nội xác định 4 động lực tăng trưởng kinh tế năm 2027",
+              "title": "Hà Nội xác định 4 động lực tăng trưởng kinh tế năm 2027",
+              "ticker": "",
+              "link": "https://cafef.vn/ha-noi-xac-dinh-4-dong-luc-tang-truong-kinh-te-nam-2027-188270102072512748.chn",
+              "source": "CafeF",
+              "summary": "Năm 2027, Hà Nội đặt mục tiêu tăng trưởng GRDP từ 11,1% trở lên, huy động 870 nghìn tỷ đồng vốn đầu tư toàn xã hội và nâng tỷ trọng kinh tế số lên mức 25% GRDP của Thủ đô.",
+              "score": 5.5
+            },
+            {
+              "text": "ADB: Việt Nam cần nâng chất tăng trưởng, khơi thông nguồn lực tư nhân",
+              "title": "ADB: Việt Nam cần nâng chất tăng trưởng, khơi thông nguồn lực tư nhân",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/adb-viet-nam-can-nang-chat-tang-truong-khoi-thong-nguon-luc-tu-nhan-102270102102906075.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Triển vọng tăng trưởng tích cực mở ra cơ hội để Việt Nam tiến gần hơn tới mục tiêu trở thành quốc gia thu nhập cao. Tuy nhiên, theo Ngân hàng Phát triển châu Á (ADB), duy trì đà tăng trưởng cao trong dài hạn đòi hỏi Việt…",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "key": "doanh-nghiep",
+          "icon": "⭐",
+          "title": "Doanh nghiệp",
+          "items": [
+            {
+              "text": "DBC: Dabaco (DBC) đặt mục tiêu doanh thu năm 2027 hơn 33.800 tỷ đồng, lợi nhuận sau thuế đạt 1.239 tỷ đồng",
+              "title": "Dabaco (DBC) đặt mục tiêu doanh thu năm 2027 hơn 33.800 tỷ đồng, lợi nhuận sau thuế đạt 1.239 tỷ đồng",
+              "ticker": "DBC",
+              "link": "https://cafef.vn/dabaco-dbc-dat-muc-tieu-doanh-thu-nam-2027-hon-33800-ty-dong-loi-nhuan-sau-thue-dat-1239-ty-dong-188270101224516019.chn",
+              "source": "CafeF",
+              "summary": "CTCP Tập đoàn Dabaco Việt Nam (MCK: DBC) vừa thông qua kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu doanh thu hơn 33.800 tỷ đồng và lợi nhuận sau thuế đạt 1.239 tỷ đồng.",
+              "score": 9.0
+            },
+            {
+              "text": "ACV: Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
+              "title": "Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
+              "ticker": "ACV",
+              "link": "https://cafef.vn/hang-loat-lanh-dao-doanh-nghiep-acv-hoa-chat-duc-giang-pnj-lab-bi-khoi-to-trong-nam-2026-rieng-nganh-dien-co-5-chu-tich-hdqt-188270102082816166.chn",
+              "source": "CafeF",
+              "summary": "Từ hàng không, xây dựng, hóa chất đến kinh doanh vàng bạc, đá quý, năm 2026 ghi nhận hàng loạt vụ án kinh tế liên quan đến lãnh đạo các doanh nghiệp tên tuổi trên thị trường.",
+              "score": 5.0
+            },
+            {
+              "text": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+              "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+              "ticker": "",
+              "link": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+              "source": "VnExpress",
+              "summary": "Trung vị cổ phiếu bất động sản nhà ở đã giảm khoảng 40% trong năm qua, do thanh khoản thị trường bất động sản đi xuống và lãi suất cao.",
+              "score": 5.0
+            },
+            {
+              "text": "VCB: Vietcombank ra mắt ứng dụng chuyển tiền từ Mỹ về Việt Nam",
+              "title": "Vietcombank ra mắt ứng dụng chuyển tiền từ Mỹ về Việt Nam",
+              "ticker": "VCB",
+              "link": "https://vnexpress.net/vietcombank-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html",
+              "source": "VnExpress",
+              "summary": "VCB Money ra mắt ứng dụng EZMonex, cho phép khách hàng chuyển tiền trực tuyến từ Mỹ về Việt Nam, theo dõi trạng thái giao dịch và lựa chọn phương thức nhận tiền phù hợp.",
+              "score": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
       "draft": false,
