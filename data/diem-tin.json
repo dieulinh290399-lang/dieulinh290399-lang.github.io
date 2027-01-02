@@ -4,13 +4,22 @@
       "date": "2027-01-03",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 03/01",
       "draft": true,
-      "updated": "2027-01-02T06:02:25Z",
+      "updated": "2027-01-02T07:28:17Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+              "title": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-27122026-212027-hai-dong-thai-thue-quan-cu-tang-manh-cua-gia-dau-vi-tin-ve-iran-nhin-lai-nam-cu-va-du-bao-ve-nam-moi.htm",
+              "source": "VnEconomy",
+              "summary": "Trong tuần nối giữa năm cũ 2026 và năm mới 2027, Tổng thống Mỹ Donald Trump tiếp tục khẳng định lập trường bảo hộ thương mại bằng những động thái mới về thuế quan.",
+              "score": 10.5
+            },
             {
               "text": "Lý do ông Trump tấn công Iran ngay trước giờ đảng Dân chủ kiểm soát quốc hội",
               "title": "Lý do ông Trump tấn công Iran ngay trước giờ đảng Dân chủ kiểm soát quốc hội",
@@ -30,13 +39,22 @@
               "score": 10.0
             },
             {
-              "text": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
-              "title": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+              "text": "Tuần cuối năm 2026: USD-Index vượt lên 107 điểm, tỷ giá ngân hàng và tự do diễn biến trái chiều",
+              "title": "Tuần cuối năm 2026: USD-Index vượt lên 107 điểm, tỷ giá ngân hàng và tự do diễn biến trái chiều",
               "ticker": "",
-              "link": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-27122026-212027-hai-dong-thai-thue-quan-cu-tang-manh-cua-gia-dau-vi-tin-ve-iran-nhin-lai-nam-cu-va-du-bao-ve-nam-moi.htm",
+              "link": "https://vn.investing.com/news/economy-news/tuan-cuoi-nam-2026-usdindex-vuot-len-107-diem-ty-gia-ngan-hang-va-tu-do-dien-bien-trai-chieu-2794421",
+              "source": "Investing",
+              "summary": "",
+              "score": 7.0
+            },
+            {
+              "text": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
+              "title": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
+              "ticker": "",
+              "link": "https://vneconomy.vn/dong-usd-dat-muc-cao-moi-khep-lai-nam-tang-gia-manh-nhat-hon-1-thap-ky.htm",
               "source": "VnEconomy",
-              "summary": "Trong tuần nối giữa năm cũ 2026 và năm mới 2027, Tổng thống Mỹ Donald Trump tiếp tục khẳng định lập trường bảo hộ thương mại bằng những động thái mới về thuế quan.",
-              "score": 9.5
+              "summary": "Đồng USD vừa hoàn tất năm tăng giá mạnh nhất trong hơn 1 thập kỷ trở lại đây, khi các nhà giao dịch đánh giá khả năng Cục Dự trữ Liên bang Mỹ (Fed) tăng tần suất nâng lãi suất trong năm tới.",
+              "score": 5.0
             },
             {
               "text": "Giá vàng tiếp tục tăng",
@@ -46,15 +64,6 @@
               "source": "Investing",
               "summary": "",
               "score": 4.5
-            },
-            {
-              "text": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
-              "title": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
-              "ticker": "",
-              "link": "https://vneconomy.vn/dong-usd-dat-muc-cao-moi-khep-lai-nam-tang-gia-manh-nhat-hon-1-thap-ky.htm",
-              "source": "VnEconomy",
-              "summary": "Đồng USD vừa hoàn tất năm tăng giá mạnh nhất trong hơn 1 thập kỷ trở lại đây, khi các nhà giao dịch đánh giá khả năng Cục Dự trữ Liên bang Mỹ (Fed) tăng tần suất nâng lãi suất trong năm tới.",
-              "score": 4.0
             }
           ]
         },
@@ -107,6 +116,15 @@
               "source": "CafeF",
               "summary": "Năm 2027, Hà Nội đặt mục tiêu tăng trưởng GRDP từ 11,1% trở lên, huy động 870 nghìn tỷ đồng vốn đầu tư toàn xã hội và nâng tỷ trọng kinh tế số lên mức 25% GRDP của Thủ đô.",
               "score": 5.5
+            },
+            {
+              "text": "Cơ quan Thuế gửi thông báo quan trọng đến cá nhân cho thuê bất động sản",
+              "title": "Cơ quan Thuế gửi thông báo quan trọng đến cá nhân cho thuê bất động sản",
+              "ticker": "",
+              "link": "https://cafef.vn/co-quan-thue-gui-thong-bao-quan-trong-den-ca-nhan-cho-thue-bat-dong-san-188270102130526733.chn",
+              "source": "CafeF",
+              "summary": "Cá nhân có hoạt động cho thuê bất động sản cần lưu ý quy định về ngưỡng doanh thu chịu thuế, hồ sơ kê khai, thời hạn nộp thuế và trách nhiệm khai thuế.",
+              "score": 4.0
             },
             {
               "text": "ADB: Việt Nam cần nâng chất tăng trưởng, khơi thông nguồn lực tư nhân",
