@@ -4,13 +4,22 @@
       "date": "2027-01-03",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 03/01",
       "draft": true,
-      "updated": "2027-01-02T04:12:40Z",
+      "updated": "2027-01-02T05:10:59Z",
       "sections": [
         {
           "key": "the-gioi",
           "icon": "🌍",
           "title": "Thế giới",
           "items": [
+            {
+              "text": "Lý do ông Trump tấn công Iran ngay trước giờ đảng Dân chủ kiểm soát quốc hội",
+              "title": "Lý do ông Trump tấn công Iran ngay trước giờ đảng Dân chủ kiểm soát quốc hội",
+              "ticker": "",
+              "link": "https://vnexpress.net/ly-do-ong-trump-tan-cong-iran-ngay-truoc-gio-dang-dan-chu-kiem-soat-quoc-hoi-5162749.html",
+              "source": "VnExpress",
+              "summary": "Quyết định không kích Iran ngay trước khi đảng Dân chủ kiểm soát quốc hội được xem là ván cược chiến lược giúp ông Trump tranh thủ khoảng trống quyền lực cuối cùng.",
+              "score": 10.0
+            },
             {
               "text": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
               "title": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
@@ -53,6 +62,15 @@
               "source": "CafeF",
               "summary": "Trao đổi với PV Tiền Phong nhân dịp năm mới 2027, bà Vũ Thị Chân Phương - Chủ tịch Ủy ban Chứng khoán Nhà nước (UBCKNN) - chia sẻ về những ưu tiên cải cách, nâng cao chất lượng thị trường và cải thiện khả năng tiếp cận nhằm duy trì sức h…",
               "score": 5.0
+            },
+            {
+              "text": "Để tăng trưởng xuất khẩu tạo ra nhiều giá trị hơn cho nền kinh tế",
+              "title": "Để tăng trưởng xuất khẩu tạo ra nhiều giá trị hơn cho nền kinh tế",
+              "ticker": "",
+              "link": "https://baochinhphu.vn/de-tang-truong-xuat-khau-tao-ra-nhieu-gia-tri-hon-cho-nen-kinh-te-102270102095417444.htm",
+              "source": "Báo Chính phủ",
+              "summary": "(Chinhphu.vn) - Quy mô xuất nhập khẩu hàng hóa của Việt Nam năm 2026 đạt mức kỷ lục, song phần giá trị gia tăng giữ lại trong nước chưa tăng tương xứng. Tổng Bí thư, Chủ tịch nước Tô Lâm và Nghị quyết của Bộ Chính trị về phát triển kinh…",
+              "score": 7.5
             },
             {
               "text": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội",
