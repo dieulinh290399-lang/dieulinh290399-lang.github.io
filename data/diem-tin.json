@@ -3,8 +3,8 @@
     {
       "date": "2027-01-02",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 02/01",
-      "draft": true,
-      "updated": "2027-01-01T23:55:19Z",
+      "draft": false,
+      "updated": "2027-01-02T00:25:04Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -179,6 +179,15 @@
           "title": "Doanh nghiệp",
           "items": [
             {
+              "text": "MSB: S&P Global Ratings đánh giá tích cực khuôn khổ trái phiếu bền vững của 2 ngân hàng Việt Nam",
+              "title": "S&P Global Ratings đánh giá tích cực khuôn khổ trái phiếu bền vững của 2 ngân hàng Việt Nam",
+              "ticker": "MSB",
+              "link": "https://cafef.vn/sp-global-ratings-danh-gia-tich-cuc-khuon-kho-trai-phieu-ben-vung-cua-2-ngan-hang-viet-nam-188270101175246795.chn",
+              "source": "CafeF",
+              "summary": "Techcombank và MSB mở rộng huy động vốn bền vững, với khuôn khổ phát hành được S&P Global Ratings đánh giá phù hợp các nguyên tắc quốc tế, góp phần tăng tính minh bạch và đa dạng hóa nguồn vốn.",
+              "score": 9.0
+            },
+            {
               "text": "EVF: EVF huy động thành công 500 tỷ đồng trái phiếu “3 không”",
               "title": "EVF huy động thành công 500 tỷ đồng trái phiếu “3 không”",
               "ticker": "EVF",
@@ -240,15 +249,6 @@
               "source": "CafeF",
               "summary": "Khảo sát ngày đầu năm 2027 cho thấy có sự chênh lệch lãi suất giữa 2 kênh tiền gửi của các ngân hàng TMCP.",
               "score": 5.5
-            },
-            {
-              "text": "Các ngân hàng có hơn 542.000 tỷ lợi nhuận tích lũy: Vietcombank, VietinBank và BIDV chiếm gần một nửa",
-              "title": "Các ngân hàng có hơn 542.000 tỷ lợi nhuận tích lũy: Vietcombank, VietinBank và BIDV chiếm gần một nửa",
-              "ticker": "",
-              "link": "https://cafef.vn/cac-ngan-hang-co-hon-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn",
-              "source": "CafeF",
-              "summary": "Tính đến cuối quý III/2026, tổng lợi nhuận sau thuế chưa phân phối của 28 ngân hàng trên sàn chứng khoán đạt gần 542.000 tỷ đồng. Trong đó, riêng bốn ngân hàng Vietcombank, VietinBank, BIDV và Techcombank chiếm hơn 57% tổng lợi nhuận tíc…",
-              "score": 5.0
             }
           ]
         }
