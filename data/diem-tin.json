@@ -4,7 +4,7 @@
       "date": "2027-01-03",
       "title": "TIN TỨC TRƯỚC GIỜ GIAO DỊCH 03/01",
       "draft": true,
-      "updated": "2027-01-02T05:10:59Z",
+      "updated": "2027-01-02T06:02:25Z",
       "sections": [
         {
           "key": "the-gioi",
@@ -37,6 +37,15 @@
               "source": "VnEconomy",
               "summary": "Trong tuần nối giữa năm cũ 2026 và năm mới 2027, Tổng thống Mỹ Donald Trump tiếp tục khẳng định lập trường bảo hộ thương mại bằng những động thái mới về thuế quan.",
               "score": 9.5
+            },
+            {
+              "text": "Giá vàng tiếp tục tăng",
+              "title": "Giá vàng tiếp tục tăng",
+              "ticker": "",
+              "link": "https://vn.investing.com/news/commodities-news/gia-vang-tiep-tuc-tang-2794413",
+              "source": "Investing",
+              "summary": "",
+              "score": 4.5
             },
             {
               "text": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
@@ -123,6 +132,15 @@
               "source": "CafeF",
               "summary": "CTCP Tập đoàn Dabaco Việt Nam (MCK: DBC) vừa thông qua kế hoạch sản xuất kinh doanh năm 2027 với mục tiêu doanh thu hơn 33.800 tỷ đồng và lợi nhuận sau thuế đạt 1.239 tỷ đồng.",
               "score": 9.0
+            },
+            {
+              "text": "VinaCapital: Định giá thị trường đã rẻ, nhưng vẫn chờ lãi suất giảm",
+              "title": "VinaCapital: Định giá thị trường đã rẻ, nhưng vẫn chờ lãi suất giảm",
+              "ticker": "",
+              "link": "https://vneconomy.vn/vinacapital-dinh-gia-thi-truong-da-re-nhung-van-cho-lai-suat-giam.htm",
+              "source": "VnEconomy",
+              "summary": "Áp lực lãi suất vẫn còn vì nhiều lý do, quan trọng nhất là mục tiêu tăng trưởng GDP của Chính phủ đòi hỏi tốc độ tăng trưởng tín dụng nhanh.",
+              "score": 6.5
             },
             {
               "text": "ACV: Hàng loạt lãnh đạo doanh nghiệp ACV, Hóa chất Đức Giang, PNJ-LAB bị khởi tố trong năm 2026: Riêng ngành điện có 5 chủ tịch HĐQT",
